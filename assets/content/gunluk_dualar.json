@@ -3253,5 +3253,192 @@
   "sihhat": "Sahih (Al-Albani)",
   "duzeltme": "Çeviri metnindeki yazım hatası düzeltildi: hamdedenle-riz → hamdedenleriz",
   "metinKaynagi": "fawazahmed0/hadith-api (meal: tur-abudawud, Arapça: ara-abudawud 2770); okunuş: Arapçadan kural tabanlı çeviri yazı"
+ },
+ {
+  "gun": 286,
+  "baslik": "Hz. Musa'nın Kardeş Duası",
+  "kategori": "Kur'an Duası",
+  "arapca": "وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي ۝ هَارُونَ أَخِي ۝ اشْدُدْ بِهِ أَزْرِي ۝ وَأَشْرِكْهُ فِي أَمْرِي",
+  "okunus": "Vec'al lî vezîran min ehlî. Hârûne ehî. Üşdüd bihî ezrî ve eşrikhü fî emrî.",
+  "anlam": "Bir de bana ailemden bir vezir ver Kardeşim Harun'u (ver) Onunla arkamı kuvvetlendir (Elçilik) işimde onu bana ortak et.",
+  "kaynak": "Tâhâ, 20/29-32",
+  "sihhat": "Kur'an-ı Kerîm",
+  "metinKaynagi": "Arapça ve okunuş: index365 dua dosyası (Kur'an metniyle karşılaştırıldı); anlam: Elmalılı Hamdi Yazır meali (sadeleştirilmiş)"
+ },
+ {
+  "gun": 287,
+  "baslik": "Hz. İsa'nın Duası",
+  "kategori": "Kur'an Duası",
+  "arapca": "إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ ۖ وَإِن تَغْفِرْ لَهُمْ فَإِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+  "okunus": "İn tüazzibhüm fe-innehüm ibâdük, ve in tağfir lehüm fe-inneke entel-azîzül-hakîm.",
+  "anlam": "«Eğer onlara azab edersen, onlar senin kullarındır, eğer onları bağışlarsan, şüphesiz sen daima üstünsün, hikmet sahibisin»",
+  "kaynak": "Mâide, 5/118",
+  "sihhat": "Kur'an-ı Kerîm",
+  "metinKaynagi": "Arapça ve okunuş: index365 dua dosyası (Kur'an metniyle karşılaştırıldı); anlam: Elmalılı Hamdi Yazır meali (sadeleştirilmiş)"
+ },
+ {
+  "gun": 288,
+  "baslik": "Hz. Meryem'in Sığınma Duası",
+  "kategori": "Kur'an Duası",
+  "arapca": "إِنِّي أَعُوذُ بِالرَّحْمَٰنِ مِنكَ إِن كُنتَ تَقِيًّا",
+  "okunus": "İnnî eûzü bir-rahmâni minke in künte tekiyyâ.",
+  "anlam": "Meryem: «Ben senden Rahmân (olan Allah)'a sığınırım. Eğer Allah'dan korkuyorsan (dokunma bana)» dedi.",
+  "kaynak": "Meryem, 19/18",
+  "sihhat": "Kur'an-ı Kerîm",
+  "metinKaynagi": "Arapça ve okunuş: index365 dua dosyası (Kur'an metniyle karşılaştırıldı); anlam: Elmalılı Hamdi Yazır meali (sadeleştirilmiş)"
+ },
+ {
+  "gun": 289,
+  "baslik": "Salât-ı İbrâhimiyye",
+  "kategori": "Salavat",
+  "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+  "okunus": "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed, kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd. Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed, kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd.",
+  "anlam": "Allah'ım! İbrahim'e ve ailesine rahmet ettiğin gibi Muhammed'e ve ailesine de rahmet et. İbrahim'e ve ailesine bereket verdiğin gibi Muhammed'e ve ailesine de bereket ver.",
+  "kaynak": "Buhârî, 3370",
+  "sihhat": "Sahih (Buhârî)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-bukhari 3370); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 290,
+  "baslik": "Nimetin Zevâlinden Korunma Duası",
+  "kategori": "Sığınma",
+  "arapca": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
+  "okunus": "Allâhümme innî eûzü bike min zevâli ni'metike ve tehavvüli âfiyetike ve fücâeti nikmetike ve cemîi sehatik.",
+  "anlam": "Allah'ım! Nimetinin zevâlinden, afiyetinin değişmesinden, ansızın azabına uğramaktan ve bütün gazabından Sana sığınırım.",
+  "kaynak": "Müslim, 2739",
+  "sihhat": "Sahih (Müslim)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-muslim 6944); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 291,
+  "baslik": "Yolculuk Duası",
+  "kategori": "Yolculuk",
+  "arapca": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+  "okunus": "Sübhânellezî sahhara lenâ hâzâ ve mâ künnâ lehû mukrinîn. Ve innâ ilâ rabbinâ le münkalibûn.",
+  "anlam": "Bunu bizim hizmetimize veren Allah'ı tesbih ederiz. Yoksa biz bunlara güç yetiremezdik. Şüphesiz biz Rabbimize döneceğiz.",
+  "kaynak": "Ebû Dâvûd, 2599",
+  "sihhat": "Sahih (Al-Albani)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-abudawud 2599); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 292,
+  "baslik": "Yemek Sonrası Hamd",
+  "kategori": "Hamd ve Şükür",
+  "arapca": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+  "okunus": "Elhamdülillâhillezî et'amenî hâzâ ve razakanîhi min ğayri havlin minnî ve lâ kuvvetin.",
+  "anlam": "Bana bunu yediren ve hiçbir güç sarf etmeden rızık olarak veren Allah'a hamd olsun.",
+  "kaynak": "Tirmizî, 3458",
+  "sihhat": "Hasan (Ahmad Muhammad Shakir)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-tirmidhi 3458); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 293,
+  "baslik": "Tesbih, Tahmîd, Tehlîl ve Tekbîr",
+  "kategori": "Tesbih",
+  "arapca": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
+  "okunus": "Sübhânallâhi vel-hamdü lillâhi ve lâ ilâhe illallâhü vallâhü ekber.",
+  "anlam": "Allah'ı tenzih ederim, hamd O'nadır, O'ndan başka ilah yoktur, O en büyüktür.",
+  "kaynak": "Müslim, 2137",
+  "sihhat": "Sahih (Müslim)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-muslim 5601); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 294,
+  "baslik": "Camiye Giriş Duası",
+  "kategori": "Mescid",
+  "arapca": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+  "okunus": "Allâhümmeftah lî ebvâbe rahmetik.",
+  "anlam": "Allah'ım! Bana rahmet kapılarını aç.",
+  "kaynak": "Müslim, 713",
+  "sihhat": "Sahih (Müslim)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-muslim 1652); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 295,
+  "baslik": "Cami Çıkış Duası",
+  "kategori": "Mescid",
+  "arapca": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+  "okunus": "Allâhümme innî es'elüke min fadlik.",
+  "anlam": "Allah'ım! Senden lütfunu isterim.",
+  "kaynak": "Müslim, 713",
+  "sihhat": "Sahih (Müslim)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-muslim 1652); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 296,
+  "baslik": "İstiğfar Duası",
+  "kategori": "Bağışlanma",
+  "arapca": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+  "okunus": "Estağfirullâhe ve etûbü ileyh.",
+  "anlam": "Allah'tan bağışlanma diler ve O'na tövbe ederim.",
+  "kaynak": "Müslim, 484",
+  "sihhat": "Sahih (Müslim)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-muslim 1088); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 297,
+  "baslik": "Tevekkül Zikri",
+  "kategori": "Tevekkül",
+  "arapca": "حَسْبِيَ اللَّهُ وَنِعْمَ الْوَكِيلُ",
+  "okunus": "Hasbiyallâhü ve ni'mel vekîl.",
+  "anlam": "Allah bana yeter, O ne güzel vekildir.",
+  "kaynak": "Buhârî, 4564",
+  "sihhat": "Sahih (Buhârî)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-bukhari 4564); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 298,
+  "baslik": "Sübhânallâh Zikri",
+  "kategori": "Tesbih",
+  "arapca": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "okunus": "Sübhânallâhi ve bi-hamdih.",
+  "anlam": "Allah'ı tesbih ve hamd ile anarım.",
+  "kaynak": "Buhârî, 6405",
+  "sihhat": "Sahih (Buhârî)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-bukhari 6405); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 299,
+  "baslik": "İstiskâ Duası",
+  "kategori": "Yağmur",
+  "arapca": "اللَّهُمَّ أَغِثْنَا",
+  "okunus": "Allâhümme eğisnâ.",
+  "anlam": "Allah'ım! Bize yağmur ver.",
+  "kaynak": "Buhârî, 1014",
+  "sihhat": "Sahih (Buhârî)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-bukhari 1014); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 300,
+  "baslik": "Elbise Giyme Duası",
+  "kategori": "Yeni Elbise",
+  "arapca": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+  "okunus": "Elhamdülillâhillezî kesânî hâzes-sevbe ve razakanîhi min ğayri havlin minnî ve lâ kuvvetin.",
+  "anlam": "Bana bu elbiseyi giydiren ve hiçbir gücüm yokken rızık olarak veren Allah'a hamd olsun.",
+  "kaynak": "Ebû Dâvûd, 4023",
+  "sihhat": "Hasan (Al-Albani)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-abudawud 4023); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 301,
+  "baslik": "Cennet İsteme Duası",
+  "kategori": "Ahiret",
+  "arapca": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+  "okunus": "Allâhümme innî es'elükel-cennete ve eûzü bike minen-nâr.",
+  "anlam": "Allah'ım! Senden cennet isterim, cehennemden Sana sığınırım.",
+  "kaynak": "Ebû Dâvûd, 792",
+  "sihhat": "Sahih (Al-Albani)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-abudawud 792); okunuş ve anlam: index365 dua dosyası"
+ },
+ {
+  "gun": 302,
+  "baslik": "İstiğfar (Günlük)",
+  "kategori": "Bağışlanma",
+  "arapca": "أَسْتَغْفِرُ اللَّهَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+  "okunus": "Estağfirullâhellezî lâ ilâhe illâ hüvel-hayyül-kayyûmü ve etûbü ileyh.",
+  "anlam": "Kendisinden başka ilah olmayan, diri ve her şeyi ayakta tutan Allah'tan bağışlanma diler ve O'na tövbe ederim.",
+  "kaynak": "Ebû Dâvûd, 1517",
+  "sihhat": "Sahih (Al-Albani)",
+  "metinKaynagi": "fawazahmed0/hadith-api (Arapça: ara-abudawud 1517); okunuş ve anlam: index365 dua dosyası"
  }
 ]
