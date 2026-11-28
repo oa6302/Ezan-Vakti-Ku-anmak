@@ -18,6 +18,31 @@ class NotificationService {
   static const _channelId = 'prayer_times_v1';
   static const _channelName = 'Namaz Vakitleri';
   static const _channelDesc = 'Vakit girdiginde bildirim';
+  static const _onceKanalId = 'prayer_pre_alert_v1';
+  static const _onceKanalAdi = 'Vakit Öncesi Uyarı';
+  static const _onceKanalAciklama = 'Vakit girmeden önce hatırlatma';
+
+  /// Vakit oncesi uyari: varsayilan 50 dakika (tercih: notif_once_dk).
+  static const varsayilanOnceDakika = 50;
+  static const onceAcikAnahtar = 'notif_once_enabled';
+  static const onceDakikaAnahtar = 'notif_once_dk';
+
+  /// Vakit adlari (anahtar ASCII, gosterim Turkce).
+  static const vakitAdlari = {
+    'Imsak': 'İmsak',
+    'Gunes': 'Güneş',
+    'Ogle': 'Öğle',
+    'Ikindi': 'İkindi',
+    'Aksam': 'Akşam',
+    'Yatsi': 'Yatsı',
+  };
+
+  /// Vakitten [dakika] once uyari zamani; gecmisse null.
+  static DateTime? onceUyariZamani(DateTime vakit, int dakika, DateTime simdi) {
+    if (dakika <= 0) return null;
+    final t = vakit.subtract(Duration(minutes: dakika));
+    return t.isAfter(simdi) ? t : null;
+  }
 
   Future<void> init() async {
     if (_initialized) return;
@@ -80,8 +105,10 @@ class NotificationService {
 
     await init();
 
+    // 100-199: vakit girdi, 300-399: vakit oncesi uyari
     for (var notificationId = 100; notificationId < 200; notificationId++) {
       await _plugin.cancel(id: notificationId);
+      await _plugin.cancel(id: notificationId + 200);
     }
 
     final prefs = await SharedPreferences.getInstance();
@@ -96,6 +123,9 @@ class NotificationService {
     final label = locationLabel ?? city;
     final now = DateTime.now();
     var id = 100;
+    var onceId = 300;
+    final onceAcik = prefs.getBool(onceAcikAnahtar) ?? true;
+    final onceDk = prefs.getInt(onceDakikaAnahtar) ?? varsayilanOnceDakika;
 
     for (var offset = 0; offset < 7; offset++) {
       final date = DateTime(now.year, now.month, now.day + offset);
@@ -116,13 +146,27 @@ class NotificationService {
         final time = entry.value;
         if (!time.isAfter(now)) continue;
         if (id >= 200) break;
+        final ad = vakitAdlari[entry.key] ?? entry.key;
 
         await _schedule(
           id: id++,
-          title: 'Vakit girdi: ${entry.key}',
-          body: '$label icin ${entry.key} vakti girdi.',
+          title: 'Vakit girdi: $ad',
+          body: '$label için $ad vakti girdi.',
           time: time,
         );
+
+        final once = onceAcik ? onceUyariZamani(time, onceDk, now) : null;
+        if (once != null && onceId < 400) {
+          final saat = '${time.hour.toString().padLeft(2, '0')}:'
+              '${time.minute.toString().padLeft(2, '0')}';
+          await _schedule(
+            id: onceId++,
+            title: '$ad vaktine $onceDk dakika kaldı',
+            body: '$label için $ad vakti $saat\'te girecek.',
+            time: once,
+            onceUyari: true,
+          );
+        }
       }
     }
 
@@ -134,18 +178,19 @@ class NotificationService {
     required String title,
     required String body,
     required DateTime time,
+    bool onceUyari = false,
   }) async {
-    const android = AndroidNotificationDetails(
-      _channelId,
-      _channelName,
-      channelDescription: _channelDesc,
+    final android = AndroidNotificationDetails(
+      onceUyari ? _onceKanalId : _channelId,
+      onceUyari ? _onceKanalAdi : _channelName,
+      channelDescription: onceUyari ? _onceKanalAciklama : _channelDesc,
       importance: Importance.high,
       priority: Priority.high,
       playSound: true,
       enableVibration: true,
     );
     const ios = DarwinNotificationDetails();
-    const details = NotificationDetails(android: android, iOS: ios);
+    final details = NotificationDetails(android: android, iOS: ios);
 
     await _plugin.zonedSchedule(
       id: id,

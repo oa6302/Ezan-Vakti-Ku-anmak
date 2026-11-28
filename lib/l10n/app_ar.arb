@@ -287,6 +287,8 @@
   "uiBuOnerilerKisiselRehberlik": "هذه الاقتراحات للإرشاد الشخصي. في المسائل التي تتطلب حكماً شرعياً استشر عالماً مؤهلاً.",
   "uiBildirimVeHatirlatmaMerkezi": "مركز الإشعارات والتذكيرات",
   "uiUygulamaBildirimleri": "إشعارات التطبيق",
+  "uiVakitOncesiUyari": "التذكير قبل {dk} دقيقة",
+  "uiVakitOncesiUyariAlt": "يرسل تنبيه منفصل قبل دخول وقت الصلاة.",
   "uiTamEzan": "الأذان كاملاً",
   "uiTamEzanSesDosyasi": "يتطلب الأذان الكامل ملفاً صوتياً وإعداد تشغيل الصوت في أندرويد.",
   "uiKisaBildirimTonu": "نغمة إشعار قصيرة",

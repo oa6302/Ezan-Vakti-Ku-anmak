@@ -906,6 +906,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get uiUygulamaBildirimleri => 'App notifications';
 
   @override
+  String uiVakitOncesiUyari(int dk) {
+    return 'Remind $dk minutes before';
+  }
+
+  @override
+  String get uiVakitOncesiUyariAlt =>
+      'A separate alert is sent before the prayer time begins.';
+
+  @override
   String get uiTamEzan => 'Full adhan';
 
   @override

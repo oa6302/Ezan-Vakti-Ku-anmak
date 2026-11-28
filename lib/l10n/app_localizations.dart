@@ -1822,6 +1822,18 @@ abstract class AppLocalizations {
   /// **'Uygulama bildirimleri'**
   String get uiUygulamaBildirimleri;
 
+  /// No description provided for @uiVakitOncesiUyari.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vakitten {dk} dakika önce hatırlat'**
+  String uiVakitOncesiUyari(int dk);
+
+  /// No description provided for @uiVakitOncesiUyariAlt.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vakit girmeden önce ayrı bir uyarı bildirimi gönderilir.'**
+  String get uiVakitOncesiUyariAlt;
+
   /// No description provided for @uiTamEzan.
   ///
   /// In tr, this message translates to:

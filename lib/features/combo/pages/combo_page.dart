@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../app/theme.dart';
+import '../../../app/widget_sync_service.dart';
 import '../../../app/shadows.dart';
 
 class ComboPage extends StatefulWidget {
@@ -58,6 +59,7 @@ class _ComboPageState extends State<ComboPage> with WidgetsBindingObserver {
 
   bool _isLoading = true;
   bool _isSaving = false;
+  bool _tekrarKaydet = false;
 
   @override
   void initState() {
@@ -223,13 +225,18 @@ class _ComboPageState extends State<ComboPage> with WidgetsBindingObserver {
         _dhikrList.map((d) => d.toJson()).toList(),
       );
       await prefs.setString(_listKey, json);
+      await WidgetSyncService.refresh();
     } catch (e) {
       debugPrint('Zikir listesi kaydedilemedi: $e');
     }
   }
 
   Future<void> _saveProgress() async {
-    if (_isSaving) return;
+    if (_isSaving) {
+      // Hizli dokunuslarda son durum kaybolmasin; kayit bitince tekrar yaz.
+      _tekrarKaydet = true;
+      return;
+    }
 
     _isSaving = true;
 
@@ -250,6 +257,13 @@ class _ComboPageState extends State<ComboPage> with WidgetsBindingObserver {
     } finally {
       _isSaving = false;
     }
+    if (_tekrarKaydet) {
+      _tekrarKaydet = false;
+      await _saveProgress();
+      return;
+    }
+    // Ana ekrandaki zikir widget'i ayni sayaci gostersin
+    await WidgetSyncService.refresh();
   }
 
   void _increment() {

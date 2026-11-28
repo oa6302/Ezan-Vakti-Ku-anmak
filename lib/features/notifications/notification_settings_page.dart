@@ -24,6 +24,8 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
   final NotificationService _service = NotificationService();
 
   bool _masterEnabled = true;
+  bool _onceAcik = true;
+  int _onceDk = NotificationService.varsayilanOnceDakika;
   bool _duaEnabled = false;
   bool _kuranEnabled = false;
   bool _loading = true;
@@ -55,6 +57,9 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
     if (mounted) {
       setState(() {
         _masterEnabled = prefs.getBool('notif_enabled') ?? true;
+        _onceAcik = prefs.getBool(NotificationService.onceAcikAnahtar) ?? true;
+        _onceDk = prefs.getInt(NotificationService.onceDakikaAnahtar) ??
+            NotificationService.varsayilanOnceDakika;
         _city = prefs.getString('prayer_city_v2') ?? 'Istanbul';
         _azanMode = prefs.getString('azan_mode') ?? 'short';
         _duaEnabled = prefs.getBool('reminder_dua_enabled') ?? false;
@@ -150,6 +155,13 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
     _message(value
         ? 'Bildirim planlaması yenilendi.'
         : 'Tüm uygulama bildirimleri kapatıldı.');
+  }
+
+  Future<void> _toggleOnce(bool value) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(NotificationService.onceAcikAnahtar, value);
+    if (mounted) setState(() => _onceAcik = value);
+    await _refreshSchedule();
   }
 
   Future<void> _toggleVakit(String vakit, bool value) async {
@@ -769,6 +781,29 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
                   ),
                 ),
               ),
+            const Divider(height: 18),
+            SwitchListTile(
+              key: const ValueKey('vakit_oncesi_uyari'),
+              contentPadding: EdgeInsets.zero,
+              dense: true,
+              value: _onceAcik,
+              onChanged: _masterEnabled ? _toggleOnce : null,
+              activeThumbColor: _navy,
+              secondary:
+                  const Icon(Icons.alarm_rounded, color: _navy, size: 22),
+              title: Text(
+                AppLocalizations.of(context).uiVakitOncesiUyari(_onceDk),
+                style: const TextStyle(
+                  color: _navy,
+                  fontSize: 13,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              subtitle: Text(
+                AppLocalizations.of(context).uiVakitOncesiUyariAlt,
+                style: const TextStyle(fontSize: 11),
+              ),
+            ),
           ],
         ),
       ),

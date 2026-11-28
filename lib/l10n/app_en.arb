@@ -287,6 +287,8 @@
   "uiBuOnerilerKisiselRehberlik": "These suggestions are for personal guidance. For matters requiring a religious ruling, consult a qualified scholar.",
   "uiBildirimVeHatirlatmaMerkezi": "Notification and reminder center",
   "uiUygulamaBildirimleri": "App notifications",
+  "uiVakitOncesiUyari": "Remind {dk} minutes before",
+  "uiVakitOncesiUyariAlt": "A separate alert is sent before the prayer time begins.",
   "uiTamEzan": "Full adhan",
   "uiTamEzanSesDosyasi": "Full adhan requires an audio file and Android audio playback setup.",
   "uiKisaBildirimTonu": "Short notification tone",

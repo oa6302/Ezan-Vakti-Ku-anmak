@@ -896,6 +896,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get uiUygulamaBildirimleri => 'إشعارات التطبيق';
 
   @override
+  String uiVakitOncesiUyari(int dk) {
+    return 'التذكير قبل $dk دقيقة';
+  }
+
+  @override
+  String get uiVakitOncesiUyariAlt => 'يرسل تنبيه منفصل قبل دخول وقت الصلاة.';
+
+  @override
   String get uiTamEzan => 'الأذان كاملاً';
 
   @override

@@ -902,6 +902,15 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiUygulamaBildirimleri => 'Uygulama bildirimleri';
 
   @override
+  String uiVakitOncesiUyari(int dk) {
+    return 'Vakitten $dk dakika önce hatırlat';
+  }
+
+  @override
+  String get uiVakitOncesiUyariAlt =>
+      'Vakit girmeden önce ayrı bir uyarı bildirimi gönderilir.';
+
+  @override
   String get uiTamEzan => 'Tam ezan';
 
   @override

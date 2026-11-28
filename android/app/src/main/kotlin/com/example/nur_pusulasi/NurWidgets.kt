@@ -1,5 +1,6 @@
 package com.example.nur_pusulasi
 
+import android.app.AlarmManager
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
@@ -7,6 +8,9 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
+import android.os.Build
+import android.os.SystemClock
+import android.view.View
 import android.widget.RemoteViews
 import org.json.JSONArray
 import org.json.JSONObject
@@ -42,6 +46,14 @@ object NurWidgetRefresh {
 }
 
 class PrayerTimesWidgetProvider : AppWidgetProvider() {
+    override fun onReceive(context: Context, intent: Intent?) {
+        if (intent?.action == ACTION_VAKIT_YENILE) {
+            NurWidgetRefresh.all(context)
+            return
+        }
+        super.onReceive(context, intent)
+    }
+
     override fun onUpdate(
         context: Context,
         manager: AppWidgetManager,
@@ -49,6 +61,30 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
     ) = update(context, manager, ids)
 
     companion object {
+        const val ACTION_VAKIT_YENILE = "com.example.nur_pusulasi.ACTION_VAKIT_YENILE"
+
+        /// Siradaki vakit girdiginde widget'i yeniler (izin gerektirmeyen alarm).
+        private fun scheduleRefresh(context: Context, atMillis: Long) {
+            val alarm = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager ?: return
+            val intent = Intent(context, PrayerTimesWidgetProvider::class.java).apply {
+                action = ACTION_VAKIT_YENILE
+            }
+            val pending = PendingIntent.getBroadcast(
+                context,
+                104,
+                intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+            try {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                    alarm.setAndAllowWhileIdle(AlarmManager.RTC, atMillis, pending)
+                } else {
+                    alarm.set(AlarmManager.RTC, atMillis, pending)
+                }
+            } catch (_: Exception) {
+            }
+        }
+
         fun update(context: Context, manager: AppWidgetManager, ids: IntArray) {
             val prefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
             val city = prefs.getString("city", "Şehir seçilmedi") ?: "Şehir seçilmedi"
@@ -56,26 +92,30 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
             val times = JSONObject(json)
             val now = System.currentTimeMillis()
 
-            val names = listOf(
-                "Imsak", "G�nes", "�gle", "Ikindi", "Aksam", "Yatsi"
-            )
+            val names = listOf("İmsak", "Güneş", "Öğle", "İkindi", "Akşam", "Yatsı")
             val keys = listOf("Imsak", "Gunes", "Ogle", "Ikindi", "Aksam", "Yatsi")
 
             var nextName = "Vakit bilgisi bekleniyor"
             var nextMillis = 0L
+            // Gosterilecek gunun vakitleri: sonraki vakit yarinsa yarinin listesi
+            var dayPrefix = ""
 
-            for (i in keys.indices) {
-                val millis = times.optLong(keys[i], 0L)
-                if (millis > now) {
-                    nextName = names[i]
-                    nextMillis = millis
-                    break
+            for (prefix in listOf("", "yarin_")) {
+                for (i in keys.indices) {
+                    val millis = times.optLong(prefix + keys[i], 0L)
+                    if (millis > now) {
+                        nextName = names[i]
+                        nextMillis = millis
+                        dayPrefix = prefix
+                        break
+                    }
                 }
+                if (nextMillis > 0L) break
             }
 
-            // G�n�n b�t�n vakitleri ge�tiyse ertesi g�n�n Imsak vaktini g�ster.
+            // Uygulama gunlerce acilmadiysa son bilinen Imsak'tan ileri say.
             if (nextMillis == 0L) {
-                val imsakMillis = times.optLong("Imsak", 0L)
+                val imsakMillis = times.optLong("yarin_Imsak", times.optLong("Imsak", 0L))
                 if (imsakMillis > 0L) {
                     var nextImsak = imsakMillis
                     while (nextImsak <= now) {
@@ -90,13 +130,16 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
                 val totalMinutes = ((nextMillis - now) / 60000L).coerceAtLeast(0L)
                 val hours = totalMinutes / 60L
                 val minutes = totalMinutes % 60L
-                "%02d saat %02d dk".format(Locale("tr", "TR"), hours, minutes)
+                "%02d saat %02d dk kaldı".format(Locale("tr", "TR"), hours, minutes)
             } else {
-                "Vakitleri yenilemek i�in uygulamayi a�in"
+                "Vakitleri yenilemek için uygulamayı açın"
             }
 
+            // Vakit girdiginde widget kendini yenilesin (siradaki vakit degissin).
+            if (nextMillis > 0L) scheduleRefresh(context, nextMillis + 1000L)
+
             val timeLine = keys.indices.joinToString("   ") { i ->
-                val millis = times.optLong(keys[i], 0L)
+                val millis = times.optLong(dayPrefix + keys[i], 0L)
                 val clock = if (millis > 0L) {
                     SimpleDateFormat("HH:mm", Locale("tr", "TR")).format(Date(millis))
                 } else {
@@ -131,6 +174,16 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
                 views.setTextViewText(R.id.widget_city, city)
                 views.setTextViewText(R.id.widget_next_name, nextName)
                 views.setTextViewText(R.id.widget_countdown, remaining)
+                if (nextMillis > now && Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+                    val base = SystemClock.elapsedRealtime() + (nextMillis - now)
+                    views.setChronometer(R.id.widget_countdown_live, base, "%s kaldı", true)
+                    views.setChronometerCountDown(R.id.widget_countdown_live, true)
+                    views.setViewVisibility(R.id.widget_countdown_live, View.VISIBLE)
+                    views.setViewVisibility(R.id.widget_countdown, View.GONE)
+                } else {
+                    views.setViewVisibility(R.id.widget_countdown_live, View.GONE)
+                    views.setViewVisibility(R.id.widget_countdown, View.VISIBLE)
+                }
                 val prayerViewIds = listOf(
                     R.id.widget_time_imsak,
                     R.id.widget_time_gunes,
@@ -141,7 +194,7 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
                 )
 
                 prayerViewIds.forEachIndexed { index, viewId ->
-                    val millis = times.optLong(keys[index], 0L)
+                    val millis = times.optLong(dayPrefix + keys[index], 0L)
                     val clock = if (millis > 0L) {
                         SimpleDateFormat("HH:mm", Locale("tr", "TR"))
                             .format(Date(millis))
@@ -170,10 +223,10 @@ class DailyVerseWidgetProvider : AppWidgetProvider() {
     companion object {
         fun update(context: Context, manager: AppWidgetManager, ids: IntArray) {
             val prefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
-            val arabic = prefs.getString("verse_arabic", "G�n�n ayeti uygulama a�ildiginda y�klenir.")
+            val arabic = prefs.getString("verse_arabic", "Günün ayeti uygulama açıldığında yüklenir.")
                 ?: ""
             val meal = prefs.getString("verse_meal", "") ?: ""
-            val source = prefs.getString("verse_source", "Ezan Vakti Ku�Yanmak") ?: "Ezan Vakti Ku�Yanmak"
+            val source = prefs.getString("verse_source", "Ezan Vakti Kuşanmak") ?: "Ezan Vakti Kuşanmak"
 
             ids.forEach { id ->
                 val views = RemoteViews(context.packageName, R.layout.widget_verse)
@@ -222,7 +275,7 @@ class DhikrWidgetProvider : AppWidgetProvider() {
                 .coerceIn(0, (list.length() - 1).coerceAtLeast(0))
             val dhikr = if (list.length() > 0) list.optJSONObject(index) else null
 
-            val name = dhikr?.optString("name", "S�bhanallah") ?: "S�bhanallah"
+            val name = dhikr?.optString("name", "Sübhanallah") ?: "Sübhanallah"
             val target = (dhikr?.optInt("target", 33) ?: 33).coerceAtLeast(1)
             val count = progress.optInt("currentCount", 0).coerceAtLeast(0)
 
