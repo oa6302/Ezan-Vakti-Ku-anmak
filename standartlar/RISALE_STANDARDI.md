@@ -72,3 +72,4 @@ Birebir alıntı yalnızca eserle karşılaştırılmışsa ve tırnakla. Özet 
 - 2026-11-28: ders_333-340 (iman hüsn-ü münezzeh, kırık kalbin duası, insan mikyas, ibadet en latif nisbet, hürriyet-i şer'iye, nisyan ve kısa ömür, cennet-cehennem iki semere, insanın cevheri ve hakkı); toplam 340.
 - 2026-11-28: ders_341-348 (hayat kâşif, hasenatı şahsa isnad, kıyamet dünyanın eceli, hayır asıl şer tebei, müminin ruhu kıyametten evvel, Allah namına iftira, rıza ihlas ile, dünyanın ahirete bakan yüzü); toplam 348.
 - 2026-11-28: ders_349-356 (gençliğe şükür, bir dakikada günler, sabırsız düşer, kâinatın mayası muhabbet, insan hazine aynası, ihlas ve tesanüd, beslenme ve izzet-i nefs, ecram-ı semaviye); toplam 356.
+- 2026-11-28: ders_357-365 (tabiat perdesi, hakka hizmet define, insaniyet iman ile, lisan-ı ihtiyaç duası, vazife ve netice, ahirette hakaik galebe, iman yasakçı, Ramazan ordu, Allah vaadinden dönmez); toplam 365.
