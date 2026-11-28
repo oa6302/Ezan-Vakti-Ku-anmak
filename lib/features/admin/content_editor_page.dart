@@ -294,7 +294,7 @@ class _ContentEditorPageState extends State<ContentEditorPage> {
         return m;
 
       default:
-        // risale, kissa, dua, vecize, ayet, hadis, TefekkÃ¼r: mevcut extra'yi koru
+        // risale, kissa, dua, vecize, ayet, hadis, Tefekkür: mevcut extra'yi koru
         return widget.initial?.extra;
     }
   }
@@ -619,7 +619,7 @@ class _ContentEditorPageState extends State<ContentEditorPage> {
         children: [
           Expanded(
             flex: 1,
-            child: _field(_emoji, 'Emoji (ğŸ‘¶)', maxLines: 1),
+            child: _field(_emoji, 'Emoji (👶)', maxLines: 1),
           ),
           const SizedBox(width: 10),
           Expanded(
@@ -761,7 +761,7 @@ class _ContentEditorPageState extends State<ContentEditorPage> {
       _sectionHeader('KANDIL OZEL ALANLARI', Icons.star_rounded),
       Row(
         children: [
-          Expanded(child: _field(_emoji, 'Emoji (ğŸŒ™)', maxLines: 1)),
+          Expanded(child: _field(_emoji, 'Emoji (🌙)', maxLines: 1)),
           const SizedBox(width: 10),
           Expanded(child: _field(_hijriMonth, 'Hicri Ay (1-12)', maxLines: 1)),
           const SizedBox(width: 10),

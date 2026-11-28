@@ -697,6 +697,8 @@
   "dkSonrakiTekrar": "Next review: {tarih}",
   "dkTekrarZamani": "Time to review",
   "dkEzberTamam": "Memorization complete",
+  "dkEzberleButon": "MEMORIZE",
+  "dkOkuButon": "Read",
   "dkBoslukYonerge": "Choose the missing word",
   "dkEslestirYonerge": "Match each part with its meaning",
   "dkDogru": "Correct",

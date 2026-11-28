@@ -4282,6 +4282,18 @@ abstract class AppLocalizations {
   /// **'Ezber tamamlandı'**
   String get dkEzberTamam;
 
+  /// No description provided for @dkEzberleButon.
+  ///
+  /// In tr, this message translates to:
+  /// **'EZBERLE'**
+  String get dkEzberleButon;
+
+  /// No description provided for @dkOkuButon.
+  ///
+  /// In tr, this message translates to:
+  /// **'Oku'**
+  String get dkOkuButon;
+
   /// No description provided for @dkBoslukYonerge.
   ///
   /// In tr, this message translates to:

@@ -110,7 +110,7 @@ class HomePage extends StatelessWidget {
                 PrayerRowV2(),
                 SizedBox(height: 14),
 
-                // 2) HIZLI ER���M
+                // 2) HIZLI ERİŞİM
                 QuickGridV2(
                   onTap: (label) => _openQuick(context, label),
                 ),

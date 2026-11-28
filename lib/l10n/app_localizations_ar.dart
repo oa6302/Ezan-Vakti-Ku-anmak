@@ -2293,6 +2293,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get dkEzberTamam => 'اكتمل الحفظ';
 
   @override
+  String get dkEzberleButon => 'احفظ';
+
+  @override
+  String get dkOkuButon => 'اقرأ';
+
+  @override
   String get dkBoslukYonerge => 'اختر الكلمة الناقصة';
 
   @override

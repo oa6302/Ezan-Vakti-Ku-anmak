@@ -2301,6 +2301,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get dkEzberTamam => 'Ezber tamamlandı';
 
   @override
+  String get dkEzberleButon => 'EZBERLE';
+
+  @override
+  String get dkOkuButon => 'Oku';
+
+  @override
   String get dkBoslukYonerge => 'Eksik kelimeyi seç';
 
   @override

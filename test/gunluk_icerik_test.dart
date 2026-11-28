@@ -42,7 +42,7 @@ void main() {
     }
   });
 
-  test('Gunluk dualar: kaynak + sihhat; hadis dualarinda Arapca yok', () {
+  test('Gunluk dualar: kaynak + sihhat; her duada tam Arapca + okunus', () {
     final dualar = _oku('assets/content/gunluk_dualar.json');
     expect(dualar.length, greaterThanOrEqualTo(285));
     // Yazim duzeltmesi yapilan her kayit neyin duzeltildigini soyler
@@ -56,9 +56,23 @@ void main() {
       expect((d['anlam'] as String).length, greaterThan(20));
       expect((d['kaynak'] as String).trim(), isNotEmpty);
       expect((d['sihhat'] as String).trim(), isNotEmpty);
-      final kuran = d['sihhat'] == "Kur'an-ı Kerîm";
-      expect(_arap.hasMatch((d['arapca'] as String?) ?? ''), kuran,
-          reason: d['kaynak'] as String);
+      final ad = '${d['gun']} ${d['kaynak']}';
+      final arapca = (d['arapca'] as String?) ?? '';
+      final okunus = (d['okunus'] as String?) ?? '';
+      // Arapca harekeli ve tam; kisaltma/uc nokta yok
+      expect(_arap.hasMatch(arapca), isTrue, reason: ad);
+      expect(RegExp(r'[ً-ْ]').hasMatch(arapca), isTrue, reason: ad);
+      for (final m in [arapca, okunus, d['anlam'] as String]) {
+        expect(m.trim(), isNot(matches(RegExp(r'(\.\.\.|…)$'))), reason: ad);
+        expect(m, isNot(matches(RegExp('Ã|Ä±|Å|â€|�'))), reason: ad);
+      }
+      // Okunus Turkce harflerle; Arapca harf icermez
+      expect(okunus.length, greaterThan(8), reason: ad);
+      expect(_arap.hasMatch(okunus), isFalse, reason: ad);
+      // Hadis dualarinda Arapca, mealin alindigi rivayetin Arapca nushasindan
+      if (d['sihhat'] != "Kur'an-ı Kerîm") {
+        expect(d['metinKaynagi'], contains('Arapça: ara-'), reason: ad);
+      }
     }
   });
 

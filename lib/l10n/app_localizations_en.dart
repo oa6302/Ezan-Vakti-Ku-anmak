@@ -2307,6 +2307,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get dkEzberTamam => 'Memorization complete';
 
   @override
+  String get dkEzberleButon => 'MEMORIZE';
+
+  @override
+  String get dkOkuButon => 'Read';
+
+  @override
   String get dkBoslukYonerge => 'Choose the missing word';
 
   @override

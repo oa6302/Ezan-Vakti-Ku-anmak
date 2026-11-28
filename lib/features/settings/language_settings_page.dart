@@ -49,7 +49,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text("${_localeLabel(code)} seÃ§ildi"),
+          content: Text("${_localeLabel(code)} seçildi"),
           backgroundColor: _green,
         ),
       );
@@ -279,11 +279,11 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
   String _localeLabel(String code) {
     switch (code) {
       case 'tr':
-        return 'TÃ¼rkÃ§e';
+        return 'Türkçe';
       case 'en':
         return 'English';
       case 'ar':
-        return 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©';
+        return 'العربية';
       default:
         return code;
     }
@@ -313,9 +313,9 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
           const SizedBox(height: 22),
           _sectionHeader(t.language, Icons.language_rounded),
           const SizedBox(height: 10),
-          _localeTile('tr', 'TÃ¼rkÃ§e', 'TÃ¼rkiye', 'ğŸ‡¹ğŸ‡·'),
-          _localeTile('en', 'English', 'English', 'ğŸ‡¬ğŸ‡§'),
-          _localeTile('ar', 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'ğŸ‡¸ğŸ‡¦'),
+          _localeTile('tr', 'Türkçe', 'Türkiye', '🇹🇷'),
+          _localeTile('en', 'English', 'English', '🇬🇧'),
+          _localeTile('ar', 'العربية', 'العربية', '🇸🇦'),
           const SizedBox(height: 24),
           _sectionHeader(t.fontStyle, Icons.text_fields_rounded),
           const SizedBox(height: 6),
@@ -340,10 +340,9 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
             ),
           ),
           const SizedBox(height: 10),
+          _fontTile('rika', 'Rika (El yazısı)', 'الرقعة — El yazması hat'),
           _fontTile(
-              'rika', 'Rika (El yazÄ±sÄ±)', 'Ø§Ù„Ø±Ù‚Ø¹Ø© â€” El yazmasÄ± hat'),
-          _fontTile('matbu', 'Matbu (BasÄ±lÄ±)',
-              'Ø§Ù„Ù…Ø·Ø¨ÙˆØ¹ â€” Kitap ve matbaa hattÄ±'),
+              'matbu', 'Matbu (Basılı)', 'المطبوع — Kitap ve matbaa hattı'),
           const SizedBox(height: 24),
           _previewCard(),
           const SizedBox(height: 20),
@@ -457,7 +456,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
                   ),
                   child: Center(
                     child: Text(
-                      'Ø¨Ø³Ù…',
+                      'بسم',
                       style: TextStyle(
                         fontFamily: id == 'rika' ? 'Rika' : 'Matbu',
                         color: _gold,
@@ -532,7 +531,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
           Directionality(
             textDirection: TextDirection.rtl,
             child: Text(
-              'Ø¨ÙØ³Ù’Ù…Ù Ø§Ù„Ù„ÙÙ‘Ù‡Ù Ø§Ù„Ø±ÙÙ‘Ø­Ù’Ù…ÙÙ†Ù Ø§Ù„Ø±ÙÙ‘Ø­ÙÙŠÙ…Ù',
+              'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ',
               style: TextStyle(
                 fontFamily: fontFamily,
                 fontSize: 26,

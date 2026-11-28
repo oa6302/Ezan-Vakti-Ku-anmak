@@ -6,6 +6,7 @@ import 'package:nur_pusulasi/app/dua_ezber_servisi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
 import 'dua/dua_gorunum.dart';
+import 'dua/dua_karti.dart';
 import 'dua/dua_okuma_page.dart';
 import 'ortak.dart';
 
@@ -63,24 +64,15 @@ class DuaListesiPage extends StatelessWidget {
                   'Bu koleksiyon, kaynakları doğrulandıkça doldurulacak.',
                   textAlign: TextAlign.center),
             ))
-          : ListView(
-              padding: const EdgeInsets.all(14),
-              children: [
-                for (final d in liste)
-                  Card(
-                    child: ListTile(
-                      title: Text(d.baslik,
-                          style: const TextStyle(fontWeight: FontWeight.w800)),
-                      subtitle: Text('${d.sinif.ad} · ${d.kaynak}'),
-                      onTap: () => Navigator.push(
-                          context,
-                          MaterialPageRoute<void>(
-                              builder: (_) =>
-                                  DuaHazineDetayPage(dua: d, liste: liste))),
-                    ),
-                  ),
-              ],
-            ),
+          : Builder(builder: (context) {
+              final gorunum = [for (final d in liste) DuaGorunum.kayittan(d)];
+              return ListView(
+                padding: const EdgeInsets.all(14),
+                children: [
+                  for (final d in gorunum) DuaKarti(dua: d, liste: gorunum),
+                ],
+              );
+            }),
     );
   }
 }
@@ -207,19 +199,7 @@ class _EzberListesi extends StatelessWidget {
           : ListView(
               padding: const EdgeInsets.all(14),
               children: [
-                for (final d in liste)
-                  Card(
-                    child: ListTile(
-                      title: Text(d.baslik,
-                          style: const TextStyle(fontWeight: FontWeight.w800)),
-                      subtitle: Text(d.kaynak),
-                      onTap: () => Navigator.push(
-                          context,
-                          MaterialPageRoute<void>(
-                              builder: (_) =>
-                                  DuaOkumaPage(dua: d, liste: liste))),
-                    ),
-                  ),
+                for (final d in liste) DuaKarti(dua: d, liste: liste),
               ],
             ),
     );
