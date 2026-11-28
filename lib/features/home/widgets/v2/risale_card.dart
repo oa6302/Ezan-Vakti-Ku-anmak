@@ -71,7 +71,6 @@ class RisaleCard extends StatelessWidget {
 
         return AdminCaptureCard(
           item: r,
-          lightFavorite: true,
           isDark: false,
           shareText:
               '${r.baslik}\n\n${risaleAlinti.isNotEmpty ? risaleAlinti : risaleMetin}\n\n— $risaleEser${risaleBolum.isNotEmpty ? " • $risaleBolum" : ""}',
@@ -117,15 +116,7 @@ class RisaleCard extends StatelessWidget {
                                         letterSpacing: 1)),
                               ),
                               const Spacer(),
-                              Container(
-                                padding: const EdgeInsets.all(6),
-                                decoration: BoxDecoration(
-                                  color: Colors.white.withValues(alpha: 0.1),
-                                  shape: BoxShape.circle,
-                                ),
-                                child: const Icon(Icons.chevron_right_rounded,
-                                    color: Color(0xFF142747), size: 18),
-                              ),
+                              const SizedBox(width: 30),
                             ],
                           ),
                           const SizedBox(height: 14),

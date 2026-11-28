@@ -716,5 +716,6 @@
   "dkBekleyen": "Due for review",
   "dkTamamlanan": "Completed",
   "dkEzberBos": "You have not started memorizing any prayer yet.",
-  "dkParcaYok": "This prayer is memorized as a single part."
+  "dkParcaYok": "This prayer is memorized as a single part.",
+  "uiHadisKopyalandi": "Hadith copied to clipboard"
 }

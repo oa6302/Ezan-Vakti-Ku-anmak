@@ -2366,4 +2366,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get dkParcaYok => 'Bu dua tek parça hâlinde ezberlenir.';
+
+  @override
+  String get uiHadisKopyalandi => 'Hadis panoya kopyalandı';
 }

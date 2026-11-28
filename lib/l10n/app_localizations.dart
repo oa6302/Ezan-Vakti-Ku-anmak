@@ -4401,6 +4401,12 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Bu dua tek parça hâlinde ezberlenir.'**
   String get dkParcaYok;
+
+  /// No description provided for @uiHadisKopyalandi.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hadis panoya kopyalandı'**
+  String get uiHadisKopyalandi;
 }
 
 class _AppLocalizationsDelegate

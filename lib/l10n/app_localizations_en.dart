@@ -2372,4 +2372,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dkParcaYok => 'This prayer is memorized as a single part.';
+
+  @override
+  String get uiHadisKopyalandi => 'Hadith copied to clipboard';
 }

@@ -1251,5 +1251,6 @@
   "dkBekleyen": "Tekrar bekleyen",
   "dkTamamlanan": "Tamamlanan",
   "dkEzberBos": "Henüz ezberine başladığın dua yok.",
-  "dkParcaYok": "Bu dua tek parça hâlinde ezberlenir."
+  "dkParcaYok": "Bu dua tek parça hâlinde ezberlenir.",
+  "uiHadisKopyalandi": "Hadis panoya kopyalandı"
 }

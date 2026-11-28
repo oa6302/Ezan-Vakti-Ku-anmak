@@ -2357,4 +2357,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dkParcaYok => 'يُحفظ هذا الدعاء جزءًا واحدًا.';
+
+  @override
+  String get uiHadisKopyalandi => 'تم نسخ الحديث';
 }
