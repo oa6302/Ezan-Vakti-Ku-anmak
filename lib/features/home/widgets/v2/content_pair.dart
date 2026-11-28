@@ -1,3 +1,4 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/widgets/nur_kart.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -126,6 +127,8 @@ class _LightCard extends StatelessWidget {
                     arabic,
                     textAlign: TextAlign.center,
                     style: TextStyle(
+                      fontFamily: ArabicFonts.aktif(),
+                      fontFamilyFallback: ArabicFonts.yedek,
                       color: Color(0xFF142747),
                       fontSize: 21,
                       height: 1.9,

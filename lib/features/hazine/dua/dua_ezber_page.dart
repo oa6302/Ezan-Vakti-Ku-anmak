@@ -1,6 +1,7 @@
 // Dua ezberi: 1) oku ve tekrar et, 2) hafizadan hatirla (aralikli tekrar
 // kaydi), 3) bosluk doldur, 4) eslestir. Metinler ortali; Arapca RTL.
 // Sorular yalniz duanin kendi parcalarindan uretilir.
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/app/dua_ezber_servisi.dart';
 import 'package:nur_pusulasi/app/gunluk_plan.dart';
@@ -105,6 +106,7 @@ class _DuaEzberPageState extends State<DuaEzberPage> {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                     fontFamily: arapcaYaziTipi(),
+                    fontFamilyFallback: ArabicFonts.yedek,
                     fontSize: _ez.arapcaBoyut,
                     height: 2.0,
                     color: p.metin)),
@@ -378,6 +380,7 @@ class _BoslukDoldurState extends State<_BoslukDoldur> {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                     fontFamily: rtl ? arapcaYaziTipi() : null,
+                    fontFamilyFallback: ArabicFonts.yedek,
                     fontSize: rtl ? 24 : 16,
                     height: rtl ? 2.0 : 1.6,
                     color: p.metin)),
@@ -393,6 +396,7 @@ class _BoslukDoldurState extends State<_BoslukDoldur> {
                     label: Text(s,
                         style: TextStyle(
                             fontFamily: rtl ? arapcaYaziTipi() : null,
+                            fontFamilyFallback: ArabicFonts.yedek,
                             fontSize: rtl ? 18 : 14)),
                     selected: secili == s,
                     onSelected: (_) => setState(() => _secim[i] = s),

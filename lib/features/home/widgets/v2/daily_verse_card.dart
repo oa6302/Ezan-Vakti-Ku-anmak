@@ -1,3 +1,4 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/widgets/nur_kart.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -121,8 +122,10 @@ class DailyVerseCard extends StatelessWidget {
                     if (ayetArapca.trim().isNotEmpty) ...[
                       Text(ayetArapca,
                           textAlign: TextAlign.center,
-                          style: const TextStyle(
-                              color: Color(0xFF142747),
+                          style: TextStyle(
+                              fontFamily: ArabicFonts.aktif(),
+                              fontFamilyFallback: ArabicFonts.yedek,
+                              color: const Color(0xFF142747),
                               fontSize: 20,
                               height: 1.9)),
                       const SizedBox(height: 12),

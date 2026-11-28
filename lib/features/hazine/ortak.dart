@@ -1,4 +1,5 @@
 // Dua, Risale ve Vecize sayfalarinin ortak bilesenleri.
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/app/app_settings.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
@@ -71,7 +72,8 @@ class ArapcaMetin extends StatelessWidget {
           metin,
           textAlign: TextAlign.center,
           style: TextStyle(
-              fontFamily: stil == 'rika' ? 'Rika' : 'Matbu',
+              fontFamily: stil == 'matbu' ? 'Matbu' : 'Rika',
+              fontFamilyFallback: ArabicFonts.yedek,
               fontSize: boyut,
               height: 1.9,
               color: renk),

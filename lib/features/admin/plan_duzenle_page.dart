@@ -1,5 +1,6 @@
 // Secili gun + program icin icerik formu: taslak / yayimla / onizle.
 // Yalniz hedef tarihin hucresi yazilir; baska gun ve programlar degismez.
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 
 import 'package:nur_pusulasi/app/content_service.dart';
@@ -309,7 +310,7 @@ class _PlanDuzenlePageState extends State<PlanDuzenlePage> {
                   textDirection: a.rtl ? TextDirection.rtl : null,
                   textAlign: a.rtl ? TextAlign.right : TextAlign.start,
                   style: a.rtl
-                      ? const TextStyle(fontFamily: 'Matbu', fontSize: 20)
+                      ? TextStyle(fontFamily: ArabicFonts.aktif(), fontSize: 20)
                       : null,
                   decoration: InputDecoration(
                     labelText: '${a.etiket(t)}${a.zorunlu ? ' *' : ''}',
@@ -420,8 +421,9 @@ void onizlemeGoster(BuildContext context, ContentType p, ContentItem i) {
                   textDirection: TextDirection.rtl,
                   child: Text(rtl,
                       textAlign: TextAlign.center,
-                      style: const TextStyle(
-                          fontFamily: 'Matbu',
+                      style: TextStyle(
+                          fontFamily: ArabicFonts.aktif(),
+                          fontFamilyFallback: ArabicFonts.yedek,
                           fontSize: 22,
                           height: 1.7,
                           color: NurRenk.lacivert)),

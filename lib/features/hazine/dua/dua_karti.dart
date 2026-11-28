@@ -1,5 +1,6 @@
 // Ortak dua karti: sirasiyla tam Arapca (RTL, ortali), Turkce okunus ve anlam.
 // Metin kesilmez, kisaltilmaz. Her kartta calisan EZBERLE ve Oku butonu var.
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/app/dua_ezber_servisi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -84,6 +85,7 @@ class DuaKarti extends StatelessWidget {
                   softWrap: true,
                   style: TextStyle(
                       fontFamily: arapcaYaziTipi(),
+                      fontFamilyFallback: ArabicFonts.yedek,
                       fontSize: 23,
                       height: 1.9,
                       color: _lacivert)),

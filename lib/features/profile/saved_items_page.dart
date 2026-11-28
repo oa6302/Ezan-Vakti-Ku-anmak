@@ -1,3 +1,4 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
@@ -411,10 +412,11 @@ class _SavedItemsPageState extends State<SavedItemsPage> {
                   textDirection: TextDirection.rtl,
                   child: Text(f.arapca!,
                       textAlign: TextAlign.center,
-                      style: const TextStyle(
+                      style: TextStyle(
                           fontSize: 20,
                           height: 2.0,
-                          fontFamily: 'Matbu',
+                          fontFamily: ArabicFonts.aktif(),
+                          fontFamilyFallback: ArabicFonts.yedek,
                           color: _navy)),
                 ),
                 const SizedBox(height: 12),

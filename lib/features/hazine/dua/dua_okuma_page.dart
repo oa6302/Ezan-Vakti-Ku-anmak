@@ -2,10 +2,10 @@
 // sira (baslik > Arapca > okunus > anlam > kaynak > aciklama > hikmet >
 // ne zaman > ezber > ilgili dualar), metin bazli yazi boyutu, gizle/goster,
 // kopyala, gorsel/metin paylasim, favori ve gece modu.
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:nur_pusulasi/app/app_settings.dart';
 import 'package:nur_pusulasi/app/dua_ezber_servisi.dart';
 import 'package:nur_pusulasi/app/favorites_service.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -38,8 +38,7 @@ class DuaPalet {
       Color(0xFF0A1F44));
 }
 
-String arapcaYaziTipi() =>
-    AppSettings.instance.fontStyle.value == 'rika' ? 'Rika' : 'Matbu';
+String arapcaYaziTipi() => ArabicFonts.aktif();
 
 class DuaOkumaPage extends StatefulWidget {
   final DuaGorunum dua;
@@ -367,6 +366,7 @@ class _DuaOkumaPageState extends State<DuaOkumaPage> {
                     textAlign: TextAlign.center,
                     style: TextStyle(
                         fontFamily: arapcaYaziTipi(),
+                        fontFamilyFallback: ArabicFonts.yedek,
                         fontSize: _ez.arapcaBoyut,
                         height: 2.05,
                         color: p.metin)),
@@ -614,6 +614,7 @@ class DuaPaylasimKarti extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: TextStyle(
                           fontFamily: arapcaYaziTipi(),
+                          fontFamilyFallback: ArabicFonts.yedek,
                           fontSize: 27,
                           height: 2.0,
                           color: lacivert)),

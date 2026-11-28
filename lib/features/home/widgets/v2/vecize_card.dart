@@ -1,3 +1,4 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/widgets/nur_kart.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
@@ -38,8 +39,7 @@ class VecizeCard extends StatelessWidget {
         final lang = Localizations.localeOf(context).languageCode;
         final isAr = lang == 'ar';
         final isEn = lang == 'en';
-        final isRika = AppSettings.instance.fontStyle.value == 'rika';
-        final arabicFont = isRika ? 'Rika' : 'Matbu';
+        final arabicFont = ArabicFonts.aktif();
         final ottomanSize = isAr ? 26.0 : (isEn ? 18.0 : 22.0);
         final latinSize = isAr ? 12.0 : (isEn ? 15.0 : 13.0);
         final title = switch (lang) {
@@ -111,6 +111,7 @@ class VecizeCard extends StatelessWidget {
                             fontSize: ottomanSize,
                             height: 2.1,
                             fontFamily: arabicFont,
+                            fontFamilyFallback: ArabicFonts.yedek,
                             color: _navy,
                             fontWeight: FontWeight.w500,
                             shadows: _arabicShadow,

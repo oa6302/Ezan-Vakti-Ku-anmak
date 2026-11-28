@@ -23,7 +23,7 @@ class LanguageSettingsPage extends StatefulWidget {
 
 class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
   String _currentLocale = 'tr';
-  String _currentFont = 'matbu';
+  String _currentFont = 'rika';
   String? _widgetBackgroundPath;
 
   @override

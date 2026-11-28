@@ -1,3 +1,4 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import '../data/quran_api_service.dart';
@@ -153,10 +154,11 @@ class _QuranFullPageState extends State<QuranFullPage> {
                 ),
               ),
               Text(ch.nameArabic,
-                  style: const TextStyle(
+                  style: TextStyle(
                       color: _navy,
                       fontSize: 22,
-                      fontFamily: 'Matbu',
+                      fontFamily: ArabicFonts.aktif(),
+                      fontFamilyFallback: ArabicFonts.yedek,
                       fontWeight: FontWeight.w700)),
             ],
           ),
