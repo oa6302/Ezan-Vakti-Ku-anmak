@@ -37,3 +37,4 @@ Veri: `assets/content/kissalar_365.json` · Denetim: `test/kissa_kalite_test.dar
 - Parti 21 (2026-11-27): kissa_321-336, her kategoriden 1.
 - Parti 22 (2026-11-27): kissa_337-352, her kategoriden 1.
 - Parti 23 (2026-11-27): kissa_353-365, her kategoriden 1 (son parti: 13 kissa, 365 tamamlandi).
+- Metin denetimi (2026-11-29): kissa_333 hissesi kısa ve mantık hatası olmadan yeniden yazıldı; kissa_117 "Akşam akşam namazından" yazım hatası düzeltildi; 365 kıssa otomatik tarandı (tekrar kelime, bozuk karakter, tırnak/parantez dengesi).

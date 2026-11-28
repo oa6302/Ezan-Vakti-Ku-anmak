@@ -130,10 +130,13 @@ void main() {
     // Dua havuzu yalniz dogrulanmis kayitlardan; eski dua_havuzu*.dart girmez
     final dua = ContentService.instance.getPool(ContentType.dua);
     expect(dua.length, greaterThanOrEqualTo(285));
+    // Hadis dualarinin anlami Arapca aslindan aktarildi (bozuk tur-* cevirisi yok)
+    final kayitlar = _oku('assets/content/gunluk_dualar.json').where((d) =>
+        !(d['metinKaynagi'] as String).contains('quran.com') &&
+        !(d['metinKaynagi'] as String).contains('index365'));
     expect(
-        dua.any((d) => (d.extra?['aciklama'] ?? '')
-            .toString()
-            .startsWith('Çeviri metnindeki')),
+        kayitlar.every(
+            (d) => (d['metinKaynagi'] as String).contains('Arapça aslından')),
         isTrue);
     expect(dua.every((d) => d.dogrulandi && d.id.startsWith('gdua_')), isTrue);
     expect(ContentService.instance.getPool(ContentType.vecize).length, 365);
