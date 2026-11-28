@@ -146,9 +146,12 @@ class VecizeCard extends StatelessWidget {
                             color: _gold.withValues(alpha: 0.6),
                           ),
                           const SizedBox(width: 10),
-                          Text(
+                          // Uzun eser adlari satira sigmayinca alt satira gecer
+                          Flexible(
+                              child: Text(
                             (vecize.kaynak ?? 'BEDÎÜZZAMAN SAİD NURSÎ'),
                             textAlign: TextAlign.center,
+                            softWrap: true,
                             style: TextStyle(
                               color: Colors.black54,
                               fontSize: 10,
@@ -156,7 +159,7 @@ class VecizeCard extends StatelessWidget {
                               letterSpacing: 2.5,
                               shadows: _textShadow,
                             ),
-                          ),
+                          )),
                           const SizedBox(width: 10),
                           Container(
                             width: 24,
