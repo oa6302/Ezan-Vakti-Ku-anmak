@@ -911,6 +911,11 @@ class AppLocalizationsTr extends AppLocalizations {
       'Vakit girmeden önce ayrı bir uyarı bildirimi gönderilir.';
 
   @override
+  String uiDakikaKisa(int dk) {
+    return '$dk dk';
+  }
+
+  @override
   String get uiTamEzan => 'Tam ezan';
 
   @override

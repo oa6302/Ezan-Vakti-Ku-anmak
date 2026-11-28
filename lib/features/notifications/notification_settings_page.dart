@@ -164,6 +164,13 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
     await _refreshSchedule();
   }
 
+  Future<void> _setOnceDk(int dk) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setInt(NotificationService.onceDakikaAnahtar, dk);
+    if (mounted) setState(() => _onceDk = dk);
+    await _refreshSchedule();
+  }
+
   Future<void> _toggleVakit(String vakit, bool value) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('notif_${vakit.toLowerCase()}', value);
@@ -802,6 +809,33 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
               subtitle: Text(
                 AppLocalizations.of(context).uiVakitOncesiUyariAlt,
                 style: const TextStyle(fontSize: 11),
+              ),
+            ),
+            // Sure secimi: 10-60 dk
+            Padding(
+              padding: const EdgeInsets.only(left: 40, top: 4),
+              child: Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [
+                  for (final dk in NotificationService.onceDakikaSecenekleri)
+                    ChoiceChip(
+                      key: ValueKey('once_dk_$dk'),
+                      label:
+                          Text(AppLocalizations.of(context).uiDakikaKisa(dk)),
+                      selected: _onceDk == dk,
+                      onSelected: _masterEnabled && _onceAcik
+                          ? (_) => _setOnceDk(dk)
+                          : null,
+                      selectedColor: _navy,
+                      labelStyle: TextStyle(
+                        color: _onceDk == dk ? Colors.white : _navy,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 12,
+                      ),
+                      showCheckmark: false,
+                    ),
+                ],
               ),
             ),
           ],

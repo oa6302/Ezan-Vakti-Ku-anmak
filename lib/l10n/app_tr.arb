@@ -303,6 +303,14 @@
     }
   },
   "uiVakitOncesiUyariAlt": "Vakit girmeden önce ayrı bir uyarı bildirimi gönderilir.",
+  "uiDakikaKisa": "{dk} dk",
+  "@uiDakikaKisa": {
+    "placeholders": {
+      "dk": {
+        "type": "int"
+      }
+    }
+  },
   "uiTamEzan": "Tam ezan",
   "uiTamEzanSesDosyasi": "Tam ezan ses dosyası ve Android ses oynatma yapılandırması gerekir.",
   "uiKisaBildirimTonu": "Kısa bildirim tonu",

@@ -24,6 +24,7 @@ class NotificationService {
 
   /// Vakit oncesi uyari: varsayilan 50 dakika (tercih: notif_once_dk).
   static const varsayilanOnceDakika = 50;
+  static const onceDakikaSecenekleri = [10, 15, 30, 45, 50, 60];
   static const onceAcikAnahtar = 'notif_once_enabled';
   static const onceDakikaAnahtar = 'notif_once_dk';
 

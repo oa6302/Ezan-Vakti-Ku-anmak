@@ -915,6 +915,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'A separate alert is sent before the prayer time begins.';
 
   @override
+  String uiDakikaKisa(int dk) {
+    return '$dk min';
+  }
+
+  @override
   String get uiTamEzan => 'Full adhan';
 
   @override

@@ -289,6 +289,7 @@
   "uiUygulamaBildirimleri": "إشعارات التطبيق",
   "uiVakitOncesiUyari": "التذكير قبل {dk} دقيقة",
   "uiVakitOncesiUyariAlt": "يرسل تنبيه منفصل قبل دخول وقت الصلاة.",
+  "uiDakikaKisa": "{dk} د",
   "uiTamEzan": "الأذان كاملاً",
   "uiTamEzanSesDosyasi": "يتطلب الأذان الكامل ملفاً صوتياً وإعداد تشغيل الصوت في أندرويد.",
   "uiKisaBildirimTonu": "نغمة إشعار قصيرة",

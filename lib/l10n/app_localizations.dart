@@ -1834,6 +1834,12 @@ abstract class AppLocalizations {
   /// **'Vakit girmeden önce ayrı bir uyarı bildirimi gönderilir.'**
   String get uiVakitOncesiUyariAlt;
 
+  /// No description provided for @uiDakikaKisa.
+  ///
+  /// In tr, this message translates to:
+  /// **'{dk} dk'**
+  String uiDakikaKisa(int dk);
+
   /// No description provided for @uiTamEzan.
   ///
   /// In tr, this message translates to:
