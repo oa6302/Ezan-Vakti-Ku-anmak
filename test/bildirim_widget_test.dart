@@ -64,8 +64,8 @@ void main() {
           ContentService.instance.getDailyPoolItem(ContentType.ayet, now)!;
       expect(a.meal, kart.altIcerik);
       expect(a.arapca, kart.arapca);
-      expect(a.kaynak, startsWith(kart.baslik));
-      expect(a.kaynak, contains('Elmalılı'));
+      expect(a.kaynak, kart.kaynak);
+      expect(a.kaynak, matches(RegExp(r'Sûresi, \d+\. Ayet$')));
     });
   });
 }

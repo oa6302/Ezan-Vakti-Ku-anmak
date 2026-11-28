@@ -160,9 +160,9 @@ class DailyVerseCard extends StatelessWidget {
                       kaynak,
                       textAlign: TextAlign.center,
                       style: const TextStyle(
-                        color: Color(0xFF64748B),
-                        fontSize: 11,
-                        fontStyle: FontStyle.italic,
+                        color: Color(0xFF142747),
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ],

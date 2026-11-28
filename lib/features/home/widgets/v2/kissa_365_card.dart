@@ -188,17 +188,6 @@ class _Kissa365CardState extends State<Kissa365Card> {
                       ],
                     ),
                   ),
-                  const SizedBox(height: 17),
-
-                  // Kaynak
-                  Text(
-                    kissa.kaynak,
-                    style: const TextStyle(
-                      color: Color(0xFF526078),
-                      fontSize: 10,
-                      height: 1.5,
-                    ),
-                  ),
                 ],
               ),
             ),
@@ -214,8 +203,7 @@ class _Kissa365CardState extends State<Kissa365Card> {
                 layout: CardActionLayout.modernBottom,
                 isDark: false,
                 repaintKey: _repaintKey,
-                shareText:
-                    '${kissa.baslik}\n\n${kissa.hisse}\n\n— ${kissa.kaynak}',
+                shareText: '${kissa.baslik}\n\n${kissa.hisse}',
               ),
             ),
           ),

@@ -13,6 +13,7 @@ const ESLEME = {
   'tanrılarımızdan': 'ilâhlarımızdan', 'tanrılarımıza': 'ilâhlarımıza',
   'Tanrılarımıza': 'İlâhlarımıza', 'tanrılarımızı': 'ilâhlarımızı',
   'tanrılarınıza': 'ilâhlarınıza', 'tanrılarınızı': 'ilâhlarınızı',
+  'Tanrınız': 'İlâhınız', 'Tanrıdır': 'İlâhtır',
 };
 function ilahYap(t) {
   return t.replace(/[Tt]anr[ıi][a-zçğıöşüâî]*/g, (w) => {
@@ -40,3 +41,4 @@ module.exports = (yol) => {
   }
   return { meal, ilahYap };
 };
+module.exports.ilahYap = ilahYap;

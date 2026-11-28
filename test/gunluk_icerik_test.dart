@@ -30,6 +30,9 @@ void main() {
       expect(a['meal'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))),
           reason: '${a['anahtar']}: ilâh yerine tanrı yazılmaz');
       expect(a['kaynak'], matches(RegExp(r', \d+/\d+$')));
+      // Kart etiketi: sure adi + ayet numarasi (meal adi yazilmaz)
+      expect(a['etiket'], '${a['sure']} Sûresi, ${a['ayetNo']}. Ayet');
+      expect(a['metinKaynagi'], contains('kütüphanesi'));
     }
   });
 

@@ -30,11 +30,11 @@ class WidgetSyncService {
     }
     final a = cs.getDailyPoolItem(ContentType.ayet, now);
     if (a == null) return null;
-    final meal = a.kaynak?.trim() ?? '';
+    final etiket = a.kaynak?.trim() ?? '';
     return (
       arapca: a.arapca ?? '',
       meal: a.altIcerik ?? '',
-      kaynak: meal.isEmpty ? a.baslik : '${a.baslik} · $meal',
+      kaynak: etiket.isEmpty ? a.baslik : etiket,
     );
   }
 

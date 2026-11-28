@@ -552,7 +552,11 @@ class ContentService extends ChangeNotifier {
                   icerik: a['arapca'] as String,
                   altIcerik: a['meal'] as String,
                   arapca: a['arapca'] as String,
-                  kaynak: 'Elmalılı Hamdi Yazır Meali (sadeleştirilmiş)',
+                  // Etiket: meshur adi varsa o + "Sure Suresi, N. Ayet"
+                  kaynak: [a['ad'], a['etiket'] ?? a['kaynak']]
+                      .whereType<String>()
+                      .where((s) => s.trim().isNotEmpty)
+                      .join(' · '),
                   kategori: a['tema'] as String,
                   dogrulandi: true,
                   durum: ContentStatus.yayinlandi,
