@@ -116,16 +116,6 @@ class _Kissa365CardState extends State<Kissa365Card> {
                   Text(
                     kissa.baslik,
                     style: const TextStyle(
-                      shadows: [
-                        Shadow(
-                            color: Color(0x55000000),
-                            blurRadius: 7,
-                            offset: Offset(0, 3)),
-                        Shadow(
-                            color: Color(0x22000000),
-                            blurRadius: 2,
-                            offset: Offset(0, 1)),
-                      ],
                       color: Color(0xFF142747),
                       fontSize: 19,
                       fontWeight: FontWeight.w900,
@@ -141,16 +131,6 @@ class _Kissa365CardState extends State<Kissa365Card> {
                       maxLines: 6,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
-                        shadows: [
-                          Shadow(
-                              color: Color(0x55000000),
-                              blurRadius: 7,
-                              offset: Offset(0, 3)),
-                          Shadow(
-                              color: Color(0x22000000),
-                              blurRadius: 2,
-                              offset: Offset(0, 1)),
-                        ],
                         color: Color(0xFF26364D),
                         fontSize: 13,
                         height: 1.7,
@@ -196,16 +176,6 @@ class _Kissa365CardState extends State<Kissa365Card> {
                               Text(
                                 kissa.hisse,
                                 style: const TextStyle(
-                                  shadows: [
-                                    Shadow(
-                                        color: Color(0x55000000),
-                                        blurRadius: 7,
-                                        offset: Offset(0, 3)),
-                                    Shadow(
-                                        color: Color(0x22000000),
-                                        blurRadius: 2,
-                                        offset: Offset(0, 1)),
-                                  ],
                                   color: Color(0xFF142747),
                                   fontSize: 13,
                                   height: 1.6,
@@ -224,16 +194,6 @@ class _Kissa365CardState extends State<Kissa365Card> {
                   Text(
                     kissa.kaynak,
                     style: const TextStyle(
-                      shadows: [
-                        Shadow(
-                            color: Color(0x55000000),
-                            blurRadius: 7,
-                            offset: Offset(0, 3)),
-                        Shadow(
-                            color: Color(0x22000000),
-                            blurRadius: 2,
-                            offset: Offset(0, 1)),
-                      ],
                       color: Color(0xFF526078),
                       fontSize: 10,
                       height: 1.5,
@@ -288,7 +248,7 @@ class _Kissa365CardState extends State<Kissa365Card> {
                         child: Text(
                           AppLocalizations.of(context).uiKissaDevaminiOku,
                           style: TextStyle(
-                            color: Color(0xFF10264B),
+                            color: Colors.white,
                             fontSize: 12,
                             fontWeight: FontWeight.w900,
                             height: 1.4,
@@ -298,7 +258,7 @@ class _Kissa365CardState extends State<Kissa365Card> {
                       SizedBox(width: 8),
                       Icon(
                         Icons.arrow_forward_rounded,
-                        color: Color(0xFF10264B),
+                        color: Colors.white,
                         size: 20,
                       ),
                     ],

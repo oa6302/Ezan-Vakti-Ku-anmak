@@ -183,6 +183,7 @@ class _Eylemler extends StatelessWidget {
                 key: const ValueKey('dua_karti_ezberle'),
                 style: FilledButton.styleFrom(
                     backgroundColor: _lacivert,
+                    foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(vertical: 12)),
                 onPressed: onEzberle,
                 icon: const Icon(Icons.menu_book_rounded, size: 18),

@@ -94,16 +94,6 @@ class DailyVerseCard extends StatelessWidget {
                           AppLocalizations.of(context).verseOfDay,
                           style: TextStyle(
                             color: Color(0xFF142747),
-                            shadows: [
-                              Shadow(
-                                  color: Color(0x99000000),
-                                  blurRadius: 9,
-                                  offset: Offset(0, 4)),
-                              Shadow(
-                                  color: Color(0x55000000),
-                                  blurRadius: 3,
-                                  offset: Offset(0, 2)),
-                            ],
                             fontSize: 16,
                             fontWeight: FontWeight.w900,
                           ),
@@ -115,16 +105,6 @@ class DailyVerseCard extends StatelessWidget {
                         textAlign: TextAlign.center,
                         style: const TextStyle(
                             color: Color(0xFF64748B),
-                            shadows: [
-                              Shadow(
-                                  color: Color(0x99000000),
-                                  blurRadius: 9,
-                                  offset: Offset(0, 4)),
-                              Shadow(
-                                  color: Color(0x55000000),
-                                  blurRadius: 3,
-                                  offset: Offset(0, 2)),
-                            ],
                             fontSize: 11,
                             fontWeight: FontWeight.w800)),
                     const SizedBox(height: 6),
@@ -133,16 +113,6 @@ class DailyVerseCard extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         color: Color(0xFF64748B),
-                        shadows: [
-                          Shadow(
-                              color: Color(0x99000000),
-                              blurRadius: 9,
-                              offset: Offset(0, 4)),
-                          Shadow(
-                              color: Color(0x55000000),
-                              blurRadius: 3,
-                              offset: Offset(0, 2)),
-                        ],
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                       ),
@@ -153,16 +123,6 @@ class DailyVerseCard extends StatelessWidget {
                           textAlign: TextAlign.center,
                           style: const TextStyle(
                               color: Color(0xFF142747),
-                              shadows: [
-                                Shadow(
-                                    color: Color(0x99000000),
-                                    blurRadius: 9,
-                                    offset: Offset(0, 4)),
-                                Shadow(
-                                    color: Color(0x55000000),
-                                    blurRadius: 3,
-                                    offset: Offset(0, 2)),
-                              ],
                               fontSize: 20,
                               height: 1.9)),
                       const SizedBox(height: 12),
@@ -172,16 +132,6 @@ class DailyVerseCard extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         color: Color(0xFF142747),
-                        shadows: [
-                          Shadow(
-                              color: Color(0x99000000),
-                              blurRadius: 9,
-                              offset: Offset(0, 4)),
-                          Shadow(
-                              color: Color(0x55000000),
-                              blurRadius: 3,
-                              offset: Offset(0, 2)),
-                        ],
                         fontSize: 15,
                         height: 1.6,
                         fontWeight: FontWeight.w600,
@@ -193,16 +143,6 @@ class DailyVerseCard extends StatelessWidget {
                       Text(AppLocalizations.of(context).uiKisaTefsir,
                           style: TextStyle(
                               color: Color(0xFF142747),
-                              shadows: [
-                                Shadow(
-                                    color: Color(0x99000000),
-                                    blurRadius: 9,
-                                    offset: Offset(0, 4)),
-                                Shadow(
-                                    color: Color(0x55000000),
-                                    blurRadius: 3,
-                                    offset: Offset(0, 2)),
-                              ],
                               fontSize: 11,
                               fontWeight: FontWeight.w900)),
                       const SizedBox(height: 4),
@@ -210,16 +150,6 @@ class DailyVerseCard extends StatelessWidget {
                           textAlign: TextAlign.justify,
                           style: const TextStyle(
                               color: Color(0xFF334155),
-                              shadows: [
-                                Shadow(
-                                    color: Color(0x99000000),
-                                    blurRadius: 9,
-                                    offset: Offset(0, 4)),
-                                Shadow(
-                                    color: Color(0x55000000),
-                                    blurRadius: 3,
-                                    offset: Offset(0, 2)),
-                              ],
                               fontSize: 13,
                               height: 1.5)),
                     ],
@@ -228,16 +158,6 @@ class DailyVerseCard extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         color: Color(0xFF64748B),
-                        shadows: [
-                          Shadow(
-                              color: Color(0x99000000),
-                              blurRadius: 9,
-                              offset: Offset(0, 4)),
-                          Shadow(
-                              color: Color(0x55000000),
-                              blurRadius: 3,
-                              offset: Offset(0, 2)),
-                        ],
                         fontSize: 11,
                         fontStyle: FontStyle.italic,
                       ),

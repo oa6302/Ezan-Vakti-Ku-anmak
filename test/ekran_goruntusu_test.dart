@@ -23,6 +23,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'yardimci/fontlar.dart';
 
 const _calistir = bool.fromEnvironment('EKRAN');
+const _koyu = bool.fromEnvironment('KOYU');
 
 void main() {
   late AppState appState;
@@ -51,6 +52,8 @@ void main() {
         key: anahtar,
         child: MaterialApp(
           theme: buildAppTheme(),
+          darkTheme: buildDarkTheme(),
+          themeMode: _koyu ? ThemeMode.dark : ThemeMode.light,
           locale: const Locale('tr'),
           supportedLocales: AppLocalizations.supportedLocales,
           localizationsDelegates: const [
@@ -78,7 +81,7 @@ void main() {
             as RenderRepaintBoundary;
         final img = await r.toImage(pixelRatio: 1);
         final b = await img.toByteData(format: ui.ImageByteFormat.png);
-        File('build/ekran/${ad}_$n.png')
+        File('build/ekran/${_koyu ? 'koyu_' : ''}${ad}_$n.png')
           ..createSync(recursive: true)
           ..writeAsBytesSync(b!.buffer.asUint8List());
       });

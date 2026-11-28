@@ -126,16 +126,6 @@ class _LightCard extends StatelessWidget {
                     arabic,
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      shadows: const [
-                        Shadow(
-                            color: Color(0x99000000),
-                            blurRadius: 9,
-                            offset: Offset(0, 4)),
-                        Shadow(
-                            color: Color(0x55000000),
-                            blurRadius: 3,
-                            offset: Offset(0, 2)),
-                      ],
                       color: Color(0xFF142747),
                       fontSize: 21,
                       height: 1.9,
@@ -161,16 +151,6 @@ class _LightCard extends StatelessWidget {
               '"${item.icerik}"',
               textAlign: TextAlign.center,
               style: TextStyle(
-                shadows: const [
-                  Shadow(
-                      color: Color(0x99000000),
-                      blurRadius: 9,
-                      offset: Offset(0, 4)),
-                  Shadow(
-                      color: Color(0x55000000),
-                      blurRadius: 3,
-                      offset: Offset(0, 2)),
-                ],
                 color: Color(0xFF172B4D),
                 fontSize: 14,
                 height: 1.65,
@@ -192,16 +172,6 @@ class _LightCard extends StatelessWidget {
                       item.kaynak!,
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        shadows: const [
-                          Shadow(
-                              color: Color(0x99000000),
-                              blurRadius: 9,
-                              offset: Offset(0, 4)),
-                          Shadow(
-                              color: Color(0x55000000),
-                              blurRadius: 3,
-                              offset: Offset(0, 2)),
-                        ],
                         color: Color(0xFF718096),
                         fontSize: 11,
                         fontWeight: FontWeight.w600,

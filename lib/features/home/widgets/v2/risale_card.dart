@@ -112,16 +112,6 @@ class RisaleCard extends StatelessWidget {
                                     AppLocalizations.of(context).uiRisaleINur,
                                     style: TextStyle(
                                         color: Colors.white,
-                                        shadows: [
-                                          Shadow(
-                                              color: Color(0x99000000),
-                                              blurRadius: 9,
-                                              offset: Offset(0, 4)),
-                                          Shadow(
-                                              color: Color(0x55000000),
-                                              blurRadius: 3,
-                                              offset: Offset(0, 2)),
-                                        ],
                                         fontSize: 10,
                                         fontWeight: FontWeight.w900,
                                         letterSpacing: 1)),
@@ -160,16 +150,6 @@ class RisaleCard extends StatelessWidget {
                             risaleMetin,
                             style: const TextStyle(
                                 color: Color(0xFF536174),
-                                shadows: [
-                                  Shadow(
-                                      color: Color(0x99000000),
-                                      blurRadius: 9,
-                                      offset: Offset(0, 4)),
-                                  Shadow(
-                                      color: Color(0x55000000),
-                                      blurRadius: 3,
-                                      offset: Offset(0, 2)),
-                                ],
                                 fontSize: 12,
                                 height: 1.5),
                             maxLines: 5,
@@ -184,16 +164,6 @@ class RisaleCard extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(
                                   color: Color(0xFF26364D),
-                                  shadows: [
-                                    Shadow(
-                                        color: Color(0x99000000),
-                                        blurRadius: 9,
-                                        offset: Offset(0, 4)),
-                                    Shadow(
-                                        color: Color(0x55000000),
-                                        blurRadius: 3,
-                                        offset: Offset(0, 2)),
-                                  ],
                                   fontSize: 13,
                                   fontStyle: FontStyle.italic,
                                   height: 1.5),
@@ -206,18 +176,7 @@ class RisaleCard extends StatelessWidget {
                                     .where((v) => v.trim().isNotEmpty)
                                     .join(' • '),
                                 style: const TextStyle(
-                                    color: Color(0xFF687386),
-                                    shadows: [
-                                      Shadow(
-                                          color: Color(0x99000000),
-                                          blurRadius: 9,
-                                          offset: Offset(0, 4)),
-                                      Shadow(
-                                          color: Color(0x55000000),
-                                          blurRadius: 3,
-                                          offset: Offset(0, 2)),
-                                    ],
-                                    fontSize: 10),
+                                    color: Color(0xFF687386), fontSize: 10),
                               ),
                             ],
                             const SizedBox(height: 12),
@@ -291,6 +250,7 @@ class RisaleCard extends StatelessWidget {
                               child: FilledButton.icon(
                                 style: FilledButton.styleFrom(
                                     backgroundColor: const Color(0xFF142747),
+                                    foregroundColor: Colors.white,
                                     padding: const EdgeInsets.symmetric(
                                         vertical: 10)),
                                 onPressed: devaminiOku,
@@ -348,18 +308,7 @@ class RisaleCard extends StatelessWidget {
                               const SizedBox(width: 4),
                               Text(t.hkOkumaSuresi(okumaDakikasi(risaleMetin)),
                                   style: TextStyle(
-                                      color: Color(0xFF7A8492),
-                                      shadows: [
-                                        Shadow(
-                                            color: Color(0x99000000),
-                                            blurRadius: 9,
-                                            offset: Offset(0, 4)),
-                                        Shadow(
-                                            color: Color(0x55000000),
-                                            blurRadius: 3,
-                                            offset: Offset(0, 2)),
-                                      ],
-                                      fontSize: 10)),
+                                      color: Color(0xFF7A8492), fontSize: 10)),
                             ],
                           ),
                         ],
