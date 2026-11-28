@@ -552,11 +552,11 @@ class ContentService extends ChangeNotifier {
                   icerik: a['arapca'] as String,
                   altIcerik: a['meal'] as String,
                   arapca: a['arapca'] as String,
-                  kaynak: 'Diyanet İşleri Başkanlığı Meali',
+                  kaynak: 'Elmalılı Hamdi Yazır Meali (sadeleştirilmiş)',
                   kategori: a['tema'] as String,
                   dogrulandi: true,
                   durum: ContentStatus.yayinlandi,
-                  kaynakTuru: KaynakTuru.diyanet,
+                  kaynakTuru: KaynakTuru.kuran,
                 ))
             .toList();
       }

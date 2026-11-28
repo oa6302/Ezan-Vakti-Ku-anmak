@@ -25,7 +25,10 @@ void main() {
     for (final a in ayetler) {
       expect(_arap.hasMatch(a['arapca'] as String), isTrue,
           reason: '${a['anahtar']}');
-      expect((a['meal'] as String).length, greaterThan(30));
+      // Kisa ayetlerin meali de kisadir (or. 90:13); bos/kesik meal yakalanir
+      expect((a['meal'] as String).length, greaterThan(10));
+      expect(a['meal'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))),
+          reason: '${a['anahtar']}: ilâh yerine tanrı yazılmaz');
       expect(a['kaynak'], matches(RegExp(r', \d+/\d+$')));
     }
   });
@@ -66,6 +69,8 @@ void main() {
         expect(m.trim(), isNot(matches(RegExp(r'(\.\.\.|…)$'))), reason: ad);
         expect(m, isNot(matches(RegExp('Ã|Ä±|Å|â€|�'))), reason: ad);
       }
+      expect(d['anlam'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))),
+          reason: '$ad: ilâh yerine tanrı yazılmaz');
       // Okunus Turkce harflerle; Arapca harf icermez
       expect(okunus.length, greaterThan(8), reason: ad);
       expect(_arap.hasMatch(okunus), isFalse, reason: ad);
