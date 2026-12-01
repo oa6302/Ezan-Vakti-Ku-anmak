@@ -2360,4 +2360,39 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get uiHadisKopyalandi => 'تم نسخ الحديث';
+
+  @override
+  String get vmGununVecizesi => 'حكمة اليوم';
+
+  @override
+  String get vmBirlikte => 'لنتفكّر معًا';
+
+  @override
+  String get vmTefekkurBaslik => 'الحقيقة تبدأ في القلب وتزداد بالمشاركة.';
+
+  @override
+  String get vmTefekkurMetin =>
+      'تابعوا رحلة التفكّر هذه، وشاركوا الحِكَم التي تلامس قلوبكم مع أحبّتكم لتكونوا سببًا في الخير.';
+
+  @override
+  String get vmTefekkurAlinti =>
+      'لتكن الكلمة الطيبة نورًا للقلب، والمشاركة الصادقة بابًا للخير.';
+
+  @override
+  String get vmPaylas => 'شارك الحكمة';
+
+  @override
+  String get vmDiger => 'اكتشف حِكَمًا أخرى';
+
+  @override
+  String get vmMakale => 'مقالة';
+
+  @override
+  String get vmVecizeler => 'الحِكَم';
+
+  @override
+  String get vmTefekkur => 'تفكّر';
+
+  @override
+  String get vmAra => 'ابحث في الحِكَم';
 }

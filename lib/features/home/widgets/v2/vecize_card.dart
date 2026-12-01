@@ -6,6 +6,7 @@ import 'package:nur_pusulasi/app/app_settings.dart';
 import 'package:nur_pusulasi/widgets/admin_card_wrapper.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/features/hazine/vecize_detay_page.dart';
+import 'package:nur_pusulasi/features/hazine/vecize_kartlari_page.dart';
 import 'package:nur_pusulasi/features/hazine/dua/dua_ezber_page.dart';
 import 'package:nur_pusulasi/features/hazine/dua/dua_gorunum.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -53,13 +54,14 @@ class VecizeCard extends StatelessWidget {
 
         // Dokununca, standarda yukseltilmis vecizenin detay sayfasi acilir
         final detay = vecizeDetaylari[vecize.icerik];
+        // Dokununca vecizenin makale kartlari (eski standart detayi varsa o)
         return GestureDetector(
-          onTap: detay == null
-              ? null
-              : () => Navigator.push(
-                  context,
-                  MaterialPageRoute<void>(
-                      builder: (_) => VecizeDetayPage(
+          onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute<void>(
+                  builder: (_) => detay == null
+                      ? VecizeKartlariPage(vecize: vecize)
+                      : VecizeDetayPage(
                           osmanlica: vecize.altIcerik ?? '',
                           latin: vecize.icerik,
                           detay: detay))),
@@ -176,26 +178,52 @@ class VecizeCard extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 16),
-                    // Vecizeyi parca parca ezberleme (dua ezberiyle ayni sistem)
-                    Center(
-                      child: FilledButton.icon(
-                        key: const ValueKey('vecize_ezberle'),
-                        style: FilledButton.styleFrom(
-                            backgroundColor: _navy,
-                            foregroundColor: Colors.white,
-                            padding: const EdgeInsets.symmetric(
-                                horizontal: 22, vertical: 10)),
-                        onPressed: () => Navigator.push(
-                            context,
-                            MaterialPageRoute<void>(
-                                builder: (_) => DuaEzberPage(
-                                    dua: DuaGorunum.vecizeden(vecize)))),
-                        icon: const Icon(Icons.menu_book_rounded, size: 18),
-                        label: Text(AppLocalizations.of(context).dkEzberleButon,
-                            style:
-                                const TextStyle(fontWeight: FontWeight.w800)),
+                    // Makale kartlari ve parca parca ezberleme (dua ezberiyle ayni sistem)
+                    Row(children: [
+                      Expanded(
+                        child: FilledButton.icon(
+                          key: const ValueKey('vecize_ezberle'),
+                          style: FilledButton.styleFrom(
+                              backgroundColor: _navy,
+                              foregroundColor: Colors.white,
+                              padding:
+                                  const EdgeInsets.symmetric(vertical: 10)),
+                          onPressed: () => Navigator.push(
+                              context,
+                              MaterialPageRoute<void>(
+                                  builder: (_) => DuaEzberPage(
+                                      dua: DuaGorunum.vecizeden(vecize)))),
+                          icon: const Icon(Icons.menu_book_rounded, size: 18),
+                          label: Text(
+                              AppLocalizations.of(context).dkEzberleButon,
+                              overflow: TextOverflow.ellipsis,
+                              style:
+                                  const TextStyle(fontWeight: FontWeight.w800)),
+                        ),
                       ),
-                    ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: OutlinedButton.icon(
+                          key: const ValueKey('vecize_makale'),
+                          style: OutlinedButton.styleFrom(
+                              foregroundColor: _gold,
+                              side: const BorderSide(color: _gold),
+                              padding:
+                                  const EdgeInsets.symmetric(vertical: 10)),
+                          onPressed: () => Navigator.push(
+                              context,
+                              MaterialPageRoute<void>(
+                                  builder: (_) =>
+                                      VecizeKartlariPage(vecize: vecize))),
+                          icon:
+                              const Icon(Icons.view_carousel_rounded, size: 18),
+                          label: Text(AppLocalizations.of(context).vmMakale,
+                              overflow: TextOverflow.ellipsis,
+                              style:
+                                  const TextStyle(fontWeight: FontWeight.w800)),
+                        ),
+                      ),
+                    ]),
                   ],
                 ),
               ),

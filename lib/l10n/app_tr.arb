@@ -1252,5 +1252,16 @@
   "dkTamamlanan": "Tamamlanan",
   "dkEzberBos": "Henüz ezberine başladığın dua yok.",
   "dkParcaYok": "Bu dua tek parça hâlinde ezberlenir.",
-  "uiHadisKopyalandi": "Hadis panoya kopyalandı"
+  "uiHadisKopyalandi": "Hadis panoya kopyalandı",
+  "vmGununVecizesi": "GÜNÜN VECİZESİ",
+  "vmBirlikte": "BİRLİKTE TEFEKKÜR EDELİM",
+  "vmTefekkurBaslik": "Bir hakikat kalpte başlar, paylaşıldıkça çoğalır.",
+  "vmTefekkurMetin": "Bu güzel tefekkür yolculuğunu takipte kalın; kalbinize dokunan vecizeleri sevdiklerinizle paylaşarak hayra vesile olun.",
+  "vmTefekkurAlinti": "Güzel bir söz gönle ışık, samimi bir paylaşım hayra kapı olsun.",
+  "vmPaylas": "Vecizeyi paylaş",
+  "vmDiger": "Diğer vecizeleri keşfet",
+  "vmMakale": "Makale",
+  "vmVecizeler": "Vecizeler",
+  "vmTefekkur": "TEFEKKÜR",
+  "vmAra": "Vecizelerde ara"
 }

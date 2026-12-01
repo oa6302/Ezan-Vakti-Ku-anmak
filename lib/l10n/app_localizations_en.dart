@@ -2375,4 +2375,40 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiHadisKopyalandi => 'Hadith copied to clipboard';
+
+  @override
+  String get vmGununVecizesi => 'APHORISM OF THE DAY';
+
+  @override
+  String get vmBirlikte => 'LET US REFLECT TOGETHER';
+
+  @override
+  String get vmTefekkurBaslik =>
+      'A truth begins in the heart and grows as it is shared.';
+
+  @override
+  String get vmTefekkurMetin =>
+      'Stay on this journey of reflection; share the aphorisms that touch your heart with your loved ones and become a means of good.';
+
+  @override
+  String get vmTefekkurAlinti =>
+      'May a good word be a light for the heart and a sincere share a door to good.';
+
+  @override
+  String get vmPaylas => 'Share aphorism';
+
+  @override
+  String get vmDiger => 'Explore other aphorisms';
+
+  @override
+  String get vmMakale => 'Article';
+
+  @override
+  String get vmVecizeler => 'Aphorisms';
+
+  @override
+  String get vmTefekkur => 'REFLECTION';
+
+  @override
+  String get vmAra => 'Search aphorisms';
 }

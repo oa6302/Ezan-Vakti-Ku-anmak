@@ -717,5 +717,16 @@
   "dkTamamlanan": "Completed",
   "dkEzberBos": "You have not started memorizing any prayer yet.",
   "dkParcaYok": "This prayer is memorized as a single part.",
-  "uiHadisKopyalandi": "Hadith copied to clipboard"
+  "uiHadisKopyalandi": "Hadith copied to clipboard",
+  "vmGununVecizesi": "APHORISM OF THE DAY",
+  "vmBirlikte": "LET US REFLECT TOGETHER",
+  "vmTefekkurBaslik": "A truth begins in the heart and grows as it is shared.",
+  "vmTefekkurMetin": "Stay on this journey of reflection; share the aphorisms that touch your heart with your loved ones and become a means of good.",
+  "vmTefekkurAlinti": "May a good word be a light for the heart and a sincere share a door to good.",
+  "vmPaylas": "Share aphorism",
+  "vmDiger": "Explore other aphorisms",
+  "vmMakale": "Article",
+  "vmVecizeler": "Aphorisms",
+  "vmTefekkur": "REFLECTION",
+  "vmAra": "Search aphorisms"
 }

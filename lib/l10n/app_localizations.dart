@@ -4407,6 +4407,72 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Hadis panoya kopyalandı'**
   String get uiHadisKopyalandi;
+
+  /// No description provided for @vmGununVecizesi.
+  ///
+  /// In tr, this message translates to:
+  /// **'GÜNÜN VECİZESİ'**
+  String get vmGununVecizesi;
+
+  /// No description provided for @vmBirlikte.
+  ///
+  /// In tr, this message translates to:
+  /// **'BİRLİKTE TEFEKKÜR EDELİM'**
+  String get vmBirlikte;
+
+  /// No description provided for @vmTefekkurBaslik.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bir hakikat kalpte başlar, paylaşıldıkça çoğalır.'**
+  String get vmTefekkurBaslik;
+
+  /// No description provided for @vmTefekkurMetin.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu güzel tefekkür yolculuğunu takipte kalın; kalbinize dokunan vecizeleri sevdiklerinizle paylaşarak hayra vesile olun.'**
+  String get vmTefekkurMetin;
+
+  /// No description provided for @vmTefekkurAlinti.
+  ///
+  /// In tr, this message translates to:
+  /// **'Güzel bir söz gönle ışık, samimi bir paylaşım hayra kapı olsun.'**
+  String get vmTefekkurAlinti;
+
+  /// No description provided for @vmPaylas.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vecizeyi paylaş'**
+  String get vmPaylas;
+
+  /// No description provided for @vmDiger.
+  ///
+  /// In tr, this message translates to:
+  /// **'Diğer vecizeleri keşfet'**
+  String get vmDiger;
+
+  /// No description provided for @vmMakale.
+  ///
+  /// In tr, this message translates to:
+  /// **'Makale'**
+  String get vmMakale;
+
+  /// No description provided for @vmVecizeler.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vecizeler'**
+  String get vmVecizeler;
+
+  /// No description provided for @vmTefekkur.
+  ///
+  /// In tr, this message translates to:
+  /// **'TEFEKKÜR'**
+  String get vmTefekkur;
+
+  /// No description provided for @vmAra.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vecizelerde ara'**
+  String get vmAra;
 }
 
 class _AppLocalizationsDelegate

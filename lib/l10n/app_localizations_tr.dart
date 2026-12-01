@@ -2369,4 +2369,40 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get uiHadisKopyalandi => 'Hadis panoya kopyalandı';
+
+  @override
+  String get vmGununVecizesi => 'GÜNÜN VECİZESİ';
+
+  @override
+  String get vmBirlikte => 'BİRLİKTE TEFEKKÜR EDELİM';
+
+  @override
+  String get vmTefekkurBaslik =>
+      'Bir hakikat kalpte başlar, paylaşıldıkça çoğalır.';
+
+  @override
+  String get vmTefekkurMetin =>
+      'Bu güzel tefekkür yolculuğunu takipte kalın; kalbinize dokunan vecizeleri sevdiklerinizle paylaşarak hayra vesile olun.';
+
+  @override
+  String get vmTefekkurAlinti =>
+      'Güzel bir söz gönle ışık, samimi bir paylaşım hayra kapı olsun.';
+
+  @override
+  String get vmPaylas => 'Vecizeyi paylaş';
+
+  @override
+  String get vmDiger => 'Diğer vecizeleri keşfet';
+
+  @override
+  String get vmMakale => 'Makale';
+
+  @override
+  String get vmVecizeler => 'Vecizeler';
+
+  @override
+  String get vmTefekkur => 'TEFEKKÜR';
+
+  @override
+  String get vmAra => 'Vecizelerde ara';
 }

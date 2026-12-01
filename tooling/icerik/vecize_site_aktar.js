@@ -2,6 +2,7 @@
 // Girdi: Firestore "articles" koleksiyonunun JSON dokumu (status=published ve prompt dolu olanlar vecize).
 // node tooling/icerik/vecize_site_aktar.js <articles.json> assets/content/gunluk_vecizeler.json
 const fs = require('fs');
+const path = require('path');
 const [, , girdi, cikti] = process.argv;
 
 const temiz = (s) => (s || '').replace(/\s+/g, ' ').trim()
@@ -58,3 +59,15 @@ for (const a of tum) {
 }
 fs.writeFileSync(cikti, JSON.stringify(liste, null, 1) + '\n');
 console.log('vecize', liste.length, 'eserli', liste.filter((v) => v.eser).length);
+
+// Makale kartlari: her vecizenin kendi makalesinden (vecize_makale.js), Latin metinle eslesir.
+// Yeni eklenen vecize de bu adimla elle islem gerekmeden kartlarini alir.
+const { vecizeMakalesi } = require('./vecize_makale.js');
+const kayit = Object.fromEntries(tum.map((a) => [a.id, a]));
+const makaleler = {};
+for (const v of liste) makaleler[v.latin] = vecizeMakalesi(kayit[v.siteId].content, v);
+const makaleYolu = path.join(path.dirname(cikti), 'vecize_makaleleri.json');
+fs.writeFileSync(makaleYolu, JSON.stringify(makaleler) + '\n');
+const kartSay = Object.values(makaleler).reduce((t, m) => t + m.kartlar.length, 0);
+console.log('makale', Object.keys(makaleler).length, 'kart', kartSay,
+  'kartsiz', Object.values(makaleler).filter((m) => !m.kartlar.length).length);
