@@ -11,7 +11,7 @@ import 'package:nur_pusulasi/data/vecize_havuzu.dart';
 void main() {
   test('Gunluk vecizeler: Osmanlica ve Latince ayni cumle, kaynakli', () {
     final gunluk = (jsonDecode(
-                File('assets/content/gunluk_vecizeler.json').readAsStringSync())
+                File('assets/content/risale_vecizeleri.json').readAsStringSync())
             as List)
         .map((e) => Map<String, dynamic>.from(e as Map))
         .toList();
@@ -51,7 +51,7 @@ void main() {
         .map((e) => VecizeDetayi.fromJson(Map<String, dynamic>.from(e as Map)));
     // Gunluk havuz: kaynaktan dogrulanmis vecizeler
     final gunluk = (jsonDecode(
-                File('assets/content/gunluk_vecizeler.json').readAsStringSync())
+                File('assets/content/risale_vecizeleri.json').readAsStringSync())
             as List)
         .map((e) => Map<String, dynamic>.from(e as Map));
     for (final d in detaylar) {

@@ -67,7 +67,7 @@ void main() {
         test('Risale perspektifindeki birebir alintilar dogrulanmis metinde',
             () {
           final dogrulanmis = [
-            ..._oku('assets/content/gunluk_vecizeler.json')
+            ..._oku('assets/content/risale_vecizeleri.json')
                 .map((v) => v['latin'] as String),
             ..._oku('assets/content/gunluk_risale.json')
                 .map((v) => v['latin'] as String),

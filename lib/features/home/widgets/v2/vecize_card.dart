@@ -6,6 +6,9 @@ import 'package:nur_pusulasi/app/app_settings.dart';
 import 'package:nur_pusulasi/widgets/admin_card_wrapper.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/features/hazine/vecize_detay_page.dart';
+import 'package:nur_pusulasi/features/hazine/dua/dua_ezber_page.dart';
+import 'package:nur_pusulasi/features/hazine/dua/dua_gorunum.dart';
+import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
 const _navy = Color(0xFF142747);
 const _gold = Color(0xFFC8102E);
@@ -133,6 +136,8 @@ class VecizeCard extends StatelessWidget {
                         height: 1.7,
                         fontWeight: FontWeight.w700,
                         fontStyle: FontStyle.italic,
+                        // Latin metin icindeki Arapca ibareler kutu olmasin
+                        fontFamilyFallback: ArabicFonts.yedek,
                         shadows: _textShadow,
                       ),
                     ),
@@ -168,6 +173,27 @@ class VecizeCard extends StatelessWidget {
                             color: _gold.withValues(alpha: 0.6),
                           ),
                         ],
+                      ),
+                    ),
+                    const SizedBox(height: 16),
+                    // Vecizeyi parca parca ezberleme (dua ezberiyle ayni sistem)
+                    Center(
+                      child: FilledButton.icon(
+                        key: const ValueKey('vecize_ezberle'),
+                        style: FilledButton.styleFrom(
+                            backgroundColor: _navy,
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 22, vertical: 10)),
+                        onPressed: () => Navigator.push(
+                            context,
+                            MaterialPageRoute<void>(
+                                builder: (_) => DuaEzberPage(
+                                    dua: DuaGorunum.vecizeden(vecize)))),
+                        icon: const Icon(Icons.menu_book_rounded, size: 18),
+                        label: Text(AppLocalizations.of(context).dkEzberleButon,
+                            style:
+                                const TextStyle(fontWeight: FontWeight.w800)),
                       ),
                     ),
                   ],

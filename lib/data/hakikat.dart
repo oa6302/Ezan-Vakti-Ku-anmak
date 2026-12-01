@@ -1,5 +1,5 @@
 // Risale-i Nur / Hakikat bolumunun veri katmani: konular, kulliyat ve
-// dogrulanmis Risale metinleri (gunluk_risale + gunluk_vecizeler). Metinler
+// dogrulanmis Risale metinleri (gunluk_risale + risale_vecizeleri). Metinler
 // risale.online'dan aynen alinmistir; burada yalniz siniflandirilir.
 import 'dart:convert';
 
@@ -149,7 +149,7 @@ class KulliyatEseri {
 
 const risaleKulliyatVarligi = 'assets/content/risale_kulliyat.json';
 const _risaleMetinVarligi = 'assets/content/gunluk_risale.json';
-const _vecizeVarligi = 'assets/content/gunluk_vecizeler.json';
+const _vecizeVarligi = 'assets/content/risale_vecizeleri.json';
 
 final List<KulliyatEseri> risaleKulliyati = [];
 final List<RisaleMetni> risaleMetinleri = [];

@@ -631,13 +631,19 @@ class ContentService extends ChangeNotifier {
                   baslik: v['kategori'] as String,
                   icerik: v['latin'] as String,
                   altIcerik: v['osmanlica'] as String,
-                  kaynak:
-                      'BEDÎÜZZAMAN SAİD NURSÎ · ${(v['eser'] as String).toUpperCase()}',
+                  // Eser adi bilinmiyorsa yalniz imza
+                  kaynak: (v['eser'] as String? ?? '').isEmpty
+                      ? 'BEDÎÜZZAMAN SAİD NURSÎ'
+                      : 'BEDÎÜZZAMAN SAİD NURSÎ · ${(v['eser'] as String).toUpperCase()}',
                   kategori: v['kategori'] as String,
                   dogrulandi: true,
                   kaynakTuru: KaynakTuru.risale,
                   durum: ContentStatus.yayinlandi,
-                  extra: {'eser': v['eser'], 'sayfa': v['sayfa']},
+                  extra: {
+                    'eser': v['eser'],
+                    'bolum': v['bolum'],
+                    'konuBaslik': v['baslik'],
+                  },
                 ))
             .toList();
       }

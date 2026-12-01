@@ -139,9 +139,15 @@ void main() {
             (d) => (d['metinKaynagi'] as String).contains('Arapça aslından')),
         isTrue);
     expect(dua.every((d) => d.dogrulandi && d.id.startsWith('gdua_')), isTrue);
-    expect(ContentService.instance.getPool(ContentType.vecize).length, 365);
-    expect(ContentService.instance.getPool(ContentType.vecize).first.icerik,
-        'Îmân hem nûrdur, hem kuvvettir.');
+    // Vecizeler kullanicinin sitesindeki (risaletennur) vecizelerin tamami
+    final vecizeler = ContentService.instance.getPool(ContentType.vecize);
+    expect(
+        vecizeler.length, _oku('assets/content/gunluk_vecizeler.json').length);
+    expect(vecizeler.length, greaterThanOrEqualTo(365));
+    expect(
+        vecizeler.first.icerik, startsWith('İman hem nurdur hem kuvvettir.'));
+    expect(
+        vecizeler.every((v) => (v.altIcerik ?? '').trim().isNotEmpty), isTrue);
     final yil =
         List.generate(365, (i) => DateTime(2026, 1, 1).add(Duration(days: i)));
     final gunluk = yil

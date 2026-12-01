@@ -86,6 +86,21 @@ class DuaGorunum {
     );
   }
 
+  /// Gunun Vecizesi ezberi: Latin harfli metin parca parca ezberlenir;
+  /// Osmanlica asil metin olarak tutulur. Metin degistirilmez, yalniz bolunur.
+  factory DuaGorunum.vecizeden(ContentItem v) => DuaGorunum(
+        id: 'vecize_ezber_${v.id}',
+        baslik: v.kategori ?? v.baslik,
+        kategori: v.kategori ?? '',
+        arapca: '',
+        okunus: v.icerik,
+        anlam: '',
+        kaynak: v.kaynak ?? '',
+        aciklama: v.altIcerik ?? '',
+        parcalar: vecizeParcalari(v.icerik),
+        favori: v,
+      );
+
   /// Panoya ve metin paylasimina giden tam metin.
   String get duzMetin => [
         baslik,
@@ -94,6 +109,23 @@ class DuaGorunum {
         if (anlam.isNotEmpty) anlam,
         if (kaynak.isNotEmpty) '— $kaynak',
       ].join('\n\n');
+}
+
+/// Vecize ezber parcalari: noktalama yerlerinden bolunur; uzun parca 6'sar
+/// kelimeye ayrilir. Parcalar birlestirilince metnin kendisi cikar.
+List<EzberParcasi> vecizeParcalari(String latin) {
+  final sonuc = <EzberParcasi>[];
+  for (final c in latin.trim().split(RegExp(r'(?<=[.!?,;:])\s+'))) {
+    final k = c.trim().split(RegExp(r'\s+')).where((w) => w.isNotEmpty);
+    final kelime = k.toList();
+    if (kelime.isEmpty) continue;
+    final n = kelime.length > 9 ? 6 : kelime.length;
+    for (var i = 0; i < kelime.length; i += n) {
+      sonuc.add(EzberParcasi('',
+          kelime.sublist(i, (i + n).clamp(0, kelime.length)).join(' '), ''));
+    }
+  }
+  return sonuc;
 }
 
 /// Ezber parcalari: kayittaki parcalar; yoksa Arapca (4 kelime) veya anlam

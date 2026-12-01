@@ -84,7 +84,7 @@ void main() {
       final metinler = [
         ..._oku('assets/content/gunluk_risale.json')
             .map((m) => RisaleMetni.fromJson(m)),
-        ..._oku('assets/content/gunluk_vecizeler.json')
+        ..._oku('assets/content/risale_vecizeleri.json')
             .map((m) => RisaleMetni.fromJson(m, vecize: true)),
       ];
       for (final e in k) {
