@@ -84,3 +84,7 @@ build/
 .dart_tool/
 tooling/icerik/tur-*.json
 tooling/icerik/ara-*.json
+
+# Site araclari: servis hesabi anahtari ve yedekler depoya girmez
+tooling/site/*.json
+tooling/site/node_modules/
