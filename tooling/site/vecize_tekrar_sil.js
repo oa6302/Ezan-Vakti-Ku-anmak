@@ -1,6 +1,6 @@
 // risaletennur sitesinde (Firestore "articles") birebir ayni vecize kopyalarini siler.
-// Yalniz Turkce, Osmanlica, baslik ve makalesi tamamen ayni olan kopyalar silinir;
-// her grupta ilk kayit kalir. Silmeden once kopya yedeklenir ve yeniden karsilastirilir.
+// 3 tam kopya (Turkce, Osmanlica, baslik, makale ayni) ve Turkce + Osmanlicasi ayni
+// 4 kopya silinir; her grupta asil kayit kalir. Silmeden once kopya yedeklenir ve yeniden karsilastirilir.
 //
 // Kurulum (bir kez):  npm install firebase-admin
 // Deneme (silmez):    node vecize_tekrar_sil.js <servis-hesabi.json>
@@ -12,11 +12,18 @@ const fs = require('fs');
 const path = require('path');
 const admin = require('firebase-admin');
 
-// [silinecek kopya, kalacak asil]
+// [silinecek kopya, kalacak asil, karsilastirilacak alanlar]
+const TAM = ['prompt', 'ottomanContent', 'title', 'content'];
+// Turkce ve Osmanlica metni ayni, basligi/makalesi farkli kopyalar (kullanici istegiyle)
+const METIN = ['prompt', 'ottomanContent'];
 const KOPYALAR = [
-  ['HudizDUwdCu0EKBd93LG', 'pLQnK0n0Mny8F5n8f2UX'],
-  ['V0Cz1n9TMQqQ7kWEFZ5s', 's2KjKx7fE04JvZDUgnYd'],
-  ['xmJYHrY8Hn3dKhDJAyyR', 's2KjKx7fE04JvZDUgnYd'],
+  ['HudizDUwdCu0EKBd93LG', 'pLQnK0n0Mny8F5n8f2UX', TAM],
+  ['V0Cz1n9TMQqQ7kWEFZ5s', 's2KjKx7fE04JvZDUgnYd', TAM],
+  ['xmJYHrY8Hn3dKhDJAyyR', 's2KjKx7fE04JvZDUgnYd', TAM],
+  ['1IGUIMSL8wob9XoP38M1', 'LWLM7gFVoJtj2FZKHqsc', METIN],
+  ['kBdwSjEEMSOQIV3FOvse', 'CWcNWRYPs2JnbvF1i7Jj', METIN],
+  ['vuE7lhMUfpzIemvCTudV', 'MyL4lgyenJEbgbyBbw4j', METIN],
+  ['fvSDOWhT28CB3GVky24c', 'PxqrnL2ez9mr4JqgSDuz', METIN],
 ];
 
 const [, , anahtar, bayrak] = process.argv;
@@ -28,19 +35,18 @@ const sil = bayrak === '--sil';
 admin.initializeApp({ credential: admin.credential.cert(require(path.resolve(anahtar))) });
 const db = admin.firestore();
 const temiz = (s) => (s || '').replace(/\s+/g, ' ').trim();
-const ayni = (a, b) => ['prompt', 'ottomanContent', 'title', 'content']
-  .every((k) => temiz(a[k]) === temiz(b[k]));
+const ayni = (a, b, alanlar) => alanlar.every((k) => temiz(a[k]) === temiz(b[k]));
 
 (async () => {
   const yedek = {};
-  for (const [kopyaId, asilId] of KOPYALAR) {
+  for (const [kopyaId, asilId, alanlar] of KOPYALAR) {
     const [kopya, asil] = await Promise.all([
       db.collection('articles').doc(kopyaId).get(),
       db.collection('articles').doc(asilId).get(),
     ]);
     if (!kopya.exists) { console.log('ATLA (zaten yok):', kopyaId); continue; }
     if (!asil.exists) { console.log('ATLA (asil kayit yok, silinmedi):', kopyaId); continue; }
-    if (!ayni(kopya.data(), asil.data())) { console.log('ATLA (artik ayni degil):', kopyaId); continue; }
+    if (!ayni(kopya.data(), asil.data(), alanlar)) { console.log('ATLA (artik ayni degil):', kopyaId); continue; }
     yedek[kopyaId] = kopya.data();
     console.log(sil ? 'SILINIYOR:' : 'SILINECEK:', kopyaId, '| kalan:', asilId, '|', temiz(kopya.data().title).slice(0, 60));
   }
