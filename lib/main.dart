@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/foundation.dart'
     show kIsWeb, defaultTargetPlatform, TargetPlatform;
 import 'package:flutter/material.dart';
@@ -141,10 +142,24 @@ class MainShell extends StatefulWidget {
 
 class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   String _lastLocationKey = '';
+  Timer? _widgetEsitleme;
+
+  /// Icerik veya plan degisince widget'lar da yenilenir (ard arda
+  /// degisiklikler tek eslemede toplanir).
+  void _icerikDegisti() {
+    if (!_mobil) return;
+    _widgetEsitleme?.cancel();
+    _widgetEsitleme = Timer(const Duration(seconds: 2), () {
+      if (mounted) WidgetSyncService.sync(context.read<AppState>());
+    });
+  }
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    ContentService.instance.addListener(_icerikDegisti);
+    GunlukPlanServisi.instance.addListener(_icerikDegisti);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       _refreshNotifications();
@@ -153,6 +168,9 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
 
   @override
   void dispose() {
+    _widgetEsitleme?.cancel();
+    ContentService.instance.removeListener(_icerikDegisti);
+    GunlukPlanServisi.instance.removeListener(_icerikDegisti);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }

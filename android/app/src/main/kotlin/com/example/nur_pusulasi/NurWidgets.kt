@@ -15,6 +15,7 @@ import android.widget.RemoteViews
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.SimpleDateFormat
+import java.util.Calendar
 import java.util.Date
 import java.util.Locale
 
@@ -23,25 +24,21 @@ private const val FLUTTER_PREFS = "FlutterSharedPreferences"
 
 object NurWidgetRefresh {
     fun all(context: Context) {
-        update(context, PrayerTimesWidgetProvider::class.java)
-        update(context, DailyVerseWidgetProvider::class.java)
-        update(context, DhikrWidgetProvider::class.java)
+        update(context, PrayerTimesWidgetProvider::class.java, PrayerTimesWidgetProvider.Companion::update)
+        update(context, DhikrWidgetProvider::class.java, DhikrWidgetProvider.Companion::update)
+        GunlukTur.values().forEach { tur ->
+            update(context, tur.provider) { c, m, ids -> GunlukWidget.update(c, m, ids, tur) }
+        }
     }
 
-    private fun update(context: Context, cls: Class<*>) {
+    private fun update(
+        context: Context,
+        cls: Class<*>,
+        ciz: (Context, AppWidgetManager, IntArray) -> Unit
+    ) {
         val manager = AppWidgetManager.getInstance(context)
-        val component = ComponentName(context, cls)
-        val ids = manager.getAppWidgetIds(component)
-        if (ids.isEmpty()) return
-
-        when (cls) {
-            PrayerTimesWidgetProvider::class.java ->
-                PrayerTimesWidgetProvider.update(context, manager, ids)
-            DailyVerseWidgetProvider::class.java ->
-                DailyVerseWidgetProvider.update(context, manager, ids)
-            DhikrWidgetProvider::class.java ->
-                DhikrWidgetProvider.update(context, manager, ids)
-        }
+        val ids = manager.getAppWidgetIds(ComponentName(context, cls))
+        if (ids.isNotEmpty()) ciz(context, manager, ids)
     }
 }
 
@@ -213,35 +210,100 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
     }
 }
 
-class DailyVerseWidgetProvider : AppWidgetProvider() {
-    override fun onUpdate(
-        context: Context,
-        manager: AppWidgetManager,
-        ids: IntArray
-    ) = update(context, manager, ids)
+/// Gunluk icerik widget'lari; hepsi ayni yerlesimi (widget_daily) kullanir.
+enum class GunlukTur(
+    val anahtar: String,
+    val baslik: Int,
+    val istek: Int,
+    val provider: Class<out AppWidgetProvider>
+) {
+    AYET("ayet", R.string.widget_title_ayet, 102, DailyVerseWidgetProvider::class.java),
+    DUA("dua", R.string.widget_title_dua, 105, DailyDuaWidgetProvider::class.java),
+    VECIZE("vecize", R.string.widget_title_vecize, 106, DailyVecizeWidgetProvider::class.java),
+    KISSA("kissa", R.string.widget_title_kissa, 107, DailyKissaWidgetProvider::class.java),
+    RISALE("risale", R.string.widget_title_risale, 108, DailyRisaleWidgetProvider::class.java)
+}
 
-    companion object {
-        fun update(context: Context, manager: AppWidgetManager, ids: IntArray) {
-            val prefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
-            val arabic = prefs.getString("verse_arabic", "Günün ayeti uygulama açıldığında yüklenir.")
-                ?: ""
-            val meal = prefs.getString("verse_meal", "") ?: ""
-            val source = prefs.getString("verse_source", "Ezan Vakti Kuşanmak") ?: "Ezan Vakti Kuşanmak"
+object GunlukWidget {
+    const val ACTION_GUN_YENILE = "com.example.nur_pusulasi.ACTION_GUN_YENILE"
 
-            ids.forEach { id ->
-                val views = RemoteViews(context.packageName, R.layout.widget_verse)
-                views.setTextViewText(R.id.widget_verse_arabic, arabic)
-                views.setTextViewText(R.id.widget_verse_meal, meal)
-                views.setTextViewText(R.id.widget_verse_source, source)
-                views.setOnClickPendingIntent(
-                    R.id.widget_verse_root,
-                    launchApp(context, 102)
-                )
-                manager.updateAppWidget(id, views)
-            }
+    /// Uygulamanin gonderdigi paketten bugunun kaydi; bugun yoksa son bilinen gun.
+    private fun bugun(context: Context, tur: GunlukTur): JSONObject? {
+        val prefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
+        val paket = try {
+            JSONObject(prefs.getString("gunluk_json", "{}") ?: "{}")
+        } catch (_: Exception) {
+            return null
+        }
+        val tarih = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        val gun = paket.optJSONObject(tarih)
+            ?: paket.keys().asSequence().toList().maxOrNull()?.let { paket.optJSONObject(it) }
+        return gun?.optJSONObject(tur.anahtar)
+    }
+
+    /// Gece yarisi yeni gunun icerigine gecilir (uygulama acik olmasa da).
+    private fun geceYarisiKur(context: Context) {
+        val alarm = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager ?: return
+        val yarin = Calendar.getInstance().apply {
+            add(Calendar.DAY_OF_YEAR, 1)
+            set(Calendar.HOUR_OF_DAY, 0)
+            set(Calendar.MINUTE, 0)
+            set(Calendar.SECOND, 5)
+        }.timeInMillis
+        val pending = PendingIntent.getBroadcast(
+            context,
+            109,
+            Intent(context, DailyVerseWidgetProvider::class.java).setAction(ACTION_GUN_YENILE),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        try {
+            alarm.setAndAllowWhileIdle(AlarmManager.RTC, yarin, pending)
+        } catch (_: Exception) {
         }
     }
+
+    private fun yaz(views: RemoteViews, id: Int, metin: String) {
+        views.setTextViewText(id, metin)
+        views.setViewVisibility(id, if (metin.isBlank()) View.GONE else View.VISIBLE)
+    }
+
+    fun update(context: Context, manager: AppWidgetManager, ids: IntArray, tur: GunlukTur) {
+        val k = bugun(context, tur)
+        ids.forEach { id ->
+            val views = RemoteViews(context.packageName, R.layout.widget_daily)
+            views.setTextViewText(R.id.widget_daily_badge, context.getString(tur.baslik))
+            yaz(views, R.id.widget_daily_arabic, k?.optString("arapca") ?: "")
+            yaz(views, R.id.widget_daily_title, k?.optString("baslik") ?: "")
+            views.setTextViewText(
+                R.id.widget_daily_text,
+                k?.optString("metin") ?: context.getString(R.string.widget_daily_waiting)
+            )
+            yaz(views, R.id.widget_daily_source, k?.optString("kaynak") ?: "")
+            views.setOnClickPendingIntent(R.id.widget_daily_root, launchApp(context, tur.istek))
+            manager.updateAppWidget(id, views)
+        }
+        geceYarisiKur(context)
+    }
 }
+
+abstract class GunlukWidgetProvider(private val tur: () -> GunlukTur) : AppWidgetProvider() {
+    override fun onReceive(context: Context, intent: Intent?) {
+        if (intent?.action == GunlukWidget.ACTION_GUN_YENILE) {
+            NurWidgetRefresh.all(context)
+            return
+        }
+        super.onReceive(context, intent)
+    }
+
+    override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) =
+        GunlukWidget.update(context, manager, ids, tur())
+}
+
+class DailyVerseWidgetProvider : GunlukWidgetProvider({ GunlukTur.AYET })
+class DailyDuaWidgetProvider : GunlukWidgetProvider({ GunlukTur.DUA })
+class DailyVecizeWidgetProvider : GunlukWidgetProvider({ GunlukTur.VECIZE })
+class DailyKissaWidgetProvider : GunlukWidgetProvider({ GunlukTur.KISSA })
+class DailyRisaleWidgetProvider : GunlukWidgetProvider({ GunlukTur.RISALE })
 
 class DhikrWidgetProvider : AppWidgetProvider() {
     override fun onReceive(context: Context, intent: Intent?) {

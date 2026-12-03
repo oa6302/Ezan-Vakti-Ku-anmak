@@ -34,9 +34,7 @@ class MainActivity : FlutterActivity() {
                         prefs.edit()
                             .putString("city", args["city"]?.toString() ?: "İstanbul")
                             .putString("prayer_times_json", timesJson.toString())
-                            .putString("verse_arabic", args["verseArabic"]?.toString() ?: "")
-                            .putString("verse_meal", args["verseMeal"]?.toString() ?: "")
-                            .putString("verse_source", args["verseSource"]?.toString() ?: "")
+                            .putString("gunluk_json", args["gunluk"]?.toString() ?: "{}")
                             .apply()
 
                         NurWidgetRefresh.all(this)
