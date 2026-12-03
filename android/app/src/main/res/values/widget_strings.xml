@@ -13,4 +13,6 @@
     <string name="widget_kissa_description">Günün kıssasının başlangıcı</string>
     <string name="widget_title_risale">RİSALE-İ NUR</string>
     <string name="widget_risale_description">Günün Risale-i Nur dersi</string>
+    <string name="widget_title_zikir">ZİKİR SAYACI</string>
+    <string name="widget_dhikr_tap">Dokun, bir artır</string>
 </resources>

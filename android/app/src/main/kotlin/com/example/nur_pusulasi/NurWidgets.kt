@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
 import android.os.Build
+import android.os.Bundle
 import android.os.SystemClock
 import android.view.View
 import android.widget.RemoteViews
@@ -190,7 +191,25 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
                     R.id.widget_time_yatsi
                 )
 
+                val chipIds = listOf(
+                    R.id.widget_chip_imsak, R.id.widget_chip_gunes, R.id.widget_chip_ogle,
+                    R.id.widget_chip_ikindi, R.id.widget_chip_aksam, R.id.widget_chip_yatsi
+                )
+                val labelIds = listOf(
+                    R.id.widget_label_imsak, R.id.widget_label_gunes, R.id.widget_label_ogle,
+                    R.id.widget_label_ikindi, R.id.widget_label_aksam, R.id.widget_label_yatsi
+                )
+
                 prayerViewIds.forEachIndexed { index, viewId ->
+                    // Siradaki vakit kirmizi kutuda vurgulanir
+                    val secili = nextMillis > 0L && names[index] == nextName
+                    views.setInt(
+                        chipIds[index], "setBackgroundResource",
+                        if (secili) R.drawable.widget_chip_active else R.drawable.widget_chip
+                    )
+                    val beyaz = 0xFFFFFFFF.toInt()
+                    views.setTextColor(labelIds[index], if (secili) beyaz else 0xFF5C7AA6.toInt())
+                    views.setTextColor(viewId, if (secili) beyaz else 0xFF0A1F44.toInt())
                     val millis = times.optLong(dayPrefix + keys[index], 0L)
                     val clock = if (millis > 0L) {
                         SimpleDateFormat("HH:mm", Locale("tr", "TR"))
@@ -214,14 +233,15 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
 enum class GunlukTur(
     val anahtar: String,
     val baslik: Int,
+    val ikon: Int,
     val istek: Int,
     val provider: Class<out AppWidgetProvider>
 ) {
-    AYET("ayet", R.string.widget_title_ayet, 102, DailyVerseWidgetProvider::class.java),
-    DUA("dua", R.string.widget_title_dua, 105, DailyDuaWidgetProvider::class.java),
-    VECIZE("vecize", R.string.widget_title_vecize, 106, DailyVecizeWidgetProvider::class.java),
-    KISSA("kissa", R.string.widget_title_kissa, 107, DailyKissaWidgetProvider::class.java),
-    RISALE("risale", R.string.widget_title_risale, 108, DailyRisaleWidgetProvider::class.java)
+    AYET("ayet", R.string.widget_title_ayet, R.drawable.ic_widget_kitap, 102, DailyVerseWidgetProvider::class.java),
+    DUA("dua", R.string.widget_title_dua, R.drawable.ic_widget_kalp, 105, DailyDuaWidgetProvider::class.java),
+    VECIZE("vecize", R.string.widget_title_vecize, R.drawable.ic_widget_tirnak, 106, DailyVecizeWidgetProvider::class.java),
+    KISSA("kissa", R.string.widget_title_kissa, R.drawable.ic_widget_sayfa, 107, DailyKissaWidgetProvider::class.java),
+    RISALE("risale", R.string.widget_title_risale, R.drawable.ic_widget_isik, 108, DailyRisaleWidgetProvider::class.java)
 }
 
 object GunlukWidget {
@@ -272,7 +292,32 @@ object GunlukWidget {
         ids.forEach { id ->
             val views = RemoteViews(context.packageName, R.layout.widget_daily)
             views.setTextViewText(R.id.widget_daily_badge, context.getString(tur.baslik))
-            yaz(views, R.id.widget_daily_arabic, k?.optString("arapca") ?: "")
+            views.setImageViewResource(R.id.widget_daily_icon, tur.ikon)
+            views.setTextViewText(
+                R.id.widget_daily_date,
+                SimpleDateFormat("d MMMM", Locale("tr", "TR")).format(Date())
+            )
+            val arapca = k?.optString("arapca") ?: ""
+            val olcu = manager.getAppWidgetOptions(id)
+            val yogunluk = context.resources.displayMetrics.density
+            val en = olcu.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0)
+                .let { if (it > 0) it else 250 }.coerceIn(140, 420)
+            val boy = olcu.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0)
+                .let { if (it > 0) it else 220 }.coerceIn(110, 600)
+            val resim = ArapcaCizim.ciz(
+                context,
+                arapca,
+                ((en - 32) * yogunluk).toInt(),
+                (boy * 0.36f * yogunluk).toInt()
+            )
+            if (resim != null) {
+                views.setImageViewBitmap(R.id.widget_daily_arabic, resim)
+                views.setContentDescription(R.id.widget_daily_arabic, arapca)
+            }
+            views.setViewVisibility(
+                R.id.widget_daily_arabic,
+                if (resim != null) View.VISIBLE else View.GONE
+            )
             yaz(views, R.id.widget_daily_title, k?.optString("baslik") ?: "")
             views.setTextViewText(
                 R.id.widget_daily_text,
@@ -297,6 +342,14 @@ abstract class GunlukWidgetProvider(private val tur: () -> GunlukTur) : AppWidge
 
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) =
         GunlukWidget.update(context, manager, ids, tur())
+
+    /// Boyut degisince Arapca resim yeni olcuyle cizilir.
+    override fun onAppWidgetOptionsChanged(
+        context: Context,
+        manager: AppWidgetManager,
+        id: Int,
+        options: Bundle?
+    ) = GunlukWidget.update(context, manager, intArrayOf(id), tur())
 }
 
 class DailyVerseWidgetProvider : GunlukWidgetProvider({ GunlukTur.AYET })
@@ -345,10 +398,7 @@ class DhikrWidgetProvider : AppWidgetProvider() {
                 val views = RemoteViews(context.packageName, R.layout.widget_dhikr)
                 views.setTextViewText(R.id.widget_dhikr_name, name)
                 views.setTextViewText(R.id.widget_dhikr_count, "$count / $target")
-                views.setTextViewText(
-                    R.id.widget_dhikr_hint,
-                    "Dokunarak bir artır"
-                )
+                views.setProgressBar(R.id.widget_dhikr_progress, target, count, false)
 
                 val intent = Intent(context, DhikrWidgetProvider::class.java).apply {
                     action = ACTION_INCREMENT_DHIKR
