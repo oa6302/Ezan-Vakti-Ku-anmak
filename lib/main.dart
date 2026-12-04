@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/foundation.dart'
     show kIsWeb, defaultTargetPlatform, TargetPlatform;
 import 'package:flutter/material.dart';
@@ -11,6 +12,13 @@ import 'app/app_settings.dart';
 import 'app/state/app_state.dart';
 import 'app/widget_sync_service.dart';
 import 'app/content_service.dart';
+import 'app/gunluk_plan.dart';
+import 'app/hakikat_servisi.dart';
+import 'data/hakikat.dart';
+import 'data/icerik_hazinesi.dart';
+import 'data/islami_kissalar.dart';
+import 'features/hazine/dua_hazinesi_page.dart';
+import 'features/hazine/risale_dersleri_page.dart';
 import 'app/favorites_service.dart';
 import 'app/admin_session.dart';
 import 'package:provider/provider.dart';
@@ -44,6 +52,13 @@ void main() async {
   await _guvenli('ayarlar', appState.load);
   // Icerik servisini yukle (kissa, dua, vecize havuzlari)
   await _guvenli('icerik', ContentService.instance.load);
+  await _guvenli('gunluk plan', GunlukPlanServisi.instance.yukle);
+  await _guvenli('kissalar', kissalariYukle);
+  await _guvenli('icerik hazinesi', icerikHazinesiniYukle);
+  await _guvenli('hakikat', () async {
+    await hakikatVerisiniYukle();
+    await HakikatServisi.instance.yukle();
+  });
   await _guvenli('favoriler', FavoritesService.instance.load);
   await _guvenli('admin', AdminSession.instance.load);
 
@@ -127,10 +142,24 @@ class MainShell extends StatefulWidget {
 
 class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   String _lastLocationKey = '';
+  Timer? _widgetEsitleme;
+
+  /// Icerik veya plan degisince widget'lar da yenilenir (ard arda
+  /// degisiklikler tek eslemede toplanir).
+  void _icerikDegisti() {
+    if (!_mobil) return;
+    _widgetEsitleme?.cancel();
+    _widgetEsitleme = Timer(const Duration(seconds: 2), () {
+      if (mounted) WidgetSyncService.sync(context.read<AppState>());
+    });
+  }
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    ContentService.instance.addListener(_icerikDegisti);
+    GunlukPlanServisi.instance.addListener(_icerikDegisti);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       _refreshNotifications();
@@ -139,6 +168,9 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
 
   @override
   void dispose() {
+    _widgetEsitleme?.cancel();
+    ContentService.instance.removeListener(_icerikDegisti);
+    GunlukPlanServisi.instance.removeListener(_icerikDegisti);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -305,6 +337,24 @@ class _SettingsHub extends StatelessWidget {
                   context,
                   MaterialPageRoute<void>(
                       builder: (_) => const AssistantPage()))),
+          _tile(
+              context,
+              Icons.front_hand_rounded,
+              t.duaHazinesiTitle,
+              t.duaHazinesiDesc,
+              () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                      builder: (_) => const DuaHazinesiPage()))),
+          _tile(
+              context,
+              Icons.light_mode_rounded,
+              t.risaleHakikatleriTitle,
+              t.risaleHakikatleriDesc,
+              () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                      builder: (_) => const RisaleDersleriPage()))),
           _tile(
               context,
               Icons.admin_panel_settings_rounded,

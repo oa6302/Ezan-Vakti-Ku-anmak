@@ -23,7 +23,7 @@ class LanguageSettingsPage extends StatefulWidget {
 
 class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
   String _currentLocale = 'tr';
-  String _currentFont = 'matbu';
+  String _currentFont = 'rika';
   String? _widgetBackgroundPath;
 
   @override
@@ -49,7 +49,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text("${_localeLabel(code)} seÃ§ildi"),
+          content: Text("${_localeLabel(code)} seçildi"),
           backgroundColor: _green,
         ),
       );
@@ -106,12 +106,16 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
       setState(() => _widgetBackgroundPath = savedFile.path);
 
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Widget fotoğrafı güncellendi.')),
+        SnackBar(
+            content: Text(
+                AppLocalizations.of(context).uiWidgetFotografiGuncellendi)),
       );
     } catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Fotoğraf seçilemedi: $error')),
+        SnackBar(
+            content: Text(
+                AppLocalizations.of(context).uiFFotografSecilemedi(error))),
       );
     }
   }
@@ -130,12 +134,16 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
       setState(() => _widgetBackgroundPath = null);
 
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Varsayılan arka plana dönüldü.')),
+        SnackBar(
+            content: Text(
+                AppLocalizations.of(context).uiVarsayilanArkaPlanaDonuldu)),
       );
     } catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('İşlem başarısız: $error')),
+        SnackBar(
+            content:
+                Text(AppLocalizations.of(context).uiFIslemBasarisiz(error))),
       );
     }
   }
@@ -163,8 +171,9 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
                   ? Image.file(
                       File(path),
                       fit: BoxFit.cover,
-                      errorBuilder: (_, __, ___) => const Center(
-                        child: Text('Fotoğraf önizlemesi açılamadı'),
+                      errorBuilder: (_, __, ___) => Center(
+                        child: Text(AppLocalizations.of(context)
+                            .uiFotografOnizlemesiAcilamadi),
                       ),
                     )
                   : Container(
@@ -196,7 +205,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
             child: FilledButton.icon(
               onPressed: _pickWidgetBackground,
               icon: const Icon(Icons.photo_library_rounded),
-              label: const Text('Galeriden fotoğraf seç'),
+              label: Text(AppLocalizations.of(context).uiGaleridenFotografSec),
               style: FilledButton.styleFrom(
                 backgroundColor: _navy,
                 foregroundColor: Colors.white,
@@ -209,7 +218,8 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
               child: TextButton.icon(
                 onPressed: _resetWidgetBackground,
                 icon: const Icon(Icons.restart_alt_rounded),
-                label: const Text('Varsayılan arka plana dön'),
+                label:
+                    Text(AppLocalizations.of(context).uiVarsayilanArkaPlanaDon),
                 style: TextButton.styleFrom(foregroundColor: _navy),
               ),
             ),
@@ -269,11 +279,11 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
   String _localeLabel(String code) {
     switch (code) {
       case 'tr':
-        return 'TÃ¼rkÃ§e';
+        return 'Türkçe';
       case 'en':
         return 'English';
       case 'ar':
-        return 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©';
+        return 'العربية';
       default:
         return code;
     }
@@ -303,9 +313,9 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
           const SizedBox(height: 22),
           _sectionHeader(t.language, Icons.language_rounded),
           const SizedBox(height: 10),
-          _localeTile('tr', 'TÃ¼rkÃ§e', 'TÃ¼rkiye', 'ğŸ‡¹ğŸ‡·'),
-          _localeTile('en', 'English', 'English', 'ğŸ‡¬ğŸ‡§'),
-          _localeTile('ar', 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'ğŸ‡¸ğŸ‡¦'),
+          _localeTile('tr', 'Türkçe', 'Türkiye', '🇹🇷'),
+          _localeTile('en', 'English', 'English', '🇬🇧'),
+          _localeTile('ar', 'العربية', 'العربية', '🇸🇦'),
           const SizedBox(height: 24),
           _sectionHeader(t.fontStyle, Icons.text_fields_rounded),
           const SizedBox(height: 6),
@@ -316,13 +326,13 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: _gold.withValues(alpha: 0.3)),
             ),
-            child: const Row(
+            child: Row(
               children: [
                 Icon(Icons.info_outline_rounded, color: _gold, size: 18),
                 SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    'ArapÃ§a ve OsmanlÄ±ca metinler iÃ§in yazÄ± stili',
+                    AppLocalizations.of(context).uiArapAVeOsmanl,
                     style: TextStyle(color: _navy, fontSize: 11),
                   ),
                 ),
@@ -330,10 +340,9 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
             ),
           ),
           const SizedBox(height: 10),
+          _fontTile('rika', 'Rika (El yazısı)', 'الرقعة — El yazması hat'),
           _fontTile(
-              'rika', 'Rika (El yazÄ±sÄ±)', 'Ø§Ù„Ø±Ù‚Ø¹Ø© â€” El yazmasÄ± hat'),
-          _fontTile('matbu', 'Matbu (BasÄ±lÄ±)',
-              'Ø§Ù„Ù…Ø·Ø¨ÙˆØ¹ â€” Kitap ve matbaa hattÄ±'),
+              'matbu', 'Matbu (Basılı)', 'المطبوع — Kitap ve matbaa hattı'),
           const SizedBox(height: 24),
           _previewCard(),
           const SizedBox(height: 20),
@@ -447,7 +456,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
                   ),
                   child: Center(
                     child: Text(
-                      'Ø¨Ø³Ù…',
+                      'بسم',
                       style: TextStyle(
                         fontFamily: id == 'rika' ? 'Rika' : 'Matbu',
                         color: _gold,
@@ -507,10 +516,10 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
-            children: const [
+            children: [
               Icon(Icons.visibility_rounded, color: _gold, size: 18),
               SizedBox(width: 8),
-              Text('Ã–NÄ°ZLEME',
+              Text(AppLocalizations.of(context).uiNZleme,
                   style: TextStyle(
                       color: _gold,
                       fontSize: 11,
@@ -522,7 +531,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
           Directionality(
             textDirection: TextDirection.rtl,
             child: Text(
-              'Ø¨ÙØ³Ù’Ù…Ù Ø§Ù„Ù„ÙÙ‘Ù‡Ù Ø§Ù„Ø±ÙÙ‘Ø­Ù’Ù…ÙÙ†Ù Ø§Ù„Ø±ÙÙ‘Ø­ÙÙŠÙ…Ù',
+              'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ',
               style: TextStyle(
                 fontFamily: fontFamily,
                 fontSize: 26,
@@ -533,7 +542,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
           ),
           const SizedBox(height: 12),
           Text(
-            'RahmÃ¢n ve RahÃ®m olan Allah\'Ä±n adÄ±yla',
+            AppLocalizations.of(context).uiRahmNVeRah,
             style: TextStyle(
               color: Colors.white.withValues(alpha: 0.7),
               fontSize: 13,

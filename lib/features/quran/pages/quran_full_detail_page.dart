@@ -1,4 +1,6 @@
+import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import '../data/quran_api_service.dart';
 
 const _navy = Color(0xFF0A1F44);
@@ -72,7 +74,7 @@ class _QuranFullDetailPageState extends State<QuranFullDetailPage> {
               style: FilledButton.styleFrom(backgroundColor: _navy),
               onPressed: _load,
               icon: const Icon(Icons.refresh_rounded),
-              label: const Text('Tekrar Dene'),
+              label: Text(AppLocalizations.of(context).uiTekrarDene),
             ),
           ],
         ),
@@ -107,14 +109,16 @@ class _QuranFullDetailPageState extends State<QuranFullDetailPage> {
         children: [
           Text(widget.chapter.nameArabic,
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                   color: _gold,
                   fontSize: 30,
-                  fontFamily: 'Matbu',
+                  fontFamily: ArabicFonts.aktif(),
+                  fontFamilyFallback: ArabicFonts.yedek,
                   fontWeight: FontWeight.w700)),
           const SizedBox(height: 8),
           Text(
-            '${widget.chapter.translatedName} - ${widget.chapter.versesCount} ayet',
+            AppLocalizations.of(context).uiFAyet(
+                widget.chapter.translatedName, widget.chapter.versesCount),
             style: const TextStyle(color: Colors.white70, fontSize: 12),
           ),
         ],
@@ -139,11 +143,12 @@ class _QuranFullDetailPageState extends State<QuranFullDetailPage> {
             child: Text(
               v.arabic,
               textAlign: TextAlign.right,
-              style: const TextStyle(
+              style: TextStyle(
                   color: _navy,
                   fontSize: 24,
                   height: 1.9,
-                  fontFamily: 'Matbu',
+                  fontFamily: ArabicFonts.aktif(),
+                  fontFamilyFallback: ArabicFonts.yedek,
                   fontWeight: FontWeight.w500),
             ),
           ),

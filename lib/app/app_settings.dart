@@ -9,7 +9,7 @@ class AppSettings {
   final ValueNotifier<Locale> locale = ValueNotifier(const Locale('tr'));
 
   /// Aktif Arapca font stili (rika / matbu)
-  final ValueNotifier<String> fontStyle = ValueNotifier('matbu');
+  final ValueNotifier<String> fontStyle = ValueNotifier('rika');
 
   /// Arapca seciliyse RTL aktif
   bool get isRtl => locale.value.languageCode == 'ar';

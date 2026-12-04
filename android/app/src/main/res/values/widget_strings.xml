@@ -3,4 +3,16 @@
     <string name="widget_prayer_description">Namaz vakitleri ve sonraki vakte kalan süre</string>
     <string name="widget_verse_description">Günün ayeti ve Türkçe meali</string>
     <string name="widget_dhikr_description">Dokunarak artırılabilen zikir sayacı</string>
+    <string name="widget_daily_waiting">İçerik için uygulamayı bir kez açın.</string>
+    <string name="widget_title_ayet">GÜNÜN AYETİ</string>
+    <string name="widget_title_dua">GÜNÜN DUASI</string>
+    <string name="widget_dua_description">Günün duası: Arapça metin ve anlamı</string>
+    <string name="widget_title_vecize">GÜNÜN VECİZESİ</string>
+    <string name="widget_vecize_description">Günün vecizesi: Osmanlıca ve Latin harfli metin</string>
+    <string name="widget_title_kissa">GÜNÜN KISSASI</string>
+    <string name="widget_kissa_description">Günün kıssasının başlangıcı</string>
+    <string name="widget_title_risale">RİSALE-İ NUR</string>
+    <string name="widget_risale_description">Günün Risale-i Nur dersi</string>
+    <string name="widget_title_zikir">ZİKİR SAYACI</string>
+    <string name="widget_dhikr_tap">Dokun, bir artır</string>
 </resources>

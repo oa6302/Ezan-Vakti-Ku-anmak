@@ -5,7 +5,7 @@ import 'arabic_fonts.dart';
 /// Sadece metnin kendisi RTL olur; layout LTR kalir.
 class ArabicText extends StatelessWidget {
   final String text;
-  final bool rika;
+  final bool? rika;
   final double fontSize;
   final Color color;
   final FontWeight fontWeight;
@@ -16,7 +16,7 @@ class ArabicText extends StatelessWidget {
   const ArabicText(
     this.text, {
     super.key,
-    this.rika = false,
+    this.rika,
     this.fontSize = 20,
     this.color = const Color(0xFF0A1F44),
     this.fontWeight = FontWeight.w500,
@@ -27,7 +27,7 @@ class ArabicText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final style = rika
+    final style = (rika ?? ArabicFonts.aktif() == ArabicFonts.rika)
         ? ArabicFonts.rikaStyle(
             fontSize: fontSize,
             color: color,
