@@ -4,6 +4,7 @@
 İndirilen `*.json` dosyaları git'e girmez.
 - `kuran_dualari.js`: Kur'an dualarını `dua_hazinesi.json`a ekler (`node kuran_dualari.js ../../assets/content/dua_hazinesi.json`).
 - `vecize_cikar.js` / `vecize_sec.js` / `vecize_secim.json`: risale.online asil eserlerinden dogrulanmis vecize.
+- `dua_hazine_dagit.js` / `dua_hazine_ek.js` + `dua_hazine_ek.json`: Dua Hazinesi koleksiyonlari (hadis dualari dagitimi; sahabe, alim, Risale munacatlari).
 - `dua_hadis_sec.js`: hadis dualari + Kur'an dualari -> `gunluk_dualar.json`.
 - `risale_pasaj_cikar.js` / `risale_pasaj_sec.js`: gunluk Risale pasajlari (aynen, fihrist bolumuyle) -> `gunluk_risale.json`.
 - `ayet_kutuphane.js`: Gunun Ayeti Arapca + meal kutuphane kaynagindan (api.quran.com Uthmani + ceviri 77), tanri -> ilah; etiket: ayet adi + sure + ayet no.
