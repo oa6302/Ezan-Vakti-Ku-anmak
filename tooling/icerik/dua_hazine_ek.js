@@ -5,23 +5,7 @@
 // node tooling/icerik/dua_hazine_ek.js assets/content/dua_hazinesi.json
 const fs = require('fs');
 const path = require('path');
-const okunus = require('./dua_okunus');
-
-const hazirla = (s) => s
-  .replace(/\u0653/g, '')
-  .replace(/ٰي(?=\s|$|[.،])/g, 'ٰى')
-  .replace(/َي(?=\s|$|[.،])/g, 'َى')
-  .replace(/اٰ/g, 'آ')
-  .replace(/([\u0628-\u064A])ا([\u064E\u0650\u064F])/g, '$1$2ا')
-  // Harf-i tarif "el-" hemzeli okunmaz: اَلذُّنُوبُ -> الذُّنُوبُ
-  .replace(/(^|\s)اَ(?=ل(?![ً-ْ]))/g, '$1ا')
-  .replace(/(^|\s|[\u064B-\u0652\u0670])ا([\u064E\u064F])(?!لل)/g, '$1أ$2')
-  .replace(/(^|\s|[\u064B-\u0652\u0670])ا\u0650/g, '$1إ\u0650')
-  .replace(/اْ/g, 'ا');
-const oku = (ar) => {
-  const o = okunus(hazirla(ar)).trim();
-  return o.charAt(0).toLocaleUpperCase('tr-TR') + o.slice(1);
-};
+const oku = require('./dua_oku');
 
 const yol = process.argv[2];
 const ek = JSON.parse(fs.readFileSync(path.join(__dirname, 'dua_hazine_ek.json'), 'utf8'));

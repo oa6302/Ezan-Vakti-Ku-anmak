@@ -53,7 +53,8 @@ function kelime(w, ilk, son){
   let on='';
   if(('وفبك'.includes(p[0].c)||(p[0].c==='ل'&&p[1]&&'أإ'.includes(p[1].c))) && p[0].m && p.length>2){
     const kalan=p.slice(1).map(x=>x.c).join('');
-    if(kalan.startsWith('ال')||kalan.startsWith('الله')||soz[kalan]||/^[أإآ]/.test(kalan)){ on=harf[p[0].c]+sesli(p[0].m,false,false); p=p.slice(1); ilk=false; }
+    // فَالِقَ / كَالِيَ: lam harekeli ise harf-i tarif değil, kökün parçasıdır
+    if((kalan.startsWith('ال')&&!(p[2]&&sesliVar(p[2].m)))||kalan.startsWith('الله')||soz[kalan]||/^[أإآ]/.test(kalan)){ on=harf[p[0].c]+sesli(p[0].m,false,false); p=p.slice(1); ilk=false; }
   }
   const sk1=p.map(x=>x.c).join('');
   const sonH=(p[p.length-1].c==='ا'&&!p[p.length-1].m&&p.length>1)?p[p.length-2].m:p[p.length-1].m;
