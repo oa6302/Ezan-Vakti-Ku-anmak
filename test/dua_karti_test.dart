@@ -44,7 +44,8 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final gunluk = [
     for (final e in jsonDecode(
-        File('assets/content/gunluk_dualar.json').readAsStringSync()) as List)
+        // Arapcasi dogrulanmis dualar (ana sayfa artik kitaptaki duayi gosterir)
+        File('tooling/icerik/dua365/dogrulanmis_hadis_dualari_2026-12-04.json').readAsStringSync()) as List)
       Map<String, dynamic>.from(e as Map)
   ];
 

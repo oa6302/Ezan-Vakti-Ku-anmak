@@ -544,9 +544,13 @@ class ContentService extends ChangeNotifier {
     try {
       final ayetler = await oku('assets/content/gunluk_ayetler.json');
       if (ayetler.isNotEmpty) {
+        // Kitap bazi ayetleri farkli gunlerde tekrar verir; tekrarlar gunle ayrilir
+        final gorulen = <String>{};
         _pools[ContentType.ayet] = ayetler
             .map((a) => ContentItem(
-                  id: 'ayet_${a['anahtar']}',
+                  id: gorulen.add('${a['anahtar']}')
+                      ? 'ayet_${a['anahtar']}'
+                      : 'ayet_${a['anahtar']}_g${a['gun']}',
                   type: ContentType.ayet,
                   baslik: a['kaynak'] as String,
                   icerik: a['arapca'] as String,

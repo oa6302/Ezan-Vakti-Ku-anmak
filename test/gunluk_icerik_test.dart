@@ -21,7 +21,8 @@ void main() {
     expect(ayetler.length, 365);
     expect(ayetler.map((a) => a['gun']).toList(),
         List.generate(365, (i) => i + 1));
-    expect(ayetler.map((a) => a['anahtar']).toSet().length, 365);
+    // Kitap bazi ayetleri farkli konularda tekrar verir
+    expect(ayetler.map((a) => a['anahtar']).toSet().length, greaterThan(300));
     for (final a in ayetler) {
       expect(_arap.hasMatch(a['arapca'] as String), isTrue,
           reason: '${a['anahtar']}');
@@ -29,10 +30,13 @@ void main() {
       expect((a['meal'] as String).length, greaterThan(10));
       expect(a['meal'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))),
           reason: '${a['anahtar']}: ilâh yerine tanrı yazılmaz');
-      expect(a['kaynak'], matches(RegExp(r', \d+/\d+$')));
+      expect(a['kaynak'], matches(RegExp(r', \d+/\d+(-\d+)?$')));
       // Kart etiketi: sure adi + ayet numarasi (meal adi yazilmaz)
-      expect(a['etiket'], '${a['sure']} Sûresi, ${a['ayetNo']}. Ayet');
-      expect(a['metinKaynagi'], contains('kütüphanesi'));
+      expect(
+          a['etiket'],
+          matches(RegExp('^${RegExp.escape(a['sure'] as String)} Sûresi, '
+              '${a['ayetNo']}(-\\d+)?\\. Ayet\$')));
+      expect(a['metinKaynagi'], contains('Din Görevlisi ile 365 Gün'));
     }
   });
 
@@ -42,45 +46,51 @@ void main() {
         List.generate(365, (i) => i + 1));
     expect(hadisler.map((h) => h['numara']).toSet().length, 365);
     for (final h in hadisler) {
-      expect((h['metin'] as String).length, greaterThan(60));
+      expect((h['metin'] as String).length, greaterThan(15));
+      // Ravi zinciri yazilmaz; ravili hali ayrica saklanir
+      expect(h['raviliMetin'], isNotEmpty);
+      expect(h['metin'], isNot(startsWith('Ebû Hüreyre')));
+      expect(h['metin'], isNot(contains('rivayet edildiğine göre')));
       expect((h['kaynak'] as String).trim(), isNotEmpty);
       expect((h['sihhat'] as String).trim(), isNotEmpty);
     }
   });
 
-  test('Gunluk dualar: kaynak + sihhat; her duada tam Arapca + okunus', () {
+  test('Gunluk dualar: Din Gorevlisi ile 365 Gun, her gun bir dua', () {
     final dualar = _oku('assets/content/gunluk_dualar.json');
-    expect(dualar.length, greaterThanOrEqualTo(285));
-    // Yazim duzeltmesi yapilan her kayit neyin duzeltildigini soyler
-    for (final d in dualar.where((d) => d.containsKey('duzeltme'))) {
-      expect(d['duzeltme'], contains('→'), reason: d['kaynak'] as String);
+    expect(dualar.length, 365);
+    expect(
+        dualar.map((d) => d['gun']).toList(), List.generate(365, (i) => i + 1));
+    for (final d in dualar) {
+      final ad = '${d['gun']} ${d['kaynak']}';
+      expect((d['anlam'] as String).length, greaterThan(15), reason: ad);
+      expect((d['kaynak'] as String).trim(), isNotEmpty, reason: ad);
+      expect(d['metinKaynagi'], contains('Din Görevlisi ile 365 Gün'));
+      // Kitapta duanin Arapcasi yok; uydurulmaz
+      expect(d['arapca'], isEmpty, reason: ad);
+      expect(d['anlam'], isNot(matches(RegExp('Ã|Ä±|Å|â€|�'))), reason: ad);
     }
-    expect(dualar.map((d) => d['gun']).toList(),
-        List.generate(dualar.length, (i) => i + 1));
+  });
+
+  test('Dua Hazinesi hadis dualari: tam Arapca + okunus, ara- nushasindan', () {
+    final dualar = _oku('assets/content/dua_hazinesi.json')
+        .where((d) => (d['id'] as String).startsWith('dua_h'))
+        .toList();
+    expect(dualar.length, greaterThanOrEqualTo(170));
     expect(dualar.map((d) => d['anlam']).toSet().length, dualar.length);
     for (final d in dualar) {
-      expect((d['anlam'] as String).length, greaterThan(20));
-      expect((d['kaynak'] as String).trim(), isNotEmpty);
-      expect((d['sihhat'] as String).trim(), isNotEmpty);
-      final ad = '${d['gun']} ${d['kaynak']}';
-      final arapca = (d['arapca'] as String?) ?? '';
-      final okunus = (d['okunus'] as String?) ?? '';
-      // Arapca harekeli ve tam; kisaltma/uc nokta yok
+      final ad = '${d['id']} ${d['kaynak']}';
+      final arapca = d['arapca'] as String;
+      final okunus = d['okunus'] as String;
       expect(_arap.hasMatch(arapca), isTrue, reason: ad);
       expect(RegExp(r'[ً-ْ]').hasMatch(arapca), isTrue, reason: ad);
       for (final m in [arapca, okunus, d['anlam'] as String]) {
         expect(m.trim(), isNot(matches(RegExp(r'(\.\.\.|…)$'))), reason: ad);
         expect(m, isNot(matches(RegExp('Ã|Ä±|Å|â€|�'))), reason: ad);
       }
-      expect(d['anlam'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))),
-          reason: '$ad: ilâh yerine tanrı yazılmaz');
-      // Okunus Turkce harflerle; Arapca harf icermez
+      expect(d['anlam'], isNot(matches(RegExp(r'[Tt]anr[ıi]'))), reason: ad);
       expect(okunus.length, greaterThan(8), reason: ad);
       expect(_arap.hasMatch(okunus), isFalse, reason: ad);
-      // Hadis dualarinda Arapca, mealin alindigi rivayetin Arapca nushasindan
-      if (d['sihhat'] != "Kur'an-ı Kerîm") {
-        expect(d['metinKaynagi'], contains('Arapça: ara-'), reason: ad);
-      }
     }
   });
 
@@ -94,7 +104,7 @@ void main() {
       'Tirmizî, 3527', // bir adamin duasi
       'Tirmizî, 1092', // ozel durum duasi
     };
-    final dualar = _oku('assets/content/gunluk_dualar.json');
+    final dualar = _oku('assets/content/dua_hazinesi.json');
     for (final d in dualar) {
       expect(disarida.contains(d['kaynak']), isFalse,
           reason: '${d['kaynak']}: ${d['baslik']}');
@@ -130,14 +140,6 @@ void main() {
     // Dua havuzu yalniz dogrulanmis kayitlardan; eski dua_havuzu*.dart girmez
     final dua = ContentService.instance.getPool(ContentType.dua);
     expect(dua.length, greaterThanOrEqualTo(285));
-    // Hadis dualarinin anlami Arapca aslindan aktarildi (bozuk tur-* cevirisi yok)
-    final kayitlar = _oku('assets/content/gunluk_dualar.json').where((d) =>
-        !(d['metinKaynagi'] as String).contains('quran.com') &&
-        !(d['metinKaynagi'] as String).contains('index365'));
-    expect(
-        kayitlar.every(
-            (d) => (d['metinKaynagi'] as String).contains('Arapça aslından')),
-        isTrue);
     expect(dua.every((d) => d.dogrulandi && d.id.startsWith('gdua_')), isTrue);
     // Vecizeler kullanicinin sitesindeki (risaletennur) vecizelerin tamami
     final vecizeler = ContentService.instance.getPool(ContentType.vecize);

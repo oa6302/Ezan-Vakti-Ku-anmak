@@ -30,7 +30,8 @@ void main() {
     expect(m.keys, containsAll(_turler));
     final dua = DuaGorunum.icerikten(havuz(ContentType.dua));
     expect(m['dua']!['metin'], k(dua.anlam));
-    expect(m['dua']!['arapca'], isNotEmpty);
+    // Kitaptaki dualarin yalniz Turkcesi var; Arapca uydurulmaz
+    expect(m['dua']!['arapca'], dua.arapca);
     expect(m['vecize']!['metin'], k(havuz(ContentType.vecize).icerik));
     expect(m['kissa']!['baslik'], gununKissasi(gun)!.baslik);
     expect(m['kissa']!['metin'], k(gununKissasi(gun)!.baslangic));
