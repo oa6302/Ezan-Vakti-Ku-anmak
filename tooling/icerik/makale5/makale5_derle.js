@@ -28,6 +28,7 @@ const ayet = (ref, kesit) => {
   while (bas > 1 && liste[bas - 2] === metin) bas--;
   while (son < liste.length && liste[son] === metin) son++;
   if (kesit && !metin.includes(kesit)) throw new Error(`kesit mealde yok: ${ref} "${kesit}"`);
+  if ((kesit || metin).length > 260) throw new Error(`ayet uzun, kesit ver: ${ref}`);
   return {
     metin: kesit || metin,
     // Kesit verilmisse kendi ayeti; tamami ise mealin birlestirdigi aralik
