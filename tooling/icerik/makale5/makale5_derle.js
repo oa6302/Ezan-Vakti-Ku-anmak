@@ -17,7 +17,8 @@ const anahtarlar = Object.keys(makaleler);
 
 // Birlestirilmis meal gruplari: ayni metin ardisik ayetlerde tekrar eder -> aralik
 const ayet = (ref, kesit) => {
-  const [s, a] = ref.split(':').map(Number);
+  // "s:a" veya kesit iki ayete yayiliyorsa "s:a-b"
+  const [s, a, b] = ref.split(/[:-]/).map(Number);
   const sure = meal[s - 1];
   const liste = sure && sure.ayetler;
   if (!liste || !(a >= 1 && a <= liste.length)) throw new Error(`ayet yok: ${ref}`);
@@ -30,7 +31,7 @@ const ayet = (ref, kesit) => {
   return {
     metin: kesit || metin,
     // Kesit verilmisse kendi ayeti; tamami ise mealin birlestirdigi aralik
-    kaynak: `${sure.ad}, ${s}/${kesit || bas === son ? a : `${bas}-${son}`}`,
+    kaynak: `${sure.ad}, ${s}/${b ? `${a}-${b}` : kesit || bas === son ? a : `${bas}-${son}`}`,
   };
 };
 
