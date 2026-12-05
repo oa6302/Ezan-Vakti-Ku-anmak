@@ -110,7 +110,6 @@ void main() {
     test('Dua metinlerinde HTML kacis karakteri kalmadi', () {
       for (final f in [
         'assets/content/dua_hazinesi.json',
-        'assets/content/gunluk_dualar.json',
         'assets/content/gunluk_ayetler.json',
         risaleDersleriVarligi,
       ]) {

@@ -44,18 +44,18 @@ void main() {
         });
       });
     }
-    test('Cevsen: 100 bolum sirali, her bolum nakaratla biter, hadis sayilmaz',
-        () {
+    test('Cevsen: 100 bolum sirali + hatime, her bolum nakaratla biter', () {
       final c = dualar.where((d) => d.koleksiyon == DuaKoleksiyonu.cevsen);
-      expect(c.map((d) => d.id).toList(),
-          List.generate(100, (i) => 'cevsen_${'${i + 1}'.padLeft(3, '0')}'));
-      for (final d in c) {
+      expect(c.map((d) => d.id).toList(), [
+        ...List.generate(100, (i) => 'cevsen_${'${i + 1}'.padLeft(3, '0')}'),
+        'cevsen_hatime',
+      ]);
+      for (final d in c.where((d) => d.id != 'cevsen_hatime')) {
         expect(d.sinif, DuaSinifi.tartismali, reason: d.id);
         expect(d.parcalar.length, inInclusiveRange(10, 12), reason: d.id);
         expect(d.parcalar.last.arapca,
             matches(RegExp(r'^سُبْحَانَكَ .*مِنَ النَّارِ$')),
             reason: d.id);
-        expect(d.aciklama, contains('Hadis olarak sunulmaz'), reason: d.id);
       }
     });
   });

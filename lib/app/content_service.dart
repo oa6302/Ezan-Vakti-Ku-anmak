@@ -3,6 +3,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:nur_pusulasi/app/gunluk_plan.dart';
+import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/data/dua_havuzu.dart';
 import 'package:nur_pusulasi/data/vecize_havuzu.dart';
 import 'package:nur_pusulasi/data/dua_havuzu_2.dart';
@@ -593,35 +594,35 @@ class ContentService extends ChangeNotifier {
       debugPrint('gunluk_hadisler: $e');
     }
     try {
-      // Yalniz kaynagi dogrulanmis dualar gunluk havuza girer. Eski
-      // dua_havuzu*.dart kayitlari (147) incelendi: hepsi ya bu listede
-      // dogrulanmis karsiligiyla var ya da kaynagi zayif/yanlis; dosyalar
-      // silinmez, yalniz varlik dosyasi okunamazsa yedek olarak kalir.
-      final dualar = await oku('assets/content/gunluk_dualar.json');
+      // Gunun duasi Dua Hazinesi'nin tum kayitlarindan secilir; kimlik
+      // hazinedeki favori kimligiyle ayni (dua_hz_<id>), boylece favori ve
+      // ezber hazine ile ortak calisir. Eski dua_havuzu*.dart kayitlari
+      // yalniz varlik dosyasi okunamazsa yedek olarak kalir.
+      final dualar = await oku(duaHazinesiVarligi);
       if (dualar.isNotEmpty) {
-        final dogrulanmis = dualar
-            .map((d) => ContentItem(
-                  id: 'gdua_${_kararliHash('${d['kaynak']}|${d['anlam']}')}',
-                  type: ContentType.dua,
-                  baslik: d['baslik'] as String,
-                  icerik: (d['okunus'] as String?) ?? '',
-                  altIcerik: d['anlam'] as String,
-                  arapca: (d['arapca'] as String?) ?? '',
-                  kaynak: d['kaynak'] as String,
-                  kategori: d['kategori'] as String?,
-                  dogrulandi: true,
-                  durum: ContentStatus.yayinlandi,
-                  extra: {
-                    'sihhat': d['sihhat'],
-                    // Ceviri yazim hatasi duzeltildiyse acikca gosterilir
-                    if (d['duzeltme'] != null) 'aciklama': d['duzeltme'],
-                  },
-                ))
-            .toList();
-        _pools[ContentType.dua] = dogrulanmis;
+        _pools[ContentType.dua] = [
+          for (final k in dualar.map(DuaKaydi.fromJson))
+            ContentItem(
+              id: 'dua_hz_${k.id}',
+              type: ContentType.dua,
+              baslik: k.baslik,
+              icerik: k.okunus,
+              altIcerik: k.anlam,
+              arapca: k.arapca,
+              kaynak: k.kaynak,
+              kategori: k.koleksiyon.ad,
+              dogrulandi: true,
+              durum: ContentStatus.yayinlandi,
+              extra: {
+                'hazineId': k.id,
+                if (k.sihhat.isNotEmpty) 'sihhat': k.sihhat,
+                if (k.aciklama.isNotEmpty) 'aciklama': k.aciklama,
+              },
+            ),
+        ];
       }
     } catch (e) {
-      debugPrint('gunluk_dualar: $e');
+      debugPrint('dua_hazinesi: $e');
     }
     try {
       // Osmanlica ve Latince ayni kaynak cumlesinden (kelime kelime); eski

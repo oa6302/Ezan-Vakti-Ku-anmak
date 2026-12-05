@@ -210,7 +210,7 @@ function hadisSade(m) {
   const yaz = (ad, v) => fs.writeFileSync(path.join('assets/content', ad), JSON.stringify(v, null, 1) + '\n');
   yaz('gunluk_ayetler.json', ayetler);
   yaz('gunluk_hadisler.json', hadisler);
-  yaz('gunluk_dualar.json', dualar);
-  console.log(`\nayet ${ayetler.length} hadis ${hadisler.length} dua ${dualar.length}`);
+  // Gunun duasi artik Dua Hazinesi'nden (dua_hazinesi.json); kitabin dualari yazilmaz
+  console.log(`\nayet ${ayetler.length} hadis ${hadisler.length} (kitap duasi ${dualar.length}, yazilmadi)`);
   if (sorun.length) console.log('SORUN', sorun.length, sorun.join(' | '));
 })();

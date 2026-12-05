@@ -1,7 +1,6 @@
 // 🌙 Dua Hazinesi: koleksiyonlar, dua detayi ve ezber (standartlar/DUA_STANDARDI.md)
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
-import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/app/dua_ezber_servisi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
@@ -92,11 +91,9 @@ class DuaHazineDetayPage extends StatelessWidget {
 }
 
 /// Ezber durumu: ogrenilen, tekrar bekleyen ve tamamlanan dualar (gercek kayit).
-List<DuaGorunum> tumDualar() => [
-      for (final d in duaHazinesi) DuaGorunum.kayittan(d),
-      for (final c in ContentService.instance.getPool(ContentType.dua))
-        DuaGorunum.icerikten(c),
-    ];
+/// Gunun duasi da hazineden secildiginden ayrica eklenmez.
+List<DuaGorunum> tumDualar() =>
+    [for (final d in duaHazinesi) DuaGorunum.kayittan(d)];
 
 class DuaEzberOzeti extends StatefulWidget {
   const DuaEzberOzeti({super.key});

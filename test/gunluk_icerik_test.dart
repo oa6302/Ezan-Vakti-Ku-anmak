@@ -56,22 +56,6 @@ void main() {
     }
   });
 
-  test('Gunluk dualar: Din Gorevlisi ile 365 Gun, her gun bir dua', () {
-    final dualar = _oku('assets/content/gunluk_dualar.json');
-    expect(dualar.length, 365);
-    expect(
-        dualar.map((d) => d['gun']).toList(), List.generate(365, (i) => i + 1));
-    for (final d in dualar) {
-      final ad = '${d['gun']} ${d['kaynak']}';
-      expect((d['anlam'] as String).length, greaterThan(15), reason: ad);
-      expect((d['kaynak'] as String).trim(), isNotEmpty, reason: ad);
-      expect(d['metinKaynagi'], contains('Din Görevlisi ile 365 Gün'));
-      // Kitapta duanin Arapcasi yok; uydurulmaz
-      expect(d['arapca'], isEmpty, reason: ad);
-      expect(d['anlam'], isNot(matches(RegExp('Ã|Ä±|Å|â€|�'))), reason: ad);
-    }
-  });
-
   test('Dua Hazinesi hadis dualari: tam Arapca + okunus, ara- nushasindan', () {
     final dualar = _oku('assets/content/dua_hazinesi.json')
         .where((d) => (d['id'] as String).startsWith('dua_h'))
@@ -137,10 +121,12 @@ void main() {
             .getPool(ContentType.hadis)
             .every((h) => (h.arapca ?? '').isEmpty),
         isTrue);
-    // Dua havuzu yalniz dogrulanmis kayitlardan; eski dua_havuzu*.dart girmez
+    // Gunun duasi Dua Hazinesi'nin tum kayitlarindan; favori kimligi ortak
     final dua = ContentService.instance.getPool(ContentType.dua);
-    expect(dua.length, greaterThanOrEqualTo(285));
-    expect(dua.every((d) => d.dogrulandi && d.id.startsWith('gdua_')), isTrue);
+    expect(dua.length, _oku('assets/content/dua_hazinesi.json').length);
+    expect(
+        dua.every((d) => d.dogrulandi && d.id.startsWith('dua_hz_')), isTrue);
+    expect(dua.map((d) => d.extra?['hazineId']).toSet().length, dua.length);
     // Vecizeler kullanicinin sitesindeki (risaletennur) vecizelerin tamami
     final vecizeler = ContentService.instance.getPool(ContentType.vecize);
     expect(

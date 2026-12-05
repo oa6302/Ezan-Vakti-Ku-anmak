@@ -1,8 +1,10 @@
 // Ana sayfa "Gunun Duasi" karti: tam Arapca, okunus ve anlam (kesilmeden),
 // calisan EZBERLE ve Oku butonlari. Paylasim ve admin sarmalayici korunur.
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/features/hazine/dua/dua_gorunum.dart';
 import 'package:nur_pusulasi/features/hazine/dua/dua_karti.dart';
+import 'package:nur_pusulasi/features/hazine/dua_hazinesi_page.dart';
 import 'package:nur_pusulasi/widgets/nur_kart.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import '../../../../app/content_service.dart';
@@ -33,11 +35,19 @@ class DuaCard extends StatelessWidget {
         final dua = hasDailyDua ? daily : poolDua;
         if (dua == null) return const SizedBox.shrink();
 
-        final g = DuaGorunum.icerikten(dua);
-        final havuz = ContentService.instance
-            .getPool(ContentType.dua)
-            .map(DuaGorunum.icerikten)
-            .toList();
+        // Dua Hazinesi kaydi ise hazinedeki gorunumle acilir: ezber, favori
+        // ve onceki/sonraki gezinme hazine ile ortak.
+        final hazineId = dua.extra?['hazineId'];
+        final kayit = duaHazinesi.where((d) => d.id == hazineId).firstOrNull;
+        final g = kayit != null
+            ? DuaGorunum.kayittan(kayit)
+            : DuaGorunum.icerikten(dua);
+        final havuz = duaHazinesi.isNotEmpty
+            ? duaHazinesi.map(DuaGorunum.kayittan).toList()
+            : ContentService.instance
+                .getPool(ContentType.dua)
+                .map(DuaGorunum.icerikten)
+                .toList();
         final kategori = g.kategori.isEmpty ? 'Genel' : g.kategori;
 
         return AdminCaptureCard(
@@ -79,6 +89,17 @@ class DuaCard extends StatelessWidget {
                               fontSize: 9,
                               fontWeight: FontWeight.w700)),
                     ),
+                  ),
+                  const Spacer(),
+                  IconButton(
+                    tooltip: AppLocalizations.of(context).duaHazinesiTitle,
+                    visualDensity: VisualDensity.compact,
+                    icon: const Icon(Icons.front_hand_rounded,
+                        color: _navy, size: 20),
+                    onPressed: () => Navigator.push(
+                        context,
+                        MaterialPageRoute<void>(
+                            builder: (_) => const DuaHazinesiPage())),
                   ),
                 ],
               ),

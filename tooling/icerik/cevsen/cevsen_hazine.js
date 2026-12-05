@@ -3,7 +3,7 @@
 // sayfa görüntüleri 001-039). Baskı yalnız resim olarak yayımlandığından ibareler sayfa
 // görüntüsünden elle aktarıldı (hayrat_metin.txt); satır sırası baskıdaki gibi sağdan sola,
 // satır satır. Başlık satırı: "#bölüm nakarat" (ya = "sübhâneke yâ lâ ilâhe", x/e/n = hallisnâ /
-// ecirnâ / neccinâ). Anlam Arapça aslından aktarıldı (hayrat_anlam.txt, ibare ibare).
+// ecirnâ / neccinâ). Sonda hatime duası (hayrat_hatime.txt). Anlam Arapça aslından aktarıldı (hayrat_anlam.txt, ibare ibare).
 // node tooling/icerik/cevsen/cevsen_hazine.js assets/content/dua_hazinesi.json
 const fs = require('fs');
 const path = require('path');
@@ -16,7 +16,10 @@ const oku = (ar) => dua_oku(ar)
   .replace(/esmâ'ike/g, 'esmâike')
   .replace(/'dtırârî/g, "'ztırârî")
   .replace(/mudtarrîn/g, 'muztarrîn')
-  .replace(/ illâ hüv$/, ' illâ hû');
+  .replace(/ illâ hüv$/, ' illâ hû')
+  .replace(/halkık/g, 'halkik')
+  .replace("veli'esâtîzinâ se‘îdi'n-nûrsî ve ahmede husrav", "ve li-esâtîzinâ Saîdi'n-Nursî ve Ahmed Hüsrev")
+  .replace("rasâ'ili'n-nûri", "Resâili'n-Nûri");
 
 const bolumle = (dosya) => {
   const b = {};
@@ -51,15 +54,23 @@ const nakarat = (kod) => {
   };
 };
 
-const ACIKLAMA = 'Cevşenü\'l-Kebîr, Şiî kaynaklarda (Kef\'amî, el-Beledü\'l-emîn ve el-Misbâh) '
-  + 'İmam Zeynelâbidîn kanalıyla Hz. Peygamber\'e nispet edilerek nakledilir; Ehl-i sünnetin hadis '
-  + 'kitaplarında yer almaz, bu nispet hadis usulüyle doğrulanamaz. Bediüzzaman Said Nursî ve Risale-i Nur '
-  + 'talebeleri tarafından vird olarak okunur. Metin bu geleneğin Hayrat Neşriyat baskısından alınmıştır. '
-  + 'Hadis olarak sunulmaz.';
-
 const metin = bolumle('hayrat_metin.txt');
 const anlam = bolumle('hayrat_anlam.txt');
 const kayitlar = [];
+const kayit = (id, baslik, kaynak, parcalar) => ({
+  id,
+  koleksiyon: 'cevsen',
+  sinif: 'tartismali',
+  baslik,
+  arapca: parcalar.map((p) => p.arapca).join(' '),
+  okunus: parcalar.map((p) => p.okunus).join(' '),
+  anlam: parcalar.map((p) => p.anlam).join(' '),
+  kaynak,
+  hadisNo: '',
+  sihhat: '',
+  aciklama: '',
+  parcalar,
+});
 for (let no = 1; no <= 100; no++) {
   const m = metin[no];
   const a = anlam[no];
@@ -70,24 +81,19 @@ for (let no = 1; no <= 100; no++) {
     ...m.satir.map((ar, i) => ({ arapca: ar, anlam: a.satir[i] })),
     nakarat(m.nakarat),
   ].map((p) => ({ arapca: p.arapca, okunus: oku(p.arapca), anlam: p.anlam }));
-  const id = `cevsen_${String(no).padStart(3, '0')}`;
-  kayitlar.push({
-    id,
-    koleksiyon: 'cevsen',
-    sinif: 'tartismali',
-    baslik: `${no}. Bölüm`,
-    arapca: parcalar.map((p) => p.arapca).join(' '),
-    okunus: parcalar.map((p) => p.okunus).join(' '),
-    anlam: parcalar.map((p) => p.anlam).join(' '),
-    kaynak: `Cevşenü'l-Kebîr, ${no}. bölüm (Hayrat Neşriyat baskısı)`,
-    hadisNo: '',
-    sihhat: 'Hadis değildir; rivayet durumu açıklamada',
-    aciklama: ACIKLAMA,
-    parcalar,
-  });
+  kayitlar.push(kayit(`cevsen_${String(no).padStart(3, '0')}`, `${no}. Bölüm`,
+    `Cevşenü'l-Kebîr, ${no}. bölüm (Hayrat Neşriyat baskısı)`, parcalar));
 }
+
+// Hatime duası (baskı s. 39-41): her satır "arapça | anlam"
+const hatime = fs.readFileSync(path.join(__dirname, 'hayrat_hatime.txt'), 'utf8')
+  .split(/\r?\n/).filter((s) => s.trim())
+  .map((s) => s.split(' | '))
+  .map(([ar, tr]) => ({ arapca: ar.trim(), okunus: oku(ar.trim()), anlam: tr.trim() }));
+kayitlar.push(kayit('cevsen_hatime', 'Hatime Duası',
+  "Cevşenü'l-Kebîr, hatime duası (Hayrat Neşriyat baskısı)", hatime));
 
 const yol = process.argv[2];
 const hazine = JSON.parse(fs.readFileSync(yol, 'utf8')).filter((d) => d.koleksiyon !== 'cevsen');
 fs.writeFileSync(yol, JSON.stringify([...hazine, ...kayitlar], null, 1) + '\n');
-console.log('cevsen', kayitlar.length, 'ibare', kayitlar.reduce((t, k) => t + k.parcalar.length - 1, 0));
+console.log('cevsen', kayitlar.length, 'ibare', kayitlar.reduce((t, k) => t + k.parcalar.length, 0));
