@@ -4473,6 +4473,18 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Vecizelerde ara'**
   String get vmAra;
+
+  /// No description provided for @vmAyet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Âyet'**
+  String get vmAyet;
+
+  /// No description provided for @vmHadis.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hadis'**
+  String get vmHadis;
 }
 
 class _AppLocalizationsDelegate

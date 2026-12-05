@@ -2395,4 +2395,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get vmAra => 'ابحث في الحِكَم';
+
+  @override
+  String get vmAyet => 'الآية';
+
+  @override
+  String get vmHadis => 'الحديث';
 }

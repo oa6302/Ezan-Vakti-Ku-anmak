@@ -49,6 +49,48 @@ void main() {
     expect(bos.length, lessThanOrEqualTo(3), reason: bos.join(' | '));
   });
 
+  test('5 kartlik makaleler: iki nazar, dogrulanmis ayet ve hadis, slogan', () {
+    final makale = _json(vecizeMakaleVarligi);
+    // Diyanet meali (tooling/icerik/makale5) ve DIB 365 gun hadisleri
+    final meal = (jsonDecode(File('tooling/icerik/makale5/meal_diyanet.json')
+            .readAsStringSync()) as List)
+        .map((s) => (s as Map)['ayetler'] as List)
+        .toList();
+    final hadisler = {
+      for (final h in jsonDecode(
+              File('assets/content/gunluk_hadisler.json').readAsStringSync())
+          as List)
+        (h as Map)['metin'] as String: h['kaynak'] as String
+    };
+    var adet = 0;
+    for (final e in makale.entries) {
+      final m = VecizeMakalesi.fromJson(e.value as Map<String, dynamic>);
+      if (!m.kartlar.any((k) => k.hadis.isNotEmpty)) continue;
+      adet++;
+      expect(m.kartlar.length, 5, reason: e.key);
+      for (final k in m.kartlar) {
+        final yer = '${e.key} / ${k.baslik}';
+        expect([k.etiket, k.baslik, k.slogan].every((s) => s.trim().isNotEmpty),
+            isTrue,
+            reason: yer);
+        expect(k.kutular.map((x) => x.tur).toList(), ['olumlu', 'olumsuz'],
+            reason: yer);
+        expect(
+            k.kutular.every((x) => x.baslik.isNotEmpty && x.metin.isNotEmpty),
+            isTrue,
+            reason: yer);
+        final ref =
+            RegExp(r'^(.+), (\d+)/(\d+)(?:-(\d+))?$').firstMatch(k.ayetKaynak);
+        expect(ref, isNotNull, reason: yer);
+        final sure = meal[int.parse(ref!.group(2)!) - 1];
+        final ayet = sure[int.parse(ref.group(3)!) - 1] as String;
+        expect(ayet.contains(k.ayet), isTrue, reason: '$yer: ${k.ayet}');
+        expect(hadisler[k.hadis], k.hadisKaynak, reason: yer);
+      }
+    }
+    expect(adet, greaterThan(0));
+  });
+
   testWidgets('Sayfalar: vecize, makale kartlari, kapanis', (tester) async {
     tester.view.physicalSize = const Size(1080, 2340);
     tester.view.devicePixelRatio = 2.6;

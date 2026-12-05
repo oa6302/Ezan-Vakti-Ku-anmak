@@ -9,12 +9,14 @@ import 'package:nur_pusulasi/data/vecize_makale.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
 const _lacivert = Color(0xFF0B1736);
-const _kirmizi = Color(0xFFC8102E);
+const _kirmizi = Color(0xFFD91E36);
 const _sari = Color(0xFFF5C451);
-const _mavi = Color(0xFFEEF3FB);
-const _pembe = Color(0xFFFDECEE);
-const _koyuKirmizi = Color(0xFF8E1B1B);
+const _mavi = Color(0xFFF1F5F9);
+const _pembe = Color(0xFFFFF1F2);
 const _zemin = Color(0xFFF4F6FA);
+
+/// Makale kartlari: Times New Roman benzeri serif (gomulu Amiri'nin Latin harfleri)
+const _serif = 'Matbu';
 
 /// Turkce buyuk harf (i -> İ, ı -> I); Dart'in toUpperCase'i Turkce degildir.
 String trBuyuk(String s) =>
@@ -215,7 +217,8 @@ class _VecizeSayfasi extends StatelessWidget {
   }
 }
 
-/// Makale karti: rozet, baslik, kutular, ayet, slogan (sitedeki kart duzeni)
+/// Makale karti (5 kartlik bicim): rozet, baslik, iman nazari (mavi), gaflet
+/// nazari (kirmizi), Ayet + Hadis kaynak kutusu, ⚡ slogan.
 class _MakaleSayfasi extends StatelessWidget {
   final MakaleKarti kart;
   final int sira;
@@ -228,88 +231,98 @@ class _MakaleSayfasi extends StatelessWidget {
     final t = AppLocalizations.of(context);
     String iki(int n) => n.toString().padLeft(2, '0');
     final etiket = kart.etiket.isNotEmpty ? kart.etiket : t.vmTefekkur;
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      _Rozet('${iki(sira)} / ${iki(adet)} • ${trBuyuk(etiket)}'),
-      const SizedBox(height: 16),
-      Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-        Icon(makaleIkonu(kart.ikon), color: _kirmizi, size: 24),
-      ]),
-      const SizedBox(height: 8),
-      Text(trBuyuk(kart.baslik),
-          textAlign: TextAlign.center,
-          style: const TextStyle(
-              color: _lacivert,
-              fontSize: 21,
-              height: 1.25,
-              fontWeight: FontWeight.w900,
-              shadows: [
-                Shadow(
-                    color: Color(0x330B1736),
-                    blurRadius: 6,
-                    offset: Offset(0, 2)),
-              ])),
-      const SizedBox(height: 16),
-      for (final k in kart.kutular) ...[
-        _Kutu(kutu: k),
-        const SizedBox(height: 12),
-      ],
-      if (kart.ayet.isNotEmpty) ...[
-        Container(
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
-          decoration: _golgeliKutu(const Color(0xFFE9EEF6)).copyWith(
-              border: const Border(top: BorderSide(color: _kirmizi, width: 3))),
-          child:
-              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Padding(
-                padding: EdgeInsets.only(top: 3),
-                child: Icon(Icons.menu_book_rounded, color: _kirmizi, size: 18),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(kart.ayet,
+    return Container(
+      padding: const EdgeInsets.fromLTRB(18, 20, 18, 18),
+      decoration: _golgeliKutu(Colors.white, yaricap: 18),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        _Rozet('${iki(sira)} / ${iki(adet)} • ${trBuyuk(etiket)}'),
+        const SizedBox(height: 16),
+        Text(kart.baslik,
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+                fontFamily: _serif,
+                color: _lacivert,
+                fontSize: 22,
+                height: 1.3,
+                fontWeight: FontWeight.w700)),
+        const SizedBox(height: 16),
+        for (final k in kart.kutular) ...[
+          _Kutu(kutu: k),
+          const SizedBox(height: 12),
+        ],
+        if (kart.ayet.isNotEmpty || kart.hadis.isNotEmpty) ...[
+          Container(
+            padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+            decoration: BoxDecoration(
+              color: const Color(0xFFEEF2F6),
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: const Color(0xFF94A3B8)),
+            ),
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if (kart.ayet.isNotEmpty)
+                _Kaynak(t.vmAyet, kart.ayet, kart.ayetKaynak),
+              if (kart.ayet.isNotEmpty && kart.hadis.isNotEmpty)
+                const Divider(color: Color(0xFF94A3B8), height: 20),
+              if (kart.hadis.isNotEmpty)
+                _Kaynak(t.vmHadis, kart.hadis, kart.hadisKaynak),
+            ]),
+          ),
+          const SizedBox(height: 14),
+        ],
+        if (kart.slogan.isNotEmpty)
+          Container(
+            padding: const EdgeInsets.fromLTRB(14, 14, 14, 14),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              gradient:
+                  const LinearGradient(colors: [_lacivert, Color(0xFF1E3A6E)]),
+            ),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              const Icon(Icons.bolt_rounded,
+                  color: Color(0xFFFACC15), size: 20),
+              const SizedBox(width: 6),
+              Flexible(
+                child: Text(kart.slogan,
+                    textAlign: TextAlign.center,
                     style: const TextStyle(
-                        color: _lacivert,
-                        fontSize: 15,
-                        height: 1.5,
-                        fontStyle: FontStyle.italic)),
+                        fontFamily: _serif,
+                        color: Colors.white,
+                        fontSize: 15.5,
+                        height: 1.4,
+                        fontWeight: FontWeight.w700)),
               ),
             ]),
-            if (kart.ayetKaynak.isNotEmpty) ...[
-              const SizedBox(height: 6),
-              Text('(${kart.ayetKaynak})',
-                  style: const TextStyle(
-                      color: _kirmizi,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w800)),
-            ],
-          ]),
-        ),
-        const SizedBox(height: 16),
-      ],
-      if (kart.slogan.isNotEmpty)
-        Container(
-          padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
-          decoration: _golgeliKutu(const Color(0xFF0E1E4A), yaricap: 14)
-              .copyWith(
-                  border: const Border(
-                      bottom: BorderSide(color: _kirmizi, width: 5))),
-          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-            const Icon(Icons.bolt_rounded, color: Colors.white, size: 20),
-            const SizedBox(width: 6),
-            Flexible(
-              child: Text(trBuyuk(kart.slogan),
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 15,
-                      height: 1.35,
-                      fontWeight: FontWeight.w900)),
-            ),
-          ]),
-        ),
-    ]);
+          ),
+      ]),
+    );
   }
+}
+
+/// Kaynak kutusundaki tek satir: "Âyet:" / "Hadis:" + metin + (kaynak)
+class _Kaynak extends StatelessWidget {
+  final String etiket;
+  final String metin;
+  final String kaynak;
+  const _Kaynak(this.etiket, this.metin, this.kaynak);
+
+  @override
+  Widget build(BuildContext context) => Text.rich(
+        TextSpan(children: [
+          TextSpan(
+              text: '$etiket: ',
+              style: const TextStyle(fontWeight: FontWeight.w700)),
+          TextSpan(
+              text: metin, style: const TextStyle(fontStyle: FontStyle.italic)),
+          if (kaynak.isNotEmpty)
+            TextSpan(
+                text: ' ($kaynak)',
+                style: const TextStyle(
+                    color: Color(0xFF475569), fontWeight: FontWeight.w700)),
+        ]),
+        style: const TextStyle(
+            fontFamily: _serif, color: _lacivert, fontSize: 14.5, height: 1.5),
+      );
 }
 
 class _Kutu extends StatelessWidget {
@@ -319,39 +332,28 @@ class _Kutu extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final olumsuz = kutu.tur == 'olumsuz';
-    final kenar = olumsuz ? _kirmizi : _lacivert;
-    final yazi = olumsuz ? _koyuKirmizi : _lacivert;
+    final vurgu = olumsuz ? _kirmizi : _lacivert;
     return Container(
-      decoration: _golgeliKutu(olumsuz ? _pembe : _mavi)
-          .copyWith(border: Border(left: BorderSide(color: kenar, width: 6))),
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        if (kutu.baslik.isNotEmpty) ...[
-          Row(children: [
-            Container(
-                width: 9,
-                height: 9,
-                decoration: BoxDecoration(
-                    color: olumsuz ? _kirmizi : _lacivert,
-                    shape: BoxShape.circle)),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Text('${kutu.baslik}:',
-                  style: TextStyle(
-                      color: olumsuz ? _kirmizi : _lacivert,
-                      fontSize: 17,
-                      fontWeight: FontWeight.w900)),
-            ),
-          ]),
-          const SizedBox(height: 6),
-        ],
-        Text(kutu.metin,
-            style: TextStyle(
-                color: yazi,
-                fontSize: 15,
-                height: 1.5,
-                fontWeight: FontWeight.w600)),
-      ]),
+      decoration: BoxDecoration(
+        color: olumsuz ? _pembe : _mavi,
+        borderRadius: BorderRadius.circular(10),
+        border: Border(left: BorderSide(color: vurgu, width: 5)),
+      ),
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+      child: Text.rich(
+        TextSpan(children: [
+          if (kutu.baslik.isNotEmpty)
+            TextSpan(
+                text: '${kutu.baslik}: ',
+                style: TextStyle(color: vurgu, fontWeight: FontWeight.w700)),
+          TextSpan(text: kutu.metin),
+        ]),
+        style: const TextStyle(
+            fontFamily: _serif,
+            color: Color(0xFF1E293B),
+            fontSize: 15.5,
+            height: 1.55),
+      ),
     );
   }
 }

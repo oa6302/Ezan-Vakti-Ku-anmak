@@ -2405,4 +2405,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get vmAra => 'Vecizelerde ara';
+
+  @override
+  String get vmAyet => 'Âyet';
+
+  @override
+  String get vmHadis => 'Hadis';
 }

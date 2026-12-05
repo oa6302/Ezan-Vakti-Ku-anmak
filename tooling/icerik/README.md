@@ -9,3 +9,4 @@
 - `dua_hadis_sec.js`: hadis dualari + Kur'an dualari -> `gunluk_dualar.json`.
 - `risale_pasaj_cikar.js` / `risale_pasaj_sec.js`: gunluk Risale pasajlari (aynen, fihrist bolumuyle) -> `gunluk_risale.json`.
 - `ayet_kutuphane.js`: Gunun Ayeti Arapca + meal kutuphane kaynagindan (api.quran.com Uthmani + ceviri 77), tanri -> ilah; etiket: ayet adi + sure + ayet no.
+- `makale5/`: vecize makaleleri 5 kartlık biçim. `meal_hazirla.js` (Diyanet meali -> meal_diyanet.json), `parti_*.json` (yazılan kartlar), `makale5_derle.js` (âyet/hadis doğrulayıp vecize_makaleleri.json'a yazar).

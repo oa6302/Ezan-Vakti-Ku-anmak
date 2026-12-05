@@ -2411,4 +2411,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vmAra => 'Search aphorisms';
+
+  @override
+  String get vmAyet => 'Verse';
+
+  @override
+  String get vmHadis => 'Hadith';
 }

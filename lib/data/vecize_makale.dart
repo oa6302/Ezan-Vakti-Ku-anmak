@@ -1,5 +1,5 @@
-// Vecize makale kartlari: her vecizenin kendi makalesinden (site) ortak sablona
-// uygun kartlar. Uretim: tooling/icerik/vecize_site_aktar.js (vecize_makale.js).
+// Vecize makale kartlari: her makale 5 kart (tema, iman/gaflet nazari, ayet + hadis,
+// slogan). Uretim: tooling/icerik/makale5/makale5_derle.js.
 // Varlik: assets/content/vecize_makaleleri.json (anahtar: vecizenin Latin metni).
 import 'dart:convert';
 
@@ -28,6 +28,8 @@ class MakaleKarti {
   final List<MakaleKutusu> kutular;
   final String ayet;
   final String ayetKaynak;
+  final String hadis;
+  final String hadisKaynak;
   final String slogan;
   const MakaleKarti({
     required this.etiket,
@@ -36,11 +38,14 @@ class MakaleKarti {
     required this.kutular,
     this.ayet = '',
     this.ayetKaynak = '',
+    this.hadis = '',
+    this.hadisKaynak = '',
     this.slogan = '',
   });
 
   factory MakaleKarti.fromJson(Map<String, dynamic> j) {
     final a = j['ayet'] as Map<String, dynamic>?;
+    final h = j['hadis'] as Map<String, dynamic>?;
     return MakaleKarti(
       etiket: j['etiket'] as String? ?? '',
       ikon: j['ikon'] as String? ?? '',
@@ -51,6 +56,8 @@ class MakaleKarti {
       ],
       ayet: a?['metin'] as String? ?? '',
       ayetKaynak: a?['kaynak'] as String? ?? '',
+      hadis: h?['metin'] as String? ?? '',
+      hadisKaynak: h?['kaynak'] as String? ?? '',
       slogan: j['slogan'] as String? ?? '',
     );
   }
