@@ -1793,55 +1793,176 @@ class AppLocalizationsAr extends AppLocalizations {
       'لا يوجد درس في هذا الموضوع بعد. وفيما يلي نصوص موثقة من رسائل النور حوله.';
 
   @override
+  String get hkKonuAhlak => 'الأخلاق والأدب والفضيلة';
+
+  @override
+  String get hkKonuIrkcilik => 'العنصرية والقومية السلبية';
+
+  @override
+  String get hkKonuZikir => 'التسبيح والذكر';
+
+  @override
+  String get hkKonuIstigfar => 'الاستغفار والتوبة';
+
+  @override
+  String get hkKonuSehadet => 'كلمة الشهادة وكلمة التوحيد';
+
+  @override
+  String get hkKonuLisan => 'اللسان والمجاز والتمثيل والأسلوب';
+
+  @override
+  String get hkKonuCesaret => 'الشجاعة والجبن والإقدام';
+
+  @override
+  String get hkKonuNiyet => 'النية';
+
+  @override
+  String get hkKonuUmit => 'الرجاء واليأس';
+
+  @override
+  String get hkKonuIctihad => 'الاجتهاد والمجتهد والمذاهب والمسائل الفقهية';
+
+  @override
+  String get hkKonuZat => 'ماهية الله وأزليته وأبديته';
+
+  @override
+  String get hkKonuSiyaset => 'السياسة وأضرارها';
+
+  @override
+  String get hkKonuNubuvvet => 'النبوة والرسالة';
+
+  @override
+  String get hkKonuZekat => 'الربا والصدقة والزكاة';
+
+  @override
+  String get hkKonuOruc => 'الصيام ورمضان المبارك';
+
+  @override
+  String get hkKonuVesvese => 'الدسيسة والأوهام والوهم والوسوسة';
+
+  @override
+  String get hkKonuHaset => 'الغيبة والغبطة والحسد والعناد';
+
+  @override
+  String get hkKonuHastalik => 'النظرة إلى الأمراض';
+
+  @override
+  String get hkKonuMubarekGunler =>
+      'رجب وشعبان ورمضان والأيام والليالي المباركة';
+
+  @override
+  String get hkKonuPeygamber => 'سيدنا محمد ﷺ وشخصيته المعنوية والصلوات';
+
+  @override
+  String get hkKonuEsma => 'صفات الله وشؤونه وتجليات الأسماء';
+
+  @override
+  String get hkKonuIktisat => 'الاقتصاد والإسراف والقناعة';
+
+  @override
+  String get hkKonuCelal => 'جلال الله وجماله وكماله';
+
+  @override
+  String get hkKonuKuran => 'القرآن الكريم';
+
+  @override
+  String get hkKonuBesmele => 'أهمية البسملة';
+
+  @override
+  String get hkKonuKader => 'القدر والقضاء والتسليم';
+
+  @override
+  String get hkKonuRisaleNur => 'رسائل النور وأهميتها';
+
+  @override
+  String get hkKonuHizmet => 'خدمة الإيمان والقرآن';
+
+  @override
+  String get hkKonuIlimKudret => 'علم الله وإرادته وقدرته';
+
+  @override
+  String get hkKonuIlim => 'العلم والجهل والنصيحة';
+
+  @override
+  String get hkKonuTevhid => 'وجود الله ووحدانيته وسهولة التوحيد';
+
+  @override
+  String get hkKonuSidk => 'الصدق والافتراء والكذب';
+
+  @override
+  String get hkKonuSunnet => 'السنة الشريفة';
+
+  @override
+  String get hkKonuAdaletHikmet => 'عدل الله وحكمته وربوبيته';
+
+  @override
+  String get hkKonuAnneBaba => 'حقوق الوالدين والشيخوخة';
+
+  @override
+  String get hkKonuTefekkur => 'التفكر';
+
+  @override
+  String get hkKonuIbadet => 'العبادة والعبودية وشعور العبودية';
+
+  @override
+  String get hkKonuUhuvvet => 'العداوة والاختلاف والاتحاد والتساند والأخوة';
+
+  @override
+  String get hkKonuCennetCehennem => 'الجنة والنار';
+
+  @override
+  String get hkKonuRahmet => 'رحمة الله وشفقته وصنعته وسلطنته';
+
+  @override
+  String get hkKonuIhlas => 'الإخلاص ورضا الله والرياء';
+
+  @override
+  String get hkKonuIman => 'الإيمان وأهمية الانتساب';
+
+  @override
+  String get hkKonuTakva => 'العمل الصالح والتقوى';
+
+  @override
+  String get hkKonuMusibet => 'الزلازل والنظرة إلى المصائب';
+
+  @override
+  String get hkKonuDua => 'أهمية الدعاء';
+
+  @override
+  String get hkKonuNamaz => 'أهمية الصلاة ووجوبها';
+
+  @override
+  String get hkKonuEne => 'الأنا والغرور والعجب والكبر';
+
+  @override
+  String get hkKonuAile => 'الحياة الأسرية والمرأة';
+
+  @override
+  String get hkKonuSukur => 'الحمد والشكر';
+
+  @override
+  String get hkKonuDunya => 'الحياة الدنيا وماهيتها وحبها';
+
+  @override
+  String get hkKonuOlum => 'الموت وحقيقته والقيامة';
+
+  @override
+  String get hkKonuAhiret => 'إثبات الآخرة والبقاء وفوائد الإيمان بالحشر';
+
+  @override
+  String get hkKonuGenclik => 'الشباب ودائرة الحلال والذنوب والمحرمات';
+
+  @override
+  String get hkKonuAdalet => 'العدل والعقاب والحساب والثواب والظلم';
+
+  @override
+  String get hkKonuMarifet => 'معرفة الله ومحبته';
+
+  @override
   String get hkIlgiliMetinler => 'نصوص ذات صلة من رسائل النور';
 
   @override
   String get hkIcerikYok => 'لا يوجد محتوى للعرض';
-
-  @override
-  String get hkKonuIman => 'حقائق الإيمان';
-
-  @override
-  String get hkKonuTevhid => 'وجود الله ووحدانيته';
-
-  @override
-  String get hkKonuEsma => 'الأسماء الحسنى';
-
-  @override
-  String get hkKonuKuran => 'القرآن الكريم وحقائقه';
-
-  @override
-  String get hkKonuNubuvvet => 'النبوة وسيدنا محمد ﷺ';
-
-  @override
-  String get hkKonuAhiret => 'الآخرة والحشر';
-
-  @override
-  String get hkKonuKader => 'القدر والإرادة';
-
-  @override
-  String get hkKonuRuh => 'الروح والقلب والنفس';
-
-  @override
-  String get hkKonuInsan => 'الإنسان والكون';
-
-  @override
-  String get hkKonuIbadet => 'الصلاة والعبادة';
-
-  @override
-  String get hkKonuSukur => 'الشكر والصبر والتوكل';
-
-  @override
-  String get hkKonuIhlas => 'الإخلاص والأخوّة';
-
-  @override
-  String get hkKonuGenclik => 'الشباب والأخلاق';
-
-  @override
-  String get hkKonuMusibet => 'المرض والمصيبة والحكمة';
-
-  @override
-  String get hkKonuTabiat => 'الطبيعة والخلق';
 
   @override
   String get hkTefekkurKapisi => 'باب التفكّر';

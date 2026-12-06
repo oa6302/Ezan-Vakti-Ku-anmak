@@ -5,8 +5,11 @@ import 'package:share_plus/share_plus.dart';
 
 import 'package:nur_pusulasi/app/arabic_fonts.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
+import 'package:nur_pusulasi/data/hakikat.dart';
 import 'package:nur_pusulasi/data/vecize_makale.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
+
+import 'hakikat/hakikat_ortak.dart' show konuAdi;
 
 const _lacivert = Color(0xFF0B1736);
 const _kirmizi = Color(0xFFD91E36);
@@ -480,9 +483,19 @@ class _KapanisSayfasi extends StatelessWidget {
   }
 }
 
-/// Tum vecizeler: arama + dokununca makale kartlari
+/// Bir hakikat konusuna atanmis vecizeler (gunluk_vecizeler.hakikatKonulari).
+bool vecizeKonudaMi(ContentItem v, HakikatKonusu k) =>
+    ((v.extra?['konular'] as List?) ?? const []).contains(k.name);
+
+List<ContentItem> konuVecizeleri(HakikatKonusu k) => ContentService.instance
+    .getPool(ContentType.vecize)
+    .where((v) => vecizeKonudaMi(v, k))
+    .toList();
+
+/// Tum vecizeler: arama + konu suzgeci + dokununca makale kartlari
 class VecizeListesiPage extends StatefulWidget {
-  const VecizeListesiPage({super.key});
+  final HakikatKonusu? konu;
+  const VecizeListesiPage({super.key, this.konu});
 
   @override
   State<VecizeListesiPage> createState() => _VecizeListesiPageState();
@@ -490,6 +503,7 @@ class VecizeListesiPage extends StatefulWidget {
 
 class _VecizeListesiPageState extends State<VecizeListesiPage> {
   String _ara = '';
+  late HakikatKonusu? _konu = widget.konu;
 
   @override
   Widget build(BuildContext context) {
@@ -498,7 +512,13 @@ class _VecizeListesiPageState extends State<VecizeListesiPage> {
     final liste = ContentService.instance
         .getPool(ContentType.vecize)
         .where((v) => q.isEmpty || v.icerik.toLowerCase().contains(q))
+        .where((v) => _konu == null || vecizeKonudaMi(v, _konu!))
         .toList();
+    final havuz = ContentService.instance.getPool(ContentType.vecize);
+    final konular = [
+      for (final k in HakikatKonusu.values)
+        if (havuz.any((v) => vecizeKonudaMi(v, k))) k
+    ];
     return Scaffold(
       backgroundColor: _zemin,
       appBar: AppBar(
@@ -523,6 +543,33 @@ class _VecizeListesiPageState extends State<VecizeListesiPage> {
             ),
           ),
         ),
+        if (konular.isNotEmpty)
+          SizedBox(
+            height: 44,
+            child: ListView(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(right: 6),
+                  child: ChoiceChip(
+                      label: Text(t.hkTumu),
+                      selected: _konu == null,
+                      onSelected: (_) => setState(() => _konu = null)),
+                ),
+                for (final k in konular)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 6),
+                    child: ChoiceChip(
+                        avatar: Icon(k.ikon, size: 16),
+                        label: Text(konuAdi(t, k)),
+                        selected: _konu == k,
+                        onSelected: (_) =>
+                            setState(() => _konu = _konu == k ? null : k)),
+                  ),
+              ],
+            ),
+          ),
         Expanded(
           child: ListView.separated(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 20),

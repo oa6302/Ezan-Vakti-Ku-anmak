@@ -1,0 +1,67 @@
+// Hakikat konulari: tek kaynak. Dart enum (lib/data/hakikat.dart), arb adlari ve
+// icerik siniflandirmasi (konu_ata.js) buradan uretilir.
+// desen: Dart/JS RegExp (buyuk/kucuk harf duyarsiz), etiketsiz metinlerde yedek.
+// anahtar: siniflandirmada agirlikli ek kelimeler (yalniz JS).
+module.exports = [
+  ['ahlak', 'Ahlâk, Edep, Fazilet', 'Morals, Manners and Virtue', 'الأخلاق والأدب والفضيلة', 'spa_rounded', String.raw`ahl[aâ]k|edeb|\bedep|faz[iî]let|haslet|seciye|hayâ\b`],
+  ['irkcilik', 'Irkçılık, Menfi Milliyetçilik, Unsuriyetperverlik', 'Racism and Negative Nationalism', 'العنصرية والقومية السلبية', 'diversity_3_rounded', String.raw`unsuriyet|kavmiyet|milliyet|\bırk`],
+  ['zikir', 'Tesbih, Tesbihat, Zikir', 'Glorification and Remembrance', 'التسبيح والذكر', 'blur_circular_rounded', String.raw`tesb[iî]h|zikr|zikir|z[aâ]kir|evr[aâ]d|virdi`],
+  ['istigfar', 'İstiğfar, Tövbe', 'Seeking Forgiveness and Repentance', 'الاستغفار والتوبة', 'replay_rounded', String.raw`isti[gğ]f[aâ]r|tevbe|tövbe|ma[gğ]firet|af ve`],
+  ['sehadet', 'Kelime-i Şehadet ve Kelime-i Tevhid', 'Testimony of Faith and the Word of Unity', 'كلمة الشهادة وكلمة التوحيد', 'record_voice_over_rounded', String.raw`l[aâ] il[aâ]he|kelime-i (ş|s)eh[aâ]det|kelime-i tevh[iî]d|eşhedü`],
+  ['lisan', 'Lisan, Mecaz, Söz, Temsil, Teşbih, Üslup', 'Language, Metaphor, Parable and Style', 'اللسان والمجاز والتمثيل والأسلوب', 'translate_rounded', String.raw`lis[aâ]n|mec[aâ]z|temsil|teşb[iî]h|üsl[uû]b|üslup|bel[aâ][gğ]at|i.?c[aâ]z`],
+  ['cesaret', 'Cesaret, Korkaklık, Şecaat', 'Courage, Cowardice and Bravery', 'الشجاعة والجبن والإقدام', 'shield_rounded', String.raw`ces[aâ]ret|şec[aâ]at|korkak|ceb[aâ]net|korku|havf`],
+  ['niyet', 'Niyet', 'Intention', 'النية', 'lightbulb_rounded', String.raw`niyet|niyyet`],
+  ['umit', 'Ümit, Yeis', 'Hope and Despair', 'الرجاء واليأس', 'wb_sunny_rounded', String.raw`ümi[td]|ye.?is|me.?y[uû]s|rec[aâ]\b|ümitsiz`],
+  ['ictihad', 'İçtihad, Müçtehid, Mezhepler, Fıkhî Meseleler', 'Ijtihad, Schools of Law and Jurisprudence', 'الاجتهاد والمجتهد والمذاهب والمسائل الفقهية', 'gavel_rounded', String.raw`i[cç]tih[aâ]d|müçtehid|mezheb|mezhep|fıkıh|fıkh|f[uü]r[uû][aâ]t`],
+  ['zat', 'Allah’ın Mahiyeti, Ezelî ve Ebedî Oluşu', 'God’s Essence, Eternity and Everlastingness', 'ماهية الله وأزليته وأبديته', 'all_inclusive_rounded', String.raw`ezel|v[aâ]cib|kad[iî]m-i|z[aâ]t-ı (ak|ehad|v[aâ]cib|zül)|b[aâ]k[iî]-i ha|mahiyet-i il`],
+  ['siyaset', 'Siyaset ve Zararları', 'Politics and Its Harms', 'السياسة وأضرارها', 'account_balance_rounded', String.raw`siy[aâ]set|politika|tarafgir`],
+  ['nubuvvet', 'Nübüvvet, Peygamberlik, Risalet', 'Prophethood and Messengership', 'النبوة والرسالة', 'brightness_7_rounded', String.raw`nübüvvet|peygamber|ris[aâ]let|enbiy[aâ]|neb[iî]\b|res[uû]ller|mucize|mu.?cize`],
+  ['zekat', 'Faiz, Sadaka, Zekât', 'Interest, Charity and Zakat', 'الربا والصدقة والزكاة', 'payments_rounded', String.raw`zek[aâ]t|sadaka|faiz|rib[aâ]\b|inf[aâ]k|seh[aâ]vet`],
+  ['oruc', 'Oruç ve Ramazan-ı Şerif', 'Fasting and Blessed Ramadan', 'الصيام ورمضان المبارك', 'nightlight_round', String.raw`oru[cç]|savm|ramaz[aâ]n|iftar`],
+  ['vesvese', 'Desise, Evham, Vehim, Vesvese', 'Deceit, Delusion and Whispering', 'الدسيسة والأوهام والوهم والوسوسة', 'psychology_alt_rounded', String.raw`vesvese|vehim|vehm|evh[aâ]m|des[iî]se|şeyt[aâ]n`],
+  ['haset', 'Gıybet, Gıpta, Haset, İnat', 'Backbiting, Emulation, Envy and Obstinacy', 'الغيبة والغبطة والحسد والعناد', 'visibility_off_rounded', String.raw`gıybet|gıpta|has[ae]d|haset|(?<![a-zçğıöşüâîû])in[aâ][dt]|kıskan|reka[bp]et`],
+  ['hastalik', 'Hastalıklara Bakış', 'Outlook on Illness', 'النظرة إلى الأمراض', 'healing_rounded', String.raw`hastalık|hasta\b|hastal|maraz|şif[aâ]|tabib|tabîb|dert|derd`],
+  ['mubarekGunler', 'Receb, Şaban, Ramazan, Mübarek Gün ve Geceler', 'Holy Months, Blessed Days and Nights', 'رجب وشعبان ورمضان والأيام والليالي المباركة', 'event_rounded', String.raw`receb|şa.?b[aâ]n|leyle-i|kadir gece|mevlid|mi.?r[aâ]c|ber[aâ]t|kandil|üç aylar|mübarek (gün|gece|vakit)|cuma\b|bayram`],
+  ['peygamber', 'Hazreti Muhammed (a.s.m.), Manevî Şahsiyeti, Salavat', 'The Prophet Muhammad (pbuh), His Spiritual Personality and Salawat', 'سيدنا محمد ﷺ وشخصيته المعنوية والصلوات', 'star_rounded', String.raw`muhammed|ahmed|ahmediye|sal[aâ]v[aâ]t|res[uû]l-i ekrem|hab[iî]b|aleyhiss|fahr-i [aâ]lem`],
+  ['esma', 'Allah’ın Sıfatları, Şuunatı, Esma Tecellileri', 'Divine Attributes, Acts and Manifestations of the Names', 'صفات الله وشؤونه وتجليات الأسماء', 'auto_awesome_rounded', String.raw`esm[aâ]|sıf[aâ]t|şu[uû]n[aâ]t|tecell[iî]|ism-i|isimler`],
+  ['iktisat', 'İktisat, İsraf, Kanaat ve Kanaatsizlik', 'Frugality, Waste and Contentment', 'الاقتصاد والإسراف والقناعة', 'savings_rounded', String.raw`iktis[aâ][dt]|isr[aâ]f|kan[aâ]at|hırs|tama.?\b|tamah`],
+  ['celal', 'Allah’ın Celâli, Cemâli, Kemâli', 'God’s Majesty, Beauty and Perfection', 'جلال الله وجماله وكماله', 'diamond_rounded', String.raw`cel[aâ]l|cem[aâ]l|kem[aâ]l-i|hüsn|azamet|kibriy[aâ]`],
+  ['kuran', 'Kur’an-ı Kerim', 'The Holy Quran', 'القرآن الكريم', 'menu_book_rounded', String.raw`kur.?[aâ]n|furk[aâ]n|[aâ]y[aâ]t-ı|kel[aâ]mull`],
+  ['besmele', 'Besmelenin Ehemmiyeti', 'Importance of the Basmala', 'أهمية البسملة', 'edit_note_rounded', String.raw`besmele|bismill[aâ]h`],
+  ['kader', 'Kader, Kaza, Teslimiyet', 'Destiny, Decree and Submission', 'القدر والقضاء والتسليم', 'balance_rounded', String.raw`kader|kaz[aâ]-yı|kaz[aâ] ve|tesl[iî]m|cüz.?-i ihtiy[aâ]r`],
+  ['risaleNur', 'Risale-i Nur ve Ehemmiyeti', 'The Risale-i Nur and Its Importance', 'رسائل النور وأهميتها', 'local_library_rounded', String.raw`ris[aâ]le-i n[uû]r|ris[aâ]letün-n[uû]r`],
+  ['hizmet', 'Hizmet-i İmaniye ve Kur’aniye', 'Service of Faith and the Quran', 'خدمة الإيمان والقرآن', 'handshake_rounded', String.raw`hizmet|tebli[gğ]|irş[aâ]d|da.?vet`],
+  ['ilimKudret', 'Allah’ın İlmi, İradesi, Kudreti', 'God’s Knowledge, Will and Power', 'علم الله وإرادته وقدرته', 'bolt_rounded', String.raw`kudret|ir[aâ]de-i|meşiet|il[mi]-i il[aâ]h|ilm-i ezel|kad[iî]r-i|al[iî]m-i`],
+  ['ilim', 'İlim ve Cehalet, Nasihat', 'Knowledge, Ignorance and Advice', 'العلم والجهل والنصيحة', 'school_rounded', String.raw`\bilim|\bul[uû]m|cehil|cehalet|c[aâ]hil|nas[iî]hat|mekteb|medrese|f[eü]n[nl]`],
+  ['tevhid', 'Allah’ın Varlığı ve Birliği, Vahdetteki Kolaylık', 'God’s Existence and Oneness, the Ease in Unity', 'وجود الله ووحدانيته وسهولة التوحيد', 'filter_1_rounded', String.raw`tevh[iî]d|vahdet|v[aâ]hid|ehad|şirk|sühulet|vücud-u v`],
+  ['sidk', 'Doğruluk, İftira, Kizb, Sıdk, Yalan', 'Truthfulness, Slander and Lying', 'الصدق والافتراء والكذب', 'verified_rounded', String.raw`sıdk|kizb|yalan|doğruluk|iftir[aâ]|s[aâ]dık`],
+  ['sunnet', 'Sünnet-i Seniyye', 'The Noble Sunnah', 'السنة الشريفة', 'route_rounded', String.raw`sünnet|ittib[aâ]|ed[eb]b-i nebev`],
+  ['adaletHikmet', 'Allah’ın Adaleti, Hikmeti, Rububiyeti', 'God’s Justice, Wisdom and Lordship', 'عدل الله وحكمته وربوبيته', 'scale_rounded', String.raw`hikmet|rub[uû]biyet|hak[iî]m-i|adl-i|ad[aâ]let-i il`],
+  ['anneBaba', 'Anne Baba Hukuku, İhtiyarlık', 'Rights of Parents and Old Age', 'حقوق الوالدين والشيخوخة', 'elderly_rounded', String.raw`peder|v[aâ]lide|\banne|\bbaba|ihtiyar|p[iî]r\b|ebeveyn|ihtiyarl`],
+  ['tefekkur', 'Tefekkür', 'Contemplation', 'التفكر', 'psychology_rounded', String.raw`tefekkür|ibret|tem[aâ]ş[aâ]|k[aâ]in[aâ]t kit|mütalaa|tefekkur`],
+  ['ibadet', 'İbadet, Ubudiyet, Kulluk Şuuru', 'Worship, Servanthood and Consciousness of Being a Servant', 'العبادة والعبودية وشعور العبودية', 'self_improvement_rounded', String.raw`ib[aâ]det|ub[uû]diyet|kulluk|\babd\b|abdiyet`],
+  ['uhuvvet', 'Adâvet, İhtilaf, İttihad, Tesanüd, Uhuvvet', 'Enmity, Discord, Unity, Solidarity and Brotherhood', 'العداوة والاختلاف والاتحاد والتساند والأخوة', 'groups_rounded', String.raw`ad[aâ]vet|ihtil[aâ]f|ittih[aâ]d|tesanüd|uhuvvet|kardeş|\bkin\b|nif[aâ]k|ittifak`],
+  ['cennetCehennem', 'Cennet ve Cehennem', 'Paradise and Hell', 'الجنة والنار', 'park_rounded', String.raw`cennet|cehennem|cin[aâ]n|n[aâ]r-ı`],
+  ['rahmet', 'Allah’ın Rahmet ve Şefkati, Sanat ve Saltanatı', 'God’s Mercy, Compassion, Art and Sovereignty', 'رحمة الله وشفقته وصنعته وسلطنته', 'favorite_rounded', String.raw`rahmet|şefkat|rah[iî]m|rahm[aâ]n|san.?at|saltanat`],
+  ['ihlas', 'İhlâs, Rıza-yı İlahî, Riya', 'Sincerity, Divine Pleasure and Showing Off', 'الإخلاص ورضا الله والرياء', 'water_drop_rounded', String.raw`ihl[aâ]s|rız[aâ]-yı|riy[aâ]\b|riy[aâ]k[aâ]r|samimiyet`],
+  ['iman', 'İman ve İntisabın Ehemmiyeti', 'Faith and the Importance of Belonging to God', 'الإيمان وأهمية الانتساب', 'wb_twilight_rounded', String.raw`[iî]m[aâ]n|intis[aâ]b|mü.?min`],
+  ['takva', 'Amel-i Salih ve Takva', 'Righteous Deeds and Piety', 'العمل الصالح والتقوى', 'eco_rounded', String.raw`takv[aâ]|amel-i s[aâ]lih|keb[aâ]ir|günah|ma.?siyet`],
+  ['musibet', 'Deprem ve Musibetlere Bakış Açısı', 'Earthquakes and Calamities', 'الزلازل والنظرة إلى المصائب', 'crisis_alert_rounded', String.raw`zelzele|deprem|mus[iî]bet|bel[aâ]\b|bel[aâ]lar|fel[aâ]ket|[aâ]fet`],
+  ['dua', 'Duanın Ehemmiyeti', 'Importance of Supplication', 'أهمية الدعاء', 'back_hand_rounded', String.raw`du[aâ]\b|du[aâ]sı|du[aâ]n|du[aâ]lar|mün[aâ]c[aâ]t|niy[aâ]z|iltic[aâ]`],
+  ['namaz', 'Namazın Ehemmiyet ve Gerekliliği', 'Importance and Necessity of Prayer', 'أهمية الصلاة ووجوبها', 'mosque_rounded', String.raw`namaz|sal[aâ]t\b|secde|rük[uû]|ezan|cem[aâ]at`],
+  ['ene', 'Ene, Gurur, Kendini Beğenmek, Kibir', 'Ego, Pride, Self-Conceit and Arrogance', 'الأنا والغرور والعجب والكبر', 'person_rounded', String.raw`\bene\b|en[aâ]niyet|gurur|kibir|kibr|ucub|firavun|hodbin|hodg[aâ]m|nefs-i emm`],
+  ['aile', 'Aile Hayatı ve Kadın', 'Family Life and Women', 'الحياة الأسرية والمرأة', 'family_restroom_rounded', String.raw`aile|kadın|han[iı]m|zevce|nik[aâ]h|çocuk|tesettür|evl[aâ]t`],
+  ['sukur', 'Hamd ve Şükür', 'Praise and Gratitude', 'الحمد والشكر', 'celebration_rounded', String.raw`şükür|şükr|hamd|sen[aâ]\b|nimet`],
+  ['dunya', 'Dünya Hayatı, Mahiyeti, Sevgisi', 'Worldly Life, Its Nature and Love of It', 'الحياة الدنيا وماهيتها وحبها', 'public_rounded', String.raw`dünya|f[aâ]n[iî]|misafirh[aâ]ne|gaflet`],
+  ['olum', 'Ölüm ve Hakikati, Kıyamet', 'Death, Its Reality and the Last Day', 'الموت وحقيقته والقيامة', 'hourglass_bottom_rounded', String.raw`mevt|ölüm|ecel|kabir|kabr|kıyamet|seker[aâ]t|vef[aâ]t`],
+  ['ahiret', 'Âhiretin İspatı, Beka, Haşre İmanın Faydaları', 'Proofs of the Hereafter, Permanence and the Benefits of Belief in Resurrection', 'إثبات الآخرة والبقاء وفوائد الإيمان بالحشر', 'nights_stay_rounded', String.raw`[aâ]hiret|haşir|haşr|bek[aâ]\b|bek[aâ]-|ebed[iî] saadet|d[aâ]r-ı bek`],
+  ['genclik', 'Gençlik, Helal Daire, Günah ve Haramlar', 'Youth, the Lawful Sphere, Sins and Prohibitions', 'الشباب ودائرة الحلال والذنوب والمحرمات', 'emoji_people_rounded', String.raw`gençlik|genç|hel[aâ]l|har[aâ]m|sefahet|gayr-ı meşr`],
+  ['adalet', 'Adalet, Ceza, Hesap, Mükâfat, Zulüm', 'Justice, Punishment, Reckoning, Reward and Oppression', 'العدل والعقاب والحساب والثواب والظلم', 'policy_rounded', String.raw`ad[aâ]let|ceza|hesap|hes[aâ]b|mük[aâ]f[aâ]t|müc[aâ]z[aâ]t|zulüm|zulm|z[aâ]lim|mazlum`],
+  ['marifet', 'Allah’ı Tanımak ve Sevmek (Marifetullah - Muhabbetullah)', 'Knowing and Loving God (Marifatullah - Mahabbatullah)', 'معرفة الله ومحبته', 'local_florist_rounded', String.raw`ma.?rifet|muhabbetull|muhabbet-i il[aâ]h|marifet|Allah.?ı tanı`],
+].map(([id, tr, en, ar, ikon, desen]) => ({ id, tr, en, ar, ikon, desen: sinir(desen) }));
+
+// \b Turkce harflerde (ı, ş, â...) calismaz: harf duyarli bakis ile degistirilir.
+function sinir(d) {
+  const H = 'a-zçğıöşüâîû';
+  return d.replace(/\\b/g, (m, i) => (/[\p{L}[(]/u.test(d[i + 2] || '') ? `(?<![${H}])` : `(?![${H}])`));
+}

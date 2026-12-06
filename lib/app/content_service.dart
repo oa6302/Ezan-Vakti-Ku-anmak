@@ -648,6 +648,8 @@ class ContentService extends ChangeNotifier {
                     'eser': v['eser'],
                     'bolum': v['bolum'],
                     'konuBaslik': v['baslik'],
+                    // Hakikat konulari (HakikatKonusu.name)
+                    'konular': v['hakikatKonulari'] ?? const [],
                   },
                 ))
             .toList();

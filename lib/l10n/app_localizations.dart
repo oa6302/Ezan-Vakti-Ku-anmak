@@ -3328,6 +3328,336 @@ abstract class AppLocalizations {
   /// **'Bu konuda henüz hakikat dersi yok. Aşağıda bu konuyla ilgili doğrulanmış Risale-i Nur metinleri var.'**
   String get hkKonuBos;
 
+  /// No description provided for @hkKonuAhlak.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ahlâk, Edep, Fazilet'**
+  String get hkKonuAhlak;
+
+  /// No description provided for @hkKonuIrkcilik.
+  ///
+  /// In tr, this message translates to:
+  /// **'Irkçılık, Menfi Milliyetçilik, Unsuriyetperverlik'**
+  String get hkKonuIrkcilik;
+
+  /// No description provided for @hkKonuZikir.
+  ///
+  /// In tr, this message translates to:
+  /// **'Tesbih, Tesbihat, Zikir'**
+  String get hkKonuZikir;
+
+  /// No description provided for @hkKonuIstigfar.
+  ///
+  /// In tr, this message translates to:
+  /// **'İstiğfar, Tövbe'**
+  String get hkKonuIstigfar;
+
+  /// No description provided for @hkKonuSehadet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kelime-i Şehadet ve Kelime-i Tevhid'**
+  String get hkKonuSehadet;
+
+  /// No description provided for @hkKonuLisan.
+  ///
+  /// In tr, this message translates to:
+  /// **'Lisan, Mecaz, Söz, Temsil, Teşbih, Üslup'**
+  String get hkKonuLisan;
+
+  /// No description provided for @hkKonuCesaret.
+  ///
+  /// In tr, this message translates to:
+  /// **'Cesaret, Korkaklık, Şecaat'**
+  String get hkKonuCesaret;
+
+  /// No description provided for @hkKonuNiyet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Niyet'**
+  String get hkKonuNiyet;
+
+  /// No description provided for @hkKonuUmit.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ümit, Yeis'**
+  String get hkKonuUmit;
+
+  /// No description provided for @hkKonuIctihad.
+  ///
+  /// In tr, this message translates to:
+  /// **'İçtihad, Müçtehid, Mezhepler, Fıkhî Meseleler'**
+  String get hkKonuIctihad;
+
+  /// No description provided for @hkKonuZat.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Mahiyeti, Ezelî ve Ebedî Oluşu'**
+  String get hkKonuZat;
+
+  /// No description provided for @hkKonuSiyaset.
+  ///
+  /// In tr, this message translates to:
+  /// **'Siyaset ve Zararları'**
+  String get hkKonuSiyaset;
+
+  /// No description provided for @hkKonuNubuvvet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Nübüvvet, Peygamberlik, Risalet'**
+  String get hkKonuNubuvvet;
+
+  /// No description provided for @hkKonuZekat.
+  ///
+  /// In tr, this message translates to:
+  /// **'Faiz, Sadaka, Zekât'**
+  String get hkKonuZekat;
+
+  /// No description provided for @hkKonuOruc.
+  ///
+  /// In tr, this message translates to:
+  /// **'Oruç ve Ramazan-ı Şerif'**
+  String get hkKonuOruc;
+
+  /// No description provided for @hkKonuVesvese.
+  ///
+  /// In tr, this message translates to:
+  /// **'Desise, Evham, Vehim, Vesvese'**
+  String get hkKonuVesvese;
+
+  /// No description provided for @hkKonuHaset.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gıybet, Gıpta, Haset, İnat'**
+  String get hkKonuHaset;
+
+  /// No description provided for @hkKonuHastalik.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hastalıklara Bakış'**
+  String get hkKonuHastalik;
+
+  /// No description provided for @hkKonuMubarekGunler.
+  ///
+  /// In tr, this message translates to:
+  /// **'Receb, Şaban, Ramazan, Mübarek Gün ve Geceler'**
+  String get hkKonuMubarekGunler;
+
+  /// No description provided for @hkKonuPeygamber.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hazreti Muhammed (a.s.m.), Manevî Şahsiyeti, Salavat'**
+  String get hkKonuPeygamber;
+
+  /// No description provided for @hkKonuEsma.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Sıfatları, Şuunatı, Esma Tecellileri'**
+  String get hkKonuEsma;
+
+  /// No description provided for @hkKonuIktisat.
+  ///
+  /// In tr, this message translates to:
+  /// **'İktisat, İsraf, Kanaat ve Kanaatsizlik'**
+  String get hkKonuIktisat;
+
+  /// No description provided for @hkKonuCelal.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Celâli, Cemâli, Kemâli'**
+  String get hkKonuCelal;
+
+  /// No description provided for @hkKonuKuran.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kur’an-ı Kerim'**
+  String get hkKonuKuran;
+
+  /// No description provided for @hkKonuBesmele.
+  ///
+  /// In tr, this message translates to:
+  /// **'Besmelenin Ehemmiyeti'**
+  String get hkKonuBesmele;
+
+  /// No description provided for @hkKonuKader.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kader, Kaza, Teslimiyet'**
+  String get hkKonuKader;
+
+  /// No description provided for @hkKonuRisaleNur.
+  ///
+  /// In tr, this message translates to:
+  /// **'Risale-i Nur ve Ehemmiyeti'**
+  String get hkKonuRisaleNur;
+
+  /// No description provided for @hkKonuHizmet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hizmet-i İmaniye ve Kur’aniye'**
+  String get hkKonuHizmet;
+
+  /// No description provided for @hkKonuIlimKudret.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın İlmi, İradesi, Kudreti'**
+  String get hkKonuIlimKudret;
+
+  /// No description provided for @hkKonuIlim.
+  ///
+  /// In tr, this message translates to:
+  /// **'İlim ve Cehalet, Nasihat'**
+  String get hkKonuIlim;
+
+  /// No description provided for @hkKonuTevhid.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Varlığı ve Birliği, Vahdetteki Kolaylık'**
+  String get hkKonuTevhid;
+
+  /// No description provided for @hkKonuSidk.
+  ///
+  /// In tr, this message translates to:
+  /// **'Doğruluk, İftira, Kizb, Sıdk, Yalan'**
+  String get hkKonuSidk;
+
+  /// No description provided for @hkKonuSunnet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sünnet-i Seniyye'**
+  String get hkKonuSunnet;
+
+  /// No description provided for @hkKonuAdaletHikmet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Adaleti, Hikmeti, Rububiyeti'**
+  String get hkKonuAdaletHikmet;
+
+  /// No description provided for @hkKonuAnneBaba.
+  ///
+  /// In tr, this message translates to:
+  /// **'Anne Baba Hukuku, İhtiyarlık'**
+  String get hkKonuAnneBaba;
+
+  /// No description provided for @hkKonuTefekkur.
+  ///
+  /// In tr, this message translates to:
+  /// **'Tefekkür'**
+  String get hkKonuTefekkur;
+
+  /// No description provided for @hkKonuIbadet.
+  ///
+  /// In tr, this message translates to:
+  /// **'İbadet, Ubudiyet, Kulluk Şuuru'**
+  String get hkKonuIbadet;
+
+  /// No description provided for @hkKonuUhuvvet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Adâvet, İhtilaf, İttihad, Tesanüd, Uhuvvet'**
+  String get hkKonuUhuvvet;
+
+  /// No description provided for @hkKonuCennetCehennem.
+  ///
+  /// In tr, this message translates to:
+  /// **'Cennet ve Cehennem'**
+  String get hkKonuCennetCehennem;
+
+  /// No description provided for @hkKonuRahmet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ın Rahmet ve Şefkati, Sanat ve Saltanatı'**
+  String get hkKonuRahmet;
+
+  /// No description provided for @hkKonuIhlas.
+  ///
+  /// In tr, this message translates to:
+  /// **'İhlâs, Rıza-yı İlahî, Riya'**
+  String get hkKonuIhlas;
+
+  /// No description provided for @hkKonuIman.
+  ///
+  /// In tr, this message translates to:
+  /// **'İman ve İntisabın Ehemmiyeti'**
+  String get hkKonuIman;
+
+  /// No description provided for @hkKonuTakva.
+  ///
+  /// In tr, this message translates to:
+  /// **'Amel-i Salih ve Takva'**
+  String get hkKonuTakva;
+
+  /// No description provided for @hkKonuMusibet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Deprem ve Musibetlere Bakış Açısı'**
+  String get hkKonuMusibet;
+
+  /// No description provided for @hkKonuDua.
+  ///
+  /// In tr, this message translates to:
+  /// **'Duanın Ehemmiyeti'**
+  String get hkKonuDua;
+
+  /// No description provided for @hkKonuNamaz.
+  ///
+  /// In tr, this message translates to:
+  /// **'Namazın Ehemmiyet ve Gerekliliği'**
+  String get hkKonuNamaz;
+
+  /// No description provided for @hkKonuEne.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ene, Gurur, Kendini Beğenmek, Kibir'**
+  String get hkKonuEne;
+
+  /// No description provided for @hkKonuAile.
+  ///
+  /// In tr, this message translates to:
+  /// **'Aile Hayatı ve Kadın'**
+  String get hkKonuAile;
+
+  /// No description provided for @hkKonuSukur.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hamd ve Şükür'**
+  String get hkKonuSukur;
+
+  /// No description provided for @hkKonuDunya.
+  ///
+  /// In tr, this message translates to:
+  /// **'Dünya Hayatı, Mahiyeti, Sevgisi'**
+  String get hkKonuDunya;
+
+  /// No description provided for @hkKonuOlum.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ölüm ve Hakikati, Kıyamet'**
+  String get hkKonuOlum;
+
+  /// No description provided for @hkKonuAhiret.
+  ///
+  /// In tr, this message translates to:
+  /// **'Âhiretin İspatı, Beka, Haşre İmanın Faydaları'**
+  String get hkKonuAhiret;
+
+  /// No description provided for @hkKonuGenclik.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gençlik, Helal Daire, Günah ve Haramlar'**
+  String get hkKonuGenclik;
+
+  /// No description provided for @hkKonuAdalet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Adalet, Ceza, Hesap, Mükâfat, Zulüm'**
+  String get hkKonuAdalet;
+
+  /// No description provided for @hkKonuMarifet.
+  ///
+  /// In tr, this message translates to:
+  /// **'Allah’ı Tanımak ve Sevmek (Marifetullah - Muhabbetullah)'**
+  String get hkKonuMarifet;
+
   /// No description provided for @hkIlgiliMetinler.
   ///
   /// In tr, this message translates to:
@@ -3339,96 +3669,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Gösterilecek içerik bulunamadı'**
   String get hkIcerikYok;
-
-  /// No description provided for @hkKonuIman.
-  ///
-  /// In tr, this message translates to:
-  /// **'İman Hakikatleri'**
-  String get hkKonuIman;
-
-  /// No description provided for @hkKonuTevhid.
-  ///
-  /// In tr, this message translates to:
-  /// **'Allah\'ın Varlığı ve Birliği'**
-  String get hkKonuTevhid;
-
-  /// No description provided for @hkKonuEsma.
-  ///
-  /// In tr, this message translates to:
-  /// **'Esmâü\'l-Hüsnâ'**
-  String get hkKonuEsma;
-
-  /// No description provided for @hkKonuKuran.
-  ///
-  /// In tr, this message translates to:
-  /// **'Kur\'an-ı Kerîm ve Kur\'an Hakikatleri'**
-  String get hkKonuKuran;
-
-  /// No description provided for @hkKonuNubuvvet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Peygamberlik ve Hz. Muhammed (s.a.v.)'**
-  String get hkKonuNubuvvet;
-
-  /// No description provided for @hkKonuAhiret.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ahiret ve Haşir'**
-  String get hkKonuAhiret;
-
-  /// No description provided for @hkKonuKader.
-  ///
-  /// In tr, this message translates to:
-  /// **'Kader ve İrade'**
-  String get hkKonuKader;
-
-  /// No description provided for @hkKonuRuh.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ruh, Kalp ve Nefis'**
-  String get hkKonuRuh;
-
-  /// No description provided for @hkKonuInsan.
-  ///
-  /// In tr, this message translates to:
-  /// **'İnsan ve Kâinat'**
-  String get hkKonuInsan;
-
-  /// No description provided for @hkKonuIbadet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Namaz ve İbadet'**
-  String get hkKonuIbadet;
-
-  /// No description provided for @hkKonuSukur.
-  ///
-  /// In tr, this message translates to:
-  /// **'Şükür, Sabır ve Tevekkül'**
-  String get hkKonuSukur;
-
-  /// No description provided for @hkKonuIhlas.
-  ///
-  /// In tr, this message translates to:
-  /// **'İhlas ve Uhuvvet'**
-  String get hkKonuIhlas;
-
-  /// No description provided for @hkKonuGenclik.
-  ///
-  /// In tr, this message translates to:
-  /// **'Gençlik ve Ahlak'**
-  String get hkKonuGenclik;
-
-  /// No description provided for @hkKonuMusibet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Hastalık, Musibet ve Hikmet'**
-  String get hkKonuMusibet;
-
-  /// No description provided for @hkKonuTabiat.
-  ///
-  /// In tr, this message translates to:
-  /// **'Tabiat ve Yaratılış'**
-  String get hkKonuTabiat;
 
   /// No description provided for @hkTefekkurKapisi.
   ///

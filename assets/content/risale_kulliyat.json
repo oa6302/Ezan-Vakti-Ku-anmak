@@ -18,8 +18,10 @@
    "tevhid",
    "ahiret",
    "ibadet",
+   "namaz",
    "kuran",
-   "insanKainat"
+   "tefekkur",
+   "marifet"
   ],
   "eser": "Sözler",
   "bolum": "",
@@ -43,8 +45,12 @@
   "konular": [
    "iman",
    "nubuvvet",
-   "ihlasUhuvvet",
-   "ibadet"
+   "peygamber",
+   "ihlas",
+   "uhuvvet",
+   "ibadet",
+   "namaz",
+   "hizmet"
   ],
   "eser": "Mektûbât",
   "bolum": "",
@@ -66,11 +72,16 @@
    "İhtiyarlar Risalesi (Yirmi Altıncı Lem'a)"
   ],
   "konular": [
-   "ihlasUhuvvet",
+   "ihlas",
+   "uhuvvet",
+   "hastalik",
    "musibet",
-   "tabiat",
-   "ruhKalpNefis",
-   "sukurSabir"
+   "tefekkur",
+   "tevhid",
+   "ene",
+   "sukur",
+   "zikir",
+   "sunnet"
   ],
   "eser": "Lem'alar",
   "bolum": "",
@@ -93,7 +104,8 @@
   "konular": [
    "tevhid",
    "iman",
-   "kuran"
+   "kuran",
+   "dua"
   ],
   "eser": "Şuâ'lar",
   "bolum": "",
@@ -116,7 +128,8 @@
   "konular": [
    "iman",
    "kuran",
-   "sukurSabir"
+   "sukur",
+   "risaleNur"
   ],
   "eser": "Asâ-yı Mûsâ",
   "bolum": "",
@@ -139,7 +152,7 @@
   ],
   "konular": [
    "tevhid",
-   "ruhKalpNefis",
+   "ene",
    "esma"
   ],
   "eser": "Mesnevî-i Nûriye",
@@ -160,7 +173,8 @@
    "Bakara Sûresi'nin ilk ayetlerinin tefsiri"
   ],
   "konular": [
-   "kuran"
+   "kuran",
+   "lisan"
   ],
   "eser": "İşârâtü'l-İ'câz",
   "bolum": "",
@@ -179,7 +193,9 @@
    "Birinci Makale: tenkit ve usul"
   ],
   "konular": [
-   "kuran"
+   "kuran",
+   "lisan",
+   "ilim"
   ],
   "eser": "Muhâkemât",
   "bolum": "",
@@ -199,7 +215,10 @@
    "Risalelerin okunması"
   ],
   "konular": [
-   "ihlasUhuvvet"
+   "ihlas",
+   "uhuvvet",
+   "risaleNur",
+   "hizmet"
   ],
   "eser": "Barla Lâhikası",
   "bolum": "",
@@ -219,7 +238,10 @@
    "Zulme karşı tavır"
   ],
   "konular": [
-   "ihlasUhuvvet"
+   "ihlas",
+   "uhuvvet",
+   "risaleNur",
+   "hizmet"
   ],
   "eser": "Kastamonu Lâhikası",
   "bolum": "",
@@ -239,8 +261,11 @@
    "Sabır ve tevekkül"
   ],
   "konular": [
-   "ihlasUhuvvet",
-   "sukurSabir"
+   "ihlas",
+   "uhuvvet",
+   "sukur",
+   "risaleNur",
+   "hizmet"
   ],
   "eser": "Emirdağ Lâhikası",
   "bolum": "",
@@ -261,8 +286,10 @@
    "Helal dairesi"
   ],
   "konular": [
-   "genclikAhlak",
-   "ahiret"
+   "genclik",
+   "ahlak",
+   "ahiret",
+   "olum"
   ],
   "eser": "Gençlik Rehberi",
   "bolum": "",
@@ -283,7 +310,8 @@
   ],
   "konular": [
    "tevhid",
-   "ibadet"
+   "ibadet",
+   "dua"
   ],
   "eser": "Şuâ'lar",
   "bolum": "Üçüncü Şuâ",
@@ -303,7 +331,9 @@
    "Bahar ve yeniden diriliş"
   ],
   "konular": [
-   "ahiret"
+   "ahiret",
+   "cennetCehennem",
+   "adaletHikmet"
   ],
   "eser": "Zülfikār",
   "bolum": "Onuncu Söz",
@@ -324,8 +354,7 @@
   ],
   "konular": [
    "tevhid",
-   "insanKainat",
-   "tabiat"
+   "tefekkur"
   ],
   "eser": "Şuâ'lar",
   "bolum": "Yedinci Şuâ",
@@ -346,8 +375,9 @@
    "Tabiat bir sanat ve kanundur"
   ],
   "konular": [
-   "tabiat",
-   "tevhid"
+   "tefekkur",
+   "tevhid",
+   "vesvese"
   ],
   "eser": "Lem'alar",
   "bolum": "Yirmi Üçüncü Lem",
@@ -368,8 +398,9 @@
    "Hastalık ve merhamet"
   ],
   "konular": [
+   "hastalik",
    "musibet",
-   "sukurSabir"
+   "sukur"
   ],
   "eser": "Lem'alar",
   "bolum": "Yirmi Beşinci Lem",
@@ -390,7 +421,9 @@
    "Ölümü düşünmek"
   ],
   "konular": [
-   "ihlasUhuvvet"
+   "ihlas",
+   "uhuvvet",
+   "hizmet"
   ],
   "eser": "Lem'alar",
   "bolum": "Yirminci Lem|Yirmi Birinci Lem",
@@ -411,8 +444,10 @@
    "Kin ve adavetin zararları"
   ],
   "konular": [
-   "ihlasUhuvvet",
-   "genclikAhlak"
+   "ihlas",
+   "uhuvvet",
+   "ahlak",
+   "haset"
   ],
   "eser": "Mektûbât",
   "bolum": "Yirmi İkinci Mektub",
@@ -433,7 +468,10 @@
   ],
   "konular": [
    "ahiret",
-   "musibet"
+   "hastalik",
+   "musibet",
+   "anneBaba",
+   "olum"
   ],
   "eser": "Lem'alar",
   "bolum": "Yirmi Altıncı Lem",
@@ -455,7 +493,7 @@
   ],
   "konular": [
    "iman",
-   "insanKainat"
+   "tefekkur"
   ],
   "eser": "Sözler",
   "bolum": "Yirmi Üçüncü Söz",

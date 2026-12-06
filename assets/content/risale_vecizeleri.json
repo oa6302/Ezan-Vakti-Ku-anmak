@@ -8,7 +8,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 2,
@@ -19,7 +22,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "İkinci Söz"
+  "bolum": "İkinci Söz",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 3,
@@ -30,7 +36,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Lem‘alar Risâlesi"
+  "bolum": "Lem‘alar Risâlesi",
+  "konular": [
+   "tevhid",
+   "olum"
+  ]
  },
  {
   "gun": 4,
@@ -41,7 +51,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Birinci Mektub · İkinci Suâl"
+  "bolum": "Birinci Mektub · İkinci Suâl",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 5,
@@ -52,7 +65,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 6,
@@ -63,7 +79,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Reşhalar Risâlesi"
+  "bolum": "Reşhalar Risâlesi",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 7,
@@ -74,7 +93,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yedinci Şuâ · İkinci Makam"
+  "bolum": "Yedinci Şuâ · İkinci Makam",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 8,
@@ -85,7 +107,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Huccet-i Îmâniye"
+  "bolum": "Onuncu Huccet-i Îmâniye",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 9,
@@ -96,7 +121,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Birinci Hakîkat"
+  "bolum": "Katre Risâlesi · Birinci Hakîkat",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 10,
@@ -107,7 +135,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Söz · Dördüncü Nükte"
+  "bolum": "Dokuzuncu Söz · Dördüncü Nükte",
+  "konular": [
+   "namaz"
+  ]
  },
  {
   "gun": 11,
@@ -118,7 +149,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Birinci Mektub · Üçüncü Suâl"
+  "bolum": "Birinci Mektub · Üçüncü Suâl",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 12,
@@ -129,7 +163,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Nükte 2"
+  "bolum": "Katre Risâlesi · Nükte 2",
+  "konular": [
+   "takva"
+  ]
  },
  {
   "gun": 13,
@@ -140,7 +177,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 14,
@@ -151,7 +191,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yedinci Şuâ · İkinci Makam"
+  "bolum": "Yedinci Şuâ · İkinci Makam",
+  "konular": [
+   "nubuvvet",
+   "kuran"
+  ]
  },
  {
   "gun": 15,
@@ -162,7 +206,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Nükte 4"
+  "bolum": "Katre Risâlesi · Nükte 4",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 16,
@@ -173,7 +220,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şükür Risâlesi"
+  "bolum": "Şükür Risâlesi",
+  "konular": [
+   "iktisat",
+   "sukur",
+   "niyet"
+  ]
  },
  {
   "gun": 17,
@@ -184,7 +236,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli"
+  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 18,
@@ -195,7 +250,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre’nin Zeyli · Remiz 7"
+  "bolum": "Katre’nin Zeyli · Remiz 7",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 19,
@@ -206,7 +264,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Beşinci Mektub"
+  "bolum": "Beşinci Mektub",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 20,
@@ -217,7 +278,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Üçüncü Lem‘a · Dokuzuncu İşaret"
+  "bolum": "On Üçüncü Lem‘a · Dokuzuncu İşaret",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 21,
@@ -228,7 +292,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre’nin Zeyli · Remiz 10"
+  "bolum": "Katre’nin Zeyli · Remiz 10",
+  "konular": [
+   "cennetCehennem",
+   "dunya",
+   "iman"
+  ]
  },
  {
   "gun": 22,
@@ -239,7 +308,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yedinci Şuâ · İkinci Makam"
+  "bolum": "Yedinci Şuâ · İkinci Makam",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 23,
@@ -250,7 +322,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şükür Risâlesi"
+  "bolum": "Şükür Risâlesi",
+  "konular": [
+   "iktisat",
+   "sukur"
+  ]
  },
  {
   "gun": 24,
@@ -261,7 +337,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 6"
+  "bolum": "Habâb Risalesi · İ‘lem 6",
+  "konular": [
+   "tevhid",
+   "dua",
+   "ibadet"
+  ]
  },
  {
   "gun": 25,
@@ -272,7 +353,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli"
+  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 26,
@@ -283,7 +367,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Beşinci Mektub · Üçüncü Suâl"
+  "bolum": "On Beşinci Mektub · Üçüncü Suâl",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 27,
@@ -294,7 +381,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 26"
+  "bolum": "Habâb Risalesi · İ‘lem 26",
+  "konular": [
+   "lisan",
+   "kuran"
+  ]
  },
  {
   "gun": 28,
@@ -305,7 +396,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Üçüncü Lem‘a · Onuncu İşaret"
+  "bolum": "On Üçüncü Lem‘a · Onuncu İşaret",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 29,
@@ -316,7 +410,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Şuâ · İkinci Nokta"
+  "bolum": "Dokuzuncu Şuâ · İkinci Nokta",
+  "konular": [
+   "ahiret",
+   "kuran"
+  ]
  },
  {
   "gun": 30,
@@ -327,7 +425,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 18"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 18",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 31,
@@ -338,7 +439,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi"
+  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi",
+  "konular": [
+   "nubuvvet",
+   "kuran"
+  ]
  },
  {
   "gun": 32,
@@ -349,7 +454,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli"
+  "bolum": "On Yedinci Söz · On Yedinci Söz’ün Zeyli",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 33,
@@ -360,7 +468,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 23"
+  "bolum": " · İ‘lem 23",
+  "konular": [
+   "zikir",
+   "ilim",
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 34,
@@ -371,7 +484,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Altıncı Mektub · İkinci Nokta"
+  "bolum": "On Altıncı Mektub · İkinci Nokta",
+  "konular": [
+   "kuran",
+   "iman"
+  ]
  },
  {
   "gun": 35,
@@ -382,7 +499,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Altıncı Lem‘a · Dördüncü Suâl"
+  "bolum": "On Altıncı Lem‘a · Dördüncü Suâl",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 36,
@@ -393,7 +513,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 28"
+  "bolum": " · İ‘lem 28",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 37,
@@ -404,7 +527,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbirinci Şuâ · Onuncu Mes’ele"
+  "bolum": "Onbirinci Şuâ · Onuncu Mes’ele",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 38,
@@ -415,7 +541,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Sekizinci Mes’ele"
+  "bolum": "Sekizinci Mes’ele",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 39,
@@ -426,7 +555,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 28"
+  "bolum": " · İ‘lem 28",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 40,
@@ -437,7 +569,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Sekizinci Söz · Birinci Makam"
+  "bolum": "On Sekizinci Söz · Birinci Makam",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 41,
@@ -448,7 +583,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 42,
@@ -459,7 +597,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 28"
+  "bolum": " · İ‘lem 28",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 43,
@@ -470,7 +611,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · Beşinci Nota"
+  "bolum": "On Yedinci Lem‘a · Beşinci Nota",
+  "konular": [
+   "olum",
+   "dunya"
+  ]
  },
  {
   "gun": 44,
@@ -481,7 +626,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onikinci Şuâ · "
+  "bolum": "Onikinci Şuâ · ",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 45,
@@ -492,7 +640,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zehre Risâlesi · On Üçüncü Nota"
+  "bolum": "Zehre Risâlesi · On Üçüncü Nota",
+  "konular": [
+   "ihlas",
+   "ibadet"
+  ]
  },
  {
   "gun": 46,
@@ -503,7 +655,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Huccet-i Îmâniye"
+  "bolum": "Onuncu Huccet-i Îmâniye",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 47,
@@ -514,7 +669,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 48,
@@ -525,7 +683,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zerre Risâlesi · İ‘lem 13"
+  "bolum": "Zerre Risâlesi · İ‘lem 13",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 49,
@@ -536,7 +697,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi İkinci Mektub · Birinci Mebhas"
+  "bolum": "Yirmi İkinci Mektub · Birinci Mebhas",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 50,
@@ -547,7 +711,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · Dokuzuncu Nota"
+  "bolum": "On Yedinci Lem‘a · Dokuzuncu Nota",
+  "konular": [
+   "celal",
+   "iman"
+  ]
  },
  {
   "gun": 51,
@@ -558,7 +726,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · İ‘lem 17"
+  "bolum": "Şemme Risâlesi · İ‘lem 17",
+  "konular": [
+   "ilim"
+  ]
  },
  {
   "gun": 52,
@@ -569,7 +740,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Ondördüncü Şuâ · "
+  "bolum": "Ondördüncü Şuâ · ",
+  "konular": [
+   "zekat",
+   "musibet"
+  ]
  },
  {
   "gun": 53,
@@ -580,7 +755,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 54,
@@ -591,7 +769,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · İ‘lem 18"
+  "bolum": "Şemme Risâlesi · İ‘lem 18",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 55,
@@ -602,7 +783,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Mektub · Sekizinci Mes’ele"
+  "bolum": "Yirmi Üçüncü Mektub · Sekizinci Mes’ele",
+  "konular": [
+   "kuran",
+   "iman"
+  ]
  },
  {
   "gun": 56,
@@ -613,7 +798,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Lem‘a · Hâşiye"
+  "bolum": "Yirminci Lem‘a · Hâşiye",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 57,
@@ -624,7 +812,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · İ‘lem 20"
+  "bolum": "Şemme Risâlesi · İ‘lem 20",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 58,
@@ -635,7 +826,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbeşinci Şuâ · Birinci Makam"
+  "bolum": "Onbeşinci Şuâ · Birinci Makam",
+  "konular": [
+   "tevhid",
+   "iman"
+  ]
  },
  {
   "gun": 59,
@@ -646,7 +841,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas",
+  "konular": [
+   "genclik"
+  ]
  },
  {
   "gun": 60,
@@ -657,7 +855,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 5"
+  "bolum": "Onuncu Risâle · İ‘lem 5",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 61,
@@ -668,7 +869,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Altıncı Mektub · Dördüncü Mebhas"
+  "bolum": "Yirmi Altıncı Mektub · Dördüncü Mebhas",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 62,
@@ -679,7 +883,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime"
+  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 63,
@@ -690,7 +897,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 23"
+  "bolum": "Onuncu Risâle · İ‘lem 23",
+  "konular": [
+   "ahiret",
+   "dunya"
+  ]
  },
  {
   "gun": 64,
@@ -701,7 +912,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbeşinci Şuâ · Birinci Makam"
+  "bolum": "Onbeşinci Şuâ · Birinci Makam",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 65,
@@ -712,7 +926,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · İkinci Dal"
+  "bolum": "Yirmi Dördüncü Söz · İkinci Dal",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 66,
@@ -723,7 +940,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 38"
+  "bolum": "Onuncu Risâle · İ‘lem 38",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 67,
@@ -734,7 +954,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fihriste-i Mektubât"
+  "bolum": "Fihriste-i Mektubât",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 68,
@@ -745,7 +968,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime"
+  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 69,
@@ -756,7 +982,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 38"
+  "bolum": "Onuncu Risâle · İ‘lem 38",
+  "konular": [
+   "rahmet",
+   "olum"
+  ]
  },
  {
   "gun": 70,
@@ -767,7 +997,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "İkinci Şuâ · Birinci Makam"
+  "bolum": "İkinci Şuâ · Birinci Makam",
+  "konular": [
+   "olum",
+   "iman"
+  ]
  },
  {
   "gun": 71,
@@ -778,7 +1012,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal"
+  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal",
+  "konular": [
+   "adalet",
+   "ibadet"
+  ]
  },
  {
   "gun": 72,
@@ -789,7 +1027,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 38"
+  "bolum": "Onuncu Risâle · İ‘lem 38",
+  "konular": [
+   "ene",
+   "ilimKudret",
+   "celal"
+  ]
  },
  {
   "gun": 73,
@@ -800,7 +1043,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Mektub · Birinci Kısım"
+  "bolum": "Yirmi Dokuzuncu Mektub · Birinci Kısım",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 74,
@@ -811,7 +1057,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Dokuzuncu Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Dokuzuncu Devâ",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 75,
@@ -822,7 +1071,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 39"
+  "bolum": "Onuncu Risâle · İ‘lem 39",
+  "konular": [
+   "namaz",
+   "ibadet"
+  ]
  },
  {
   "gun": 76,
@@ -833,7 +1086,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onüçüncü Şuâ · "
+  "bolum": "Onüçüncü Şuâ · ",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 77,
@@ -844,7 +1100,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal"
+  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 78,
@@ -855,7 +1114,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 40"
+  "bolum": "Onuncu Risâle · İ‘lem 40",
+  "konular": [
+   "vesvese"
+  ]
  },
  {
   "gun": 79,
@@ -866,7 +1128,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Mektub · Altıncı Kısım"
+  "bolum": "Yirmi Dokuzuncu Mektub · Altıncı Kısım",
+  "konular": [
+   "ene",
+   "niyet"
+  ]
  },
  {
   "gun": 80,
@@ -877,7 +1143,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Dokuzuncu Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Dokuzuncu Devâ",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 81,
@@ -888,7 +1157,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 42"
+  "bolum": "Onuncu Risâle · İ‘lem 42",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 82,
@@ -899,7 +1171,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Yedinci Söz · Yirmi Yedinci Söz’ün Zeyli"
+  "bolum": "Yirmi Yedinci Söz · Yirmi Yedinci Söz’ün Zeyli",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 83,
@@ -910,7 +1185,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Münâzarât"
+  "bolum": "Münâzarât",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 84,
@@ -921,7 +1199,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 49"
+  "bolum": "Onuncu Risâle · İ‘lem 49",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 85,
@@ -932,7 +1213,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · On Birinci Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · On Birinci Devâ",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 86,
@@ -943,7 +1227,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 87,
@@ -954,7 +1241,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şu‘le Risâlesi · İ‘lem 8"
+  "bolum": "Şu‘le Risâlesi · İ‘lem 8",
+  "konular": [
+   "takva"
+  ]
  },
  {
   "gun": 88,
@@ -965,7 +1255,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Münâzarât"
+  "bolum": "Münâzarât",
+  "konular": [
+   "uhuvvet"
+  ]
  },
  {
   "gun": 89,
@@ -976,7 +1269,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · On Üçüncü Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · On Üçüncü Devâ",
+  "konular": [
+   "hastalik"
+  ]
  },
  {
   "gun": 90,
@@ -987,7 +1283,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şu‘le Risâlesi · İ‘lem 8"
+  "bolum": "Şu‘le Risâlesi · İ‘lem 8",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 91,
@@ -998,7 +1297,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 92,
@@ -1009,7 +1311,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Dördüncü Kelime"
+  "bolum": "Hutbe-i Şâmiye · Dördüncü Kelime",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 93,
@@ -1020,7 +1325,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Nokta Risâlesi · Birinci Kısım"
+  "bolum": "Nokta Risâlesi · Birinci Kısım",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 94,
@@ -1031,7 +1339,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · On Yedinci Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · On Yedinci Devâ",
+  "konular": [
+   "hastalik",
+   "kuran"
+  ]
  },
  {
   "gun": 95,
@@ -1042,7 +1354,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 96,
@@ -1053,7 +1368,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 7. Âyet"
+  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 7. Âyet",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 97,
@@ -1064,7 +1382,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 98,
@@ -1075,7 +1396,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Altıncı Lem‘a · On Birinci Recâ"
+  "bolum": "Yirmi Altıncı Lem‘a · On Birinci Recâ",
+  "konular": [
+   "hastalik",
+   "olum",
+   "umit"
+  ]
  },
  {
   "gun": 99,
@@ -1086,7 +1412,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet",
+  "konular": [
+   "zekat"
+  ]
  },
  {
   "gun": 100,
@@ -1097,7 +1426,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · İkinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · İkinci Maksad",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 101,
@@ -1108,7 +1440,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 102,
@@ -1119,7 +1454,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet",
+  "konular": [
+   "ahiret",
+   "iman"
+  ]
  },
  {
   "gun": 103,
@@ -1130,7 +1469,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Altıncı Lem‘a · On Dördüncü Recâ"
+  "bolum": "Yirmi Altıncı Lem‘a · On Dördüncü Recâ",
+  "konular": [
+   "olum",
+   "umit"
+  ]
  },
  {
   "gun": 104,
@@ -1141,7 +1484,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Söz · Birinci Maksad"
+  "bolum": "Otuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 105,
@@ -1152,7 +1498,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet",
+  "konular": [
+   "iktisat",
+   "ilim"
+  ]
  },
  {
   "gun": 106,
@@ -1163,7 +1513,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "musibet",
+   "adalet"
+  ]
  },
  {
   "gun": 107,
@@ -1174,7 +1528,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Dördüncü Nükte"
+  "bolum": "Otuzuncu Lem‘a · Dördüncü Nükte",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 108,
@@ -1185,7 +1542,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 11. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 11. Âyet",
+  "konular": [
+   "sidk"
+  ]
  },
  {
   "gun": 109,
@@ -1196,7 +1556,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Birinci Söz · İkinci Esas"
+  "bolum": "Otuz Birinci Söz · İkinci Esas",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 110,
@@ -1207,7 +1570,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 111,
@@ -1218,7 +1584,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 14. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 14. Âyet",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 112,
@@ -1229,7 +1598,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Dördüncü Nükte"
+  "bolum": "Otuzuncu Lem‘a · Dördüncü Nükte",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 113,
@@ -1240,7 +1612,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 114,
@@ -1251,7 +1626,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 115,
@@ -1262,7 +1640,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "marifet",
+   "iman"
+  ]
  },
  {
   "gun": 116,
@@ -1273,7 +1655,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 117,
@@ -1284,7 +1669,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 118,
@@ -1295,7 +1683,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "cennetCehennem",
+   "dunya"
+  ]
  },
  {
   "gun": 119,
@@ -1306,7 +1698,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 120,
@@ -1317,7 +1712,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 121,
@@ -1328,7 +1726,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte"
+  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 122,
@@ -1339,7 +1740,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf"
+  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf",
+  "konular": [
+   "umit",
+   "esma"
+  ]
  },
  {
   "gun": 123,
@@ -1350,7 +1755,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 124,
@@ -1361,7 +1769,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Beşinci Mektub · İkinci Suâl"
+  "bolum": "On Beşinci Mektub · İkinci Suâl",
+  "konular": [
+   "namaz"
+  ]
  },
  {
   "gun": 125,
@@ -1372,7 +1783,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte"
+  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 126,
@@ -1383,7 +1797,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 127,
@@ -1394,7 +1811,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 128,
@@ -1405,7 +1825,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Mektub · Sekizinci Mes’ele"
+  "bolum": "Yirmi Üçüncü Mektub · Sekizinci Mes’ele",
+  "konular": [
+   "genclik"
+  ]
  },
  {
   "gun": 129,
@@ -1416,7 +1839,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 130,
@@ -1427,7 +1853,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte"
+  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 131,
@@ -1438,7 +1867,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 132,
@@ -1449,7 +1881,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 133,
@@ -1460,7 +1895,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 134,
@@ -1471,7 +1909,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "marifet",
+   "zat"
+  ]
  },
  {
   "gun": 135,
@@ -1482,7 +1924,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 29. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 29. Âyet",
+  "konular": [
+   "genclik"
+  ]
  },
  {
   "gun": 136,
@@ -1493,7 +1938,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 137,
@@ -1504,7 +1952,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Mektub · İkinci Kısım"
+  "bolum": "Yirmi Dokuzuncu Mektub · İkinci Kısım",
+  "konular": [
+   "oruc"
+  ]
  },
  {
   "gun": 138,
@@ -1515,7 +1966,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 30. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 30. Âyet",
+  "konular": [
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 139,
@@ -1526,7 +1980,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Dördüncü Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Dördüncü Devâ",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 140,
@@ -1537,7 +1994,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 141,
@@ -1548,7 +2008,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hâtime"
+  "bolum": "Hâtime",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 142,
@@ -1559,7 +2022,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Zeyl"
+  "bolum": "Hutbe-i Şâmiye · Zeyl",
+  "konular": [
+   "marifet",
+   "niyet",
+   "ilim"
+  ]
  },
  {
   "gun": 143,
@@ -1570,7 +2038,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota"
+  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 144,
@@ -1581,7 +2052,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Barla Lâhikası",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Mektub 278"
+  "bolum": "Mektub 278",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 145,
@@ -1592,7 +2066,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 146,
@@ -1603,7 +2080,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 147,
@@ -1614,7 +2094,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Barla Lâhikası",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Mektub 298"
+  "bolum": "Mektub 298",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 148,
@@ -1625,7 +2108,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Birinci Lem‘a · Râbıta-i mevt"
+  "bolum": "Yirmi Birinci Lem‘a · Râbıta-i mevt",
+  "konular": [
+   "olum",
+   "ihlas"
+  ]
  },
  {
   "gun": 149,
@@ -1636,7 +2123,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "musibet"
+  ]
  },
  {
   "gun": 150,
@@ -1647,7 +2137,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Kastamonu Lâhikası",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Mektup 102"
+  "bolum": "Mektup 102",
+  "konular": [
+   "adalet"
+  ]
  },
  {
   "gun": 151,
@@ -1658,7 +2151,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Mektub · Yirmi Dördüncü Mektub’un Birinci Zeyli"
+  "bolum": "Yirmi Dördüncü Mektub · Yirmi Dördüncü Mektub’un Birinci Zeyli",
+  "konular": [
+   "dua",
+   "ibadet"
+  ]
  },
  {
   "gun": 152,
@@ -1669,7 +2166,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Sekizinci Lem‘a · 7"
+  "bolum": "Yirmi Sekizinci Lem‘a · 7",
+  "konular": [
+   "adalet",
+   "kader"
+  ]
  },
  {
   "gun": 153,
@@ -1680,7 +2181,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 154,
@@ -1691,7 +2195,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Lem‘a"
+  "bolum": "Yirmi Dokuzuncu Lem‘a",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 155,
@@ -1702,7 +2209,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 156,
@@ -1713,7 +2223,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 157,
@@ -1724,7 +2237,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas",
+  "konular": [
+   "rahmet",
+   "istigfar",
+   "dua"
+  ]
  },
  {
   "gun": 158,
@@ -1735,7 +2253,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 159,
@@ -1746,7 +2267,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "ahlak",
+   "kuran",
+   "iman"
+  ]
  },
  {
   "gun": 160,
@@ -1757,7 +2283,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal"
+  "bolum": "Yirmi Dördüncü Söz · Beşinci Dal",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 161,
@@ -1768,7 +2297,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 162,
@@ -1779,7 +2311,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 163,
@@ -1790,7 +2325,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Söz · Lemeât"
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 164,
@@ -1801,7 +2339,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Üçüncü Dal"
+  "bolum": "Yirmi Dördüncü Söz · Üçüncü Dal",
+  "konular": [
+   "olum",
+   "dunya"
+  ]
  },
  {
   "gun": 165,
@@ -1812,7 +2354,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Altıncı Söz"
+  "bolum": "Altıncı Söz",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 166,
@@ -1823,7 +2368,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Sekizinci Söz · Birinci Makam"
+  "bolum": "On Sekizinci Söz · Birinci Makam",
+  "konular": [
+   "istigfar"
+  ]
  },
  {
   "gun": 167,
@@ -1834,7 +2382,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Üçüncü Dal"
+  "bolum": "Yirmi Dördüncü Söz · Üçüncü Dal",
+  "konular": [
+   "ilim",
+   "kuran"
+  ]
  },
  {
   "gun": 168,
@@ -1845,7 +2397,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fihrist"
+  "bolum": "Fihrist",
+  "konular": [
+   "cennetCehennem",
+   "iman"
+  ]
  },
  {
   "gun": 169,
@@ -1856,7 +2412,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · "
+  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · ",
+  "konular": [
+   "kuran",
+   "iktisat",
+   "nubuvvet"
+  ]
  },
  {
   "gun": 170,
@@ -1867,7 +2428,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · İ‘lem 2"
+  "bolum": "Şemme Risâlesi · İ‘lem 2",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 171,
@@ -1878,7 +2442,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi İkinci Mektub · İkinci Mebhas"
+  "bolum": "Yirmi İkinci Mektub · İkinci Mebhas",
+  "konular": [
+   "iktisat",
+   "rahmet"
+  ]
  },
  {
   "gun": 172,
@@ -1889,7 +2457,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 6"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 6",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 173,
@@ -1900,7 +2471,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "iktisat"
+  ]
  },
  {
   "gun": 174,
@@ -1911,7 +2485,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yedinci Şuâ · Mukaddime"
+  "bolum": "Yedinci Şuâ · Mukaddime",
+  "konular": [
+   "ilim",
+   "iman"
+  ]
  },
  {
   "gun": 175,
@@ -1922,7 +2500,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · "
+  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · ",
+  "konular": [
+   "kuran",
+   "nubuvvet"
+  ]
  },
  {
   "gun": 176,
@@ -1933,7 +2515,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre’nin Zeyli · Remiz 13"
+  "bolum": "Katre’nin Zeyli · Remiz 13",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 177,
@@ -1944,7 +2529,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · İ‘lem 17"
+  "bolum": "Şemme Risâlesi · İ‘lem 17",
+  "konular": [
+   "ilim"
+  ]
  },
  {
   "gun": 178,
@@ -1955,7 +2543,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · "
+  "bolum": "Ecnebî Feylesofların Kur’ân-ı Kerîm Hakkındaki Şehâdetleri · ",
+  "konular": [
+   "ahlak",
+   "kuran",
+   "nubuvvet"
+  ]
  },
  {
   "gun": 179,
@@ -1966,7 +2559,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 180,
@@ -1977,7 +2573,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 19"
+  "bolum": " · İ‘lem 19",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 181,
@@ -1988,7 +2587,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota"
+  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 182,
@@ -1999,7 +2601,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 15"
+  "bolum": "Habâb Risalesi · İ‘lem 15",
+  "konular": [
+   "sehadet",
+   "tevhid",
+   "zikir"
+  ]
  },
  {
   "gun": 183,
@@ -2010,7 +2617,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 40"
+  "bolum": "Habâb Risalesi · İ‘lem 40",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 184,
@@ -2021,7 +2631,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf"
+  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 185,
@@ -2032,7 +2645,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şu‘le’nin Zeyli · İ‘lem 3"
+  "bolum": "Şu‘le’nin Zeyli · İ‘lem 3",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 186,
@@ -2043,7 +2659,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Birinci Mektub · Birinci Suâl"
+  "bolum": "Birinci Mektub · Birinci Suâl",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 187,
@@ -2054,7 +2673,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi"
+  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi",
+  "konular": [
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 188,
@@ -2065,7 +2687,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 14"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 14",
+  "konular": [
+   "ihlas",
+   "ilim",
+   "adalet"
+  ]
  },
  {
   "gun": 189,
@@ -2076,7 +2703,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "İkincisi"
+  "bolum": "İkincisi",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 190,
@@ -2087,7 +2717,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Zeyl"
+  "bolum": "Hutbe-i Şâmiye · Zeyl",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 191,
@@ -2098,7 +2731,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Söz · İkinci Makam"
+  "bolum": "On Yedinci Söz · İkinci Makam",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 192,
@@ -2109,7 +2745,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Lem‘a · Üçüncü Sebeb"
+  "bolum": "Yirminci Lem‘a · Üçüncü Sebeb",
+  "konular": [
+   "ihlas"
+  ]
  },
  {
   "gun": 193,
@@ -2120,7 +2759,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Sekizinci Mes’ele · Cehenneme Dâir"
+  "bolum": "Sekizinci Mes’ele · Cehenneme Dâir",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 194,
@@ -2131,7 +2773,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf"
+  "bolum": "Otuz İkinci Söz · Üçüncü Mevkıf",
+  "konular": [
+   "cennetCehennem",
+   "dunya"
+  ]
  },
  {
   "gun": 195,
@@ -2142,7 +2788,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Söz · İkinci Maksad"
+  "bolum": "Yirmi Dokuzuncu Söz · İkinci Maksad",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 196,
@@ -2153,7 +2802,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl"
+  "bolum": "Hutbe-i Şâmiye · İkinci Zeyl",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 197,
@@ -2164,7 +2816,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 28. Âyet",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 198,
@@ -2175,7 +2830,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Münâzarât"
+  "bolum": "Münâzarât",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 199,
@@ -2186,7 +2844,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "İkinci Lem‘a · Dördüncü Nükte"
+  "bolum": "İkinci Lem‘a · Dördüncü Nükte",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 200,
@@ -2197,7 +2858,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbirinci Şuâ · Onbirinci Mes’ele"
+  "bolum": "Onbirinci Şuâ · Onbirinci Mes’ele",
+  "konular": [
+   "kader",
+   "kuran",
+   "iman"
+  ]
  },
  {
   "gun": 201,
@@ -2208,7 +2874,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Birinci Hakîkat"
+  "bolum": "Katre Risâlesi · Birinci Hakîkat",
+  "konular": [
+   "ene",
+   "dunya"
+  ]
  },
  {
   "gun": 202,
@@ -2219,7 +2889,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şükür Risâlesi"
+  "bolum": "Şükür Risâlesi",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 203,
@@ -2230,7 +2903,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Nükte 2"
+  "bolum": "Katre Risâlesi · Nükte 2",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 204,
@@ -2241,7 +2917,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbeşinci Şuâ · Birinci Makam"
+  "bolum": "Onbeşinci Şuâ · Birinci Makam",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 205,
@@ -2252,7 +2931,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 40"
+  "bolum": "Onuncu Risâle · İ‘lem 40",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 206,
@@ -2263,7 +2945,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Mektub · Altıncı Kısım"
+  "bolum": "Yirmi Dokuzuncu Mektub · Altıncı Kısım",
+  "konular": [
+   "hizmet",
+   "ahlak"
+  ]
  },
  {
   "gun": 207,
@@ -2274,7 +2960,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Lem‘a"
+  "bolum": "Yirmi Dokuzuncu Lem‘a",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 208,
@@ -2285,7 +2974,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 39"
+  "bolum": "Onuncu Risâle · İ‘lem 39",
+  "konular": [
+   "genclik",
+   "ahiret",
+   "olum"
+  ]
  },
  {
   "gun": 209,
@@ -2296,7 +2990,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habbe · İ‘lem 2"
+  "bolum": "Zeylü’l-Habbe · İ‘lem 2",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 210,
@@ -2307,7 +3004,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Üçüncü Lem‘a · Sekizinci İşaret"
+  "bolum": "On Üçüncü Lem‘a · Sekizinci İşaret",
+  "konular": [
+   "cesaret"
+  ]
  },
  {
   "gun": 211,
@@ -2318,7 +3018,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dördüncü Şuâ · Altıncı Mertebe"
+  "bolum": "Dördüncü Şuâ · Altıncı Mertebe",
+  "konular": [
+   "zat",
+   "iman"
+  ]
  },
  {
   "gun": 212,
@@ -2329,7 +3033,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 35"
+  "bolum": "Habâb Risalesi · İ‘lem 35",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 213,
@@ -2340,7 +3047,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Nükte 2"
+  "bolum": "Katre Risâlesi · Nükte 2",
+  "konular": [
+   "ahiret",
+   "dunya",
+   "iman"
+  ]
  },
  {
   "gun": 214,
@@ -2351,7 +3063,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Söz · Birinci Makam"
+  "bolum": "On Yedinci Söz · Birinci Makam",
+  "konular": [
+   "niyet",
+   "adalet",
+   "olum"
+  ]
  },
  {
   "gun": 215,
@@ -2362,7 +3079,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 8"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 8",
+  "konular": [
+   "zat"
+  ]
  },
  {
   "gun": 216,
@@ -2373,7 +3093,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Birinci Lem‘a · On Birinci Nükte"
+  "bolum": "On Birinci Lem‘a · On Birinci Nükte",
+  "konular": [
+   "sunnet"
+  ]
  },
  {
   "gun": 217,
@@ -2384,7 +3107,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Yedinci Söz · Yirmi Yedinci Söz’ün Zeyli"
+  "bolum": "Yirmi Yedinci Söz · Yirmi Yedinci Söz’ün Zeyli",
+  "konular": [
+   "niyet",
+   "esma",
+   "ahiret"
+  ]
  },
  {
   "gun": 218,
@@ -2395,7 +3123,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 6"
+  "bolum": "Habâb Risalesi · İ‘lem 6",
+  "konular": [
+   "dua"
+  ]
  },
  {
   "gun": 219,
@@ -2406,7 +3137,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "cennetCehennem",
+   "ahiret"
+  ]
  },
  {
   "gun": 220,
@@ -2417,7 +3152,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 38"
+  "bolum": "Onuncu Risâle · İ‘lem 38",
+  "konular": [
+   "olum"
+  ]
  },
  {
   "gun": 221,
@@ -2428,7 +3166,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 46"
+  "bolum": "Onuncu Risâle · İ‘lem 46",
+  "konular": [
+   "ihlas"
+  ]
  },
  {
   "gun": 222,
@@ -2439,7 +3180,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 223,
@@ -2450,7 +3194,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 224,
@@ -2461,7 +3208,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Lem‘a · Yedinci Sebeb"
+  "bolum": "Yirminci Lem‘a · Yedinci Sebeb",
+  "konular": [
+   "ihlas"
+  ]
  },
  {
   "gun": 225,
@@ -2472,7 +3222,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 42"
+  "bolum": "Onuncu Risâle · İ‘lem 42",
+  "konular": [
+   "ahiret",
+   "dunya"
+  ]
  },
  {
   "gun": 226,
@@ -2483,7 +3237,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Lem‘a · Birden ihtâr edilen bir mes’ele-i mühimme"
+  "bolum": "Yirmi Dördüncü Lem‘a · Birden ihtâr edilen bir mes’ele-i mühimme",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 227,
@@ -2494,7 +3251,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · Fesübhânallâh"
+  "bolum": "Şemme Risâlesi · Fesübhânallâh",
+  "konular": [
+   "ahiret",
+   "dunya"
+  ]
  },
  {
   "gun": 228,
@@ -2505,7 +3266,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dördüncü Şuâ · Beşinci Mertebe"
+  "bolum": "Dördüncü Şuâ · Beşinci Mertebe",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 229,
@@ -2516,7 +3280,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbirinci Şuâ · Sekizinci Mes’ele"
+  "bolum": "Onbirinci Şuâ · Sekizinci Mes’ele",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 230,
@@ -2527,7 +3294,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 231,
@@ -2538,7 +3308,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Altıncı Lem‘a · Dokuzuncu Recâ"
+  "bolum": "Yirmi Altıncı Lem‘a · Dokuzuncu Recâ",
+  "konular": [
+   "istigfar",
+   "rahmet",
+   "umit"
+  ]
  },
  {
   "gun": 232,
@@ -2549,7 +3324,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onbirinci Şuâ · Sekizinci Mes’ele"
+  "bolum": "Onbirinci Şuâ · Sekizinci Mes’ele",
+  "konular": [
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 233,
@@ -2560,7 +3338,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Lem‘a"
+  "bolum": "Otuz Üçüncü Lem‘a",
+  "konular": [
+   "ahiret",
+   "kuran"
+  ]
  },
  {
   "gun": 234,
@@ -2571,7 +3353,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 31"
+  "bolum": " · İ‘lem 31",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 235,
@@ -2582,7 +3367,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 236,
@@ -2593,7 +3381,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Birinci Lem‘a · Onuncu Nükte"
+  "bolum": "On Birinci Lem‘a · Onuncu Nükte",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 237,
@@ -2604,7 +3395,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 49"
+  "bolum": "Onuncu Risâle · İ‘lem 49",
+  "konular": [
+   "celal",
+   "esma",
+   "rahmet"
+  ]
  },
  {
   "gun": 238,
@@ -2615,7 +3411,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 49"
+  "bolum": "Onuncu Risâle · İ‘lem 49",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 239,
@@ -2626,7 +3425,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "zat",
+   "esma",
+   "olum"
+  ]
  },
  {
   "gun": 240,
@@ -2637,7 +3441,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 241,
@@ -2648,7 +3455,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Altıncı Lem‘a · Mugayyebât-ı hamseye dâir bir suâl"
+  "bolum": "On Altıncı Lem‘a · Mugayyebât-ı hamseye dâir bir suâl",
+  "konular": [
+   "dua",
+   "umit"
+  ]
  },
  {
   "gun": 242,
@@ -2659,7 +3470,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 7. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 7. Âyet",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 243,
@@ -2670,7 +3484,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Birinci Söz · Üçüncü Esas"
+  "bolum": "Otuz Birinci Söz · Üçüncü Esas",
+  "konular": [
+   "esma",
+   "olum"
+  ]
  },
  {
   "gun": 244,
@@ -2681,7 +3499,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "esma",
+   "peygamber",
+   "zat"
+  ]
  },
  {
   "gun": 245,
@@ -2692,7 +3515,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Münâzarât"
+  "bolum": "Münâzarât",
+  "konular": [
+   "uhuvvet"
+  ]
  },
  {
   "gun": 246,
@@ -2703,7 +3529,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 23. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 23. Âyet",
+  "konular": [
+   "nubuvvet",
+   "hizmet",
+   "adalet"
+  ]
  },
  {
   "gun": 247,
@@ -2714,7 +3545,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 6. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 6. Âyet",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 248,
@@ -2725,7 +3559,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Sekizinci Lem‘a · 23"
+  "bolum": "Yirmi Sekizinci Lem‘a · 23",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 249,
@@ -2736,7 +3573,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte",
+  "konular": [
+   "sukur",
+   "ibadet"
+  ]
  },
  {
   "gun": 250,
@@ -2747,7 +3588,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 18"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 18",
+  "konular": [
+   "ilimKudret",
+   "ilim",
+   "esma"
+  ]
  },
  {
   "gun": 251,
@@ -2758,7 +3604,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · Beşinci Nota"
+  "bolum": "On Yedinci Lem‘a · Beşinci Nota",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 252,
@@ -2769,7 +3618,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Tenbîh"
+  "bolum": "Tenbîh",
+  "konular": [
+   "niyet"
+  ]
  },
  {
   "gun": 253,
@@ -2780,7 +3632,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet",
+  "konular": [
+   "namaz",
+   "hizmet"
+  ]
  },
  {
   "gun": 254,
@@ -2791,7 +3647,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Lem‘alar Risâlesi"
+  "bolum": "Lem‘alar Risâlesi",
+  "konular": [
+   "lisan"
+  ]
  },
  {
   "gun": 255,
@@ -2802,7 +3661,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime"
+  "bolum": "Yirmi Üçüncü Lem‘a · Hâtime",
+  "konular": [
+   "zikir",
+   "ibadet"
+  ]
  },
  {
   "gun": 256,
@@ -2813,7 +3676,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Söz · İkinci Nükte"
+  "bolum": "Dokuzuncu Söz · İkinci Nükte",
+  "konular": [
+   "ilimKudret",
+   "namaz",
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 257,
@@ -2824,7 +3692,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 258,
@@ -2835,7 +3706,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dördüncü Söz · Dördüncü Dal"
+  "bolum": "Yirmi Dördüncü Söz · Dördüncü Dal",
+  "konular": [
+   "zikir",
+   "namaz",
+   "sukur"
+  ]
  },
  {
   "gun": 259,
@@ -2846,7 +3722,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yedinci Şuâ · İkinci Makam"
+  "bolum": "Yedinci Şuâ · İkinci Makam",
+  "konular": [
+   "iktisat",
+   "istigfar",
+   "genclik"
+  ]
  },
  {
   "gun": 260,
@@ -2857,7 +3738,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 261,
@@ -2868,7 +3752,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi"
+  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 262,
@@ -2879,7 +3766,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zerre Risâlesi · İ‘lem 17"
+  "bolum": "Zerre Risâlesi · İ‘lem 17",
+  "konular": [
+   "zat",
+   "ilimKudret"
+  ]
  },
  {
   "gun": 263,
@@ -2890,7 +3781,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şu‘le Risâlesi · İ‘lem 8"
+  "bolum": "Şu‘le Risâlesi · İ‘lem 8",
+  "konular": [
+   "ibadet",
+   "namaz"
+  ]
  },
  {
   "gun": 264,
@@ -2901,7 +3796,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 11"
+  "bolum": "Habâb Risalesi · İ‘lem 11",
+  "konular": [
+   "namaz",
+   "adalet"
+  ]
  },
  {
   "gun": 265,
@@ -2912,7 +3811,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Lem‘a · Altıncı Suâl"
+  "bolum": "Dokuzuncu Lem‘a · Altıncı Suâl",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 266,
@@ -2923,7 +3825,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 267,
@@ -2934,7 +3839,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Söz · Birinci Maksad"
+  "bolum": "Otuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "esma",
+   "ene",
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 268,
@@ -2945,7 +3855,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Mektub · Sâlisen"
+  "bolum": "Dokuzuncu Mektub · Sâlisen",
+  "konular": [
+   "haset",
+   "iktisat"
+  ]
  },
  {
   "gun": 269,
@@ -2956,7 +3870,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 270,
@@ -2967,7 +3884,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz İkinci Söz · İkinci Mevkıf"
+  "bolum": "Otuz İkinci Söz · İkinci Mevkıf",
+  "konular": [
+   "ilimKudret",
+   "ahlak",
+   "zat"
+  ]
  },
  {
   "gun": 271,
@@ -2978,7 +3900,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Lem‘a · Üçüncü Mes’ele"
+  "bolum": "Yirmi Üçüncü Lem‘a · Üçüncü Mes’ele",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 272,
@@ -2989,7 +3914,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Beşinci Mektub · Beşinci Suâl"
+  "bolum": "On Beşinci Mektub · Beşinci Suâl",
+  "konular": [
+   "rahmet",
+   "iman"
+  ]
  },
  {
   "gun": 273,
@@ -3000,7 +3929,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Lem‘a · Dördüncü Suâl"
+  "bolum": "Dokuzuncu Lem‘a · Dördüncü Suâl",
+  "konular": [
+   "hizmet",
+   "ilim",
+   "kuran"
+  ]
  },
  {
   "gun": 274,
@@ -3011,7 +3945,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Sekizinci Söz · Birinci Makam"
+  "bolum": "Yirmi Sekizinci Söz · Birinci Makam",
+  "konular": [
+   "rahmet",
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 275,
@@ -3022,7 +3960,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Lâsiyyemâlar"
+  "bolum": "Lâsiyyemâlar",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 276,
@@ -3033,7 +3974,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Birinci Lem‘a · On Birinci Nükte"
+  "bolum": "On Birinci Lem‘a · On Birinci Nükte",
+  "konular": [
+   "cennetCehennem",
+   "rahmet"
+  ]
  },
  {
   "gun": 277,
@@ -3044,7 +3989,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’z-Zeyl · İ‘lem 1"
+  "bolum": "Zeylü’z-Zeyl · İ‘lem 1",
+  "konular": [
+   "vesvese"
+  ]
  },
  {
   "gun": 278,
@@ -3055,7 +4003,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 32"
+  "bolum": "Habâb Risalesi · İ‘lem 32",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 279,
@@ -3066,7 +4017,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · İkinci Mebhas",
+  "konular": [
+   "ibadet",
+   "kuran"
+  ]
  },
  {
   "gun": 280,
@@ -3077,7 +4032,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Habâb Risalesi · İ‘lem 35"
+  "bolum": "Habâb Risalesi · İ‘lem 35",
+  "konular": [
+   "marifet",
+   "cennetCehennem",
+   "dunya"
+  ]
  },
  {
   "gun": 281,
@@ -3088,7 +4048,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Huccet-i Îmâniye"
+  "bolum": "Onuncu Huccet-i Îmâniye",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 282,
@@ -3099,7 +4062,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Dördüncü Kelime"
+  "bolum": "Hutbe-i Şâmiye · Dördüncü Kelime",
+  "konular": [
+   "niyet",
+   "iman"
+  ]
  },
  {
   "gun": 283,
@@ -3110,7 +4077,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · On Sekizinci Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · On Sekizinci Devâ",
+  "konular": [
+   "hastalik",
+   "rahmet"
+  ]
  },
  {
   "gun": 284,
@@ -3121,7 +4092,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte",
+  "konular": [
+   "cennetCehennem",
+   "ahiret",
+   "kuran"
+  ]
  },
  {
   "gun": 285,
@@ -3132,7 +4108,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 40"
+  "bolum": "Onuncu Risâle · İ‘lem 40",
+  "konular": [
+   "adaletHikmet",
+   "ibadet",
+   "dunya"
+  ]
  },
  {
   "gun": 286,
@@ -3143,7 +4124,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas"
+  "bolum": "Yirmi Üçüncü Söz · Birinci Mebhas",
+  "konular": [
+   "niyet"
+  ]
  },
  {
   "gun": 287,
@@ -3154,7 +4138,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şu‘le Risâlesi · İ‘lem 3"
+  "bolum": "Şu‘le Risâlesi · İ‘lem 3",
+  "konular": [
+   "lisan",
+   "zikir",
+   "dua"
+  ]
  },
  {
   "gun": 288,
@@ -3165,7 +4154,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 4. Âyet"
+  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 4. Âyet",
+  "konular": [
+   "rahmet",
+   "ahiret"
+  ]
  },
  {
   "gun": 289,
@@ -3176,7 +4169,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Altıncı Kelime"
+  "bolum": "Hutbe-i Şâmiye · Altıncı Kelime",
+  "konular": [
+   "rahmet",
+   "esma"
+  ]
  },
  {
   "gun": 290,
@@ -3187,7 +4184,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Söz · Birinci Maksad"
+  "bolum": "Otuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 291,
@@ -3198,7 +4198,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota"
+  "bolum": "On Yedinci Lem‘a · On Üçüncü Nota",
+  "konular": [
+   "kader"
+  ]
  },
  {
   "gun": 292,
@@ -3209,7 +4212,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Yirmi Beşinci Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Yirmi Beşinci Devâ",
+  "konular": [
+   "dunya",
+   "hastalik"
+  ]
  },
  {
   "gun": 293,
@@ -3220,7 +4227,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 4. Âyet"
+  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 4. Âyet",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 294,
@@ -3231,7 +4241,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Birinci Lem‘a · Yedinci Nükte"
+  "bolum": "On Birinci Lem‘a · Yedinci Nükte",
+  "konular": [
+   "sunnet",
+   "peygamber",
+   "ahlak"
+  ]
  },
  {
   "gun": 295,
@@ -3242,7 +4257,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Birinci Lem‘a · İkinci Sebeb"
+  "bolum": "Yirmi Birinci Lem‘a · İkinci Sebeb",
+  "konular": [
+   "ihlas"
+  ]
  },
  {
   "gun": 296,
@@ -3253,7 +4271,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · Beşinci Nükte",
+  "konular": [
+   "esma",
+   "tevhid",
+   "celal"
+  ]
  },
  {
   "gun": 297,
@@ -3264,7 +4287,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 5. Âyet"
+  "bolum": "Fâtiha Sûresi’nin Tefsîri · Fâtiha 5. Âyet",
+  "konular": [
+   "esma",
+   "ahiret",
+   "olum"
+  ]
  },
  {
   "gun": 298,
@@ -3275,7 +4303,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Birinci Mektub · Dördüncü Mebhas"
+  "bolum": "On Birinci Mektub · Dördüncü Mebhas",
+  "konular": [
+   "rahmet",
+   "anneBaba"
+  ]
  },
  {
   "gun": 299,
@@ -3286,7 +4318,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "ibadet",
+   "iman"
+  ]
  },
  {
   "gun": 300,
@@ -3297,7 +4333,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 4. Âyet",
+  "konular": [
+   "ahiret"
+  ]
  },
  {
   "gun": 301,
@@ -3308,7 +4347,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Ondördüncü Şuâ · Afyon Hapsi Mektubları"
+  "bolum": "Ondördüncü Şuâ · Afyon Hapsi Mektubları",
+  "konular": [
+   "genclik",
+   "sukur"
+  ]
  },
  {
   "gun": 302,
@@ -3319,7 +4362,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "cennetCehennem"
+  ]
  },
  {
   "gun": 303,
@@ -3330,7 +4376,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 3"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 3",
+  "konular": [
+   "iktisat"
+  ]
  },
  {
   "gun": 304,
@@ -3341,7 +4390,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Dördüncü Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Dördüncü Devâ",
+  "konular": [
+   "hastalik",
+   "ibadet",
+   "iman"
+  ]
  },
  {
   "gun": 305,
@@ -3352,7 +4406,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Temhîd"
+  "bolum": "Temhîd",
+  "konular": [
+   "peygamber",
+   "nubuvvet"
+  ]
  },
  {
   "gun": 306,
@@ -3363,7 +4421,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Zeyl"
+  "bolum": "Hutbe-i Şâmiye · Zeyl",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 307,
@@ -3374,7 +4435,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 3. Âyet",
+  "konular": [
+   "lisan"
+  ]
  },
  {
   "gun": 308,
@@ -3385,7 +4449,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre’nin Zeyli · Remiz 4"
+  "bolum": "Katre’nin Zeyli · Remiz 4",
+  "konular": [
+   "dua"
+  ]
  },
  {
   "gun": 309,
@@ -3396,7 +4463,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi"
+  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi",
+  "konular": [
+   "peygamber",
+   "hizmet"
+  ]
  },
  {
   "gun": 310,
@@ -3407,7 +4478,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 34"
+  "bolum": "Onuncu Risâle · İ‘lem 34",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 311,
@@ -3418,7 +4492,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Söz · Birinci Maksad"
+  "bolum": "Otuzuncu Söz · Birinci Maksad",
+  "konular": [
+   "ene",
+   "niyet"
+  ]
  },
  {
   "gun": 312,
@@ -3429,7 +4507,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Dördüncü Reşha · İ‘lem"
+  "bolum": "On Dördüncü Reşha · İ‘lem",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 313,
@@ -3440,7 +4521,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 14"
+  "bolum": "Onuncu Risâle · İ‘lem 14",
+  "konular": [
+   "zikir"
+  ]
  },
  {
   "gun": 314,
@@ -3451,7 +4535,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Asâ-yı Mûsâ",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi"
+  "bolum": "Asâ-yı Mûsâ’nın Lügatçesi",
+  "konular": [
+   "zat"
+  ]
  },
  {
   "gun": 315,
@@ -3462,7 +4549,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Dördüncü Lem‘a’nın İkinci Makamı · Üçüncü Sır"
+  "bolum": "On Dördüncü Lem‘a’nın İkinci Makamı · Üçüncü Sır",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 316,
@@ -3473,7 +4563,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · Birinci Makam"
+  "bolum": "Yirminci Mektub · Birinci Makam",
+  "konular": [
+   "olum",
+   "zat",
+   "celal"
+  ]
  },
  {
   "gun": 317,
@@ -3484,7 +4579,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Birinci Bâb"
+  "bolum": "Katre Risâlesi · Birinci Bâb",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 318,
@@ -3495,7 +4593,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Reşhalar Risâlesi"
+  "bolum": "Reşhalar Risâlesi",
+  "konular": [
+   "zikir",
+   "sukur",
+   "iman"
+  ]
  },
  {
   "gun": 319,
@@ -3506,7 +4609,12 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahiret",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zeylü’l-Habâb · İ‘lem 6"
+  "bolum": "Zeylü’l-Habâb · İ‘lem 6",
+  "konular": [
+   "ilimKudret",
+   "ahiret",
+   "dunya"
+  ]
  },
  {
   "gun": 320,
@@ -3517,7 +4625,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Altıncı Lem‘a · Yirmi Altıncı Lem‘a’nın Zeyli"
+  "bolum": "Yirmi Altıncı Lem‘a · Yirmi Altıncı Lem‘a’nın Zeyli",
+  "konular": [
+   "anneBaba"
+  ]
  },
  {
   "gun": 321,
@@ -3528,7 +4639,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Zerre Risâlesi · İ‘lem 7"
+  "bolum": "Zerre Risâlesi · İ‘lem 7",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 322,
@@ -3539,7 +4653,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Münâzarât"
+  "bolum": "Münâzarât",
+  "konular": [
+   "niyet"
+  ]
  },
  {
   "gun": 323,
@@ -3550,7 +4667,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Söz"
+  "bolum": "Üçüncü Söz",
+  "konular": [
+   "cesaret",
+   "ibadet"
+  ]
  },
  {
   "gun": 324,
@@ -3561,7 +4682,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuz Üçüncü Mektub · Yirmi Üçüncü Pencere"
+  "bolum": "Otuz Üçüncü Mektub · Yirmi Üçüncü Pencere",
+  "konular": [
+   "esma"
+  ]
  },
  {
   "gun": 325,
@@ -3572,7 +4696,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi İkinci Lem‘a · İkinci İşaret"
+  "bolum": "Yirmi İkinci Lem‘a · İkinci İşaret",
+  "konular": [
+   "ahlak",
+   "iman"
+  ]
  },
  {
   "gun": 326,
@@ -3583,7 +4711,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Mektub · İkinci Makam"
+  "bolum": "Yirminci Mektub · İkinci Makam",
+  "konular": [
+   "rahmet"
+  ]
  },
  {
   "gun": 327,
@@ -3594,7 +4725,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 23. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 23. Âyet",
+  "konular": [
+   "nubuvvet",
+   "kuran"
+  ]
  },
  {
   "gun": 328,
@@ -3605,7 +4740,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 16. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 16. Âyet",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 329,
@@ -3616,7 +4754,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · İkinci Nükte"
+  "bolum": "Otuzuncu Lem‘a · İkinci Nükte",
+  "konular": [
+   "iktisat",
+   "adalet"
+  ]
  },
  {
   "gun": 330,
@@ -3627,7 +4769,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onikinci Şuâ · "
+  "bolum": "Onikinci Şuâ · ",
+  "konular": [
+   "takva"
+  ]
  },
  {
   "gun": 331,
@@ -3638,7 +4783,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Şemme Risâlesi · Fesübhânallâh"
+  "bolum": "Şemme Risâlesi · Fesübhânallâh",
+  "konular": [
+   "istigfar",
+   "iman"
+  ]
  },
  {
   "gun": 332,
@@ -3649,7 +4798,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 16. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 16. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 333,
@@ -3660,7 +4812,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "namaz"
+  ]
  },
  {
   "gun": 334,
@@ -3671,7 +4826,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "-"
+  "bolum": "-",
+  "konular": [
+   "marifet"
+  ]
  },
  {
   "gun": 335,
@@ -3682,7 +4840,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Dokuzuncu Mektub · Râbian"
+  "bolum": "Dokuzuncu Mektub · Râbian",
+  "konular": [
+   "kader"
+  ]
  },
  {
   "gun": 336,
@@ -3693,7 +4854,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Üçüncü Lem‘a · Yedinci İşaret"
+  "bolum": "On Üçüncü Lem‘a · Yedinci İşaret",
+  "konular": [
+   "sunnet"
+  ]
  },
  {
   "gun": 337,
@@ -3704,7 +4868,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Sekizinci Lem‘a · 5"
+  "bolum": "Yirmi Sekizinci Lem‘a · 5",
+  "konular": [
+   "kuran"
+  ]
  },
  {
   "gun": 338,
@@ -3715,7 +4882,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": " · İ‘lem 5"
+  "bolum": " · İ‘lem 5",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 339,
@@ -3726,7 +4896,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 38"
+  "bolum": "Onuncu Risâle · İ‘lem 38",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 340,
@@ -3737,7 +4910,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Hâtime"
+  "bolum": "Katre Risâlesi · Hâtime",
+  "konular": [
+   "tefekkur"
+  ]
  },
  {
   "gun": 341,
@@ -3748,7 +4924,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 14. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 14. Âyet",
+  "konular": [
+   "ene"
+  ]
  },
  {
   "gun": 342,
@@ -3759,7 +4938,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 25. Âyet",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 343,
@@ -3770,7 +4952,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 30. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 30. Âyet",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 344,
@@ -3781,7 +4966,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Sekizinci Söz"
+  "bolum": "Sekizinci Söz",
+  "konular": [
+   "celal"
+  ]
  },
  {
   "gun": 345,
@@ -3792,7 +4980,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Sözler",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "On Beşinci Söz · On Beşinci Söz’ün Zeyli"
+  "bolum": "On Beşinci Söz · On Beşinci Söz’ün Zeyli",
+  "konular": [
+   "sidk"
+  ]
  },
  {
   "gun": 346,
@@ -3803,7 +4994,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte"
+  "bolum": "Üçüncü Lem‘a · Üçüncü Nükte",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 347,
@@ -3814,7 +5008,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Kalp ve Nefis",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Lem‘a · Altıncı Sebeb"
+  "bolum": "Yirminci Lem‘a · Altıncı Sebeb",
+  "konular": [
+   "ihlas"
+  ]
  },
  {
   "gun": 348,
@@ -3825,7 +5022,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onüçüncü Şuâ · "
+  "bolum": "Onüçüncü Şuâ · ",
+  "konular": [
+   "kader",
+   "rahmet"
+  ]
  },
  {
   "gun": 349,
@@ -3836,7 +5037,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Dokuzuncu Mektub · İkinci Kısım"
+  "bolum": "Yirmi Dokuzuncu Mektub · İkinci Kısım",
+  "konular": [
+   "oruc"
+  ]
  },
  {
   "gun": 350,
@@ -3847,7 +5051,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "İbadet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "ibadet"
+  ]
  },
  {
   "gun": 351,
@@ -3858,7 +5065,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirminci Lem‘a · Hâşiye"
+  "bolum": "Yirminci Lem‘a · Hâşiye",
+  "konular": [
+   "hizmet"
+  ]
  },
  {
   "gun": 352,
@@ -3869,7 +5079,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Dünya ve Hayat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · On Dokuzuncu Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · On Dokuzuncu Devâ",
+  "konular": [
+   "dunya"
+  ]
  },
  {
   "gun": 353,
@@ -3880,7 +5093,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre’nin Zeyli · Remiz 7"
+  "bolum": "Katre’nin Zeyli · Remiz 7",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 354,
@@ -3891,7 +5107,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Üçüncü Mektub · Dördüncü Suâl"
+  "bolum": "Yirmi Üçüncü Mektub · Dördüncü Suâl",
+  "konular": [
+   "sukur"
+  ]
  },
  {
   "gun": 355,
@@ -3902,7 +5121,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "İman",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Yirmi Beşinci Lem‘a · Yirmi Beşinci Devâ"
+  "bolum": "Yirmi Beşinci Lem‘a · Yirmi Beşinci Devâ",
+  "konular": [
+   "iman"
+  ]
  },
  {
   "gun": 356,
@@ -3913,7 +5135,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Lâsiyyemâlar"
+  "bolum": "Lâsiyyemâlar",
+  "konular": [
+   "ilimKudret",
+   "adaletHikmet"
+  ]
  },
  {
   "gun": 357,
@@ -3924,7 +5150,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, İşârâtü'l-İ'câz",
   "kategori": "Marifet",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet"
+  "bolum": "Bakara Sûresi’nin Tefsîri · Bakara 21. Âyet",
+  "konular": [
+   "adaletHikmet",
+   "rahmet"
+  ]
  },
  {
   "gun": 358,
@@ -3935,7 +5165,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Muhâkemât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "-"
+  "bolum": "-",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 359,
@@ -3946,7 +5179,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Lem'alar",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte"
+  "bolum": "Otuzuncu Lem‘a · Altıncı Nükte",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 360,
@@ -3957,7 +5193,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Şuâ'lar",
   "kategori": "Şükür ve Sabır",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onüçüncü Şuâ · "
+  "bolum": "Onüçüncü Şuâ · ",
+  "konular": [
+   "musibet"
+  ]
  },
  {
   "gun": 361,
@@ -3968,7 +5207,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Onuncu Risâle · İ‘lem 44"
+  "bolum": "Onuncu Risâle · İ‘lem 44",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 362,
@@ -3979,7 +5221,10 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Ahlak",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Altıncı Kelime"
+  "bolum": "Hutbe-i Şâmiye · Altıncı Kelime",
+  "konular": [
+   "ahlak"
+  ]
  },
  {
   "gun": 363,
@@ -3990,7 +5235,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mektûbât",
   "kategori": "Kur'an",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Hutbe-i Şâmiye · Zeyl"
+  "bolum": "Hutbe-i Şâmiye · Zeyl",
+  "konular": [
+   "adaletHikmet",
+   "kuran"
+  ]
  },
  {
   "gun": 364,
@@ -4001,7 +5250,11 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Mukaddeme"
+  "bolum": "Katre Risâlesi · Mukaddeme",
+  "konular": [
+   "kader",
+   "rahmet"
+  ]
  },
  {
   "gun": 365,
@@ -4012,6 +5265,9 @@
   "kaynak": "Bedîüzzaman Said Nursî, Mesnevî-i Nûriye",
   "kategori": "Hakikat",
   "metinKaynagi": "risale.online (Osmanlıca kelime kelime Latince karşılıklı metin)",
-  "bolum": "Katre Risâlesi · Birinci Hakîkat"
+  "bolum": "Katre Risâlesi · Birinci Hakîkat",
+  "konular": [
+   "ene"
+  ]
  }
 ]

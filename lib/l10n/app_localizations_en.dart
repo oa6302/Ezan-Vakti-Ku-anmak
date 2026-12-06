@@ -1804,55 +1804,182 @@ class AppLocalizationsEn extends AppLocalizations {
       'There is no lesson on this topic yet. Below are verified Risale-i Nur texts on it.';
 
   @override
+  String get hkKonuAhlak => 'Morals, Manners and Virtue';
+
+  @override
+  String get hkKonuIrkcilik => 'Racism and Negative Nationalism';
+
+  @override
+  String get hkKonuZikir => 'Glorification and Remembrance';
+
+  @override
+  String get hkKonuIstigfar => 'Seeking Forgiveness and Repentance';
+
+  @override
+  String get hkKonuSehadet => 'Testimony of Faith and the Word of Unity';
+
+  @override
+  String get hkKonuLisan => 'Language, Metaphor, Parable and Style';
+
+  @override
+  String get hkKonuCesaret => 'Courage, Cowardice and Bravery';
+
+  @override
+  String get hkKonuNiyet => 'Intention';
+
+  @override
+  String get hkKonuUmit => 'Hope and Despair';
+
+  @override
+  String get hkKonuIctihad => 'Ijtihad, Schools of Law and Jurisprudence';
+
+  @override
+  String get hkKonuZat => 'God’s Essence, Eternity and Everlastingness';
+
+  @override
+  String get hkKonuSiyaset => 'Politics and Its Harms';
+
+  @override
+  String get hkKonuNubuvvet => 'Prophethood and Messengership';
+
+  @override
+  String get hkKonuZekat => 'Interest, Charity and Zakat';
+
+  @override
+  String get hkKonuOruc => 'Fasting and Blessed Ramadan';
+
+  @override
+  String get hkKonuVesvese => 'Deceit, Delusion and Whispering';
+
+  @override
+  String get hkKonuHaset => 'Backbiting, Emulation, Envy and Obstinacy';
+
+  @override
+  String get hkKonuHastalik => 'Outlook on Illness';
+
+  @override
+  String get hkKonuMubarekGunler => 'Holy Months, Blessed Days and Nights';
+
+  @override
+  String get hkKonuPeygamber =>
+      'The Prophet Muhammad (pbuh), His Spiritual Personality and Salawat';
+
+  @override
+  String get hkKonuEsma =>
+      'Divine Attributes, Acts and Manifestations of the Names';
+
+  @override
+  String get hkKonuIktisat => 'Frugality, Waste and Contentment';
+
+  @override
+  String get hkKonuCelal => 'God’s Majesty, Beauty and Perfection';
+
+  @override
+  String get hkKonuKuran => 'The Holy Quran';
+
+  @override
+  String get hkKonuBesmele => 'Importance of the Basmala';
+
+  @override
+  String get hkKonuKader => 'Destiny, Decree and Submission';
+
+  @override
+  String get hkKonuRisaleNur => 'The Risale-i Nur and Its Importance';
+
+  @override
+  String get hkKonuHizmet => 'Service of Faith and the Quran';
+
+  @override
+  String get hkKonuIlimKudret => 'God’s Knowledge, Will and Power';
+
+  @override
+  String get hkKonuIlim => 'Knowledge, Ignorance and Advice';
+
+  @override
+  String get hkKonuTevhid => 'God’s Existence and Oneness, the Ease in Unity';
+
+  @override
+  String get hkKonuSidk => 'Truthfulness, Slander and Lying';
+
+  @override
+  String get hkKonuSunnet => 'The Noble Sunnah';
+
+  @override
+  String get hkKonuAdaletHikmet => 'God’s Justice, Wisdom and Lordship';
+
+  @override
+  String get hkKonuAnneBaba => 'Rights of Parents and Old Age';
+
+  @override
+  String get hkKonuTefekkur => 'Contemplation';
+
+  @override
+  String get hkKonuIbadet =>
+      'Worship, Servanthood and Consciousness of Being a Servant';
+
+  @override
+  String get hkKonuUhuvvet =>
+      'Enmity, Discord, Unity, Solidarity and Brotherhood';
+
+  @override
+  String get hkKonuCennetCehennem => 'Paradise and Hell';
+
+  @override
+  String get hkKonuRahmet => 'God’s Mercy, Compassion, Art and Sovereignty';
+
+  @override
+  String get hkKonuIhlas => 'Sincerity, Divine Pleasure and Showing Off';
+
+  @override
+  String get hkKonuIman => 'Faith and the Importance of Belonging to God';
+
+  @override
+  String get hkKonuTakva => 'Righteous Deeds and Piety';
+
+  @override
+  String get hkKonuMusibet => 'Earthquakes and Calamities';
+
+  @override
+  String get hkKonuDua => 'Importance of Supplication';
+
+  @override
+  String get hkKonuNamaz => 'Importance and Necessity of Prayer';
+
+  @override
+  String get hkKonuEne => 'Ego, Pride, Self-Conceit and Arrogance';
+
+  @override
+  String get hkKonuAile => 'Family Life and Women';
+
+  @override
+  String get hkKonuSukur => 'Praise and Gratitude';
+
+  @override
+  String get hkKonuDunya => 'Worldly Life, Its Nature and Love of It';
+
+  @override
+  String get hkKonuOlum => 'Death, Its Reality and the Last Day';
+
+  @override
+  String get hkKonuAhiret =>
+      'Proofs of the Hereafter, Permanence and the Benefits of Belief in Resurrection';
+
+  @override
+  String get hkKonuGenclik => 'Youth, the Lawful Sphere, Sins and Prohibitions';
+
+  @override
+  String get hkKonuAdalet =>
+      'Justice, Punishment, Reckoning, Reward and Oppression';
+
+  @override
+  String get hkKonuMarifet =>
+      'Knowing and Loving God (Marifatullah - Mahabbatullah)';
+
+  @override
   String get hkIlgiliMetinler => 'Related Risale-i Nur texts';
 
   @override
   String get hkIcerikYok => 'No content to show';
-
-  @override
-  String get hkKonuIman => 'Truths of Faith';
-
-  @override
-  String get hkKonuTevhid => 'Existence and Oneness of God';
-
-  @override
-  String get hkKonuEsma => 'The Beautiful Names';
-
-  @override
-  String get hkKonuKuran => 'The Quran and Its Truths';
-
-  @override
-  String get hkKonuNubuvvet => 'Prophethood and the Prophet Muhammad (pbuh)';
-
-  @override
-  String get hkKonuAhiret => 'Hereafter and Resurrection';
-
-  @override
-  String get hkKonuKader => 'Destiny and Will';
-
-  @override
-  String get hkKonuRuh => 'Spirit, Heart and Self';
-
-  @override
-  String get hkKonuInsan => 'Human and Universe';
-
-  @override
-  String get hkKonuIbadet => 'Prayer and Worship';
-
-  @override
-  String get hkKonuSukur => 'Gratitude, Patience and Trust';
-
-  @override
-  String get hkKonuIhlas => 'Sincerity and Brotherhood';
-
-  @override
-  String get hkKonuGenclik => 'Youth and Morals';
-
-  @override
-  String get hkKonuMusibet => 'Illness, Hardship and Wisdom';
-
-  @override
-  String get hkKonuTabiat => 'Nature and Creation';
 
   @override
   String get hkTefekkurKapisi => 'Door of Reflection';

@@ -1799,55 +1799,179 @@ class AppLocalizationsTr extends AppLocalizations {
       'Bu konuda henüz hakikat dersi yok. Aşağıda bu konuyla ilgili doğrulanmış Risale-i Nur metinleri var.';
 
   @override
+  String get hkKonuAhlak => 'Ahlâk, Edep, Fazilet';
+
+  @override
+  String get hkKonuIrkcilik =>
+      'Irkçılık, Menfi Milliyetçilik, Unsuriyetperverlik';
+
+  @override
+  String get hkKonuZikir => 'Tesbih, Tesbihat, Zikir';
+
+  @override
+  String get hkKonuIstigfar => 'İstiğfar, Tövbe';
+
+  @override
+  String get hkKonuSehadet => 'Kelime-i Şehadet ve Kelime-i Tevhid';
+
+  @override
+  String get hkKonuLisan => 'Lisan, Mecaz, Söz, Temsil, Teşbih, Üslup';
+
+  @override
+  String get hkKonuCesaret => 'Cesaret, Korkaklık, Şecaat';
+
+  @override
+  String get hkKonuNiyet => 'Niyet';
+
+  @override
+  String get hkKonuUmit => 'Ümit, Yeis';
+
+  @override
+  String get hkKonuIctihad => 'İçtihad, Müçtehid, Mezhepler, Fıkhî Meseleler';
+
+  @override
+  String get hkKonuZat => 'Allah’ın Mahiyeti, Ezelî ve Ebedî Oluşu';
+
+  @override
+  String get hkKonuSiyaset => 'Siyaset ve Zararları';
+
+  @override
+  String get hkKonuNubuvvet => 'Nübüvvet, Peygamberlik, Risalet';
+
+  @override
+  String get hkKonuZekat => 'Faiz, Sadaka, Zekât';
+
+  @override
+  String get hkKonuOruc => 'Oruç ve Ramazan-ı Şerif';
+
+  @override
+  String get hkKonuVesvese => 'Desise, Evham, Vehim, Vesvese';
+
+  @override
+  String get hkKonuHaset => 'Gıybet, Gıpta, Haset, İnat';
+
+  @override
+  String get hkKonuHastalik => 'Hastalıklara Bakış';
+
+  @override
+  String get hkKonuMubarekGunler =>
+      'Receb, Şaban, Ramazan, Mübarek Gün ve Geceler';
+
+  @override
+  String get hkKonuPeygamber =>
+      'Hazreti Muhammed (a.s.m.), Manevî Şahsiyeti, Salavat';
+
+  @override
+  String get hkKonuEsma => 'Allah’ın Sıfatları, Şuunatı, Esma Tecellileri';
+
+  @override
+  String get hkKonuIktisat => 'İktisat, İsraf, Kanaat ve Kanaatsizlik';
+
+  @override
+  String get hkKonuCelal => 'Allah’ın Celâli, Cemâli, Kemâli';
+
+  @override
+  String get hkKonuKuran => 'Kur’an-ı Kerim';
+
+  @override
+  String get hkKonuBesmele => 'Besmelenin Ehemmiyeti';
+
+  @override
+  String get hkKonuKader => 'Kader, Kaza, Teslimiyet';
+
+  @override
+  String get hkKonuRisaleNur => 'Risale-i Nur ve Ehemmiyeti';
+
+  @override
+  String get hkKonuHizmet => 'Hizmet-i İmaniye ve Kur’aniye';
+
+  @override
+  String get hkKonuIlimKudret => 'Allah’ın İlmi, İradesi, Kudreti';
+
+  @override
+  String get hkKonuIlim => 'İlim ve Cehalet, Nasihat';
+
+  @override
+  String get hkKonuTevhid => 'Allah’ın Varlığı ve Birliği, Vahdetteki Kolaylık';
+
+  @override
+  String get hkKonuSidk => 'Doğruluk, İftira, Kizb, Sıdk, Yalan';
+
+  @override
+  String get hkKonuSunnet => 'Sünnet-i Seniyye';
+
+  @override
+  String get hkKonuAdaletHikmet => 'Allah’ın Adaleti, Hikmeti, Rububiyeti';
+
+  @override
+  String get hkKonuAnneBaba => 'Anne Baba Hukuku, İhtiyarlık';
+
+  @override
+  String get hkKonuTefekkur => 'Tefekkür';
+
+  @override
+  String get hkKonuIbadet => 'İbadet, Ubudiyet, Kulluk Şuuru';
+
+  @override
+  String get hkKonuUhuvvet => 'Adâvet, İhtilaf, İttihad, Tesanüd, Uhuvvet';
+
+  @override
+  String get hkKonuCennetCehennem => 'Cennet ve Cehennem';
+
+  @override
+  String get hkKonuRahmet => 'Allah’ın Rahmet ve Şefkati, Sanat ve Saltanatı';
+
+  @override
+  String get hkKonuIhlas => 'İhlâs, Rıza-yı İlahî, Riya';
+
+  @override
+  String get hkKonuIman => 'İman ve İntisabın Ehemmiyeti';
+
+  @override
+  String get hkKonuTakva => 'Amel-i Salih ve Takva';
+
+  @override
+  String get hkKonuMusibet => 'Deprem ve Musibetlere Bakış Açısı';
+
+  @override
+  String get hkKonuDua => 'Duanın Ehemmiyeti';
+
+  @override
+  String get hkKonuNamaz => 'Namazın Ehemmiyet ve Gerekliliği';
+
+  @override
+  String get hkKonuEne => 'Ene, Gurur, Kendini Beğenmek, Kibir';
+
+  @override
+  String get hkKonuAile => 'Aile Hayatı ve Kadın';
+
+  @override
+  String get hkKonuSukur => 'Hamd ve Şükür';
+
+  @override
+  String get hkKonuDunya => 'Dünya Hayatı, Mahiyeti, Sevgisi';
+
+  @override
+  String get hkKonuOlum => 'Ölüm ve Hakikati, Kıyamet';
+
+  @override
+  String get hkKonuAhiret => 'Âhiretin İspatı, Beka, Haşre İmanın Faydaları';
+
+  @override
+  String get hkKonuGenclik => 'Gençlik, Helal Daire, Günah ve Haramlar';
+
+  @override
+  String get hkKonuAdalet => 'Adalet, Ceza, Hesap, Mükâfat, Zulüm';
+
+  @override
+  String get hkKonuMarifet =>
+      'Allah’ı Tanımak ve Sevmek (Marifetullah - Muhabbetullah)';
+
+  @override
   String get hkIlgiliMetinler => 'İlgili Risale-i Nur metinleri';
 
   @override
   String get hkIcerikYok => 'Gösterilecek içerik bulunamadı';
-
-  @override
-  String get hkKonuIman => 'İman Hakikatleri';
-
-  @override
-  String get hkKonuTevhid => 'Allah\'ın Varlığı ve Birliği';
-
-  @override
-  String get hkKonuEsma => 'Esmâü\'l-Hüsnâ';
-
-  @override
-  String get hkKonuKuran => 'Kur\'an-ı Kerîm ve Kur\'an Hakikatleri';
-
-  @override
-  String get hkKonuNubuvvet => 'Peygamberlik ve Hz. Muhammed (s.a.v.)';
-
-  @override
-  String get hkKonuAhiret => 'Ahiret ve Haşir';
-
-  @override
-  String get hkKonuKader => 'Kader ve İrade';
-
-  @override
-  String get hkKonuRuh => 'Ruh, Kalp ve Nefis';
-
-  @override
-  String get hkKonuInsan => 'İnsan ve Kâinat';
-
-  @override
-  String get hkKonuIbadet => 'Namaz ve İbadet';
-
-  @override
-  String get hkKonuSukur => 'Şükür, Sabır ve Tevekkül';
-
-  @override
-  String get hkKonuIhlas => 'İhlas ve Uhuvvet';
-
-  @override
-  String get hkKonuGenclik => 'Gençlik ve Ahlak';
-
-  @override
-  String get hkKonuMusibet => 'Hastalık, Musibet ve Hikmet';
-
-  @override
-  String get hkKonuTabiat => 'Tabiat ve Yaratılış';
 
   @override
   String get hkTefekkurKapisi => 'Tefekkür Kapısı';

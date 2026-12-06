@@ -1,10 +1,12 @@
 // Hakikat alt sayfalari: konu, liste, arama, arsiv, kulliyat ve eser detayi.
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/app/hakikat_servisi.dart';
 import 'package:nur_pusulasi/data/hakikat.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
+import '../vecize_kartlari_page.dart';
 import 'hakikat_ortak.dart';
 
 Scaffold _iskelet(String baslik, List<Widget> cocuklar,
@@ -37,6 +39,7 @@ class HakikatKonuPage extends StatelessWidget {
             .where((d) => d.hakikatKonulari.contains(konu))
             .toList();
         final metinler = konuMetinleri(konu, sinir: liste.isEmpty ? 12 : 4);
+        final vecizeler = konuVecizeleri(konu);
         return _iskelet(konuAdi(t, konu), [
           Row(children: [
             HkIkonRozeti(konu.ikon, boyut: 48),
@@ -52,6 +55,22 @@ class HakikatKonuPage extends StatelessWidget {
             HkKart(child: HkBosDurum(t.hkKonuBos))
           else
             for (final d in liste) HakikatSatiri(ders: d),
+          if (vecizeler.isNotEmpty) ...[
+            HkBolumBasligi(t.vmVecizeler),
+            for (final v in vecizeler.take(6)) _VecizeSatiri(vecize: v),
+            if (vecizeler.length > 6)
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton.icon(
+                  icon: const Icon(Icons.chevron_right_rounded),
+                  label: Text('${t.vmDiger} (${vecizeler.length})'),
+                  onPressed: () => Navigator.push(
+                      context,
+                      MaterialPageRoute<void>(
+                          builder: (_) => VecizeListesiPage(konu: konu))),
+                ),
+              ),
+          ],
           if (metinler.isNotEmpty) ...[
             HkBolumBasligi(t.hkIlgiliMetinler),
             for (final m in metinler) RisaleMetinKarti(m),
@@ -60,6 +79,36 @@ class HakikatKonuPage extends StatelessWidget {
       },
     );
   }
+}
+
+class _VecizeSatiri extends StatelessWidget {
+  final ContentItem vecize;
+  const _VecizeSatiri({required this.vecize});
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 10),
+        child: HkKart(
+          padding: const EdgeInsets.all(14),
+          onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute<void>(
+                  builder: (_) => VecizeKartlariPage(vecize: vecize))),
+          child: Row(children: [
+            const Icon(Icons.format_quote_rounded, color: HkRenk.altin),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(vecize.icerik,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                      color: HkRenk.lacivert,
+                      height: 1.4,
+                      fontWeight: FontWeight.w600)),
+            ),
+            const Icon(Icons.chevron_right_rounded),
+          ]),
+        ),
+      );
 }
 
 class HakikatListePage extends StatelessWidget {
@@ -148,7 +197,7 @@ class _HakikatAramaPageState extends State<HakikatAramaPage> {
         ? const <RisaleMetni>[]
         : risaleMetinleri
             .where((m) =>
-                (_konu == null || _konu!.regex.hasMatch(m.latin)) &&
+                (_konu == null || m.konuyaAit(_konu!)) &&
                 aramaEslesir('${m.latin} ${m.kaynak}', q))
             .take(30)
             .toList();

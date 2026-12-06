@@ -85,6 +85,9 @@ void main() {
                 .map((v) => v['latin'] as String),
             ..._oku('assets/content/gunluk_risale.json')
                 .map((v) => v['latin'] as String),
+            // risale.online'dan aynen (tooling/icerik/risale_havuz_cek.js)
+            ..._oku('assets/content/risale_alinti_havuzu.json')
+                .map((v) => v['latin'] as String),
           ];
           for (final m in RegExp('“([^”]+)”').allMatches(d.risalePerspektifi)) {
             expect(dogrulanmis.any((t) => t.contains(m.group(1)!)), isTrue,
