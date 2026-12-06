@@ -25056,5 +25056,555 @@
     "dogru": true
    }
   ]
+ },
+ {
+  "id": "ders_390",
+  "kategori": "ahiret",
+  "baslik": "Aile: Dünyadaki Küçük Cennet",
+  "giris": "İnsan dış dünyada yorulur, kırılır ve hırpalanır; sonra evine döner ve orada nefes alır. Bediüzzaman, aile hayatını insanın dünyadaki en büyük sığınağı olarak anlatır. Fakat bu sığınağın gerçekten huzur vermesi için onu ayakta tutan sevgi ve saygının kalıcı olması gerekir. Bu ders, aile mutluluğunun sırrını ve ahiret inancının bu mutluluğu nasıl ebedî bir beraberliğe dönüştürdüğünü anlatır.",
+  "aciklama": "Kur'an-ı Kerîm aileyi Allah'ın bir âyeti olarak anar: “İçinizden, kendileriyle huzura kavuşacağınız eşler yaratıp; aranızda muhabbet ve rahmet var etmesi, O'nun varlığının belgelerindendir.” Peygamber Efendimiz de şöyle buyurur: “En hayırlınız, ailesine hayırlı davranandır.” Aile, sevgi ve merhametin en canlı okuludur.",
+  "risalePerspektifi": "Bediüzzaman, Gençlik Rehberi'nde yer alan Dokuzuncu Şuâ'da, ahiret inancının dördüncü delilini aile hayatından getirir: “Nev‘-i beşerin hayat-ı dünyeviyesinde en cem‘iyetli merkez ve en esaslı zenberek ve dünyevî saâdet için bir cennet, bir melce’, bir tahassungâh ise, âile hayatıdır.” Ve şöyle ekler: “Ve herkesin hânesi küçük bir dünyasıdır.” Bu küçük dünyanın hayatı ve mutluluğu nelere bağlıdır? “Ve o hânenin ve âile hayatının hayatı ve saâdeti ise, samîmî ve ciddî ve vefâdârâne hürmet ve hakîkî ve şefkatli ve fedâkârâne merhamet ile olabilir.” Eserdeki anlatımın özetine göre, bu samimi saygı ve gerçek merhamet ancak kalıcı bir beraberlik inancıyla mümkündür. Bediüzzaman bu inancı şöyle tarif eder: “bir refâkat ve sermedî bir beraberlik ve hadsiz bir zamanda ve hudûdsuz bir hayâtta birbiriyle pederâne, ferzendâne, kardeşâne, arkadaşâne münâsebetlerin bulunmak fikriyle, akîdesiyle olabilir.” Eşini yalnız birkaç yıllık bir yol arkadaşı gören kişinin sevgisi, onun güzelliği solunca solabilir. Ahirette ebedî bir arkadaşlık bekleyen kişi ise, ihtiyarlığında da eşine aynı vefayla bakar.",
+  "kainattanDelil": "Kuşlar yuvalarını özenle kurar ve yavrularını orada şefkatle besler. Bir ağacın dalları ve yaprakları aynı gövdeden beslenir ve birbirini fırtınadan korur. Arılar kovanlarında uyum içinde yaşar. Kâinattaki bu yuvalar ve beraberlikler, Yaratıcının insana da aile denen bir sığınak hazırladığını ve onu sevgi ile merhametle donattığını gösterir.",
+  "hikmet": "Aile, dünya hayatında bir cennet, bir sığınak ve bir kaledir. Onun mutluluğu, vefalı saygı ve fedakâr merhamete bağlıdır. Bu saygı ve merhamet, ancak ebedî bir beraberlik inancıyla kalıcı olur. Ahiret inancı, aile bağlarını geçici bir anlaşmadan ebedî bir dostluğa dönüştürür.",
+  "kendimize": "Evimde vefalı bir saygı ve fedakâr bir merhamet var mı? Aile fertlerime yalnız dünyadaki bir yol arkadaşı gibi mi, yoksa ebedî bir dost gibi mi bakıyorum? Evimi küçük bir cennete dönüştürmek için bugün ne yaptım?",
+  "hayat": "Bugün aile fertlerimizden birine içten bir teşekkür etmek, bir yükünü hafifletmek bu dersin uygulamasıdır. Birlikte bir sofraya oturup kısa bir dua etmek ve ahirette de beraber olmayı Rabbimizden dilemek aile bağını güçlendirir.",
+  "ders": "Aile hayatı, dünyevî saadet için bir cennet, bir melce ve bir tahassungâhtır. Onun saadeti vefalı hürmet ve fedakâr merhametle, bunlar da ebedî bir beraberlik inancıyla olur.",
+  "tefekkurSorusu": "Bugün evimdeki saygı ve merhamete ne kattım?",
+  "dua": {
+   "arapca": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+   "okunus": "Rabbenâ heb lenâ min ezvâcinâ vezurrıyyâtinâ kurrate e'yunin ve-ic'alnâ lilmuttekîne imâmen",
+   "anlam": "Ve onlar ki: «Ey Rabbimiz! Bize gözümüzü aydınlatacak eşler ve zürriyetler bağışla ve bizi takva sahiplerine önder kıl» derler.",
+   "kaynak": "Furkân, 25/74"
+  },
+  "konular": [
+   "aile",
+   "ahiret",
+   "rahmet"
+  ],
+  "kavramlar": [
+   "Aile Hayatı",
+   "Melce",
+   "Hürmet",
+   "Merhamet",
+   "Ebedî Refakat"
+  ],
+  "kaynaklar": [
+   "Rûm, 30/21",
+   "İbn Mâce, Nikâh, 50",
+   "Bediüzzaman Said Nursî, Gençlik Rehberi, Dokuzuncu Şuâ, Dördüncü Delil"
+  ],
+  "sinav": [
+   {
+    "soru": "Dokuzuncu Şuâ'ya göre dünyevî saadet için bir cennet ve melce nedir?",
+    "secenekler": [
+     "Ticaret",
+     "Aile hayatı",
+     "Seyahat",
+     "Şöhret"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Aile hayatının saadeti neye bağlıdır?",
+    "secenekler": [
+     "Zenginliğe",
+     "Vefalı hürmet ve fedakâr merhamete",
+     "Büyük bir eve",
+     "Çok gezmeye"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre eşler arasındaki muhabbet ve rahmet Allah'ın âyetlerindendir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre herkesin hanesi küçük bir dünyasıdır.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_391",
+  "kategori": "nefis",
+  "baslik": "Anne Babaya Hürmet Allah Hesabınadır",
+  "giris": "Anne baba, çocuklarının kendilerinden daha iyi olmasını isteyen tek insanlardır. Kimse başkasının kendisini geçmesini istemezken, bir baba evladının kendinden üstün olmasına sevinir. Bediüzzaman, aile içindeki sevgileri Allah'ın rahmetiyle ilişkilendirir. Bu ders, anne babaya saygının ve evlat sevgisinin nasıl birer ibadete dönüştüğünü ve anne babaya isyanın neden insanlığı bozan bir suç olduğunu anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, Allah'a ibadetin hemen ardından anne babaya iyiliği emreder: “Rabbin, yalnız Kendisine tapmanızı ve ana babaya iyilik etmeyi buyurmuştur.” Devamında onlara “Öf” bile denmemesini emreder. Peygamber Efendimiz de “Rabbin hoşnutluğu anne babanın hoşnutluğuna bağlıdır.” buyurur.",
+  "risalePerspektifi": "Bediüzzaman, Sözler'in Otuz İkinci Söz'ünde, meşru sevgilerin Allah sevgisine nasıl bağlandığını anlatır. Anne baba sevgisi hakkında şöyle der: “Hem peder ve vâlideyi şefkat ile techîz eden ve seni onların merhametli elleriyle terbiye ettiren hikmet ve rahmet hesabına onlara hürmet ve muhabbet, Cenâb-ı Hakk’ın muhabbetine âittir.” Eserdeki anlatımın özetine göre, anne babanın çocuğa olan sevgisi, onları bu sevgiyle donatan Rahmet'in bir tecellisidir. Baba ile evlat arasında fıtrî bir çekişme sebebi yoktur: “Mâdem peder kimseyi değil, yalnız veledinin kendinden daha ziyâde iyi olmasını ister.” Bu yüzden evladın babasına karşı hak davası açması yersizdir: “Veledin hakkı yoktur ki, pederine karşı hak da‘vâ etsin.” Ve ağır bir hüküm verilir: “Demek pederine isyan eden ve onu rencîde eden, insan bozması bir canavardır.” Evlat sevgisi de Allah hesabına olmalıdır: “Evlâdlarını, o Zât-ı Rahîm-i Kerîm’in hediyeleri olduğu için kemâl-i şefkat ve merhamet ile sevmek ve muhâfaza etmek, yine Hakk’a âittir.” Böylece aile içindeki her sevgi, Allah'ın rahmetini tanımaya açılan bir pencere olur.",
+  "kainattanDelil": "Kuş, yavrusunu beslemek için kendisi aç kalır; yavrusuna yaklaşan tehlikeye karşı kendini siper eder. Bir inek buzağısına sütünü verir, bir tavuk civcivlerini kanatlarının altına alır. Bu şefkat, hayvanların kendi icadı değildir. Kâinattaki bu anne babalar, onları şefkatle donatan Rahîm'in rahmetini gösterir.",
+  "hikmet": "Anne babanın şefkati, Allah'ın rahmetinin bir yansımasıdır; onlara saygı, o rahmete teşekkürdür. Anne baba evladının kendilerinden iyi olmasını isteyen tek kimselerdir. Onlara isyan etmek, insanlığı bozmaktır. Evlat da Allah'ın bir hediyesi ve emanetidir.",
+  "kendimize": "Anne babama karşı sesimi yükselttiğim ya da onları kırdığım oldu mu? Onların bana gösterdiği şefkatin arkasındaki rahmeti düşünüyor muyum? Evlatlarımı ya da küçüklerimi Allah'ın emaneti olarak görüyor muyum?",
+  "hayat": "Bugün anne babamızı aramak, ziyaret etmek ya da hayatta değillerse onlar için dua edip bir hayır yapmak bu dersin uygulamasıdır. Onlara karşı sesimizi alçaltmak ve küçük bir isteklerini hemen yerine getirmek de hürmetin güzel bir ifadesidir.",
+  "ders": "Anne babaya hürmet ve muhabbet, onları şefkatle donatan rahmet hesabına Allah'ın muhabbetine aittir. Pederine isyan eden ve onu rencide eden insan bozması bir canavardır.",
+  "tefekkurSorusu": "Bugün anne babamın hakkını nasıl gözettim?",
+  "dua": {
+   "arapca": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+   "okunus": "Rabbi irhamhumâ kemâ rabbeyânî sağîr",
+   "anlam": "İkisine de acıyarak tevazu kanatlarını indir. Ve şöyle de: «Ey Rabbim! Onların beni küçükten terbiye edip yetiştirdikleri gibi, sen de kendilerine merhamet et.»",
+   "kaynak": "İsrâ, 17/24"
+  },
+  "konular": [
+   "anneBaba",
+   "aile",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Valideyn",
+   "Hürmet",
+   "Şefkat",
+   "Evlat",
+   "Muhabbet-i Meşrua"
+  ],
+  "kaynaklar": [
+   "İsrâ, 17/23",
+   "Tirmizî, Birr, 3",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre anne babaya hürmet ve muhabbet kimin muhabbetine aittir?",
+    "secenekler": [
+     "Yalnız insanların",
+     "Cenâb-ı Hakk'ın",
+     "Toplumun",
+     "Kimsenin"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre baba evladı için ne ister?",
+    "secenekler": [
+     "Kendinden aşağı olmasını",
+     "Kendinden daha iyi olmasını",
+     "Hiçbir şey istemez",
+     "Ona benzememesini"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre anne babaya 'Öf' bile denmemelidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre evladın babasına karşı hak dava etme hakkı vardır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_392",
+  "kategori": "ahiret",
+  "baslik": "Vefat Eden Masum Yavrular",
+  "giris": "Bir anne babanın başına gelebilecek en ağır acılardan biri, çocuğunu kaybetmektir. Böyle bir acı karşısında kelimeler yetersiz kalır. Bediüzzaman, çocuğu vefat eden bir kardeşine yazdığı mektupta, bu acıya iman nazarıyla bakmayı öğretir. Bu ders, vefat eden masum çocukların akıbetini, anne babanın tesellisini ve bu ayrılığın aslında ebedî bir kavuşmanın başlangıcı olduğunu anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, iman eden ailelerin ahirette bir araya geleceğini müjdeler: “İnanan, soyları da inançta kendilerine uyan kimselere soylarını da katarız.” Peygamber Efendimiz de şöyle buyurur: “Başına bir sıkıntı gelecek olursa ona da sabreder, onun için bu da hayır olur.” Mümin için acı da sabırla hayra dönüşür.",
+  "risalePerspektifi": "Bediüzzaman, Mektûbât'ın On Yedinci Mektub'unda çocuğu vefat eden kardeşine şöyle teselli verir: “İşte bu temsîl gibi, azîz kardeşim, senin gibi mü’minlerin evlâdları vefât ettikleri vakit, şöyle düşünmeli ki: şu çocuk ma‘sûmdur.” Eserdeki anlatımın özetine göre, o çocuğun Yaratıcısı Rahîm ve Kerîm'dir; onu anne babanın eksik terbiyesi ve şefkati yerine, kendi kâmil rahmetine almıştır. Dünyanın sıkıntılı zindanından çıkarıp cennete göndermiştir. Anne babanın kaybı da aslında bir kazançtır: “Çünki dünyada kalsa idi, on senelik muvakkat elemle karışık bir evlâd muhabbeti te’mîn edecekti.” Oysa vefatıyla durum değişmiştir: “Fakat vefâtıyla ebedî cennette on milyon sene, bana evlâd muhabbetine medâr ve saâdet-i ebediyeye vesîle ve bir şefâatçi hükmüne geçer.” Mektubun başka bir yerinde, vefat eden masum çocukların ahirette ebedî bir sevinç kaynağı olacakları anlatılır: “giden peder ve vâlidelerinin kucaklarında ebedî medâr-ı sürûrları olacaklarını..” Bu teselli, acıyı inkâr etmez; fakat onu ümitle sarar. Ayrılık geçicidir, kavuşma ise ebedîdir.",
+  "kainattanDelil": "Bahçıvan, bir fidanı küçük saksıdan alıp geniş ve verimli bir bahçeye diker; fidanın sahibi buna üzülmez, sevinir. Tohum toprağa gömülür, fakat kaybolmaz; daha güzel bir şekilde yeniden çıkar. Kâinattaki bu nakiller, masum bir yavrunun da daha güzel bir yurda taşındığını anlatır.",
+  "hikmet": "Vefat eden masum çocuklar, rahmetin kucağına alınmıştır; onlar cennette anne babalarını bekleyen birer şefaatçidir. Dünyada kısa ve acıyla karışık bir sevgi yerine, ahirette ebedî bir sevgi ve kavuşma vardır. Sabır, bu acıyı hayra çevirir. Ayrılık geçici, buluşma ebedîdir.",
+  "kendimize": "Bir kaybı yaşadığımda ona iman nazarıyla bakabiliyor muyum? Acı çeken bir anne babaya nasıl teselli veriyorum? Sevdiklerimi Allah'ın emaneti olarak görüyor muyum?",
+  "hayat": "Bugün evladını ya da bir yakınını kaybetmiş birini ziyaret etmek, ona sıcak bir söz söylemek bu dersin uygulamasıdır. Vefat etmiş yakınlarımız için Fâtiha okuyup bir sadaka vermek de onlarla bağımızı canlı tutar.",
+  "ders": "Vefat eden mümin çocuğu masumdur; Rahîm olan Yaratıcısı onu kâmil rahmetine almıştır. Dünyada kısa bir evlat muhabbeti yerine, ahirette ebedî bir muhabbete ve şefaate vesile olur.",
+  "tefekkurSorusu": "Kaybettiğim sevdiklerimi Allah'ın rahmetine emanet edebiliyor muyum?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "aile",
+   "olum",
+   "musibet"
+  ],
+  "kavramlar": [
+   "Masumiyet",
+   "Teselli",
+   "Şefaat",
+   "Saadet-i Ebediye",
+   "Sabır"
+  ],
+  "kaynaklar": [
+   "Tûr, 52/21",
+   "Müslim, Zühd ve rekâik, 64",
+   "Bediüzzaman Said Nursî, Mektûbât, On Yedinci Mektub"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Mektub'a göre vefat eden mümin çocuğu nasıl düşünülmelidir?",
+    "secenekler": [
+     "Kaybolmuş",
+     "Masum ve rahmete alınmış",
+     "Unutulmuş",
+     "Cezalandırılmış"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Vefat eden çocuk ahirette anne babası için neye vesile olur?",
+    "secenekler": [
+     "Ebedî bir muhabbete ve şefaate",
+     "Hiçbir şeye",
+     "Sadece üzüntüye",
+     "Yalnız hatıraya"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre iman eden ailelerin soyları ahirette onlara katılır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre vefat eden masum çocuklar ahirette anne babalarına sevinç kaynağı olur.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_393",
+  "kategori": "nefis",
+  "baslik": "Annenin Şefkat Kahramanlığı",
+  "giris": "Bir anne, çocuğunu kurtarmak için hiç düşünmeden kendini tehlikeye atar ve bunun karşılığında hiçbir şey istemez. Bediüzzaman bu davranışta büyük bir kahramanlık ve gerçek bir ihlas görür. Bu ders, annelerin fıtratındaki fedakârlığı, bu şefkatin değerini ve onun yalnız dünya için değil, ahiret için de kullanılması gerektiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, annenin fedakârlığını özellikle hatırlatır: “Annesi onu, güçsüzlükten güçsüzlüğe uğrayarak karnında taşımıştı.” Âyet devamında “Bana ve ana babana şükret” der. Peygamber Efendimiz de şöyle buyurur: “Hiçbir anne baba, çocuğuna güzel terbiyeden daha kıymetli bir bağışta bulunmamıştır.”",
+  "risalePerspektifi": "Bediüzzaman, Hanımlar Rehberi'nde kadınlara hitap ettiği bölümde annelik şefkatini şöyle değerlendirir: “Bu şefkatteki fedâkârlık, hakîkî bir ihlâs ve mukābelesiz bir fedâkârlık ma‘nâsını ifade ettiğinden, şimdi bu zamanda pek çok ehemmiyeti var.” Bu şefkatin gücünü şöyle anlatır: “Evet bir vâlide veledini tehlikeden kurtarmak için hiç bir ücret istemeden ruhunu fedâ etmesi ve hakîkî bir ihlâs ile vazîfe-i fıtriyesi i‘tibâriyle kendini evlâdına kurban etmesi gösteriyor ki ؛ hanımlarda gāyet yüksek bir kahramanlık var.” Fakat bu değerli seciye bazen yanlış kullanılır. Bediüzzaman bunun bir örneğini verir: “O şefkatli vâlide, çocuğunun hayât-ı dünyeviyede tehlikeye girmemesi ve istifâde ve fâide görmesi için her fedâkârlığı nazara alır, öyle terbiye eder.” Eserdeki anlatımın özetine göre, aynı anne çocuğunun ahiretini kurtaracak terbiyeyi ihmal ederse, şefkat eksik kalır. Böyle yetişen çocuk da annesinin hakkını lâyıkıyla ödeyemez: “Dünyada da terbiye-i İslâmiyeyi tam almadığı için vâlidesinin hârika şefkatinin hakkına karşı lâyıkıyla mukābele edemez.” Gerçek şefkat, çocuğun hem dünyasını hem ahiretini düşünmektir.",
+  "kainattanDelil": "Tavuk, civcivlerini korumak için kendinden çok büyük bir hayvana bile saldırır. Kuş, yavrusunun ağzına yiyeceği koyar ve kendisi aç kalır. Ana arı, kovanın devamı için durmadan çalışır. Kâinattaki bu karşılıksız fedakârlıklar, annelere verilen şefkatin Rahîm olan Allah'ın bir hediyesi olduğunu gösterir.",
+  "hikmet": "Annelik şefkati, karşılık beklemeyen bir fedakârlık ve gerçek bir ihlastır. Bu kahramanlık, çocuğun yalnız dünyasını değil ahiretini de kurtarmaya yöneltilmelidir. İmanla terbiye edilen çocuk, anne babasının hakkını gözetir. Gerçek şefkat, ebedî hayatı da düşünür.",
+  "kendimize": "Annemin benim için yaptığı karşılıksız fedakârlıkları hatırlıyor muyum? Onun hakkını ödemek için neler yapıyorum? Çocuklarımı ya da küçüklerimi yalnız dünyaya mı, ahirete de mi hazırlıyorum?",
+  "hayat": "Bugün annemizi arayıp ona teşekkür etmek ya da hayatta değilse onun için dua edip bir sadaka vermek bu dersin uygulamasıdır. Bir çocuğa kısa bir dua ya da bir sure öğretmek de şefkati ahirete yöneltmenin güzel bir yoludur.",
+  "ders": "Validenin evladı için ücretsiz ruhunu feda etmesi, hakiki bir ihlas ve yüksek bir kahramanlıktır. Şefkat, çocuğun yalnız dünyasını değil ahiretini de kurtaracak terbiyeye yöneltilmelidir.",
+  "tefekkurSorusu": "Bugün annemin şefkatinin hakkını nasıl gözettim?",
+  "dua": {
+   "arapca": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+   "okunus": "Rabbi irhamhumâ kemâ rabbeyânî sağîr",
+   "anlam": "İkisine de acıyarak tevazu kanatlarını indir. Ve şöyle de: «Ey Rabbim! Onların beni küçükten terbiye edip yetiştirdikleri gibi, sen de kendilerine merhamet et.»",
+   "kaynak": "İsrâ, 17/24"
+  },
+  "konular": [
+   "anneBaba",
+   "ihlas",
+   "aile"
+  ],
+  "kavramlar": [
+   "Şefkat",
+   "Fedakârlık",
+   "Hakiki İhlas",
+   "Terbiye-i İslâmiye",
+   "Valide"
+  ],
+  "kaynaklar": [
+   "Lokmân, 31/14",
+   "Tirmizî, Birr ve sıla, 33",
+   "Bediüzzaman Said Nursî, Hanımlar Rehberi, Birinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Bediüzzaman'a göre validenin evladı için ruhunu feda etmesi neyi gösterir?",
+    "secenekler": [
+     "Bir zaafı",
+     "Yüksek bir kahramanlığı ve hakiki ihlası",
+     "Bir alışkanlığı",
+     "Bir menfaati"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Terbiye-i İslâmiyeyi tam almayan çocuk ne yapamaz?",
+    "secenekler": [
+     "Okula gidemez",
+     "Validesinin şefkatinin hakkına lâyıkıyla mukabele edemez",
+     "Çalışamaz",
+     "Konuşamaz"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre anne çocuğunu güçsüzlükten güçsüzlüğe uğrayarak taşımıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre annelik şefkati bir ücret karşılığında yapılır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_394",
+  "kategori": "nefis",
+  "baslik": "Hastalık Ömrü Uzatır",
+  "giris": "Sağlıklı ve rahat günler su gibi akıp gider; hasta yatağında geçen bir saat ise bitmek bilmez. Bediüzzaman, bu durumu bir kayıp değil, bir kazanç olarak okur. Hastalara yazdığı risalede, hastalığın ömrü nasıl bereketlendirdiğini ve dakikaları nasıl ibadete dönüştürdüğünü anlatır. Bu ders, hastalığa şikâyet yerine şükür gözüyle bakmayı öğretir.",
+  "aciklama": "Kur'an-ı Kerîm, Hz. İbrahim'in diliyle şöyle der: “Hasta olduğumda bana O şifa verir.” Hz. Eyyub da hastalığında Rabbine şöyle yalvarmıştır: “Başıma bir bela geldi, (Sana sığındım), Sen merhametlilerin merhametlisisin” Hastalık, kulu Rabbine yönelten bir kapıdır.",
+  "risalePerspektifi": "Bediüzzaman, Lem'alar'ın Yirmi Beşinci Lem'a'sında hastalara yirmi beş deva sunar. Birinci Deva'da şöyle başlar: “Senin hastalığın sana derd değil, belki bir nevi‘ devâdır.” Eserdeki anlatımın özetine göre, ömür bir sermayedir ve rahatlık içinde gaflete düşen insan bu sermayeyi boşa harcar. Hastalık ise ömrün hızla akmasını engeller: “Hastalık, senin o sermayeni büyük kârlarla meyvedâr ediyor.” Dördüncü Deva'da bu kazancın ibadet yönünü gösterir: “Senin bu hastalığın, senin ömür dakikalarını birer sâat ibâdet hükmüne getirebilir.” İki çeşit ibadet vardır: Biri namaz ve dua gibi bilinen ibadetlerdir. Öbürü ise şöyle tarif edilir: “Diğeri menfî ibâdetlerdir ki, hastalıklar, musîbetler vâsıtasıyla musîbetzede aczini ve za‘fını hisseder.” Bu hissediş, kulu Rabbine sığınmaya götürür. Bediüzzaman şöyle bir sonuç çıkarır: “Senin bir dakîka ömrünü bin dakîka hükmüne getirip, sana uzun bir ömrü kazandıran hastalıktan teşekkî değil, teşekkür et.” Hastalık, gaflet uykusundan uyandıran bir mürşittir: “İşte bu hastalık bu nokta-i nazardan hiç aldatmaz bir nâsih ve îkāz edici bir mürşiddir.”",
+  "kainattanDelil": "Kışın yapraklarını döken ağaç, o dinlenme mevsiminde köklerini güçlendirir. Toprağa düşen tohum karanlıkta beklerken filizlenmeye hazırlanır. Yağmurlu günler tarlaya bereket getirir. Kâinattaki bu zor görünen mevsimler, hastalığın da ruh için bir hazırlık ve bereket zamanı olduğunu anlatır.",
+  "hikmet": "Hastalık, ömrü uzatan ve dakikaları ibadete çeviren bir fırsattır. Hasta, aczini ve zayıflığını hissederek Rabbine yönelir; bu da menfi bir ibadettir. Sağlık gaflet verebilir; hastalık ise uyandırır. Bu yüzden hastalığa şikâyetle değil, şükürle bakmak gerekir.",
+  "kendimize": "Hastalandığımda ilk tepkim şikâyet mi, dua mı? Sağlıklı günlerimde gaflete düştüğüm zamanlar var mı? Hastalık günlerimi Rabbime yaklaşma fırsatı olarak görebiliyor muyum?",
+  "hayat": "Bugün hasta bir yakınımızı ziyaret edip ona hastalığın sevabını hatırlatmak bu dersin uygulamasıdır. Kendimiz rahatsızsak, şikâyet yerine 'Elhamdülillah' deyip hastalık günlerimizi dua ve zikirle değerlendirmek de bu dersi yaşamaktır.",
+  "ders": "Hastalık bir dert değil, bir nevi devadır; ömür sermayesini kârlarla meyvedar eder. Hastalık, ömür dakikalarını birer saat ibadet hükmüne getirir; ondan teşekki değil, teşekkür lâzımdır.",
+  "tefekkurSorusu": "Son hastalığımda Rabbime ne kadar yaklaştım?",
+  "dua": {
+   "arapca": "أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "okunus": "Ennî messeniye d-duru ve-ente erhamu r-râhımîn",
+   "anlam": "Eyyûb da: «Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin» diye Rabbine nida etti.",
+   "kaynak": "Enbiyâ, 21/83"
+  },
+  "konular": [
+   "hastalik",
+   "ibadet",
+   "sukur"
+  ],
+  "kavramlar": [
+   "Deva",
+   "Menfi İbadet",
+   "Acz",
+   "Ömür Sermayesi",
+   "Mürşit"
+  ],
+  "kaynaklar": [
+   "Şuarâ, 26/80",
+   "Enbiyâ, 21/83",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a, Birinci ve Dördüncü Deva"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre hastalık hastaya nedir?",
+    "secenekler": [
+     "Sadece bir dert",
+     "Bir nevi deva",
+     "Bir ceza",
+     "Bir tesadüf"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Menfi ibadet nasıl gerçekleşir?",
+    "secenekler": [
+     "Hastalık ve musibetle aczini ve zaafını hissederek",
+     "Çok yemek yiyerek",
+     "Uyuyarak",
+     "Şikâyet ederek"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyette Hz. İbrahim 'Hasta olduğumda bana O şifa verir' der.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre hastalıktan teşekki etmek gerekir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_395",
+  "kategori": "nefis",
+  "baslik": "Hastalıkla Şâfî İsmini Tanımak",
+  "giris": "Usta bir terzi, bir modelin üzerinde elbiseyi keser, kısaltır, değiştirir; model biraz yorulur ama sonunda güzel bir elbise giyer. Bediüzzaman, insanın bedenini de böyle bir elbiseye benzetir. Bu ders, hastalığın Allah'ın güzel isimlerini nasıl gösterdiğini ve özellikle gençlerin hastalık vesilesiyle nasıl uyanabildiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, Hz. İbrahim'in Rabbini tanıtırken söylediği sözleri aktarır: “Beni yediren de, içiren de O'dur. Hasta olduğumda bana O şifa verir.” Rızık veren Rezzâk ile şifa veren Şâfî aynı Rabdir. Açlık rızkın, hastalık da şifanın kıymetini ve Sahibini tanıtır.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Beşinci Lem'a'nın Beşinci Deva'sında şu misali verir: Zengin ve usta bir sanatkâr, sanatını göstermek için ücret karşılığında fakir bir adama modellik yaptırır; ona süslü bir elbise giydirip keser, kısaltır, değiştirir. Adamın 'Bana zahmet veriyorsun' diye itiraz etmeye hakkı yoktur. Ardından şöyle der: “İşte aynen bu misâl gibi, Sâni‘-i Zülcelâl sana ey hasta!” Eserdeki anlatımın özetine göre, Allah, göz, kulak, akıl ve kalp gibi duygularla süslediği beden elbisesini, isimlerinin nakışlarını göstermek için çeşitli hâllere sokar. Bu yüzden şöyle tavsiye eder: “Sen açlıkla onun Rezzâk ismini tanıdığın gibi, Şâfî ismini de hastalığınla bil.” Hastalığın perdesi arkasında güzellikler vardır: “Elemler, musîbetler bir kısım esmâsının ahkâmını gösterdikleri için, onlarda hikmetten lem‘alar ve rahmetten şuâ‘lar ve o şuâât içinde çok güzellikler bulunuyor.” Bediüzzaman, gençlerle ilgili bir gözlemini de paylaşır: “Dikkat ettim, hangi hastalıklı genci gördüm ise, sâir gençlere nisbeten âhiretini düşünmeye başlıyor.” Hastalık, gençliğin gafletine bir uyanış kapısı açar.",
+  "kainattanDelil": "Bir ressam aynı tuvali defalarca boyar ve her seferinde yeni bir güzellik ortaya çıkarır. Bir heykeltıraş taşı yontarken onu kırmaz, güzelleştirir. Kış ağacı soyar ama bahar ona yeni yapraklar giydirir. Kâinattaki bu değişimler, her hâlin ayrı bir ismin tecellisi olduğunu gösterir.",
+  "hikmet": "Beden, Allah'ın isimlerinin nakışlarını gösteren bir elbisedir. Hastalık, Şâfî ismini tanıtan bir öğretmendir. Musibetlerin perdesi arkasında hikmet ve rahmet ışıkları vardır. Gençlikte gelen bir hastalık, gafletten uyanıp ahireti düşünmeye vesile olabilir.",
+  "kendimize": "Hastalık günlerimde Şâfî ismini düşündüm mü? Sağlığımın değerini ancak hastalandığımda mı fark ediyorum? Gençliğimin gafletini uyandıran bir hatırlatıcıya kulak veriyor muyum?",
+  "hayat": "Bugün 'Yâ Şâfî' ismini anlamını düşünerek birkaç kez zikretmek bu dersin uygulamasıdır. Hasta bir genci ziyaret edip ona moral vermek ve hastalığın bir uyanış fırsatı olabileceğini nazikçe hatırlatmak da güzel bir iyiliktir.",
+  "ders": "Açlıkla Rezzâk ismini tanıdığın gibi hastalıkla Şâfî ismini de tanı. Elem ve musibetlerde hikmetten lem'alar ve rahmetten şualar vardır; hastalık gençleri ahireti düşünmeye sevk eder.",
+  "tefekkurSorusu": "Bugün hangi hâlimde Allah'ın bir ismini tanıdım?",
+  "dua": {
+   "arapca": "بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ وَعَيْنِ حَاسِدٍ بِاسْمِ اللَّهِ أَرْقِيكَ وَاللَّهُ يَشْفِيكَ",
+   "okunus": "Bismillâhi erkîke min külli şey'in yü'zîke min şerri külli nefsin ve‘ayni hâsidin bismillâhi erkîke ve'llâhu yeşfîk",
+   "anlam": "Allah'ın adıyla sana okuyorum; sana eziyet veren her şeyden, her kötü nefsin ve her hasetçi gözün şerrinden (seni Allah'a sığındırıyorum). Allah'ın adıyla sana okuyorum; Allah sana şifa versin.",
+   "kaynak": "Tirmizî, 972"
+  },
+  "konular": [
+   "hastalik",
+   "esma",
+   "genclik"
+  ],
+  "kavramlar": [
+   "Şâfî",
+   "Rezzâk",
+   "Esma-i Hüsna",
+   "Cisim Gömleği",
+   "İhsan-ı İlâhî"
+  ],
+  "kaynaklar": [
+   "Şuarâ, 26/80",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a, Beşinci Deva"
+  ],
+  "sinav": [
+   {
+    "soru": "Beşinci Deva'ya göre hastalıkla hangi isim tanınır?",
+    "secenekler": [
+     "Rezzâk",
+     "Şâfî",
+     "Kahhâr",
+     "Hâfız"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'ın gözlemine göre hastalıklı gençler ne yapmaya başlar?",
+    "secenekler": [
+     "Ahiretini düşünmeye",
+     "Daha çok eğlenmeye",
+     "Dünyaya daha çok bağlanmaya",
+     "Hiçbir şey değişmez"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyette Hz. İbrahim yediren ve şifa verenin Allah olduğunu söyler.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre musibetlerin arkasında hiçbir güzellik yoktur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_396",
+  "kategori": "nefis",
+  "baslik": "Karanlık Olmasa Işık Bilinmez",
+  "giris": "Başımız ağrımadığı sürece başımızın sağlığını, midemiz bozulmadığı sürece midemizin rahatlığını fark etmeyiz. Nimet, kaybolma ihtimaliyle birlikte değer kazanır. Bediüzzaman, sağlığının lezzetini kaybettiği için üzülen hastaya, hastalığın aslında sağlık nimetini tanıttığını söyler. Bu ders, zıtlıkların nimetleri nasıl gösterdiğini ve hastalığın şükre nasıl kapı açtığını anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, insanın ömrünün Allah'ın elinde olduğunu bildirir: “Hiçbir kimse Allah'ın izni olmadan ölmez; o, belli bir vakte bağlanmıştır.” Âyetin sonunda ise şöyle buyrulur: “Şükredenlerin mükafatını vereceğiz.” Sağlık da hastalık da O'nun takdiriyledir; şükreden kul her iki hâlde de kazançlıdır.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Beşinci Lem'a'nın Yedinci Deva'sında hastaya şöyle seslenir: “Ey sıhhatinin lezzetini kaybeden hasta!” Ve ona şu müjdeyi verir: “Senin hastalığın, sıhhatindeki ni‘met-i İlâhiyenin lezzetini kaçırmıyor.” Eserdeki anlatımın özetine göre, hastalık sağlığın lezzetini kaçırmaz; aksine onu tattırır ve artırır. Çünkü eşyanın değeri zıtlarıyla anlaşılır. Allah'ın insanı nimetlerini tatmak için nice duygularla donatması, onu daima şükre sevk etmek istediğini gösterir: “Elbette sıhhat ve âfiyeti verdiği gibi, hastalıkları, illetleri, derdleri de verecektir.” Ardından hastaya bir soru sorar: “Senden soruyorum: bu hastalık senin başında veya elinde veya midende olmasa idi, sen başının, elinin, midenin sıhhatindeki lezzetli ve zevkli ni‘met-i İlâhiyeyi hissedip şükreder mi idin?” Cevabı da açıktır: “belki şuûrsuz o sıhhati, gafletle sefâhete sarf edecektin.” Hastalık, sağlığın kıymetini bildiren bir öğretmendir. O, nimeti hissettirir ve kulun dilini şükre açar.",
+  "kainattanDelil": "Gece olmasaydı gündüzün aydınlığının kıymeti anlaşılmazdı. Kış olmasaydı baharın sevinci bilinmezdi. Susuzluk olmasaydı suyun lezzeti tadılmazdı. Kâinattaki bu zıtlıklar, her nimetin kıymetinin onun yokluğu tadılınca anlaşıldığını ve Yaratıcının insanı şükre sevk etmek istediğini gösterir.",
+  "hikmet": "Nimetler zıtlarıyla bilinir; karanlık olmasa ışık, hastalık olmasa sağlık tam anlaşılmaz. Hastalık, sağlığın lezzetini kaçırmaz; aksine onu tattırır. Gafletle geçen sağlık israf olur; hastalıkla uyanan şükür ise kazançtır. Ömür, Allah'ın takdiriyle belirlenmiştir.",
+  "kendimize": "Sağlıklı olduğum her organım için ne zaman şükrettim? Sağlığımı gaflet içinde harcadığım oluyor mu? Bir rahatsızlık bana hangi nimetin kıymetini hatırlattı?",
+  "hayat": "Bugün vücudumuzun sağlıklı her organını tek tek düşünerek şükretmek bu dersin uygulamasıdır. Sağlığımızın bir kısmını hasta birine yardım ederek ya da bir hayır işinde kullanarak şükrü fiile dökebiliriz.",
+  "ders": "Hastalık, sıhhatteki nimetin lezzetini kaçırmaz; onu tattırır. Hastalık olmasa sıhhatin lezzetini hissedip şükretmeyecek, belki onu gafletle sefahete sarf edecektik.",
+  "tefekkurSorusu": "Bugün hangi sağlıklı organım için şükretmeyi unuttum?",
+  "dua": {
+   "arapca": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+   "okunus": "Es'elü'llâha'l-azîme rabbe'l-arşi'l-azîmi en yeşfiyek",
+   "anlam": "Büyük Arş'ın Rabbi olan yüce Allah'tan sana şifa vermesini dilerim.",
+   "kaynak": "Ebû Dâvûd, 3106"
+  },
+  "konular": [
+   "hastalik",
+   "sukur",
+   "kader"
+  ],
+  "kavramlar": [
+   "Sıhhat",
+   "Nimet-i İlâhiye",
+   "Zıtlık",
+   "Şükür",
+   "Gaflet"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/145",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a, Yedinci Deva"
+  ],
+  "sinav": [
+   {
+    "soru": "Yedinci Deva'ya göre hastalık sıhhatin lezzetine ne yapar?",
+    "secenekler": [
+     "Onu kaçırır",
+     "Onu tattırır ve hissettirir",
+     "Onu yok eder",
+     "Ona etkisi yoktur"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Hastalık olmasaydı sıhhat nasıl sarf edilebilirdi?",
+    "secenekler": [
+     "Hep şükürle",
+     "Gafletle sefahete",
+     "İbadetle",
+     "Hizmetle"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre hiçbir kimse Allah'ın izni olmadan ölmez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Allah yalnız sıhhat verir, hastalık vermez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_397",
+  "kategori": "nefis",
+  "baslik": "Merak Hastalığı On Kat Büyütür",
+  "giris": "Bazen hastalığın kendisinden çok, ona dair kaygılar insanı yıpratır. Bir belirtiden en kötü sonuçlar çıkarılır, geceler endişeyle geçer. Bediüzzaman, bu kaygının hastalığı nasıl büyüttüğünü ve tevekkülün onu nasıl küçülttüğünü anlatır. Bu ders, vehim ve merakın zararını, ecelin takdir edilmiş olduğunu ve teslimiyetin şifaya nasıl yardım ettiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle bildirir: “Hiçbir kimse Allah'ın izni olmadan ölmez; o, belli bir vakte bağlanmıştır.” Ecel belirlenmişse, hastalığın her belirtisinden ölüm korkusu çıkarmak yersizdir. Peygamber Efendimiz de şöyle dua ederdi: “Allah'ım! Kederden, üzüntüden, tembellikten, cimrilikten, korkaklıktan, borç yükünden ve güç sahibi olan kimselerin haksızlığına uğramaktan sana sığınırım.”",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Beşinci Lem'a'da hastalıktaki korkunun kaynağını şöyle gösterir: “Hastalıklardaki elem ve tevahhuş ve korkmak ise, hastalık bazen ölüme vesîle olduğu cihettendir.” Fakat ecel bellidir: “Evvelen: Bil ve kat‘î îmân et ki, ecel mukadderdir.” Bunun bir delilini de hayattan getirir: “Çok ağır hastaların başında ağlayanlar ve sıhhatleri yerinde olanlar ölmüşler, O ağır hastalar şifâ bulup yaşamışlar.” On Birinci Deva'da merakın zararını şöyle anlatır: “Sen hastalığın hafifleşmesini istersen, merâk etmemeye çalış.” Eserdeki anlatımın özetine göre, merak eden hasta, maddi hastalığın altına manevi bir hastalık ekler ve maddi hastalık ona dayanarak devam eder. Vehim ise hastalığı katlar: “Hususan evhâm ile bir dirhem maddî hastalık, bazen merâk vâsıtasıyla on dirhem kadar büyür.” Çözüm de bellidir: “Merakın kesilmesiyle, o hastalığın onda dokuzu gider.” Merak aynı zamanda ilahi hikmeti itham etmek ve rahmeti tenkit etmek gibidir: “Eğer teslîmiyetle, rızâ ile ve hastalığın hikmetini düşünmekle o merâk gitse, o maddî hastalığın mühim bir kökü kesilir.”",
+  "kainattanDelil": "Fırtınada köklerine güvenen ağaç sallanır ama devrilmez; kökleri zayıf olan ise en hafif rüzgârda yıkılır. Sakin bir göl gökyüzünü berrak yansıtır; dalgalı su ise her şeyi bulanık gösterir. Kâinattaki bu sükûnet dersleri, teslimiyetin kalbe ve bedene verdiği gücü anlatır.",
+  "hikmet": "Ecel takdir edilmiştir; hastalığın her belirtisinden ölüm korkusu çıkarmak vehimdir. Merak ve vehim, küçük bir hastalığı on kat büyütür. Teslimiyet ve rıza ise hastalığın köklerinden birini keser. Hikmeti düşünmek, kalbi sakinleştirir ve şifaya yardım eder.",
+  "kendimize": "Bir rahatsızlıkta en kötü ihtimalleri düşünüp kendimi yıprattığım oluyor mu? Ecelimin Allah'ın takdirinde olduğuna kalbimle inanıyor muyum? Kaygılarımı tevekkülle hafifletmeyi deniyor muyum?",
+  "hayat": "Bugün bizi kaygılandıran bir sağlık meselesi için gerekli tedbiri aldıktan sonra 'Hasbünallah ve ni'mel vekîl' deyip sonucu Allah'a bırakmak bu dersin uygulamasıdır. Kaygılı bir hastaya da sakinleştirici ve ümit verici bir söz söylemek güzel bir yardımdır.",
+  "ders": "Ecel mukadderdir. Evham ile bir dirhem maddi hastalık merak vasıtasıyla on dirhem kadar büyür; merakın kesilmesiyle hastalığın onda dokuzu gider.",
+  "tefekkurSorusu": "Bugün hangi kaygımı tevekkülle hafifletebilirdim?",
+  "dua": {
+   "arapca": "أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "okunus": "Ennî messeniye d-duru ve-ente erhamu r-râhımîn",
+   "anlam": "Eyyûb da: «Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin» diye Rabbine nida etti.",
+   "kaynak": "Enbiyâ, 21/83"
+  },
+  "konular": [
+   "hastalik",
+   "kader",
+   "vesvese"
+  ],
+  "kavramlar": [
+   "Merak",
+   "Evham",
+   "Ecel",
+   "Teslimiyet",
+   "Rıza"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/145",
+   "Nesâî, İstiâze, 25",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a, Dokuzuncu ve On Birinci Deva"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre merak hastalığı ne kadar büyütebilir?",
+    "secenekler": [
+     "Hiç büyütmez",
+     "Bir dirhemi on dirhem kadar",
+     "Yarı yarıya",
+     "İki katına"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Merakın kesilmesiyle hastalığın ne kadarı gider?",
+    "secenekler": [
+     "Hiçbiri",
+     "Yarısı",
+     "Onda dokuzu",
+     "Onda biri"
+    ],
+    "dogru": 2
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre her canın ölümü belli bir vakte bağlanmıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre teslimiyet ve rıza hastalığın mühim bir kökünü keser.",
+    "dogru": true
+   }
+  ]
  }
 ]
