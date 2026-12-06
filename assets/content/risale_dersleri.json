@@ -23953,5 +23953,555 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_374",
+  "kategori": "ibadet",
+  "baslik": "İftardaki Kuru Ekmek",
+  "giris": "Her gün önümüze konan ekmeğin, suyun ve yemeğin kıymetini çoğu zaman fark etmeyiz. Alıştığımız nimetler sıradanlaşır ve şükür dilimizden düşer. Bediüzzaman, Ramazan orucunun bu gafleti kıran bir anahtar olduğunu söyler. Gün boyu aç kalan bir mümin, iftar vaktinde bir parça kuru ekmeğin bile ne büyük bir ikram olduğunu dili ve kalbiyle tadar. Bu ders, orucun nimetin kıymetini nasıl öğrettiğini ve şükrü nasıl canlandırdığını anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, Ramazan orucunu anlatan âyetin sonunda şöyle der: “Allah size kolaylık ister, zorluk istemez.” Âyet, orucun hükümlerini sayarken onun gayesini de bildirir: “ola ki şükredersiniz.” Demek ki oruç, kulu zora sokmak için değil, onu nimetin farkına vardırıp şükre ulaştırmak için farz kılınmıştır.",
+  "risalePerspektifi": "Bediüzzaman, Mektûbât'ın Yirmi Dokuzuncu Mektub'unda Ramazan'ın dokuz hikmetini anlatır. Birinci Nükte'de şöyle başlar: “Ramazân-ı Şerîf’deki savm, İslâmiyet’in erkân-ı hamsesinin birincilerindendir.” İkinci Nükte'de orucun şükre bakan yönünü açıklar. Eserdeki anlatımın özetine göre, nimetlerin görünürdeki sebepleri bir sofrayı taşıyan hizmetçi gibidir; asıl ikram eden ise Allah'tır. Ona şükretmek, nimeti doğrudan O'ndan bilmek ve nimetin kıymetini anlamakla olur. Oruç tam da bu kıymeti öğretir: “Çünki sâir vakitlerde mecbûriyet tahtında olmayan insanların çoğu, hakîkî açlık hissetmedikleri zaman, çok ni‘metlerin kıymetini derk edemiyor.” Ardından şu misali verir: “Kuru bir parça ekmek, tok olan adamlara, hususan zengin olsa, ondaki derece-i ni‘met anlaşılmıyor.” İftar vaktinde ise o kuru ekmeğin değeri, müminin damağında açıkça hissedilir. Bu şükür yalnız fakire mahsus değildir: “Padişahtan tâ en fukarâya kadar herkes, Ramazân-ı Şerîf’de o ni‘metlerin kıymetlerini anlamakla bir şükr-ü ma‘nevîye mazhar olur.” Böylece oruç, bütün bir toplumu aynı sofrada şükre oturtan bir ibadet olur.",
+  "kainattanDelil": "Kurak bir yazın ardından düşen ilk yağmur toprağı nasıl sevindirirse, uzun bir günün ardından gelen bir yudum su da oruçlunun bedenini öyle canlandırır. Kışın soğuğunu yaşayan, baharın sıcaklığını daha iyi anlar. Karanlık gecenin ardından doğan güneş daha parlak görünür. Kâinattaki bu zıtlıklar, nimetin kıymetinin onun yokluğu tadılınca anlaşıldığını gösterir.",
+  "hikmet": "Nimetin değeri, ona duyulan ihtiyaç hissedilince anlaşılır. Oruç, bu ihtiyacı bilinçli bir şekilde hissettirir ve şükrü canlandırır. Nimeti sebeplerden bilmek gaflettir; asıl Sahibinden bilmek şükürdür. İftar sofrasındaki her lokma, nimetin Rabbinden geldiğini hatırlatan bir derstir.",
+  "kendimize": "İftarda ilk lokmayı alırken kimi düşünüyorum? Oruçsuz günlerde de önümdeki ekmeğin kıymetini hatırlıyor muyum? Nimetleri sıradan gördüğüm için şükrü ihmal ettiğim oluyor mu?",
+  "hayat": "Bugün iftarda ya da bir öğünde ilk lokmadan önce birkaç saniye durup nimetin Sahibini hatırlamak bu dersin uygulamasıdır. Sofradan kalkarken yemeğin geldiği yolları, emek verenleri ve asıl İkram Edeni düşünerek 'Elhamdülillah' demek şükrü tamamlar.",
+  "ders": "Hakiki açlık hissedilmeyince pek çok nimetin kıymeti anlaşılmaz. Ramazan'da padişahtan en fakire kadar herkes nimetlerin kıymetini anlayıp manevi bir şükre mazhar olur.",
+  "tefekkurSorusu": "Bugün hangi sıradan nimetin aslında ne büyük bir ikram olduğunu fark ettim?",
+  "dua": {
+   "arapca": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "okunus": "Zehebe'z-zame'ü vebtelleti'l-urûku vesebete'l-ecru in şâe'llâh",
+   "anlam": "Susuzluk gitti, damarlar ıslandı; inşallah sevap da kesinleşti.",
+   "kaynak": "Ebû Dâvûd, 2357"
+  },
+  "konular": [
+   "oruc",
+   "sukur",
+   "rahmet"
+  ],
+  "kavramlar": [
+   "Savm",
+   "Şükr-ü Manevi",
+   "Nimet",
+   "Münim-i Hakiki",
+   "İftar"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/185",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Dokuzuncu Mektub, İkinci Kısım, Birinci ve İkinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Dokuzuncu Mektub'a göre insanlar çoğu zaman nimetlerin kıymetini neden anlayamaz?",
+    "secenekler": [
+     "Nimetler az olduğu için",
+     "Hakiki açlık hissetmedikleri için",
+     "Çok çalıştıkları için",
+     "Nimetler pahalı olduğu için"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Ramazan'da nimetlerin kıymetini anlayarak manevi şükre kimler mazhar olur?",
+    "secenekler": [
+     "Yalnız fakirler",
+     "Yalnız zenginler",
+     "Padişahtan en fakire kadar herkes",
+     "Hiç kimse"
+    ],
+    "dogru": 2
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Allah kullarına kolaylık ister, zorluk istemez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre kuru ekmeğin kıymeti tok bir zengine kolayca anlaşılır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_375",
+  "kategori": "ibadet",
+  "baslik": "Açlığı Tatmadan Şefkat Tam Olmaz",
+  "giris": "Tok bir insan aç birini anlatırken bazen kelimeleri bulamaz. Çünkü açlık okunarak değil yaşanarak bilinir. İnsanlar rızık bakımından farklı yaratılmıştır: Kimi bolluk içindedir, kimi yokluk içinde. Bediüzzaman, Ramazan orucunun toplum hayatına bakan hikmetlerinden birini burada görür. Bu ders, orucun zengin ile fakir arasında nasıl bir kalp köprüsü kurduğunu ve şefkati nasıl gerçek bir yardıma dönüştürdüğünü anlatır.",
+  "aciklama": "Kur'an-ı Kerîm iyi kulların bir vasfını şöyle anlatır: “Onlar içleri çektiği halde, yiyeceği yoksula, öksüze ve esire yedirirler.” Peygamber Efendimiz de şöyle buyurur: “Bir oruçluya iftar veren iftar verdiği kişinin sevabı kadar daha sevap elde eder.” Açlığı tadan kalp, başkasının sofrasını düşünmeye daha yakındır.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Dokuzuncu Mektub'un Üçüncü Nükte'sinde orucun toplum hayatına bakan hikmetini şöyle başlatır: “Oruç hayât-ı ictimâiye-i insâniyeye baktığı cihetle çok hikmetlerinden bir hikmeti şudur ki: İnsanlar maîşet cihetinde muhtelif bir sûrette halk edilmişler.” Eserdeki anlatımın özetine göre, Allah bu farklılık sebebiyle zenginleri fakirlere yardıma çağırır. Fakat bu çağrıya tam cevap verebilmek için fakirin hâlini hissetmek gerekir: “Hâlbuki zenginler, fukarânın acınacak acı hâllerini ve açlıklarını oructaki açlıkla tam hissedebilirler.” Oruç olmasaydı ne olurdu? “Eğer oruç olmazsa, nefisperest çok zenginler bulunabilir ki, açlık ve fakirlik ne kadar elîm ve onlar şefkate ne kadar muhtâç olduğunu idrâk edemez.” Bediüzzaman, şefkati şükrün temellerinden biri sayar. Her insan kendinden bir yönüyle daha fakir birini bulabilir ve ona şefkat göstermekle yükümlüdür. Fakat açlığı tatmamış biri için bu yardım eksik kalır: “Eğer nefsine açlık çektirmek mecbûriyeti olmazsa, şefkat vâsıtasıyla muâvenete mükellef olduğu ihsânı ve yardımı yapamaz.”",
+  "kainattanDelil": "Bir ağacın kökü toprağın derinliklerinde suyu bulur ve en uçtaki yaprağa kadar ulaştırır. Vücutta bir organ ağrıdığında bütün beden onunla birlikte uyanır ve ilgilenir. Arı kovanında yiyecek, ihtiyacı olana paylaştırılır. Kâinattaki bu dayanışma, insanların da birbirinin hâlini hissedip yardımlaşması gerektiğini anlatır.",
+  "hikmet": "Şefkat, hissetmekle başlar. Oruç, toku bir gün için aç bırakarak ona fakirin dünyasını gösterir. Böylece yardım bir lütuf olmaktan çıkar, bir kardeşlik borcuna dönüşür. Herkes kendinden daha muhtaç birini bulabilir; bu yüzden şefkat zenginlere mahsus değildir.",
+  "kendimize": "Oruçluyken hissettiğim açlık bana kimleri hatırlattı? Yardım ederken karşımdakinin hâlini gerçekten hissediyor muyum? Kendimden daha muhtaç birini bugün düşündüm mü?",
+  "hayat": "Bugün bir ihtiyaç sahibine iftarlık ya da bir öğün yemek ulaştırmak bu dersin uygulamasıdır. Bir komşuyu veya yalnız yaşayan bir yaşlıyı sofraya davet etmek ve yardımı gizlilik içinde yapmak, şefkati gösteriş olmaktan korur.",
+  "ders": "Zenginler, fakirlerin acı hâllerini ve açlıklarını oruçtaki açlıkla tam hissedebilir. Nefsine açlık çektirmeyen, şefkatle yükümlü olduğu yardımı tam yapamaz.",
+  "tefekkurSorusu": "Bugün açlığımı hissederken kimin hâlini düşündüm?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+   "okunus": "Allâhümme'kfinî bihalâlike an harâmike veağninî bifadlike ammen sivâk",
+   "anlam": "Allah'ım! Helalinle beni haramından müstağni kıl; lütfunla beni senden başkasına muhtaç etme.",
+   "kaynak": "Tirmizî, 3563"
+  },
+  "konular": [
+   "oruc",
+   "uhuvvet",
+   "zekat"
+  ],
+  "kavramlar": [
+   "Şefkat",
+   "Muavenet",
+   "Hayat-ı İçtimaiye",
+   "Fukara",
+   "İhsan"
+  ],
+  "kaynaklar": [
+   "İnsân, 76/8",
+   "Tirmizî, Savm, 82",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Dokuzuncu Mektub, İkinci Kısım, Üçüncü Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Üçüncü Nükte'ye göre zenginler fakirlerin hâlini en iyi nasıl hissedebilir?",
+    "secenekler": [
+     "Kitap okuyarak",
+     "Oruçtaki açlıkla",
+     "Uzaktan seyrederek",
+     "Bağış listelerine bakarak"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre insanlar maişet bakımından nasıl yaratılmıştır?",
+    "secenekler": [
+     "Hepsi eşit",
+     "Farklı farklı",
+     "Hepsi zengin",
+     "Hepsi fakir"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Hadise göre oruçluya iftar veren, onun sevabı kadar sevap kazanır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre hemcinsine şefkat, hakiki şükrün bir esasıdır.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_376",
+  "kategori": "ibadet",
+  "baslik": "Bütün Azaların Orucu",
+  "giris": "Oruç denince çoğumuzun aklına yemek ve içmekten uzak durmak gelir. Oysa mide oruç tutarken dil gıybet ediyor, göz harama bakıyor, kulak boş sözlere açık kalıyorsa, oruç eksik kalır. Bediüzzaman, orucun en mükemmel şeklinin bütün duygulara oruç tutturmak olduğunu söyler. Bu ders, orucu mideden kalbe, dilden göze kadar bütün varlığa yayan bir takva terbiyesini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm orucun gayesini şöyle bildirir: “Ey İnananlar! Oruç, sizden öncekilere farz kılındığı gibi, Allah'a karşı gelmekten sakınasınız diye, size sayılı günlerde farz kılındı.” Peygamber Efendimiz de uyarır: “Nice oruçlu vardır ki oruçtan na- Sibi sadece (aç) susuz kalmaktır.” Takvaya ulaştırmayan bir açlık, orucun ruhunu kaçırmış olur.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Dokuzuncu Mektub'un Yedinci Nükte'sinde orucun kemalini şöyle tarif eder: “Ve o orucun ekmeli ise, mide gibi bütün duyguları, gözü, kulağı, kalbi, hayâli, fikri gibi cihâzât-ı insaniyeye dahi bir nevi‘ oruç tutturmaktır.” Ardından örnekler verir: “Meselâ, dilini yalandan, gıybetten ve galîz ta‘bîrlerden ayırmakla ona oruç tutturmak..” Kulak ve göz için de aynı ölçü geçerlidir: “ve kulağını fenâ şeyleri işitmekten men‘ edip, gözünü ibrete ve kulağını hak söz ve Kur’ân dinlemeye sarf etmek gibi, sâir cihâzâta da bir nevi‘ oruç tutturmaktır.” Bu orucun kolay oluşunun sırrını da şöyle açıklar: “Zâten mide en büyük bir fabrika olduğu için, oruç ile ona ta‘tîl-i eşgāl ettirilse, başka küçük tezgâhlar kolayca ona ittibâ‘ ettirilebilir.” Eserdeki anlatımın özetine göre, midenin isteklerini dizginleyen insan, diğer duyularını da daha kolay idare eder. Böylece Ramazan, yalnız açlığa dayanma ayı değil, bütün azaların terbiye gördüğü bir takva okulu olur.",
+  "kainattanDelil": "Büyük bir fabrikanın ana makinesi durduğunda, ona bağlı küçük tezgâhlar da kendiliğinden yavaşlar. Bir nehrin kaynağı temiz olunca kollarına da temiz su akar. Kökü sağlıklı olan ağacın dalları da yeşerir. Kâinattaki bu bağlılık, midenin terbiyesiyle bütün duyguların terbiyesi arasındaki ilişkiyi anlatır.",
+  "hikmet": "Orucun gayesi takvadır; takva ise bütün azaları kapsar. Midesini haramdan ve hatta helalden belli bir süre koruyan insan, dilini, gözünü ve kulağını da korumayı öğrenir. Gıybetle bozulan bir oruç, yalnız açlık olarak kalabilir. Ekmel oruç, insanın bütün varlığıyla Rabbine yönelmesidir.",
+  "kendimize": "Oruçluyken dilimi gıybetten ve kırıcı sözlerden koruyabiliyor muyum? Gözüm ve kulağım bugün neyle meşgul oldu? Orucumun yalnız açlıktan ibaret kalmaması için ne yapıyorum?",
+  "hayat": "Bugün dilimize bir oruç niyeti koyup gıybet ve boş sözden uzak durmak bu dersin uygulamasıdır. Göz için gereksiz ekranlara bakmamak, kulak için ise kısa bir süre Kur'an dinlemek, bütün azalara oruç tutturmanın güzel bir başlangıcıdır.",
+  "ders": "Orucun ekmeli, mide gibi göz, kulak, kalp, hayal ve fikre de bir nevi oruç tutturmaktır. Mide en büyük fabrika olduğu için ona tatil verilince küçük tezgâhlar kolayca ona uyar.",
+  "tefekkurSorusu": "Bugün hangi azam orucu bozacak bir şeye yöneldi?",
+  "dua": {
+   "arapca": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "okunus": "Zehebe'z-zame'ü vebtelleti'l-urûku vesebete'l-ecru in şâe'llâh",
+   "anlam": "Susuzluk gitti, damarlar ıslandı; inşallah sevap da kesinleşti.",
+   "kaynak": "Ebû Dâvûd, 2357"
+  },
+  "konular": [
+   "oruc",
+   "lisan",
+   "takva"
+  ],
+  "kavramlar": [
+   "Ekmel Oruç",
+   "Cihazat-ı İnsaniye",
+   "Takva",
+   "Gıybet",
+   "Tatil-i Eşgal"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/183",
+   "İbn Mâce, Sıyâm, 21",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Dokuzuncu Mektub, İkinci Kısım, Yedinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Bediüzzaman'a göre orucun en mükemmeli nedir?",
+    "secenekler": [
+     "Sadece aç kalmak",
+     "Bütün duygulara da bir nevi oruç tutturmak",
+     "Çok uyumak",
+     "Sahuru terk etmek"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Mide orucuyla diğer duyuların kolayca terbiye edilmesinin sebebi nedir?",
+    "secenekler": [
+     "Mide en büyük fabrika olduğu için",
+     "Göz daha güçlü olduğu için",
+     "Dil hiç konuşmadığı için",
+     "Kulak kapalı olduğu için"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre oruç, Allah'a karşı gelmekten sakınmak için farz kılınmıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre dili gıybetten korumak orucun ekmeliyle ilgisizdir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_377",
+  "kategori": "kuran",
+  "baslik": "Ramazan: Ahiret Ticaretinin Pazarı",
+  "giris": "Tüccarlar kârın en çok olduğu mevsimi kaçırmamak için bütün yıl hazırlanır. Mümin için de böyle bir mevsim vardır: Ramazan. Kur'an bu ayda indirilmiştir ve bu ayda amellerin sevabı katlanır. Bediüzzaman, Ramazan'ı ahiret için ekip biçen insan açısından eşsiz kârlı bir pazar olarak anlatır. Bu ders, Ramazan'ın Kur'an'la bağını ve kısa bir ömürde ebedî bir kazanç sağlayan sırrını düşündürür.",
+  "aciklama": "Kur'an-ı Kerîm, Ramazan'ı şöyle tanıtır: “Ramazan ayı, ki onda Kuran, insanlara yol gösterici ve doğruyu yanlıştan ayırıcı belgeler olarak indirildi.” Ramazan, Kur'an'ın indiği aydır; bu yüzden müminler bu ayda Kur'an'la daha çok buluşur. Âyet, bu ayı idrak eden kimsenin oruç tutmasını emreder ve Ramazan'ı ibadetle değerlendirmeye çağırır.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Dokuzuncu Mektub'un Altıncı Nükte'sinde Ramazan'ın Kur'an'la bağını şöyle anlatır: “Elbette o Ramazân, mahsûs bir bayram-ı İlâhî ve bir meşher-i Rabbânî ve bir meclis-i rûhânî hükmüne geçmek, muktezâ-yı hikmettir.” Eserdeki anlatımın özetine göre, Kur'an'ı bu ayda yeni iniyor gibi okumak ve dinlemek, insanı kudsî bir hâle ulaştırır. Bu yüzden toplum da değişir: “Evet, Ramazân-ı Şerîf’de, güyâ âlem-i İslâm bir mescid hükmüne geçiyor.” Yedinci Nükte'de ise ahiret kazancı anlatılır: “Ramazân’ın sıyâmı, dünyada âhiret için zirâat ve ticâret etmeye gelen nev‘-i insanın kazancına baktığı cihetteki çok hikmetlerinden bir hikmeti şudur ki: Ramazân-ı Şerîf’de sevâb-ı a‘mâl, bire bindir.” Ve şu hükme varılır: “İşte Ramazân-ı Şerîf, âdetâ bir âhiret ticâreti için gāyet kârlı bir meşher, bir pazardır.” Hatta bu ay, fani bir ömre bakî bir hayat sığdırır: “Evet, Ramazân-ı Şerîf, bu fânî dünyada, fânî ömür içinde ve kısa bir hayâtta, bâkî bir ömür ve uzun bir hayât-ı bâkiyeyi tazammun eder, kazandırır.”",
+  "kainattanDelil": "Çiftçi, yılın her gününde toprağa tohum ekmez; ekim mevsimini bekler ve o mevsimde bütün gücüyle çalışır. Bahar, birkaç haftada bütün yılın bereketini başlatır. Arılar çiçek mevsiminde durmadan bal toplar. Kâinattaki bu mevsimler, Ramazan'ın da manevi bir ekim ve hasat mevsimi olduğunu anlatır.",
+  "hikmet": "Ramazan, Kur'an'ın indiği ay olduğu için Kur'an'la buluşmanın en uygun zamanıdır. Bu ayda sevaplar katlanır; kısa bir zaman, uzun bir ömrün kazancını sağlar. Akıllı tüccar en kârlı mevsimi kaçırmaz. Ramazan'ı gafletle geçiren, büyük bir pazarı boş elle terk etmiş olur.",
+  "kendimize": "Ramazan'a nasıl bir hazırlıkla giriyorum? Bu ayda Kur'an'la ilişkim gerçekten değişiyor mu? Kısa ömrümü ebedî bir kazanca dönüştürmek için bu fırsatı nasıl değerlendiriyorum?",
+  "hayat": "Bugün Kur'an'dan birkaç sayfayı, Ramazan'da yeni iniyormuş gibi dikkatle okumak bu dersin uygulamasıdır. Ramazan dışındaysak, gelecek Ramazan için şimdiden bir hatim ve iyilik planı yapmak da bu pazara hazırlıktır.",
+  "ders": "Ramazan, bir bayram-ı İlâhî, bir meşher-i Rabbânî ve bir meclis-i ruhanîdir. Ramazan'da amellerin sevabı bire bindir; bu ay ahiret ticareti için kârlı bir pazardır.",
+  "tefekkurSorusu": "Gelecek Ramazan'ı ahiret ticareti için nasıl değerlendirmeyi düşünüyorum?",
+  "dua": {
+   "arapca": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+   "okunus": "Allâhümme inneke afüvvün kerîmün tühibbü'l-afve fe‘fü annî",
+   "anlam": "Allah'ım! Sen çok affedicisin, çok cömertsin; affetmeyi seversin. Beni de affet.",
+   "kaynak": "Tirmizî, 3513"
+  },
+  "konular": [
+   "oruc",
+   "mubarekGunler",
+   "kuran"
+  ],
+  "kavramlar": [
+   "Ahiret Ticareti",
+   "Meşher-i Rabbânî",
+   "Nüzul-ü Kur'an",
+   "Sevab-ı Amel",
+   "Hayat-ı Bakiye"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/185",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Dokuzuncu Mektub, İkinci Kısım, Altıncı ve Yedinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Yedinci Nükte'ye göre Ramazan'da amellerin sevabı nasıldır?",
+    "secenekler": [
+     "Bire birdir",
+     "Bire ondur",
+     "Bire bindir",
+     "Hiç değişmez"
+    ],
+    "dogru": 2
+   },
+   {
+    "soru": "Bediüzzaman Ramazan'ı ahiret ticareti açısından neye benzetir?",
+    "secenekler": [
+     "Kârlı bir pazara",
+     "Bir zindana",
+     "Bir tatil köyüne",
+     "Bir savaş meydanına"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Kur'an Ramazan ayında indirilmiştir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Ramazan'da âlem-i İslâm bir mescit hükmüne geçer.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_378",
+  "kategori": "nefis",
+  "baslik": "Oruç: Sabrın İdman Sahası",
+  "giris": "Hayatta herkes er ya da geç bir sıkıntıyla, bir açlıkla, bir yoksunlukla karşılaşır. Bu anlarda bazı insanlar dayanır, bazıları ise yıkılır. Farkı çoğu zaman sabır ve tahammül gücü belirler. Bediüzzaman, Ramazan orucunu bu gücü kazandıran bir idman olarak görür. Bu ders, orucun hem bedene hem ruha nasıl bir perhiz olduğunu ve sabırsızlığın ikiye katladığı musibetlere karşı insanı nasıl hazırladığını anlatır.",
+  "aciklama": "Kur'an-ı Kerîm imtihanın kaçınılmaz olduğunu bildirir: “Muhakkak sizi biraz korku, biraz açlık ve mallardan, canlardan, ürünlerden biraz eksiltmekle deneriz, sabredenleri müjdele.” Açlık da bu imtihanlardan biridir. Oruç tutan mümin, kendi iradesiyle açlığa katlanarak bu imtihana önceden hazırlanmış olur ve sabredenlere verilen müjdeye aday olur.",
+  "risalePerspektifi": "Bediüzzaman, Yirmi Dokuzuncu Mektub'un Sekizinci Nükte'sinde orucun şahsi hayata bakan hikmetini şöyle açıklar: “Ramazân-ı Şerîf, insanın hayat-ı şahsiyesine baktığı cihetindeki çok hikmetlerinden bir hikmeti şudur ki: İnsana en mühim bir ilaç nev‘inden maddî ve ma‘nevî bir perhizdir.” Eserdeki anlatımın özetine göre, nefis yeme içmede dilediği gibi davranırsa hem bedenin sağlığına zarar verir hem de helal haram demeden her şeye saldırarak manevi hayatı zehirler. Oruçla insan, kalbin ve aklın emrini dinlemeyi öğrenir. Bediüzzaman şöyle devam eder: “Sabır ve tahammül için bir idmân veren açlık ve riyâzete muhtâçtır.” Ramazan bu idmanın sahasıdır: “Ramazân-ı Şerîf’deki oruç on beş sâat, sahursuz ise yirmi dört sâat devam eden bir müddet-i açlığa sabır ve tahammül ve bir riyâzettir ve bir idmândır.” Ve şu önemli sonuca varır: “Demek beşerin musîbetini ikileştiren sabırsızlığın ve tahammülsüzlüğün ilacı oruçdur.” Çünkü musibetin acısını çoğu zaman sabırsızlık ikiye katlar. Orucu tutan insan, sıkıntı karşısında sükûnetini korumayı öğrenir.",
+  "kainattanDelil": "Kışın soğuğuna dayanan ağaç, baharda daha güçlü yeşerir. Sporcu yarıştan önce idman yapar ve yorgunluğa alışır. Kuraklık zamanında az suyla yetinmeyi bilen bitkiler hayatta kalır. Kâinattaki bu dayanıklılık dersleri, orucun da insanı hayatın zorluklarına hazırlayan bir antrenman olduğunu anlatır.",
+  "hikmet": "Sabır, birden kazanılmaz; idmanla güçlenir. Oruç, insanı kendi iradesiyle küçük bir yoksunluğa alıştırır ve büyük musibetlere hazırlar. Sabırsızlık, musibetin yükünü ikiye katlar; tahammül ise onu hafifletir. Perhiz hem bedenin hem ruhun sağlığını korur.",
+  "kendimize": "Bir sıkıntıyla karşılaştığımda ilk tepkim sabır mı, sızlanma mı? Oruç tutarken öfkemi ve sabırsızlığımı kontrol edebiliyor muyum? Hayatımda hangi alanda bir perhize ihtiyacım var?",
+  "hayat": "Bugün nafile bir oruç niyet etmek ya da bir öğünü bilinçli olarak hafif tutmak bu dersin uygulamasıdır. Gün içinde bir sabırsızlık anında durup derin bir nefes almak ve 'Bu da bir idman' demek de sabrı güçlendirir.",
+  "ders": "Oruç, insana maddi ve manevi bir perhizdir; sabır ve tahammül için bir idmandır. Beşerin musibetini ikileştiren sabırsızlığın ve tahammülsüzlüğün ilacı oruçtur.",
+  "tefekkurSorusu": "Bugün hangi küçük sıkıntıda sabrımı denedim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "oruc",
+   "musibet",
+   "hastalik"
+  ],
+  "kavramlar": [
+   "Perhiz",
+   "Riyazet",
+   "Sabır",
+   "Tahammül",
+   "İdman"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/155",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Dokuzuncu Mektub, İkinci Kısım, Sekizinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "Sekizinci Nükte'ye göre beşerin musibetini ne ikileştirir?",
+    "secenekler": [
+     "Sabır",
+     "Sabırsızlık ve tahammülsüzlük",
+     "Oruç",
+     "Dua"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre oruç insana nasıl bir perhizdir?",
+    "secenekler": [
+     "Yalnız maddi",
+     "Yalnız manevi",
+     "Hem maddi hem manevi",
+     "Hiçbiri"
+    ],
+    "dogru": 2
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Allah insanları biraz açlıkla da dener.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre sabırsızlığın ilacı oruçtur.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_379",
+  "kategori": "nefis",
+  "baslik": "Şecaat: Korkaklık ile Taşkınlık Arasında",
+  "giris": "Cesaret çoğu zaman hiçbir şeyden korkmamak sanılır. Oysa hiçbir şeyden korkmayan insan, zalim olabilir; her şeyden korkan ise hakkını bile savunamaz. Bediüzzaman, insandaki öfke gücünü üç mertebeye ayırır ve gerçek cesareti bu ikisinin ortasında gösterir. Bu ders, şecaatin ne olduğunu, korkaklık ve taşkınlıktan nasıl ayrıldığını ve Peygamber Efendimizin hayatında nasıl en güzel şekilde göründüğünü anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, Allah'ın sevdiği bir topluluğu şöyle tarif eder: “inananlara karşı alçak gönüllü, inkarcılara karşı güçlü, Allah yolunda cihad eden, yerenin yermesinden korkmayan bir millet”. Âyet, cesareti hem alçak gönüllülükle hem de hakka bağlılıkla birlikte anar. Gerçek cesaret, kınayanın kınamasından korkmadan hakkı savunmaktır.",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Fâtiha'nın doğru yola iletilme duasını tefsir ederken, öfke gücünün mertebelerini sayar. Bunlardan birini şöyle tarif eder: “Ve kezâ, kuvve-i gadabiyenin tefrît mertebesi cebânettir ki, korkulmayan şeylerden bile korkar.” Eserdeki anlatımın özetine göre, ifrat mertebesi ise taşkınlıktır; hiçbir şeyden korkmayan bu hâl, zulümlerin ve baskıların kaynağıdır. Doğru yol ise ortadadır: “Vasat mertebesi ise şecâattir ki, hukuk-u dîniye ve dünyeviyesi için canını fedâ eder, meşrû‘ olmayan şeylere karışmaz.” Lem'alar'ın On Birinci Lem'a'sında bu dengenin en güzel örneği Peygamber Efendimizde gösterilir. O, öfke gücünün bozulmuş hâlleri olan korkaklık ve taşkınlıktan uzaktır: “kuvve-i gadabiyenin fesâdı ve ifrât ve tefrîti olan korkaklık ve tehevvürden münezzeh olarak, kuvve-i gadabiyenin medâr-ı istikameti ve hadd-i vasatı olan şecâat-i kudsiye ile kuvve-i gadabiyesi hareket etmekle beraber..” İşârât'ta ayrıca cesaretin doğrulukla bağı kurulur: “Evet, yalnız şecâatle iştihâr eden bir zât, kolay yalana tenezzül etmez.”",
+  "kainattanDelil": "Aslan avını gücüyle yakalar; fakat aç değilse boş yere saldırmaz. Ağaç fırtınaya karşı köklerine dayanarak direnir, ama dalları esneyerek kırılmaktan korunur. Nehir engel karşısında durmaz, fakat yatağının dışına taşarsa sel olur. Kâinattaki bu ölçü, gücün de bir sınır içinde kullanılması gerektiğini anlatır.",
+  "hikmet": "Cesaret, korkusuzluk değil, korkuyu hakka bağlılıkla yönetmektir. Korkak insan hakkı savunamaz; taşkın insan başkasının hakkını çiğner. Şecaat ise hakkı korur ve meşru olmayana karışmaz. Cesur insan yalana tenezzül etmez; çünkü yalan korkunun bir türüdür.",
+  "kendimize": "Doğru bildiğim bir şeyi söylemekten kınanma korkusuyla kaçındığım oldu mu? Öfkelendiğimde sınırı aşıyor muyum? Cesaretim hakkı korumaya mı, yoksa kendimi göstermeye mi hizmet ediyor?",
+  "hayat": "Bugün haksızlığa uğrayan birinin hakkını nazik ama net bir dille savunmak bu dersin uygulamasıdır. Öfkelendiğimiz bir anda susup sakinleşmek ve yanlış yaptığımız bir şeyi cesaretle kabul etmek de şecaatin bir parçasıdır.",
+  "ders": "Öfke gücünün tefrit mertebesi korkaklık, ifrat mertebesi taşkınlıktır. Vasat mertebesi şecaattir; hukuk için canını feda eder, meşru olmayan şeylere karışmaz.",
+  "tefekkurSorusu": "Bugün hangi durumda korkaklık ile taşkınlık arasında doğru dengeyi aradım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "cesaret",
+   "ahlak",
+   "peygamber"
+  ],
+  "kavramlar": [
+   "Şecaat",
+   "Cebanet",
+   "Tehevvür",
+   "Kuvve-i Gadabiye",
+   "Hadd-i Vasat"
+  ],
+  "kaynaklar": [
+   "Mâide, 5/54",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Fâtiha 6. Âyet ve Bakara 23. Âyet",
+   "Bediüzzaman Said Nursî, Lem'alar, On Birinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre öfke gücünün vasat mertebesi nedir?",
+    "secenekler": [
+     "Cebanet",
+     "Tehevvür",
+     "Şecaat",
+     "Gaflet"
+    ],
+    "dogru": 2
+   },
+   {
+    "soru": "Cebanet nasıl tarif edilir?",
+    "secenekler": [
+     "Hiçbir şeyden korkmamak",
+     "Korkulmayan şeylerden bile korkmak",
+     "Hakkı savunmak",
+     "Meşru olmayana karışmamak"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Allah'ın sevdiği topluluk yerenin yermesinden korkmaz.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre şecaatle tanınan biri kolayca yalana tenezzül eder.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_380",
+  "kategori": "iman",
+  "baslik": "Fırtınalı Zamanda İçtihad Kapısı",
+  "giris": "Fırtınalı bir kış gecesinde, kimse evinin duvarına yeni bir pencere açmaya kalkmaz; aksine açık delikleri de kapatır. Bediüzzaman, içtihad meselesini bu misalle anlatır. İçtihad, İslâm'ın yaşayan bir kurumudur; fakat her zaman ve herkes için aynı şekilde açık değildir. Bu ders, içtihadın değerini, onu sınırlayan şartları ve dinin temel esaslarını korumanın neden öncelikli olduğunu anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, her topluluktan bir grubun dini derinlemesine öğrenmesini ister: “Her topluluktan bir taifenin dini iyi öğrenmek ve milletlerini geri döndüklerinde uyarmak üzere geri kalmaları gerekli olmaz mı?” Bir başka âyette ise haberi “kendilerinden buyruk sahibi olanlara” götürmeyi ve onlardan “sonuç çıkarmaya kadir olanlar” bulunduğunu bildirir. Hüküm çıkarmak ehliyet isteyen bir iştir.",
+  "risalePerspektifi": "Bediüzzaman, Sözler'in Yirmi Yedinci Söz'ünde içtihad kapısının açık olduğunu kabul eder; fakat bu zamanda ona girmeye engeller bulunduğunu söyler: “Fakat şu zamanda oraya girmeye [ Altı Mâni‘ ] vardır.” Birinci engeli şu misalle anlatır: “Nasıl ki kışta, fırtınaların şiddetli olduğu bir vakitte, dar delikler dahi seddedilir.” Ve hükmünü verir: “Öyle de, şu münkerât zamanında ve âdât-ı ecânibin istîlâsı ânında ve bid‘aların kesreti vaktinde ve dalâletin tahrîbâtı hengâmında, ictihâd nâmıyla kasr-ı İslâmiyetten yeni kapılar açıp, duvarlarından muharriblerin girmesine vesîle olacak olan delikler açmak, İslâmiyet’e cinâyettir.” İkinci engel dinin temel esaslarıyla ilgilidir: “Dinin zarûriyâtı ki, ictihâd onlara giremez.” Eserdeki anlatımın özetine göre, bu esaslar zayıflamışken asıl gayret onları ihya etmeye harcanmalıdır. Hutbe-i Şâmiye'nin zeylinde aynı hakikat kısa bir cümleyle özetlenir: “Fırtına ve zelzele zamanında, değil ictihâd kapısını açmak, belki pencerelerini de kapatmak maslahattır.”",
+  "kainattanDelil": "Bir gemi fırtınaya yakalandığında kaptan yeni bir rota denemez; önce gemiyi ayakta tutacak tedbirleri alır. Kış geldiğinde ağaçlar yapraklarını döker ve güçlerini köklerinde saklar. Bir bina depremden sonra önce temelleri sağlamlaştırılarak onarılır. Kâinattaki bu ihtiyat düzeni, zor zamanlarda önce esasları korumak gerektiğini anlatır.",
+  "hikmet": "İçtihad, dinin canlılığını koruyan bir ilimdir; fakat ehliyet ve uygun zaman ister. Dinin zaruri esasları içtihada açık değildir. Esaslar zayıflamışken yeni kapılar açmak, yıkıma davetiye çıkarabilir. Selef-i salihînin içtihadları bütün zamanların ihtiyacına yetecek genişliktedir.",
+  "kendimize": "Dini bir meselede ehli olmadan hüküm verdiğim oldu mu? Temel ibadetlerimi korumaya mı, yoksa tali tartışmalara mı daha çok vakit ayırıyorum? Bir ruhsatı nefsimin keyfine mi kullanıyorum?",
+  "hayat": "Bugün bilmediğimiz bir dinî meseleyi, kendi kafamıza göre yorumlamak yerine güvenilir bir âlime ya da kaynağa danışmak bu dersin uygulamasıdır. Farz ibadetlerimizden birini daha özenli eda etmek de esasları korumanın pratik bir adımıdır.",
+  "ders": "Bu zamanda içtihad kapısına girmeye altı mani vardır. Fırtına ve zelzele zamanında içtihad kapısını açmak değil, pencerelerini de kapatmak maslahattır; dinin zaruriyatına içtihad giremez.",
+  "tefekkurSorusu": "Bugün hangi dinî meselede ehline danışmam gerektiğini fark ettim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ وَأَعُوذُ بِاللَّهِ مِنْ حَالِ أَهْلِ النَّارِ",
+   "okunus": "Allâhümme'nfa‘nî bimâ allemtenî ve‘allimnî mâ yenfe‘unî vezidnî ilmeni'l-hamdü lillâhi alâ külli hâlin vee‘ûzü bi'llâhi min hâli ehli'n-nâr",
+   "anlam": "Allah'ım! Bana öğrettiklerinle beni faydalandır, bana fayda verecek olanı öğret ve ilmimi artır. Her hâlükârda Allah'a hamd olsun. Cehennem ehlinin hâlinden Allah'a sığınırım.",
+   "kaynak": "Tirmizî, 3599"
+  },
+  "konular": [
+   "ictihad",
+   "sunnet",
+   "ilim"
+  ],
+  "kavramlar": [
+   "İçtihad",
+   "Zaruriyat-ı Diniye",
+   "Bid'a",
+   "Maslahat",
+   "Mani"
+  ],
+  "kaynaklar": [
+   "Tevbe, 9/122",
+   "Nisâ, 4/83",
+   "Bediüzzaman Said Nursî, Sözler, Yirmi Yedinci Söz",
+   "Bediüzzaman Said Nursî, Mektûbât, Hutbe-i Şâmiye, İkinci Zeyl"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Yedinci Söz'e göre bu zamanda içtihad kapısına girmeye kaç mani vardır?",
+    "secenekler": [
+     "İki",
+     "Dört",
+     "Altı",
+     "On"
+    ],
+    "dogru": 2
+   },
+   {
+    "soru": "Bediüzzaman'a göre içtihad neye giremez?",
+    "secenekler": [
+     "Fürûat meselelerine",
+     "Dinin zaruriyatına",
+     "Yeni meselelere",
+     "Ticaret hükümlerine"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre her topluluktan bir grubun dini iyi öğrenmesi gerekir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Hutbe-i Şâmiye'ye göre fırtına zamanında içtihad kapısını genişçe açmak maslahattır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_381",
+  "kategori": "iman",
+  "baslik": "Hata Eden Müçtehide de Bir Sevap",
+  "giris": "İslâm tarihinde değerli insanlar bazı meselelerde farklı görüşlere varmış, hatta bu ihtilaflar acı olaylara yol açmıştır. Bugün o olaylara bakan biri, kolayca bir tarafı mahkûm edebilir. Bediüzzaman ise bu meselelere edep ve insafla bakmayı öğretir. Bu ders, ihlasla yapılan bir içtihadın hata etse bile sevap kazandırdığını ve geçmişteki ihtilaflara kin ile değil rahmet ve hürmetle bakmak gerektiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, sonra gelen müminlerin duasını şöyle aktarır: “Rabbimiz! Bizi ve bizden önce inanmış olan kardeşlerimizi bağışla; kalbimizde müminlere karşı kin bırakma” Bir başka âyette de ihtilaf hâlinde yol gösterilir: “Eğer bir şeyde çekişirseniz, Allah'a ve ahiret gününe inanmışsanız onun halini Allah'a ve Peygambere bırakın.”",
+  "risalePerspektifi": "Bediüzzaman, Mektûbât'ın On Beşinci Mektub'unda Hz. Ali dönemindeki ihtilafları değerlendirir. Eserdeki anlatımın özetine göre, Hz. Ali saf adaleti esas almış, karşı tarafta bulunanlar ise o şartlarda uygulanabilir gördükleri nispi adaleti esas almıştır. İhtilafın kaynağını şöyle gösterir: “Münâkaşa-i ictihâdiye siyâsete girdiği için muhârebeyi intâc etmiştir.” Ardından niyetlerine bakar: “Mâdem sırf lillâh için ve İslâmiyet’in menâfii için ictihâd edilmiş.” Bu niyet sebebiyle her iki taraf da sevaptan mahrum değildir. Bunun ölçüsünü de verir: “Çünkü ictihâd eden hakkı bulsa, iki sevâb var.” Hakkı bulamayan için ise şöyle der: “Bulmazsa, bir nevi‘ ibâdet olan ictihâd sevâbı olarak bir sevâb alır.” Eserdeki anlatımın özetine göre, Hz. Ali'nin içtihadı isabetli, karşısındakilerinki hatalı olsa da onlar azaba müstehak değildir. Bu bakış, müminin kalbini geçmiş nesillere karşı kinden korur. İçtihad bir ibadettir; ihlasla yapılan ibadet de hata etse bile boşa gitmez.",
+  "kainattanDelil": "Bir yolcu karanlıkta doğru yolu ararken bazen yanlış bir sokağa girer; fakat niyeti hedefe ulaşmak olduğu için yolculuğu boşa gitmez. Arı her çiçekten bal bulamaz, ama her uçuşu kovanın hayrı içindir. Bahçıvan her fidanı yetiştiremez, ama emeği zayi olmaz. Kâinattaki bu çaba ve niyet düzeni, samimi bir gayretin değerini anlatır.",
+  "hikmet": "İçtihad bir ibadettir; ihlasla yapıldığında hata etse bile sevap kazandırır. İhtilaflar, siyasete karışınca çatışmaya dönüşebilir. Geçmiş nesillere karşı kin beslemek, müminin kalbini karartır. İnsaf, hak bildiğini savunurken karşı tarafın niyetine de hürmet etmektir.",
+  "kendimize": "Benden farklı düşünen bir mümine karşı kalbimde kin taşıyor muyum? Geçmişteki ihtilaflara bakarken dilimi korumaya özen gösteriyor muyum? Hata eden birinin niyetini görmeye çalışıyor muyum?",
+  "hayat": "Bugün bizden farklı bir mezhepten ya da görüşten bir mümin için dua etmek bu dersin uygulamasıdır. Bir tartışmada karşı tarafın iyi niyetini kabul ederek konuşmak ve sahabe hakkında yalnız hayırla söz etmek de edebin bir gereğidir.",
+  "ders": "İçtihad eden hakkı bulursa iki sevap alır; bulamazsa bir nevi ibadet olan içtihad sevabı olarak bir sevap alır. Sırf Allah için yapılan içtihaddaki hata mazurdur.",
+  "tefekkurSorusu": "Kalbimde farklı düşünen bir mümine karşı bir kırgınlık var mı?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "ictihad",
+   "uhuvvet",
+   "adalet"
+  ],
+  "kavramlar": [
+   "İçtihad",
+   "Münakaşa-i İçtihadiye",
+   "Adalet-i Mahza",
+   "Adalet-i İzafiye",
+   "İnsaf"
+  ],
+  "kaynaklar": [
+   "Haşr, 59/10",
+   "Nisâ, 4/59",
+   "Bediüzzaman Said Nursî, Mektûbât, On Beşinci Mektub, İkinci Suâl"
+  ],
+  "sinav": [
+   {
+    "soru": "On Beşinci Mektub'a göre hakkı bulamayan müçtehid ne alır?",
+    "secenekler": [
+     "Hiçbir şey",
+     "Bir sevap",
+     "Ceza",
+     "İki sevap"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre içtihadi münakaşa neden muharebeye yol açmıştır?",
+    "secenekler": [
+     "Siyasete girdiği için",
+     "İlim az olduğu için",
+     "Hiç konuşulmadığı için",
+     "Zaman dar olduğu için"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyette müminler kalplerinde müminlere karşı kin bırakılmamasını dilerler.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre içtihad bir nevi ibadettir.",
+    "dogru": true
+   }
+  ]
  }
 ]

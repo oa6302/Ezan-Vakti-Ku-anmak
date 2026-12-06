@@ -53,6 +53,8 @@ for (const p of partiler) {
       if (!am.includes(n) && !hadis.some(t => nor(t).includes(n))) h('ayet/hadis alintisi yok: ' + q.slice(0, 70));
     }
     for (const q of tirnak(x.r)) {
+      const tekrar = dersler.find(y => y.id !== x.id && tirnak(y.risalePerspektifi).some(u => u.includes(q) || q.includes(u)));
+      if (tekrar) h('alinti ' + tekrar.id + ' dersinde kullanilmis: ' + q.slice(0, 50));
       if (dogrulanmis.some(t => t.includes(q))) continue;
       const par = ham.find(t => t.latin.includes(q));
       if (!par) { h('risale alintisi yok: ' + q.slice(0, 70)); continue; }
