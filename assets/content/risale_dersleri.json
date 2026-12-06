@@ -26161,5 +26161,560 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_406",
+  "kategori": "nefis",
+  "baslik": "Gençliği Bâkî Kılmak",
+  "giris": "Gençlik, insan hayatının en güçlü, en canlı ve en heyecanlı dönemidir. Fakat bu güzel mevsim çok çabuk geçer ve geride ya güzel hatıralar ya da derin pişmanlıklar bırakır. Bediüzzaman, gençlere verdiği bir derste gençliğin nasıl kalıcı hâle getirilebileceğini anlatır. Bu ders, gençliği meşru dairede yaşamanın ve onu bir nimet olarak şükürle değerlendirmenin sırrını anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, iman eden gençleri över: “Onlar Rablerine inanmış birkaç gençti. Onların hidayetlerini artırmış ve kalblerini pekiştirmiştik.” Peygamber Efendimiz de kıyamette insanın sorulacağı şeyleri sayarken “gençliğini nerede yıprattığından” hesap verileceğini bildirir. Gençlik, hesabı sorulacak büyük bir emanettir.",
+  "risalePerspektifi": "Bediüzzaman, Gençlik Rehberi'nde birkaç gence verdiği tenbihte şöyle der: “Eğer siz dâire-i meşrûada kalmazsanız, o gençlik zâyi‘ olup başınıza hem dünyada, hem kabirde, hem âhirette kendi lezzetinden çok ziyâde belâlar ve elemler getirecek.” Fakat gençliğin bir başka yolu daha vardır: “Eğer terbiye-i İslâmiye ile o gençlik ni‘metine karşı bir şükür olarak iffet ve nâmusluluk ve tâatte sarf etseniz, o gençlik ma‘nen bâkî kalacak.” Eserdeki anlatımın özetine göre, gençlik ister istemez gidecektir; önemli olan onun nasıl harcandığıdır. Hayat da öyledir: “Hayat ise, eğer îmân olmazsa veyâhûd isyan ile o îmân te’sîr etmezse, hayat, zâhirî ve kısacık bir zevk ve lezzetle beraber, binler derece o zevk ve lezzetten ziyâde elemler, hüzünler, kederler verir.” Haram yoldaki lezzetler için de şu benzetmeyi yapar: “Hususan gayr-i meşrû‘ ise, bütün zehirli bir bal hükmündedir.” Gençliğini ibadet, iffet ve hizmet yolunda harcayan genç, onu kaybetmiş olmaz; aksine onu ahirete gönderip orada ebedî bir gençlik hâlinde bulur. Bediüzzaman gençlere şu tavsiyeyi yapar: “Hayâtın lezzetini ve zevkini isterseniz, hayatınızı îmân ile hayatlandırınız.”",
+  "kainattanDelil": "Bahar çiçekleri kısa sürede solar; fakat meyveye dönüşen çiçek, ağaçta kalıcı bir değer bırakır. Gençken toprağa dikilen fidan, ileride gölgesinden ve meyvesinden yararlanılan bir ağaç olur. Kâinattaki bu dönüşümler, gençlik baharının da doğru kullanıldığında kalıcı meyveler verdiğini gösterir.",
+  "hikmet": "Gençlik, geçici fakat çok kıymetli bir nimettir. Meşru dairede, iffet ve ibadetle geçirilen gençlik manen bâkî kalır. Haram yoldaki lezzetler zehirli bal gibidir; tatlı görünür ama acı verir. Hayatın gerçek lezzeti, onu imanla canlandırmaktadır.",
+  "kendimize": "Gençliğimi ya da geçmiş gençliğimi hangi yolda harcadım? Gençlik nimetine şükrümü nasıl gösteriyorum? Zehirli bal gibi görünen hangi lezzetlerden uzak durmam gerekiyor?",
+  "hayat": "Bugün gençliğimizin bir saatini bir ibadete, bir hizmete ya da faydalı bir ilme ayırmak bu dersin uygulamasıdır. Çevremizdeki bir gence güzel bir örnek olmak ve ona bir hayır yolunda eşlik etmek de gençliği bâkî kılmaya yardım eder.",
+  "ders": "Gençlik meşru dairede kalmazsa zayi olup dünyada, kabirde ve ahirette elemler getirir. İffet, namusluluk ve taatte sarf edilen gençlik ise manen bâkî kalır.",
+  "tefekkurSorusu": "Bugün gençliğimden ya da hayatımdan hangi saati bâkî kıldım?",
+  "dua": {
+   "arapca": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+   "okunus": "Yâ mükallibe'l-kulûbi sebbit kalbî alâ dînik",
+   "anlam": "Ey kalpleri evirip çeviren! Kalbimi dinin üzere sabit kıl.",
+   "kaynak": "Tirmizî, 2140"
+  },
+  "konular": [
+   "genclik",
+   "ahlak",
+   "sukur"
+  ],
+  "kavramlar": [
+   "Gençlik",
+   "Daire-i Meşrua",
+   "İffet",
+   "Terbiye-i İslâmiye",
+   "Zehirli Bal"
+  ],
+  "kaynaklar": [
+   "Kehf, 18/13",
+   "Tirmizî, Sıfatü'l-Kıyâme, 1",
+   "Bediüzzaman Said Nursî, Gençlik Rehberi, Birkaç Bîçare Gençlere Verilen Bir Tenbih"
+  ],
+  "sinav": [
+   {
+    "soru": "Gençlik Rehberi'ne göre gençlik nasıl manen bâkî kalır?",
+    "secenekler": [
+     "Eğlenceyle geçirilerek",
+     "İffet, namusluluk ve taatte sarf edilerek",
+     "Hiçbir şekilde",
+     "Uzun uyuyarak"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Gayr-i meşru lezzetler neye benzetilir?",
+    "secenekler": [
+     "Şifalı bir ilaca",
+     "Zehirli bir bala",
+     "Tatlı bir suya",
+     "Bir hazineye"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Ashab-ı Kehf Rablerine inanmış gençlerdi.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre imansız hayat elemlerden çok lezzet verir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_407",
+  "kategori": "ahiret",
+  "baslik": "Darağacı ve Büyük İkramiye",
+  "giris": "Bir odada on kişi oturuyor ve her birinin bir gün çağrılacağı belli; fakat ne zaman çağrılacakları bilinmiyor. Çağrılan ya bir darağacına ya da büyük bir ikramiyeye gidecek. Bediüzzaman, ölüm gerçeğini gençlere bu çarpıcı temsille anlatır. Bu ders, ecelin gizliliğini, gençliğin sahte lezzetlerini ve imanın ölümü nasıl bir müjde kapısına çevirdiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle bildirir: “Ama kim Rabbinin azametinden korkup da kendini kötülükten alıkoymuşsa, varacağı yer şüphesiz cennettir.” Peygamber Efendimiz de gençlerin iffetini korumayı öğütler: “Çünkü evlilik gözü haramdan koruduğu gibi, iffeti de muhafaza eder” Nefsini haramdan koruyan genç, ölümü bir kurtuluş kapısı olarak bulur.",
+  "risalePerspektifi": "Bediüzzaman, Gençlik Rehberi'nde ölüm hakikatini bir temsille anlatır. Eserdeki anlatımın özetine göre, gözümüzün önünde bir darağacı, onun yanında da büyük ikramiyeler veren bir piyango dairesi vardır ve biz oraya mutlaka çağrılacağız: “Ve çağırma zamanı gizli olmasından her dakîka ya Gel i‘dâm biletini al, darağacına çık!” Bu bekleyiş sırasında kapıya iki kişi gelir: “Biri yarı çıplak, güzel ve aldatıcı bir kadın, elinde zâhiren gāyet tatlı, fakat zehirli bir helvâ getirip yedirmek istiyor.” Arkasından ciddi bir adam girer ve bir tılsım öğretir; o helvayı yemeyip tılsımı okuyan, ikramiyeyi kazanır. Temsilin anlamı şudur: “İşte bu temsîl gibi, zehirli bir bal hükmünde olan gayr-i meşrû‘ dâiredeki gençliğin sefâhetkârâne zevkleri, hazîne-i ebediyenin ve saadet-i sermediyenin bileti ve vesîkası olan îmânı kaybettiği için, darağacı hükmünde olan ölüm ve ebedî zulümât kapısı olan kabrin musîbetine, aynen zâhiren göründüğü gibi düşer.” Ecelin gizliliği ise gençliği bir güvence olmaktan çıkarır: “Ve ecel gizli olduğu için genç, ihtiyâr fark etmeyerek her vakit ecel cellâdı başını kesmek için gelebilir.” Tılsım ise iman ve farzlardır; onları elde eden, ölümü ebedî saadetin kapısı olarak bulur.",
+  "kainattanDelil": "Bir ağaçtaki yaprakların hangisinin önce düşeceği bilinmez; bazen genç ve yeşil bir yaprak da rüzgârla kopar. Bir tohumun toprağa düştüğü an, onun ya çürümesinin ya da filizlenmesinin başlangıcıdır. Kâinattaki bu ayrılıklar, ölümün de iman sahibi için yeni bir filizlenme olduğunu anlatır.",
+  "hikmet": "Ecel gizlidir; gençlik ölüme karşı bir güvence değildir. Haram lezzetler tatlı bir helva gibi görünür ama zehirlidir. İman ve farzlar, ölümü darağacından bir ikramiye kapısına çeviren tılsımdır. Akıllı genç, zehirli helvayı bırakıp tılsıma sarılır.",
+  "kendimize": "Ölümü yalnız yaşlılara ait bir gerçek gibi mi düşünüyorum? Hayatımda zehirli helva gibi beni oyalayan şeyler var mı? İman ve farzlarımı ölüme karşı bir tılsım gibi koruyor muyum?",
+  "hayat": "Bugün bir kabristan ziyaret etmek ya da sadece ölümü bir an tefekkür etmek bu dersin uygulamasıdır. Ertelediğimiz bir farzı hemen eda etmek ve beni oyalayan bir haram alışkanlıktan uzak durmaya karar vermek de tılsımı korumaktır.",
+  "ders": "Gayr-i meşru dairedeki gençlik zevkleri zehirli bir bal gibidir; imanı kaybettirdiği için ölümü darağacına çevirir. Ecel gizli olduğundan genç ve ihtiyar fark etmez; iman ve farzlar saadet biletidir.",
+  "tefekkurSorusu": "Ecelim bugün gelse, elimde hangi biletle giderdim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+   "okunus": "Allâhümme innî es'elüke'l-hüdâ ve't-tükâ ve'l-afâfe ve'l-ğınâ",
+   "anlam": "Allah'ım! Senden hidayet, takva, iffet ve gönül zenginliği isterim.",
+   "kaynak": "Tirmizî, 3489"
+  },
+  "konular": [
+   "genclik",
+   "olum",
+   "iman"
+  ],
+  "kavramlar": [
+   "Ecel",
+   "Temsil",
+   "Tılsım-ı Kur'anî",
+   "Saadet-i Ebediye",
+   "Sefahet"
+  ],
+  "kaynaklar": [
+   "Naziât, 79/40",
+   "Buhârî, Savm, 10",
+   "Bediüzzaman Said Nursî, Gençlik Rehberi, Birkaç Bîçare Gençlere Verilen Bir Tenbih"
+  ],
+  "sinav": [
+   {
+    "soru": "Temsilde ölümün zamanı için ne söylenir?",
+    "secenekler": [
+     "Bellidir",
+     "Gizlidir",
+     "Sadece yaşlılar için gelir",
+     "Hiç gelmez"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Temsildeki tılsım neyi ifade eder?",
+    "secenekler": [
+     "Zenginliği",
+     "İman ve farzları",
+     "Şöhreti",
+     "Gençliği"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre nefsini kötülükten alıkoyanın varacağı yer cennettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ecel yalnız ihtiyarlara gelir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_408",
+  "kategori": "iman",
+  "baslik": "Hayvandan Aşağı Bir Lezzet",
+  "giris": "Bir hayvan önündeki otu yerken ne dünkü kayıplarını ne de yarınki tehlikeleri düşünür; o anın lezzetini tam yaşar. İnsan ise geçmişi hatırlar ve geleceği düşünür. Bu üstünlük, imandan mahrum kalınca insan için bir azaba dönüşebilir. Bediüzzaman, gençlere bu hakikati anlatır. Bu ders, imanın geçmişi ve geleceği nasıl aydınlattığını ve hayata gerçek lezzeti nasıl verdiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, dünyanın süslerini şöyle tarif eder: “Kadınlara, oğullara, kantar kantar altın ve gümüşe, nişanlı atlar ve develere, ekinlere karşı aşırı sevgi beslemek insanlara güzel gösterilmiştir. Bunlar dünya hayatının nimetleridir, oysa gidilecek yerin güzeli Allah katındadır.” Geçici lezzetler, ancak ebedî bir hayatla birlikte anlam kazanır.",
+  "risalePerspektifi": "Bediüzzaman, Gençlik Rehberi'ndeki tenbihte insanın zamanla ilişkisini şöyle anlatır: “Çünki insanda akıl ve fikir olduğu için hayvanın aksine olarak hazır zamanla beraber geçmiş ve gelecek zamanlarla da fıtraten alâkadârdır.” Hayvan ise farklıdır: “Hayvan ise fikri olmadığı için hazır lezzetini, geçmişten gelen hüzünler ve gelecekten gelen korkular, endişeler bozmuyor.” Gaflete düşen insanın hâli ise şöyledir: “İnsan ise, eğer dalâlet ve gaflete düşmüş ise, hazır lezzetine geçmişten gelen hüzünler ve gelecekten gelen endişeler o cüz’î lezzeti cidden acılaştırıyor.” Bu yüzden şu sonuca varır: “Demek hayvandan yüz derece lezzet-i hayat noktasında aşağı düşer.” Eserdeki anlatımın özetine göre, imansız bir insan için geçmiş, bütün sevdiklerinin yok olduğu büyük bir mezarlıktır; gelecek de karanlık bir boşluktur. İman ise bu iki zamanı aydınlatır: Geçmiş, sevdiklerinin bir başka âleme göçtüğü bir yer olur; gelecek de ebedî bir buluşmanın vaadi. Böylece iman, geçmiş ve geleceğe ait zamanlara da tıpkı hazır zaman gibi ruha ve kalbe ulvî lezzetler ve varlık nurları verir.",
+  "kainattanDelil": "Bir kuş dalda şakır, dünün fırtınasını ve yarının kışını düşünmez. İnsan ise bir baharı seyrederken geçen baharları ve gelecek kışları da hatırlar. Kâinattaki bu fark, insana verilen aklın ancak imanla huzur bulabileceğini ve onsuz bir yük olabileceğini gösterir.",
+  "hikmet": "İnsan, geçmiş ve gelecekle bağlı bir varlıktır; bu yüzden yalnız anın lezzetiyle yetinemez. İmansız insan için geçmiş bir mezarlık, gelecek de karanlıktır. İman ise üç zamanı aydınlatır ve hayata gerçek bir lezzet verir. Gaflet, insanı lezzet bakımından hayvandan aşağı düşürür.",
+  "kendimize": "Geçmişteki kayıplarım beni nasıl etkiliyor? Geleceğe kaygıyla mı, ümitle mi bakıyorum? Hayatımın lezzetini imanla mı, yoksa yalnız anlık zevklerle mi arıyorum?",
+  "hayat": "Bugün geçmişte kaybettiğimiz bir yakınımızı hatırlayıp ona dua etmek ve ahirette buluşma ümidini tazelemek bu dersin uygulamasıdır. Geleceğe dair bir kaygımızı yazıp yanına 'Rabbim var' notunu düşmek de imanın geleceği aydınlatmasının küçük bir tecrübesidir.",
+  "ders": "İnsan akıl ve fikir sebebiyle geçmiş ve gelecekle alakadardır. Dalalet ve gaflete düşen insan, geçmişin hüzünleri ve geleceğin endişeleriyle lezzet-i hayat noktasında hayvandan yüz derece aşağı düşer.",
+  "tefekkurSorusu": "Bugün geçmişime ve geleceğime iman nazarıyla baktım mı?",
+  "dua": {
+   "arapca": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَاىَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+   "okunus": "Allâhümme aslih lî dîniye'llezî hüve ismetü emrî veaslih lî dünyâye'lletî fîhâ me‘âşî veaslih lî âhıratî'lletî fîhâ me‘âdî vec‘ali'l-hayâte ziyâdeten lî fî külli hayrin vec‘ali'l-mevte râhaten lî min külli şerr",
+   "anlam": "Allah'ım! İşlerimin koruyucusu olan dinimi düzelt. Geçimimin içinde olduğu dünyamı düzelt. Dönüşümün olacağı âhiretimi düzelt. Hayatı benim için her hayrın artmasına vesile kıl; ölümü de her kötülükten bir kurtuluş kıl.",
+   "kaynak": "Müslim, 2720"
+  },
+  "konular": [
+   "genclik",
+   "iman",
+   "dunya"
+  ],
+  "kavramlar": [
+   "Lezzet-i Hayat",
+   "Gaflet",
+   "Dalalet",
+   "Hazır Zaman",
+   "Akıl ve Fikir"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/14",
+   "Bediüzzaman Said Nursî, Gençlik Rehberi, Birkaç Bîçare Gençlere Verilen Bir Tenbih"
+  ],
+  "sinav": [
+   {
+    "soru": "Bediüzzaman'a göre insan hangi zamanlarla alakadardır?",
+    "secenekler": [
+     "Yalnız hazır zamanla",
+     "Hazır, geçmiş ve gelecek zamanlarla",
+     "Yalnız gelecekle",
+     "Hiçbiriyle"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Gaflete düşen insan lezzet-i hayat noktasında nereye düşer?",
+    "secenekler": [
+     "Meleklerin üstüne",
+     "Hayvandan yüz derece aşağı",
+     "Hayvanla eşit seviyeye",
+     "Hiçbir yere"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre gidilecek yerin güzeli Allah katındadır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre hayvanın hazır lezzetini geçmiş ve gelecek endişeleri bozar.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_409",
+  "kategori": "ibadet",
+  "baslik": "İktisat: Nimete Hürmet",
+  "giris": "Önümüze konan bir lokma ekmek, nice emeklerin ve nice rahmet tecellilerinin ürünüdür. Onu israf etmek, hem emeğe hem de rahmete karşı bir saygısızlıktır. Bediüzzaman, İktisat Risalesi'nde tutumluluğun yalnız ekonomik bir tedbir olmadığını, aynı zamanda bir şükür ve bir hürmet olduğunu anlatır. Bu ders, iktisadın faydalarını ve israfın zararlarını anlatır.",
+  "aciklama": "Kur'an-ı Kerîm, Rahmân'ın kullarını şöyle tarif eder: “Onlar, sarfettikleri zaman ne israf ederler ne de cimrilik, ikisi arasında orta bir yol tutarlar.” Bir başka âyette ise şöyle uyarılır: “Saçıp savuranlar, şüphesiz şeytanlarla kardeş olmuş olurlar” Peygamber Efendimiz de “Kibre düşmeden ve israfa kaçmadan (dilediğinizce) yiyin, sadaka verin ve giyinin!” buyurur.",
+  "risalePerspektifi": "Bediüzzaman, Lem'alar'ın On Dokuzuncu Lem'a'sının Birinci Nükte'sinde şöyle başlar: “Hâlik-ı Rahîm, nev‘-i beşere verdiği ni‘metlerin mukābilinde şükür istiyor.” Eserdeki anlatımın özetine göre, israf şükre zıttır ve nimete karşı hürmetsizliktir. İktisat ise şöyle tarif edilir: “İktisâd ise, ni‘mete karşı ticâretli bir ihtirâmdır.” Ardından iktisadın faydalarını sayar: “Evet, iktisâd hem bir şükr-ü ma‘nevî, hem ni‘metlerde rahmet-i İlâhiyeye karşı bir hürmet, hem kat‘î bir sûrette sebeb-i bereket, hem bedene perhîz gibi bir medâr-ı sıhhat, hem ma‘nevî dilencilik zilletinden kurtaracak bir sebeb-i izzet, hem ni‘met içindeki lezzeti hissetmeye ve zâhiren lezzetsiz görünen ni‘metlerdeki lezzeti tatmaya kuvvetli bir sebebdir.” İsrafın ise bunun tam tersi olduğunu söyler: “İsraf ise, mezkûr hikmetlere muhâlif olduğundan, vahîm netîceleri vardır.” Bu bakış, sofradaki her lokmayı bir hürmet konusu yapar. Tutumlu insan, nimeti Sahibinin hediyesi olarak görür; onu ne saçıp savurur ne de cimrice saklar. Böylece hem şükreder, hem bereket bulur, hem de izzetini korur.",
+  "kainattanDelil": "Bir ağaç, topraktan aldığı suyu yaprağına, dalına ve meyvesine ölçüyle dağıtır; fazlasını israf etmez. Arı, çiçekten aldığı nektarı özenle bala çevirir ve kışa saklar. Karınca yazın topladığını kışın ölçülü kullanır. Kâinattaki bu ölçü, iktisadın Yaratıcının koyduğu bir düzen olduğunu gösterir.",
+  "hikmet": "İktisat, nimete hürmet ve manevi bir şükürdür; israf ise nimete karşı nankörlüktür. Tutumluluk bereket, sağlık ve izzet getirir. Orta yol, ne israf ne cimriliktir. Nimetin kıymetini bilen, onu Sahibinin hediyesi olarak görür ve özenle kullanır.",
+  "kendimize": "Sofrada, giyimde ve harcamalarımda israfa kaçtığım oluyor mu? Elimdeki nimetleri Rabbimin hediyesi olarak görüyor muyum? İktisat ile cimrilik arasındaki dengeyi kurabiliyor muyum?",
+  "hayat": "Bugün tabağımıza ancak yiyebileceğimiz kadar yemek almak ve artanı değerlendirmek bu dersin uygulamasıdır. Gereksiz bir harcamadan vazgeçip o miktarı bir ihtiyaç sahibine vermek de iktisadı şükre çevirmektir.",
+  "ders": "İktisat, nimete karşı ticaretli bir ihtiramdır; hem manevi şükür, hem bereket, hem sıhhat, hem izzet sebebidir. İsraf bu hikmetlere muhalif olduğundan vahim neticeleri vardır.",
+  "tefekkurSorusu": "Bugün hangi nimeti israf ederek ona hürmetsizlik ettim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+   "okunus": "Allâhümme'kfinî bihalâlike an harâmike veağninî bifadlike ammen sivâk",
+   "anlam": "Allah'ım! Helalinle beni haramından müstağni kıl; lütfunla beni senden başkasına muhtaç etme.",
+   "kaynak": "Tirmizî, 3563"
+  },
+  "konular": [
+   "iktisat",
+   "sukur",
+   "rahmet"
+  ],
+  "kavramlar": [
+   "İktisat",
+   "İsraf",
+   "İhtiram",
+   "Şükr-ü Manevi",
+   "Bereket"
+  ],
+  "kaynaklar": [
+   "Furkân, 25/67",
+   "İsrâ, 17/27",
+   "Nesâî, Zekât, 66",
+   "Bediüzzaman Said Nursî, Lem'alar, On Dokuzuncu Lem'a, Birinci Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "On Dokuzuncu Lem'a'ya göre iktisat nimete karşı nedir?",
+    "secenekler": [
+     "Bir saygısızlık",
+     "Ticaretli bir ihtiram",
+     "Bir cimrilik",
+     "Bir gösteriş"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Aşağıdakilerden hangisi iktisadın faydalarından değildir?",
+    "secenekler": [
+     "Bereket",
+     "Sıhhat",
+     "İzzet",
+     "Zillet"
+    ],
+    "dogru": 3
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Rahmân'ın kulları ne israf eder ne de cimrilik.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre israfın hiçbir zararı yoktur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_410",
+  "kategori": "nefis",
+  "baslik": "Ağızdaki Kapıcıya Fazla Bahşiş",
+  "giris": "Bir sarayın kapıcısına, saray sahibine getirilen hediyeden daha fazla bahşiş verilse, kapıcı şımarır ve kendini sarayın sahibi sanmaya başlar. Bediüzzaman, ağızdaki tat alma duyusunu böyle bir kapıcıya benzetir. Bu ders, lezzet peşinde koşmanın bedenimize ve ruhumuza nasıl zarar verdiğini ve kanaatin nasıl bir hikmet olduğunu anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle emreder: “Ey Ademoğulları! Her mescide güzel elbiselerinizi giyinerek gidin; yiyin için fakat israf etmeyin, çünkü Allah müsrifleri sevmez.” Peygamber Efendimiz de “Zenginlik mal çokluğu değil, gönül tokluğudur.” buyurur. Kanaat, gönlün tokluğudur.",
+  "risalePerspektifi": "Bediüzzaman, On Dokuzuncu Lem'a'nın İkinci Nükte'sinde insan vücudunu muntazam bir saraya benzetir. Eserdeki anlatımın özetine göre, ağızdaki tat alma duyusu bu sarayın kapıcısı, mide ise hâkimidir: “Mide ise, cesedin idaresi noktasında bir efendi ve bir hâkimdir.” Hediyenin değeri yüz ise, kapıcıya ancak beşi bahşiş olarak verilmelidir. Üçüncü Nükte'de bunu bir misalle açıklar: Peynir ve yumurta gibi besleyici bir lokma ile pahalı bir baklava lokması, ağza girmeden önce ve yutulduktan sonra beden için birbirine eşittir. Fark yalnız ağızdaki tat duyusunda yarım dakikalıktır: “Yarım dakîka hâtırı için kırk paradan on kuruşa çıkmak, ne kadar ma‘nâsız ve zararlı bir israf olduğu kıyâs edilsin.” Kapıcıya fazla bahşiş vermenin sonucu da şudur: “Şimdi saray hâkimine gelen hediye kırk para olmakla beraber, kapıcıya dokuz def‘a fazla bahşiş vermek, kapıcıyı baştan çıkarır , \" Hâkim benim \" dedirtir.” Bediüzzaman sonucu şöyle bağlar: “İşte iktisâd ve kanâat, hikmet-i İlâhiyeye tevfîk-i harekettir.” Ve uyarır: “İsraf ise, o hikmete zıd hareket ettiği için çabuk tokat yer.”",
+  "kainattanDelil": "Bir ağaç topraktan aldığı besini lüzumsuz yere bir dalına yığmaz; bütün gövdeye dengeyle dağıtır. Hayvanlar ihtiyaçları kadar yer ve doyunca bırakır. Doğada her şey yerinde ve ölçüsünde kullanılır. Kâinattaki bu ölçü, nefsin lezzet arzusunun da hikmetin sınırları içinde tutulması gerektiğini anlatır.",
+  "hikmet": "Tat alma duyusu bir kapıcıdır; asıl hâkim bedenin ihtiyacıdır. Yarım dakikalık bir lezzet için fazla harcamak, israftır. Kapıcıya fazla bahşiş verilirse, nefis 'hâkim benim' der ve insanı yönetmeye başlar. İktisat ve kanaat ilahi hikmete uygun harekettir; israf ise tokat yer.",
+  "kendimize": "Yemek seçerken bedenimin ihtiyacını mı, yoksa yalnız damak zevkimi mi düşünüyorum? Lezzet peşinde koşarken nefsimin bana hükmettiği oluyor mu? Kanaati bir zenginlik olarak görebiliyor muyum?",
+  "hayat": "Bugün bir öğünde sade ve besleyici bir yemekle yetinmek bu dersin uygulamasıdır. Pahalı bir lezzet yerine ucuz ve sağlıklı bir seçeneği tercih edip aradaki farkı bir hayra ayırmak da kanaatin güzel bir uygulamasıdır.",
+  "ders": "Kuvve-i zaika bir kapıcı, mide ise bir hâkimdir; kapıcıya fazla bahşiş vermek onu 'Hâkim benim' dedirtir. İktisat ve kanaat hikmet-i İlâhiyeye uygun harekettir; israf ise tokat yer.",
+  "tefekkurSorusu": "Bugün nefsimin hangi isteği bana 'hâkim benim' dedi?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+   "okunus": "Allâhümme'kfinî bihalâlike an harâmike veağninî bifadlike ammen sivâk",
+   "anlam": "Allah'ım! Helalinle beni haramından müstağni kıl; lütfunla beni senden başkasına muhtaç etme.",
+   "kaynak": "Tirmizî, 3563"
+  },
+  "konular": [
+   "iktisat",
+   "ene",
+   "takva"
+  ],
+  "kavramlar": [
+   "Kuvve-i Zaika",
+   "Kanaat",
+   "İsraf",
+   "Hikmet-i İlâhiye",
+   "Nefis"
+  ],
+  "kaynaklar": [
+   "A'râf, 7/31",
+   "Buhârî, Rikâk, 15",
+   "Bediüzzaman Said Nursî, Lem'alar, On Dokuzuncu Lem'a, İkinci ve Üçüncü Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "On Dokuzuncu Lem'a'ya göre vücut sarayında mide nedir?",
+    "secenekler": [
+     "Bir kapıcı",
+     "Bir efendi ve hâkim",
+     "Bir misafir",
+     "Bir hizmetçi"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Kapıcıya fazla bahşiş verilmesinin sonucu nedir?",
+    "secenekler": [
+     "Daha iyi çalışır",
+     "Baştan çıkar ve 'Hâkim benim' der",
+     "Saraydan ayrılır",
+     "Hiçbir şey olmaz"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Allah müsrifleri sevmez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre iktisat ve kanaat hikmet-i İlâhiyeye uygun harekettir.",
+    "dogru": true
+   }
+  ]
+ },
+ {
+  "id": "ders_411",
+  "kategori": "iman",
+  "baslik": "Hakiki Rızık ve Mecazi Rızık",
+  "giris": "Bugün pek çok insan, aslında ihtiyacı olmayan şeyleri elde etmek için borçlanır, onurunu zedeler, hatta dinî değerlerinden ödün verir. Bediüzzaman, rızkı ikiye ayırarak bu kısır döngünün sebebini gösterir. Bu ders, Allah'ın garanti ettiği rızık ile insanın kendi alışkanlıklarıyla ihtiyaç hâline getirdiği rızık arasındaki farkı ve iktisadın izzeti nasıl koruduğunu anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle müjdeler: “Yeryüzünde yaşayan bütün canlıların rızkı ancak Allah'a aittir.” Peygamber Efendimiz de şöyle buyurur: “Sizden hanginiz canı ve malı emniyet içinde, vücudu sıhhat ve afiyette, günlük azığı da yanında olduğu halde sabahlarsa, sanki bütün dünya kendisine verilmiş gibidir.”",
+  "risalePerspektifi": "Bediüzzaman, On Dokuzuncu Lem'a'nın Dördüncü Nükte'sinde rızkı ikiye ayırır. Birincisi hakiki rızıktır ve onunla yaşanır: “Bu âyetin hükmüyle, o rızık taahhüd-ü Rabbânî altındadır.” Bu rızık için insanın onurundan ödün vermesine gerek yoktur: “Ne dinini ve ne nâmusunu ve ne de izzetini fedâ etmeye mecbûr olmaz.” İkincisi ise mecazi rızıktır: “Rızk-ı mecâzîdir ki, sû’-i isti‘mâlât ile hâcât-ı gayr-i zarûriye hâcât-ı zarûriye hükmüne geçip, görenek belâsıyla tiryâkî olup, terk edemiyor.” Bu rızık Allah'ın garantisi altında değildir ve çok pahalıya mal olur: “İşte bu rızık, taahhüd-ü Rabbânî altında olmadığı için, bu rızkı tahsîl etmek, hususan bu zamanda çok pahalıdır.” Eserdeki anlatımın özetine göre, bu pahalılık bazen insanın izzetini feda etmesi, bazen başkalarının önünde eğilmesi şeklinde ortaya çıkar. Bediüzzaman şöyle uyarır: “Mukābilinde bazen haysiyet, nâmus rüşvet alınıyor.” Ve hükmünü verir: “iktisâd etmeyen, zillete ve ma‘nen dilenciliğe ve sefâlete düşmeye nâmzeddir.” İktisat ise izzetin ve kemalin sebebidir.",
+  "kainattanDelil": "Kuşlar sabah aç çıkar, akşam tok döner; ne depo yapar ne de ertesi günü kaygıyla düşünür. Bir ağaç kendi ihtiyacı kadar su çeker. Kâinattaki her canlının rızkı ona ulaştırılır. Fakat hiçbir canlı, ihtiyacından fazlası için kendini yıpratmaz; bu yalnız insanın sun'i ihtiyaçlarıyla başına açtığı bir derttir.",
+  "hikmet": "Hakiki rızık, Allah'ın garantisi altındadır; onun için onurdan ödün vermeye gerek yoktur. Mecazi rızık ise alışkanlıkla ihtiyaç sanılan şeylerdir ve çok pahalıya mal olur. İktisat, insanı sun'i ihtiyaçların esaretinden kurtarır ve izzetini korur. İktisatsızlık zillete götürür.",
+  "kendimize": "Hayatımdaki hangi şeyler gerçek ihtiyaç, hangileri alışkanlıkla ihtiyaç hâline gelmiş arzular? Bir şey elde etmek için onurumdan ödün verdiğim oldu mu? Rızkımın Allah'ın garantisi altında olduğuna güveniyor muyum?",
+  "hayat": "Bugün harcamalarımızı ikiye ayırıp gerçek ihtiyaçlar ile görenekten gelen alışkanlıkları belirlemek bu dersin uygulamasıdır. Alışkanlık hâline gelmiş gereksiz bir harcamayı bir hafta boyunca bırakmayı denemek de izzeti korumanın bir adımıdır.",
+  "ders": "Rızık ikidir: Hakiki rızık taahhüd-ü Rabbânî altındadır; mecazi rızık ise görenekle zaruri hükmüne geçen gayr-i zaruri ihtiyaçlardır ve çok pahalıdır. İktisat etmeyen zillete namzettir.",
+  "tefekkurSorusu": "Bugün hangi alışkanlığımı gerçek bir ihtiyaç sandım?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "iktisat",
+   "dunya",
+   "kader"
+  ],
+  "kavramlar": [
+   "Rızk-ı Hakiki",
+   "Rızk-ı Mecazi",
+   "Taahhüd-ü Rabbânî",
+   "Görenek",
+   "İzzet"
+  ],
+  "kaynaklar": [
+   "Hûd, 11/6",
+   "Tirmizî, Zühd, 34",
+   "Bediüzzaman Said Nursî, Lem'alar, On Dokuzuncu Lem'a, Dördüncü Nükte"
+  ],
+  "sinav": [
+   {
+    "soru": "On Dokuzuncu Lem'a'ya göre hangi rızık taahhüd-ü Rabbânî altındadır?",
+    "secenekler": [
+     "Mecazi rızık",
+     "Hakiki rızık",
+     "Her ikisi",
+     "Hiçbiri"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Mecazi rızık nasıl oluşur?",
+    "secenekler": [
+     "Allah'ın garantisiyle",
+     "Gayr-i zaruri ihtiyaçların görenekle zaruri hükmüne geçmesiyle",
+     "Çalışmadan",
+     "Miras yoluyla"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre bütün canlıların rızkı Allah'a aittir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre iktisat etmeyen izzete namzettir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_412",
+  "kategori": "ibadet",
+  "baslik": "Zikrin Lafızları Canlı Bir Deri Gibidir",
+  "giris": "Namazda, ezanda ve tesbihlerde okuduğumuz Arapça lafızlar, bazılarına yalnız bir kalıp gibi görünebilir. Neden anlamını bildiğimiz kendi dilimizle okumuyoruz diye sorulabilir. Bediüzzaman, bu soruya Kur'an ve tesbihat lafızlarının mahiyetini anlatarak cevap verir. Bu ders, zikrin lafızlarının neden değiştirilemeyeceğini ve zikrin kalbe nasıl hayat verdiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle emreder: “Ey inananlar! Allah'ı çok anın.” Ve zikrin meyvesini bildirir: “Dikkat edin, kalbler ancak Allah'ı anmakla huzura kavuşur.” Peygamber Efendimiz de “Rabbini zikreden ile zikretmeyenin hâli, diri ile ölüye benzer.” buyurur. Zikir, kalbin hayatıdır.",
+  "risalePerspektifi": "Bediüzzaman, Mektûbât'ın Yirmi Altıncı Mektub'unda, Kur'an ve zikir lafızlarının neden değiştirilmediği sorusuna şöyle cevap verir: “Elfâz-ı Kur’âniye ve tesbîhât-ı Nebeviyenin lafızları, câmid libâs değil, cesedin hayâtdâr cildi gibidir.” Bu benzetmeyi şöyle açıklar: “Libâs değiştirilir, fakat cild değişse vücûda zarardır.” Eserdeki anlatımın özetine göre, bir elbise çıkarılıp yerine başkası giyilebilir; fakat canlı bir deri değiştirilmeye kalkılırsa beden zarar görür. Zikir lafızları da manalarına böyle canlı bir deri gibi bağlanmıştır. Namaz ve ezandaki mübarek lafızlar ise, örfteki manalarına birer isim olmuştur: “Alem ve isim ise değiştirilmez.” Lem'alar'ın Yirmi Üçüncü Lem'a'sında da zikrin insana kazandırdığı bakış anlatılır: “mütefekkirâne ve ciddî bir sûrette ibâdet ve tesbîh eden adam, mevcûdâtın hakîkaten mevcûd ve muhakkak olan ibâdet ve tesbîhâtlarını, bir derece keşfeder ve görür.” Zikir eden kişi, kâinatın da zikrettiğini fark eder ve bu büyük zikir halkasına katılır. Zikri terk eden ise varlıkları gerçek mahiyetlerine zıt bir şekilde görür.",
+  "kainattanDelil": "Bülbülün ötüşü, rüzgârın uğultusu, suyun şırıltısı ve yaprakların hışırtısı, her biri kendi lisanıyla Yaratıcısını tesbih eder. Kur'an'ın ifadesiyle her şey O'nu hamd ile tesbih eder, fakat biz onların tesbihini anlamayız. Zikir eden insan, kâinatın bu sessiz korosuna katılan bir ses olur.",
+  "hikmet": "Zikir lafızları, manaya giydirilmiş bir elbise değil, ona bağlı canlı bir deridir; değiştirilmez. Zikir kalbi diriltir, zikirsizlik ise onu ölüye benzetir. Tefekkürle zikreden insan, kâinatın da tesbihini fark eder. Kalbin gerçek huzuru Allah'ı anmaktadır.",
+  "kendimize": "Namaz sonrası tesbihatı anlamını düşünerek mi, yoksa alışkanlıkla mı yapıyorum? Günün hangi anlarında Allah'ı anıyorum? Zikrin kalbime verdiği huzuru hissedebiliyor muyum?",
+  "hayat": "Bugün namazlardan sonra yapılan tesbihatı, her lafzın anlamını bir kez düşünerek yapmak bu dersin uygulamasıdır. Yolda yürürken ya da beklerken 'Sübhânallah, Elhamdülillah, Allahu Ekber' diyerek kâinatın zikrine katılmak da güzel bir alışkanlıktır.",
+  "ders": "Kur'an ve tesbihat lafızları cansız bir elbise değil, cesedin canlı derisi gibidir; elbise değişir, deri değişirse vücuda zarar verir. Tefekkürle tesbih eden, mevcudatın tesbihatını bir derece keşfeder.",
+  "tefekkurSorusu": "Bugün hangi zikri kalbimle hissederek söyledim?",
+  "dua": {
+   "arapca": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+   "okunus": "Bismillâhi'llezî lâ yedurru me‘a'smihi şey'ün fî'l-erdı velâ fî's-semâi vehüve's-semî‘u'l-alîm",
+   "anlam": "İsmi anıldığında yerde ve gökte hiçbir şeyin zarar veremediği Allah'ın adıyla. O her şeyi işiten, her şeyi bilendir.",
+   "kaynak": "Tirmizî, 3388"
+  },
+  "konular": [
+   "zikir",
+   "kuran",
+   "sunnet"
+  ],
+  "kavramlar": [
+   "Zikir",
+   "Tesbihat-ı Nebeviye",
+   "Elfaz-ı Kur'aniye",
+   "Alem",
+   "Tefekkür"
+  ],
+  "kaynaklar": [
+   "Ahzâb, 33/41",
+   "Ra'd, 13/28",
+   "Buhârî, Deavât, 66",
+   "Bediüzzaman Said Nursî, Mektûbât, Yirmi Altıncı Mektub, Dördüncü Mebhas",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Üçüncü Lem'a, Hâtime"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Altıncı Mektub'a göre tesbihat lafızları neye benzetilir?",
+    "secenekler": [
+     "Cansız bir elbiseye",
+     "Cesedin canlı derisine",
+     "Bir kutuya",
+     "Bir süse"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Tefekkürle tesbih eden insan neyi keşfeder?",
+    "secenekler": [
+     "Mevcudatın tesbihatını",
+     "Hiçbir şeyi",
+     "Sadece kendi sesini",
+     "Dünyanın zenginliklerini"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre kalpler ancak Allah'ı anmakla huzura kavuşur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre zikir lafızları elbise gibi kolayca değiştirilebilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_413",
+  "kategori": "ibadet",
+  "baslik": "Bayram Sevincini Şükre Çevirmek",
+  "giris": "Bayramlar sevinç günleridir; aileler bir araya gelir, çocuklar güler, sofralar kurulur. Fakat sevinç bazen gaflete, gaflet de meşru olmayan eğlencelere dönüşebilir. Bediüzzaman, bayram sevincini kalıcı kılmanın yolunu gösterir. Bu ders, bayramlarda zikrin ve şükrün neden bu kadar teşvik edildiğini ve meşru eğlencenin ruhu nasıl gerçekten sevindirdiğini anlatır.",
+  "aciklama": "Kur'an-ı Kerîm şükrün meyvesini bildirir: “Şükrederseniz and olsun ki, size karşılığını artıracağım” Bir başka âyette de şöyle emredilir: “Namaz bitince yeryüzüne yayılın; Allah'ın lütfundan rızık isteyin; Allah'ı çok anın ki saadete erişesiniz.” Peygamber Efendimiz de “Ramazan bayramınız, orucunuzu bitirdiğiniz gün” diyerek bayramın ibadetle bağını hatırlatır.",
+  "risalePerspektifi": "Bediüzzaman, Lem'alar'ın Yirmi Sekizinci Lem'a'sında dünyanın gafletli gülmelerinin aslında acı hâllerin perdesi olduğunu söyler. Eserdeki anlatımın özetine göre, bu sevinçler geçicidir ve zevale mahkûmdur. İnsanın ebediyet isteyen kalbini sevindirecek eğlence ise başkadır; bunlar meşrû dairede kalan, şükürle ve huzurla yaşanan, gafletten uzak ve masum eğlencelerdir. Bayramların özel bir önemi vardır: “Bunun içindir ki, bayramlarda gaflet istîlâ edip gayr-i meşrû‘ dâireye sapmamak için, rivâyetlerde zikrullâha ve şükre çok azîm tergîbât vardır.” Bunun hikmeti de şudur: “Tâ ki bayramlarda o sevinç ve sürûr ni‘metlerini şükre çevirip, o ni‘meti idâme ettirsin ve ziyâdeleştirsin.” Ve kısa bir hükümle bağlar: “Çünkü şükür, ni‘meti ziyâdeleştirir ve gafleti kaçırır.” Bayram sevinci, zikir ve şükürle birleşince geçici bir neşe olmaktan çıkar, sevabıyla bâkî kalan bir sevince dönüşür. Böylece bayram, hem dünyada hem ahirette sevindiren bir nimet olur.",
+  "kainattanDelil": "Bahar bir bayram gibidir; çiçekler açar, kuşlar öter, ağaçlar yeşil elbiselerini giyer. Fakat baharın bütün bu sevinci, kendi Yaratıcısına bir tesbih ve şükürdür. Kâinatın bayramı gafletsizdir; insanın bayramı da zikir ve şükürle böyle bir tesbihe dönüşebilir.",
+  "hikmet": "Gafletli sevinçler geçicidir ve çoğu zaman acı hâllerin perdesidir. Ruhu gerçekten sevindiren, meşru dairede, şükürlü ve huzurlu eğlencelerdir. Bayramlarda zikir ve şükür, sevinci kalıcı kılar. Şükür nimeti artırır ve gafleti kaçırır.",
+  "kendimize": "Bayramlarımı nasıl geçiriyorum: gafletle mi, şükürle mi? Sevinçli anlarımda Allah'ı hatırlıyor muyum? Eğlencelerim meşru dairenin içinde mi?",
+  "hayat": "Gelecek bayramda bayram namazına gitmek, tekbir getirmek ve ziyaretlerde nimetlerin Sahibini hatırlatan bir söz söylemek bu dersin uygulamasıdır. Bugün de sevindiğimiz bir an için 'Elhamdülillah' deyip sevinci şükre çevirmek aynı hakikatin küçük bir uygulamasıdır.",
+  "ders": "Ebedperest kalbi sevindiren eğlenceler meşru dairede, şükürlü, huzurlu ve gafletsiz olanlardır. Bayramlarda zikre ve şükre büyük teşvik vardır; çünkü şükür nimeti artırır ve gafleti kaçırır.",
+  "tefekkurSorusu": "Bugün sevindiğim bir anı şükre çevirdim mi?",
+  "dua": {
+   "arapca": "اَللّٰهُمَّ اجْعَلْنَا مِنَ الشَّاكِرِينَ بِرَحْمَتِكَ يَٓا اَرْحَمَ الرَّاحِمِينَ",
+   "okunus": "Allâhümme'c‘alnâ mine'ş-şâkirîne birahmetike yâ erhame'r-râhimîn",
+   "anlam": "Allah'ım! Rahmetinle bizi şükredenlerden eyle, ey merhametlilerin en merhametlisi!",
+   "kaynak": "Risale-i Nur, Asâ-yı Mûsâ, Şükür Risâlesi"
+  },
+  "konular": [
+   "mubarekGunler",
+   "zikir",
+   "sukur"
+  ],
+  "kavramlar": [
+   "Bayram",
+   "Zikrullah",
+   "Şükür",
+   "Meşru Eğlence",
+   "Gaflet"
+  ],
+  "kaynaklar": [
+   "İbrâhîm, 14/7",
+   "Cuma, 62/10",
+   "Ebû Dâvûd, Sıyâm, 5",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Sekizinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Sekizinci Lem'a'ya göre bayramlarda neye büyük teşvik vardır?",
+    "secenekler": [
+     "Zikrullah ve şükre",
+     "Uzun uykuya",
+     "Çok harcamaya",
+     "Yalnızlığa"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre şükür ne yapar?",
+    "secenekler": [
+     "Nimeti azaltır",
+     "Nimeti artırır ve gafleti kaçırır",
+     "Hiçbir şey yapmaz",
+     "Gafleti artırır"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre şükredenlere nimet artırılır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre gafletli gülmeler kalıcı bir sevinç verir.",
+    "dogru": false
+   }
+  ]
  }
 ]
