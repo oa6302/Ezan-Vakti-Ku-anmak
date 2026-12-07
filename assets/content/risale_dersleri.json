@@ -37212,5 +37212,557 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_566",
+  "kategori": "ibadet",
+  "baslik": "Havas ile Avam Arasındaki Köprü",
+  "giris": "Bir toplumda zenginler ile fakirler, seçkinler ile halk arasında bir bağ olmalıdır. Bu bağ koparsa ne olur? Bediüzzaman, İşârâtü'l-İ'câz'da Bakara Sûresi'nin başındaki infak emrini tefsir ederken bu soruya cevap verir. Bu ders, tabakalar arasındaki muvasale hattının önemini, bu hat koptuğunda yükselen haset ve zulüm seslerini ve zekat ile infakın bu köprüyü nasıl kurduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “ta ki içinizdeki zenginler arasında elden ele dolaşan bir devlet olmasın.” Bir başka âyette ise şöyle denir: “Allah şüphesiz adaleti, iyilik yapmayı, yakınlara bakmayı emreder; hayasızlığı, fenalığı ve haddi aşmayı yasak eder.”",
+  "risalePerspektifi": "Bediüzzaman toplumun dengesi için şu şartı koyar: “Havâs kısmı avâmdan, zengin kısmı fukarâdan hatt-ı muvâsalayı kesecek derecede uzaklaşmamaları lâzımdır.” Bu bağ koparsa aşağıdan yukarıya şu sesler yükselir: “Bu yüzdendir ki, aşağı tabakadan yukarı tabakaya ihtirâm, itâat, muhabbet yerine ihtilâl sadâları, hased bağırtıları, kîn ve nefret vâveylâları yükselir.” Yukarıdan aşağıya ise: “Kezâlik, yüksek tabakadan aşağı tabakaya merhamet, ihsân, taltîf yerine zulüm ateşleri, tahakkümler, şimşek gibi tahkîrler yağıyor.” Meziyetler de amacından sapar: “Maalesef tabaka-i havâsdaki meziyetler, tevâzu‘ ve terahhuma sebeb iken, tekebbür ve gurura bâis oluyor.” Fakirlik de öyle: “Tabaka-i fukarâdaki acz ve fakirlik, ihsân ve merhameti mûcib iken, esâret ve sefâleti intâc ediyor.” Bediüzzaman şahit de gösterir: “Eğer bu söylediklerime bir şâhid istersen, âlem-i medeniyete bak, istediğin kadar şâhidler mevcûddur.” Eserdeki anlatımın özetine göre bu köprüyü kuran, zekat ve infak gibi rızıktan verilen paydır. Zengin verdikçe fakirin kalbindeki haset yerini muhabbete, seçkinin kalbindeki gurur yerini tevazuya bırakır. Böylece toplumun iki tabakası arasında kopan hat yeniden bağlanır ve ihtilal sesleri yerine dua ve hürmet yükselir.",
+  "kainattanDelil": "İki yakayı birleştiren bir köprü yıkılırsa, iki taraf birbirinden kopar; bir tarafta yokluk, diğerinde bolluk birikir ve aradaki nehir giderek bir uçuruma dönüşür. Zekat ve sadaka bu köprüyü ayakta tutar; zengin ile fakir arasında muhabbet ve hürmetin gidip gelmesini sağlar.",
+  "hikmet": "Seçkinler halktan, zenginler fakirlerden aradaki bağı koparacak kadar uzaklaşmamalıdır. Bu bağ koparsa aşağıdan yukarıya hürmet ve sevgi yerine ihtilal, haset ve kin sesleri yükselir; yukarıdan aşağıya merhamet yerine zulüm ve tahkir yağar. Seçkinlerin meziyetleri tevazu yerine kibre, fakirlerin aczi merhamet yerine esaret ve sefalete sebep olur. Zekat ve infak, iki tabaka arasındaki muvasale hattını yeniden kurar.",
+  "kendimize": "Benden daha az imkânı olanlarla aramda bir bağ kurabiliyor muyum? Sahip olduğum meziyetler beni tevazua mı, yoksa kibre mi götürüyor?",
+  "hayat": "Bugün çevremdeki ihtiyaç sahibi birine gizlice bir yardımda bulunmak ve onunla gönül bağı kurmak bu dersin uygulamasıdır. Zekat hesabımı gözden geçirmek de gerekir.",
+  "ders": "Zenginler fakirlerden, seçkinler halktan bağı koparacak kadar uzaklaşmamalıdır. Bağ koparsa haset ve zulüm yükselir; zekat ve infak bu köprüyü yeniden kurar.",
+  "tefekkurSorusu": "Bugün kiminle aramdaki köprüyü güçlendirdim?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "zekat",
+   "adalet",
+   "uhuvvet"
+  ],
+  "kavramlar": [
+   "Havas",
+   "Avam",
+   "Hatt-ı Muvasala",
+   "Terahhum",
+   "Tahakküm"
+  ],
+  "kaynaklar": [
+   "Haşr, 59/7",
+   "Nahl, 16/90",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3-4. Âyetler"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre havas ve zenginler neyi kesecek derecede uzaklaşmamalıdır?",
+    "secenekler": [
+     "Hatt-ı muvasalayı",
+     "Ticareti",
+     "Yolları",
+     "Hiçbirini"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bağ koptuğunda yukarı tabakadan aşağıya ne yağar?",
+    "secenekler": [
+     "Zulüm ateşleri, tahakkümler, tahkirler",
+     "Merhamet",
+     "İhsan",
+     "Taltif"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre tabaka-i havastaki meziyetler tevazu ve terahhuma sebep olmalıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre fakirlik ihsan ve merhameti değil, esareti gerektirir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_567",
+  "kategori": "kuran",
+  "baslik": "Her Asra ve Her Tabakaya Hitap",
+  "giris": "Kur'an on dört asır önce indi; ama her asırda insanlar ona yeni bir anlayışla yöneldi. Bediüzzaman, İşârâtü'l-İ'câz'da Kur'an'ın bazı ifadeleri bilerek mutlak bırakmasının sırrını açıklar. Bu ders, Kur'an'ın muhataplarının farklı asırlardaki farklı tabakalar olmasını, ifadelerin genişliğini ve geçmiş zaman kipiyle gelecekten bahsetmesinin dinleyende uyandırdığı tesiri ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Onlar, sana indirilen Kitap'a da, senden önce indirilenlere de inanırlar; ahirete de yalnız onlar kesinlikle inanırlar.” Bir başka âyette ise şöyle denir: “And olsun ki Kuran'ı, öğüt olsun diye kolaylaştırdık; öğüt alan yok mudur?”",
+  "risalePerspektifi": "Bediüzzaman şöyle der: “Kur’ân-ı Kerîm, bu âyet gibi çok âyetlerde terkîblerin, kelâmların muhtemel bulundukları ihtimâllerden, vecihlerden bir ihtimâlini veya bir vechini bir emâre ile ta‘yîn etmemekle, nazm-ı kelâmı mürsel ve mutlak bırakmıştır.” Bunun bir sırrı vardır: “Bu da i‘câzı intâc eden îcâza menşe’ olarak latîf bir sırdır.” Muhataplar farklıdır: “Kur’ân’ın muhâtabları muhtelif asırlarda mütefâvit tabakalardır.” Bu yüzden: “Bu tabakalara mürââten muhâvere ve mükâlemeyi o asırlara teşmîl etmek üzere, çok yerlerde ta‘mîm için hazf yapıyor.” Amaç şudur: “Ve her asırda her tabaka, fehimlerine göre hisselerini alsınlar.” Kur'an'da zamanlar da iç içedir: “Bazen mâzî istikbâle misâfir gider, bazen da muzâri‘ mâzînin memleketine gelir.” Bunun dinleyendeki tesiri büyüktür: “Bir adam, kendisine göre henüz geçmemiş bir şeyi mâzîye delâlet eden bir sîga ile işittiği zaman, zihni heyecana gelir, ayılır.” Eserdeki anlatıma göre Kur'an'ı dinleyen, kendisini çok uzun bir safın başında bulur. Bunu şöyle anlatır: “Belki arkasında muhtelif mesâfelerde pek çok ayrı tâifeler, saflar bulunmakla, kendisine tevcîh edilen hitâbları, nidâları, İlâhî hitâbeleri, arkasında bulunan bütün o tâifeler işitir gibi zihnine gelir.” Kelimeler de yerlerine yakışır: “Evet, Kur’ân’ın herhangi bir yerinde bulunan bir kelime, o mevkiin başında bir tâc-ı zerrîn gibi görünür.”",
+  "kainattanDelil": "Bir hekim herkese aynı reçeteyi yazmaz; ama bazen öyle bir öğüt verir ki, çocuk da yaşlı da, hasta da sağlam da ondan kendine göre bir pay alır. Kur'an'ın mutlak bırakılan ifadeleri de böyledir; her asır ve her tabaka onda kendi derdinin dermanını bulur.",
+  "hikmet": "Kur'an pek çok âyette ifadelerin muhtemel anlamlarından birini bir işaretle sınırlamaz, onları mutlak bırakır; bu, i'cazı doğuran kısalığın kaynağıdır. Kur'an'ın muhatapları farklı asırlardaki farklı tabakalardır; her tabakanın anlayışına göre hisse alması için ifadeler geniş tutulur. Geçmiş zaman kipiyle gelecekten haber vermek dinleyeni uyandırır. Dinleyen, arkasında asırlar boyu uzanan safların da aynı hitabı işittiğini hisseder.",
+  "kendimize": "Kur'an'ı okurken onun benim asrıma ve bana da hitap ettiğini hissediyor muyum? Arkamda ve önümde aynı hitabı dinleyen safları düşündüm mü?",
+  "hayat": "Bugün bir âyeti okuyup onun bugünkü hayatıma nasıl dokunduğunu düşünmek ve bunu bir cümleyle not etmek bu dersin uygulamasıdır.",
+  "ders": "Kur'an ifadelerini mutlak bırakarak her asra ve her tabakaya hitap eder; herkes anlayışına göre hisse alır. Dinleyen, asırlar boyu uzanan saflarla birlikte o hitabı işitir.",
+  "tefekkurSorusu": "Bugün hangi âyet bana bu asırda hitap etti?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kuran",
+   "ilim",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Mürsel",
+   "Mutlak",
+   "Tabaka",
+   "Hazf",
+   "Siga"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/4",
+   "Kamer, 54/17",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an'ın muhatapları kimlerdir?",
+    "secenekler": [
+     "Muhtelif asırlarda mütefavit tabakalar",
+     "Yalnız bir asrın insanları",
+     "Yalnız âlimler",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre Kur'an'daki bir kelime mevkiinin başında neye benzer?",
+    "secenekler": [
+     "Tac-ı zerrine",
+     "Bir taşa",
+     "Bir gölgeye",
+     "Bir çiçeğe"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an her asırda her tabakanın fehmine göre hisse alması için ifadelerini geniş tutar.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an her ifadenin bir tek manasını bir emare ile tayin eder.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_568",
+  "kategori": "kuran",
+  "baslik": "Önceki Kitaplara İman Edenlere Davet",
+  "giris": "Kur'an, önceki peygamberlere ve kitaplara inanmayı imanın bir parçası sayar. Bediüzzaman, İşârâtü'l-İ'câz'da bu âyetin ehl-i kitaba yönelik bir daveti de içerdiğini söyler. Bu ders, önceki kitaplara iman edenlerin Kur'an'a öncelikle iman etmesi gerektiğini ve İslam'ı kabul etmenin onlar için bir zorluk değil, inançlarının tamamlanması olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Rableri tarafından Musa, İsa ve peygamberlere verilene inandık, onları birbirinden ayırt etmeyiz, biz O'na teslim olanlarız” Bir başka âyette ise şöyle denir: “babanız İbrahim'in yolu olan dinde sizin için bir zorluk kılmamıştır.”",
+  "risalePerspektifi": "Bediüzzaman, âyetin ehl-i kitaptan iman edenleri öne çıkardığını söyler: “Evet, bu âyet, ehl-i kitâbdan îmân edenleri tahsîsle şereflerini i‘lân ve îmâna gelmeyenleri îmâna teşvîk ediyor.” Âyetin manası iki yönlüdür. Müslümanlara: “Kur’ân’a îmân ettiğiniz gibi, kütüb-ü sâbıkaya da îmân ediniz.” Ehl-i kitaba: “Geçmiş olan Enbiyâ ve kitaplara îmân ettiğiniz gibi, Hazret-i Muhammed ile Kur’ân’a da îmân ediniz.” Sebebi şudur: “Zîrâ onlar, Hazret-i Muhammed’in gelmesini tebşîr ettikleri gibi, onların ve kitaplarının sıdkına olan delîller, hakîkatiyle, rûhuyla Kur’ân’da ve Hazret-i Muhammed’de bulunmuştur.” Öyleyse: “Öyle ise, Kur’ân’ın Allâh’ın kelâmı ve Hazret-i Muhammed (asm) de resûlü olduğunu tarîk-i evlâ ile kabûl ediniz ve etmelisiniz.” Bu kabul bir zorluk değildir: “İslâmiyet’i kabûl etmekte size bir meşakkat yoktur.” Çünkü: “Zîrâ size bütün dininizi terk etmenizi emretmiyor.” Ve: “Ancak i‘tikādâtınızı ikmâl ve yanınızda bulunan esâsât-ı dîniye üzerine binâ ediniz, diye teklîfte bulunuyor.” Kur'an önceki kitapların özünü taşır: “Zîrâ Kur’ân, bütün kütüb-ü sâlifenin güzelliklerini ve eski şerîatlarının kavâid-i esâsiyelerini cem‘ etmiş olduğundan, usûlde muaddil ve mükemmildir.” Bütün peygamberlerin delilleri de birleşir. Eserdeki anlatıma göre önceki peygamberlerin nübüvvetine dair her delil, Hazret-i Muhammed'in risaletine de kesin bir delildir.",
+  "kainattanDelil": "Bir binanın temeli sağlam atılmış, birkaç katı yapılmıştır. Son usta gelip binayı tamamlar ve çatıyı kapatır. Önceki katlarda oturanlara binayı yıkmaları söylenmez; sadece yeni katı kabul etmeleri ve binanın tamamlanmasına razı olmaları istenir.",
+  "hikmet": "Âyet, ehl-i kitaptan iman edenlerin şerefini ilan eder ve iman etmeyenleri teşvik eder. Müslümanlara önceki kitaplara, ehl-i kitaba da Hazret-i Muhammed'e ve Kur'an'a iman etmeleri söylenir. Çünkü önceki kitaplar onun gelişini müjdelemiştir ve onların doğruluğunu gösteren delillerin özü Kur'an'da ve Peygamberimizde bulunur. İslam onlardan dinlerini bütünüyle terk etmelerini değil, inançlarını tamamlamalarını ister.",
+  "kendimize": "Önceki peygamberlere ve kitaplara olan imanımın farkında mıyım? İslam'ı, insanlığın inanç binasının tamamlanması olarak görebiliyor muyum?",
+  "hayat": "Bugün Kur'an'dan önceki peygamberlerden birinin kıssasını okuyup Peygamberimizle olan ortak tebliğlerini düşünmek bu dersin uygulamasıdır.",
+  "ders": "Önceki kitaplar Hazret-i Muhammed'i müjdelemiştir ve onların delillerinin özü Kur'an'dadır. İslam, ehl-i kitaptan dinlerini terk etmelerini değil, inançlarını tamamlamalarını ister.",
+  "tefekkurSorusu": "Bugün hangi peygamberin tebliğini Kur'an'da gördüm?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "nubuvvet",
+   "kuran",
+   "iman"
+  ],
+  "kavramlar": [
+   "Ehl-i Kitap",
+   "Kütüb-ü Sabıka",
+   "Tebşir",
+   "Tarik-i Evla",
+   "Muaddil"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/84",
+   "Hac, 22/78",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre İslam ehl-i kitaptan ne ister?",
+    "secenekler": [
+     "İtikatlarını ikmal etmelerini",
+     "Bütün dinlerini terk etmelerini",
+     "Hiçbir şey",
+     "Göç etmelerini"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre Kur'an usulde nasıldır?",
+    "secenekler": [
+     "Muaddil ve mükemmil",
+     "Tamamen yeni",
+     "Eksik",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre İslamiyet'i kabul etmekte ehl-i kitaba bir meşakkat yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre önceki kitapların sıdkına olan deliller Kur'an'da bulunmaz.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_569",
+  "kategori": "kuran",
+  "baslik": "Usul Sabit, Fürû Değişir",
+  "giris": "Dinin bazı hükümleri bütün zamanlarda aynıdır; bazıları ise zamanın şartlarına göre değişebilir. Bediüzzaman, İşârâtü'l-İ'câz'da bu farkı mevsimlere göre değişen elbise ve ilaç misaliyle anlatır. Bu ders, Kur'an'ın usulde önceki şeriatları tamamladığını, fürûda ise yeni hükümler getirdiğini, neshin hikmetini ve İslam'ın geçmişle geleceği kanatları altına alan bir ağaç olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Herhangi bir ayetin hükmünü yürürlükten kaldırır veya unutturursak, onun yerine daha hayırlısını veya onun benzerini getiririz.” Bir başka âyette ise şöyle denir: “Bugün, size dininizi bütünledim, üzerinize olan nimetimi tamamladım, din olarak sizin için İslam'ı beğendim.”",
+  "risalePerspektifi": "Bediüzzaman, Kur'an'ın usulde önceki kitapları tamamladığını söyledikten sonra fürûya geçer: “Yalnız, zaman ve mekânın tagayyür etmesi te’sîriyle tahavvül ve tebeddüle ma‘rûz olan fürûât kısmında müessistir.” Bunu bir misalle açıklar: “Evet, mevâsim-i erbaada giyecek, yiyecek ve sâir ilaçların tebeddülüne lüzûm ve ihtiyâç hâsıl olduğu gibi, bir şahsın yaşayış devrelerinde ta‘lîm ve terbiye keyfiyeti tebeddül eder.” İnsanlık da böyledir: “Kezâlik, hikmet ve maslahatın iktizâsı üzerine, ömr-ü beşerin mertebelerine göre ahkâm-ı fer‘iyede tebeddül vardır.” Sebebi: “Çünki fer‘î hükümlerden biri bir zamanda maslahat iken, diğer bir zamana göre mazarrât olur.” Bir misal daha: “Veya bir ilaç bir şahsa devâ iken, şahs-ı âhara dâ‘ olur.” Netice: “Bu sırdandır ki, Kur’ân, fer‘î hükümlerden bir kısmını neshetmiştir.” İslam'ın zamanlarla ilişkisi ise bir ağaca benzer. Eserdeki anlatıma göre İslam ağacının kökü asr-ı saadette sabittir, damarları o zamanın hayat kaynaklarından beslenir ve dalları geleceğin semasına uzanır. Bunu şöyle özetler: “Evet, İslâmiyet, mâzî ile istikbâli kanatları altına almış, gölgelendirerek istirâhat-i umûmiyeyi te’mîn ediyor.”",
+  "kainattanDelil": "Bir anne, bebeğine sütü, büyüyen çocuğuna yumuşak yemeği, delikanlı oğluna ise sofradaki her şeyi verir. Gıdanın özü aynıdır, ama verilme şekli yaşa göre değişir. İnsanlık da çocukluktan olgunluğa geçerken ilahî terbiyenin bazı fer'î hükümleri değişmiş, usulü ise sabit kalmıştır.",
+  "hikmet": "Kur'an, önceki şeriatların temel esaslarını toplayarak usulde onları düzeltir ve tamamlar; zaman ve mekânla değişen fürûda ise yeni hükümler koyar. Mevsimlere göre elbise ve ilaç değiştiği gibi, insanlığın ömrünün devrelerine göre de fer'î hükümler değişir. Bir zamanda fayda olan hüküm başka bir zamanda zarar olabilir; bu yüzden Kur'an bazı fer'î hükümleri neshetmiştir. İslam, geçmişle geleceği kanatları altına alan bir ağaç gibidir.",
+  "kendimize": "Dinin sabit esasları ile zamana göre değişebilen yönlerini ayırt edebiliyor muyum? İslam'ın her asra hitap eden genişliğini fark ediyor muyum?",
+  "hayat": "Bugün bir dinî meseleyi öğrenirken onun usulden mi, fürûdan mı olduğunu ve hükmünün hikmetini bir âlimden veya güvenilir bir kaynaktan araştırmak bu dersin uygulamasıdır.",
+  "ders": "Kur'an usulde önceki şeriatları tamamlar, fürûda ise zamana göre hükümler koyar. Fer'î hükümler mevsimlere göre değişen ilaç gibidir; İslam geçmişle geleceği kuşatan bir ağaçtır.",
+  "tefekkurSorusu": "Bugün dinin hangi sabit esasını yeniden hatırladım?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "ictihad",
+   "kuran",
+   "adaletHikmet"
+  ],
+  "kavramlar": [
+   "Usul",
+   "Fürû",
+   "Nesih",
+   "Maslahat",
+   "Tebeddül"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/106",
+   "Mâide, 5/3",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an hangi kısımda müessistir?",
+    "secenekler": [
+     "Zaman ve mekânla değişen füruat kısmında",
+     "Usulde",
+     "Hiçbir kısımda",
+     "Yalnız kıssalarda"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman fer'î hükümlerin değişmesini neye benzetir?",
+    "secenekler": [
+     "Mevsimlere göre değişen elbise ve ilaçlara",
+     "Dağlara",
+     "Denizlere",
+     "Yıldızlara"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre İslamiyet mazi ile istikbali kanatları altına almıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre bir fer'î hüküm her zaman ve her yerde aynı maslahatı taşır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_570",
+  "kategori": "iman",
+  "baslik": "Hâtemü'l-Enbiya ve Tek Bir Köy Olan Dünya",
+  "giris": "Peygamberimizden önce her kavme ayrı peygamberler gönderilirdi. Neden son peygamber bütün insanlığa gönderildi ve ondan sonra peygamber gelmeyecek? Bediüzzaman, İşârâtü'l-İ'câz'da bunun hikmetini insanlığın gelişimiyle açıklar. Bu ders, Peygamberimizin ekmel ve hâtem oluşunu ve asr-ı saadetle birlikte dünyanın bir köy gibi olmasının tek bir davete nasıl imkân verdiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Muhammed içinizden herhangi bir adamın babası değil, Allah'ın elçisi ve peygamberlerin sonuncusudur.” Bir başka âyette ise şöyle denir: “Biz seni bütün insanlara ancak müjdeci ve uyarıcı olarak göndermişizdir; fakat insanların çoğu bilmez.”",
+  "risalePerspektifi": "Eserdeki anlatımın özetine göre Bediüzzaman, terbiyede bir tekâmül kanunu olduğunu söyler. Bu kanun gereği: “Bu tekemmül kanunu, ikinci mürebbînin ve ikinci mükemmilin, evvelki mürebbîlerden daha ekmel olmasını iktizâ eder .” Sonuç: “İşte bu üç kāideden Hazret-i Muhammed’in Ekmel-i Enbiyâ olduğu tezâhür eder.” Ve: “Demek Muhammed Aleyhissalâtü Vesselâm Hâtemü’l-Enbiyâ’dır.” Âyetin işaretiyle: “Mefhûm-u muhâlifiyle işmâm eder ki, ondan sonra peygamber gelmez.” O bütün öncekilerin yerine geçmiştir: “Binâenaleyh, halefin selefe âit vazîfeyi tamamıyla üzerine alarak onun yerine kāim olması, o hazretin bütün seleflerine nâib ve bütün ümmetlerine resûl olduğunu iktizâ eder.” Önceden insanlık dağınıktı: “Zîrâ zaman-ı saadetten evvel insan âleminin ihtivâ ettiği ümmetler, milletler arasında maddeten ve ma‘nen, isti‘dâden ve terbiyeten pek muhtelif ve geniş mesâfeler vardı.” Bu yüzden: “Bunun içindi ki, terbiye-i vâhide ve da‘vet-i münferide kâfî gelmiyordu.” Sonra her şey değişti: “Vaktâ ki âlem-i insâniyet zaman-ı saadetin şems-i saadetiyle uyandı .” Dünya küçüldü: “Hatta küre-i arz bir memleket, belki bir vilâyet, belki bir köy gibi oldu.” Ve: “Bir da‘vet ve bir nübüvvet, umûm insanlara kâfî görüldü.” Netice: “Ve âlem-i insaniyetin başka bir resûle ihtiyacı yoktur.”",
+  "kainattanDelil": "Eskiden her köyün kendi muhtarı, her kasabanın kendi önderi vardı; çünkü aralarında yol ve haberleşme yoktu. Yollar açılıp haberleşme kolaylaşınca bütün bir ülke tek bir merkezden yönetilebilir oldu. İnsanlık da asr-ı saadetle birlikte bir köy gibi olmuş ve tek bir peygamberin davetine kavuşmuştur.",
+  "hikmet": "Terbiyedeki tekâmül kanunu, sonraki mürebbinin öncekilerden daha mükemmel olmasını gerektirir; bundan Hazret-i Muhammed'in peygamberlerin en mükemmeli ve sonuncusu olduğu anlaşılır. O, bütün öncekilerin yerine geçmiş, onlara naip ve bütün ümmetlerine resul olmuştur. Asr-ı saadetten önce milletler arasında büyük mesafeler vardı ve tek bir davet yetmiyordu. Asr-ı saadetle dünya bir köy gibi oldu ve tek bir nübüvvet bütün insanlığa yetti.",
+  "kendimize": "Peygamberimizin bütün insanlığa gönderilmiş olmasının bana yüklediği sorumluluğu düşünüyor muyum?",
+  "hayat": "Bugün Peygamberimizin evrensel mesajını hatırlayarak farklı bir milletten veya kültürden bir insana güzel bir muamelede bulunmak bu dersin uygulamasıdır.",
+  "ders": "Tekâmül kanunu gereği Hazret-i Muhammed peygamberlerin en mükemmeli ve sonuncusudur. Asr-ı saadetle dünya bir köy gibi oldu; onun tek daveti bütün insanlığa yeter.",
+  "tefekkurSorusu": "Bugün Peygamberimizin evrensel davetini nasıl yaşadım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "peygamber",
+   "nubuvvet",
+   "uhuvvet"
+  ],
+  "kavramlar": [
+   "Hâtemü'l-Enbiya",
+   "Ekmel",
+   "Tekemmül",
+   "Naib",
+   "Davet-i Münferide"
+  ],
+  "kaynaklar": [
+   "Ahzâb, 33/40",
+   "Sebe', 34/28",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre asr-ı saadetten önce neden tek bir davet kâfi gelmiyordu?",
+    "secenekler": [
+     "Milletler arasında büyük mesafeler olduğu için",
+     "Peygamber az olduğu için",
+     "Kitap olmadığı için",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre asr-ı saadetle küre-i arz neye benzedi?",
+    "secenekler": [
+     "Bir köye",
+     "Bir çöle",
+     "Bir denize",
+     "Bir dağa"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Hazret-i Muhammed bütün seleflerine naip ve bütün ümmetlerine resuldür.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre âlem-i insaniyetin başka bir resule ihtiyacı vardır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_571",
+  "kategori": "ahiret",
+  "baslik": "İsraf Etmeyen Hikmet ve Ahiret",
+  "giris": "Kâinatta hiçbir şey boşa harcanmaz; insan bedeninde bile her kemik ve damar bir fayda için vardır. Bediüzzaman, İşârâtü'l-İ'câz'da bu israfsızlığı haşrin delillerinden biri olarak ele alır. Bu ders, Yaratıcı'nın her şeyde en kısa yolu seçmesini, beden gibi değersiz bir kabı bu kadar hikmetle yapanın ruhu boşa harcamayacağını ve kâinattaki ciddiyetin ebedî saadeti gerektirdiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Biz gökleri, yeri ve ikisinin arasında bulunanları oyun olsun diye yaratmadık.” Bir başka âyette ise şöyle denir: “İnsanoğlu kendisinin başıboş bırakılacağını mı sanır?”",
+  "risalePerspektifi": "Bediüzzaman haşrin delillerine şöyle başlar: “Ve hilkat ve yaratılışta tam bir hikmet hüküm-fermâdır.” Bunu ilimler de doğrular: “Bu şâhidleri tezkiye eden istikrâ-yı tâmdır ki, her fen, mevzû‘u bulunduğu nev‘in nizâmına bir şâhid-i âdildir.” Hikmet israfı reddeder: “Fennin de şehâdet ettiği gibi, Sâni‘-i Hakîm, her şeyde en kısa yolu, en yakın ciheti, en güzel ve en hafîf sûreti ihtiyâr etmiştir.” Ve: “Bu ihtiyâr, kâinâtta abesiyetin bulunmadığına delâlet eder.” Ciddiyetin sonu bellidir: “Ciddiyet ise, saâdet-i ebediyenin gelmesiyle olur.” Küçük âleme bakmayı önerir: “Eğer insan-ı ekber denilen âlemdeki hikmetleri idrâkten âciz isen, âlem-i asgar denilen insandaki nüktelere, hikmetlere dikkat et.” Eserdeki anlatıma göre insan bedeninde her biri bir fayda için iki yüz küsur kemik ve binlerce damar vardır. Sonra sorar: “Âlem-i asgar böyle olsa, insan-ı ekber ondan geri kalır mı?” Ve: “Rûha nisbeten ehemmiyetsiz olan cesed, bu derece israftan uzak bulunsa, ne sûretle cevher-i rûhla âsârında ve emellerinde ve efkârında ve ma‘neviyâtında israf olur?” Ahiret olmazsa her şey boşa gider: “Çünki saâdet-i ebediye olmazsa, bütün ma‘neviyât kurur.” Ve şöyle sorar: “Acaba dünyalar kadar kıymetli olan bir cevhere mâlik olmakla, hem dâimâ onun zarfını ve gılâfını muhâfaza ettikten sonra, o cevheri birdenbire yere vurup kırmak ihtimâli var mıdır?”",
+  "kainattanDelil": "Bir kuyumcu, bir pırlantanın kutusunu özenle yapar, kadifeyle kaplar, her köşesini korur. Sonra o pırlantayı yere atıp kırması düşünülebilir mi? Allah, ruhun kabı olan bedeni bu kadar hikmetle yaratmışsa, asıl kıymetli olan ruhu boşa harcamaz; onu ebedî bir âleme götürür.",
+  "hikmet": "Yaratılışta tam bir hikmet hükmeder; her ilim kendi alanındaki nizama şahitlik eder. Yaratıcı her şeyde en kısa ve en güzel yolu seçmiştir; bu, kâinatta abesiyet olmadığını gösterir ve ciddiyet ancak ebedî saadetle tamamlanır. İnsan bedeninde her kemik ve damar bir fayda içindir. Ruha göre değersiz olan beden israftan bu kadar uzaksa, ruhun emelleri ve manevi yönleri boşa gidemez. Ahiret olmazsa bütün maneviyat kurur.",
+  "kendimize": "Bedenimdeki hikmetleri düşünüp ruhumun değerini hatırlıyor muyum?",
+  "hayat": "Bugün bedenimin bir organının işleyişini tefekkür edip ruhumun ondan çok daha kıymetli olduğunu hatırlamak ve ruhum için bir amel yapmak bu dersin uygulamasıdır.",
+  "ders": "Kâinatta israf ve abesiyet yoktur; Yaratıcı her şeyde en kısa yolu seçer. Bedeni bu kadar hikmetle yapan, ruhu boşa harcamaz; ciddiyet ebedî saadetle tamamlanır.",
+  "tefekkurSorusu": "Bugün bedenimdeki hangi hikmet bana ruhumun kıymetini hatırlattı?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "ahiret",
+   "ilimKudret",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "İsraf",
+   "Abesiyet",
+   "Âlem-i Asgar",
+   "İnsan-ı Ekber",
+   "Ciddiyet"
+  ],
+  "kaynaklar": [
+   "Duhân, 44/38",
+   "Kıyâmet, 75/36",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Sâni'-i Hakîm her şeyde neyi ihtiyar etmiştir?",
+    "secenekler": [
+     "En kısa yolu, en güzel ve en hafif sureti",
+     "En uzun yolu",
+     "Rastgele bir yolu",
+     "Hiçbirini"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre saadet-i ebediye olmazsa ne olur?",
+    "secenekler": [
+     "Bütün maneviyat kurur",
+     "Hiçbir şey değişmez",
+     "Maneviyat artar",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre ciddiyet saadet-i ebediyenin gelmesiyle olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre kâinatta abesiyet vardır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_572",
+  "kategori": "ahiret",
+  "baslik": "Kâinat Saatinin İbreleri",
+  "giris": "Bir saatte saniye ibresi dakikayı, dakika ibresi saati, saat ibresi günü haber verir. Bediüzzaman, İşârâtü'l-İ'câz'da kâinatı büyük bir saate benzetir ve bu saatin ibrelerinin haşrin sabahını haber verdiğini söyler. Bu ders, kâinatın nizamındaki kuvvetin onun boşa gitmeyeceğine, gece ile gündüzün, kış ile baharın dönüşünün de haşrin geleceğine nasıl işaret ettiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Aya erişmek güneşe düşmez. Gece de gündüzü geçemez. Her biri bir yörüngede yürürler.” Bir başka âyette ise şöyle denir: “Allah'ın rahmetinin belirtilerine bir bak, yeryüzünü ölümünden sonra nasıl diriltiyor? Şüphesiz ölüleri O diriltir.”",
+  "risalePerspektifi": "Bediüzzaman önce bir kıyas kurar: “Hem bir şahsın bünyesindeki kuvvet, a‘zâsındaki sıhhat, isti‘dâdındaki kābiliyet, o şahsın yaşayışına ve tekemmülüne delîl olduğu gibi..” Nizamı koruyan ebedî saadettir: “Zîrâ intizâmı ihtilâlden ve bozulmaktan kurtaran, ancak saadet-ı ebediyedir.” Ve: “Ve o kuvveti inkişâf ettiren de saadet-i ebediyedir.” Sonra bir saat misali verir: “O saatte saniyeleri, dakîkaları, saatleri, günleri sayan ibrelerden ve millerden, saniyeleri sayan ibre, dakîkaları sayan ibrenin hareketini ihbâr ediyor.” Devamla: “Dakîkaları sayan ibre, saatleri sayan ibrenin hareketini i‘lân ediyor.” Ve: “Saatleri sayan ibre de, günleri gösteren ibrenin hareketini husûle getiriyor ve i‘lâm ediyor.” Kâinat da böyle bir saattir: “Kezâlik, Sâni‘-i Hakîm’in kâinât denilen büyük bir saati var.” Ve: “Bu saatin milleri, feleklerin çeşit deverânından ibârettir.” Bu ibreler neyi gösterir: “İşte bu deverânlar günleri, seneleri, ömr-ü beşeri, dünyanın bekā müddetini gösteriyorlar.” Netice: “Binâenaleyh, her geceden sonra sabahın, her kıştan sonra baharın gelmesi gibi, haşrin sabahı, o büyük saatten doğacağına delîl ve işârettir.” Küçük kıyametler de vardır: “Ve kezâ, yevm ve sene vesâire gibi her nev‘de, nev‘î bir kıyâmet-i mükerrere vardır.”",
+  "kainattanDelil": "Her akşam güneş batar ve her sabah yeniden doğar; her kış ağaçlar yapraklarını döker ve her bahar yeniden yeşerir. Bunları her gün gören bir insan, büyük bir gecenin ardından büyük bir sabahın geleceğini nasıl inkâr edebilir? Kâinat saatinin küçük ibreleri, büyük ibrenin hareketini haber veriyor.",
+  "hikmet": "Bir kişinin bünyesindeki kuvvet onun yaşayacağına delil olduğu gibi, kâinatın nizamındaki kuvvet de onun boşa gitmeyeceğine delildir; nizamı bozulmaktan koruyan ebedî saadettir. Bir saatte saniye ibresi dakikayı, dakika ibresi saati, saat ibresi günü haber verir. Kâinat da büyük bir saattir; ibreleri feleklerin dönüşüdür ve günleri, yılları, insan ömrünü, dünyanın ömrünü gösterir. Her geceden sonra sabah, her kıştan sonra bahar geldiği gibi, haşrin sabahı da doğacaktır.",
+  "kendimize": "Her sabah uyandığımda ve her baharda haşri hatırlıyor muyum? Kâinatın küçük kıyametlerinden büyük kıyamete bir ders çıkarıyor muyum?",
+  "hayat": "Yarın sabah uyandığımda veya bugün gün batımını izlerken, kâinat saatinin haşrin sabahını haber verdiğini tefekkür etmek bu dersin uygulamasıdır.",
+  "ders": "Kâinat büyük bir saattir; küçük ibreleri olan gece-gündüz ve mevsimler, büyük ibrenin, yani haşrin sabahının geleceğini haber verir. Nizamı koruyan ebedî saadettir.",
+  "tefekkurSorusu": "Bugün kâinat saatinin hangi ibresi bana haşri hatırlattı?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "ahiret",
+   "iman",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "İbre",
+   "Deveran",
+   "Kıyamet-i Mükerrere",
+   "Saadet-i Ebediye",
+   "Nizam"
+  ],
+  "kaynaklar": [
+   "Yâsîn, 36/40",
+   "Rûm, 30/50",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre kâinat saatinin milleri nedir?",
+    "secenekler": [
+     "Feleklerin çeşit deveranı",
+     "Dağlar",
+     "Denizler",
+     "Rüzgârlar"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre intizamı ihtilalden kurtaran nedir?",
+    "secenekler": [
+     "Saadet-i ebediye",
+     "Tesadüf",
+     "Tabiat",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre her geceden sonra sabahın gelmesi, haşrin sabahının doğacağına işarettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre kâinattaki deveranlar hiçbir şey göstermez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_573",
+  "kategori": "ahiret",
+  "baslik": "Rahmet Ebedî Firaka İzin Vermez",
+  "giris": "Annenin çocuğuna şefkati, dostların birbirine muhabbeti, hayatın en tatlı nimetleridir. Bu muhabbet ebedî bir ayrılıkla bitecekse ne olur? Bediüzzaman, İşârâtü'l-İ'câz'da rahmetin ancak ebedî saadetle rahmet olacağını söyler. Bu ders, insanın sonsuz fikir ve emellerini, muhabbet ve şefkatin ebedî ayrılıkla nasıl en büyük musibete döneceğini ve rahmetin buna izin vermeyeceğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “rahmetim herşeyi kaplamıştır” Bir başka âyette ise şöyle denir: “Biz seni ancak alemlere rahmet olarak gönderdik.”",
+  "risalePerspektifi": "Bediüzzaman insanın fikrinin genişliğini şöyle anlatır: “Zîrâ insandaki o nûr-u fikir, emellerine, ruhuna öyle bir inkişâf, öyle bir inbisât vermiştir ki, insan bütün zamanları yutsa doymaz.” Ve: “Zîrâ ondaki o yüksek fikir, insanın mâhiyetini ulvî, kıymetini umûmî, nazarını küllî, kemâlini gayr-i mahsûr, lezzet ve elemini dâimî kılmıştır.” Bu yüzden: “Bundan anlaşılıyor ki, insanın bir ferdi, sâir mahlûkātın bir nev‘i hükmündedir.” Sonra rahmete geçer: “Zîrâ rahmet, ancak saâdet-i ebediye ile rahmet olur.” Aksi hâlde: “Çünki bütün ni‘metlerin, rahatların, lezzetlerin rûhu olan saâdet-i ebediye gelmezse, umûm kâinâtın şehâdetiyle sâbit olan ve güneş gibi parlayan rahmet ve şefkat-i İlâhiyenin bedâhetine karşı mükâbere ile inkâr lâzım gelir.” Bir örnek gösterir: “Rahmet-i İlâhiyenin en latîfi, en zarîfi, en lezîzi olan muhabbet ve şefkate bak.” Ve sorar: “O muhabbet ve şefkati firâk-ı ebedî ve hicrân-ı lâyezâlî ile karşıladığınız takdîrde, vicdân, hayâl ve rûh ne hâle gireceklerdir?” Cevap acıdır: “O muhabbet ve o şefkat en büyük, en tatlı bir ni‘met iken, en azîm bir musîbete, bir belâya inkılâb ederler.” Ve sorar: “Acaba bilbedâhe göz önünde görünen rahmet-i İlâhiye, firâk-ı ebedînin muhabbet ve şefkat aleyhine hücûm etmesine müsâade eder mi?” Bütün peygamberler de bunda birleşir: “Ve bütün Enbiyâ-yı izâmın bu hakîkat üzerine icmâ‘ları, bir huccet-i kātıadır.” Kur'an da bu yola işaret eder: “Evet, Kur’ân-ı Kerîm çok âyetlerinden haşre nâzır pencereler açmıştır.”",
+  "kainattanDelil": "Bir anne çocuğunu bağrına basar; bu şefkat dünyanın en tatlı duygusudur. Ama bu kucaklaşmanın sonunda ebedî bir ayrılık olacağını bilse, o tatlılık acıya döner. Bu şefkati kalbe koyan Rahmet, onu ebedî bir acıya çevirmez; kavuşmayı ebedî bir âlemde devam ettirir.",
+  "hikmet": "İnsandaki fikir nuru, emellerini öyle genişletmiştir ki bütün zamanları yutsa doymaz; bu yüzden bir insan ferdi, diğer canlıların bir türü hükmündedir. Rahmet ancak ebedî saadetle rahmet olur; o gelmezse güneş gibi parlayan ilahî rahmeti inkâr etmek gerekir. Muhabbet ve şefkat, rahmetin en tatlı tecellisidir; ebedî ayrılıkla karşılaşırsa en büyük musibete dönüşür. Rahmet buna izin vermez; bütün peygamberler bu hakikatte birleşir.",
+  "kendimize": "Sevdiklerimden ayrılık korkusunu imanla nasıl karşılıyorum? Muhabbetimin ebedî bir kavuşmaya vesile olacağını düşünüyor muyum?",
+  "hayat": "Bugün sevdiğim birine şefkatimi ifade edip bu muhabbetin ahirette devam etmesi için birlikte dua etmek bu dersin uygulamasıdır.",
+  "ders": "Rahmet ancak ebedî saadetle rahmettir. Muhabbet ve şefkat ebedî ayrılıkla musibete dönerdi; rahmet buna izin vermez ve kavuşmayı ahirette devam ettirir.",
+  "tefekkurSorusu": "Bugün hangi muhabbetimi ebedî bir kavuşmaya bağladım?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "rahmet",
+   "ahiret",
+   "olum"
+  ],
+  "kavramlar": [
+   "Firak-ı Ebedî",
+   "Hicran",
+   "Şefkat",
+   "İnbisat",
+   "İcma"
+  ],
+  "kaynaklar": [
+   "A'râf, 7/156",
+   "Enbiyâ, 21/107",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre rahmet ne ile rahmet olur?",
+    "secenekler": [
+     "Saadet-i ebediye ile",
+     "Yalnız dünya nimetleriyle",
+     "Zenginlikle",
+     "Hiçbiriyle"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre muhabbet ve şefkat firak-ı ebedî ile karşılaşırsa ne olur?",
+    "secenekler": [
+     "En azim bir musibete inkılap eder",
+     "Daha tatlı olur",
+     "Değişmez",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre bütün Enbiya-yı izamın bu hakikat üzerine icmaı bir huccet-i katıadır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre insan bütün zamanları yutsa doyar.",
+    "dogru": false
+   }
+  ]
  }
 ]
