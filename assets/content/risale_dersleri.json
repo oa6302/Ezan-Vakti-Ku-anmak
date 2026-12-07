@@ -45405,5 +45405,549 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_686",
+  "kategori": "iman",
+  "baslik": "Hasta Bakıcılara Müjde ve İman Tiryakı",
+  "giris": "Hasta çocuklara ve yaşlılara bakmak sabır isteyen bir hizmettir. Bediüzzaman, Yirmi Beşinci Lem'a'nın Yirmi Dördüncü ve Yirmi Beşinci Devalarında hasta bakıcılara seslenir, anne babaya hizmetin dünya ve ahiret saadetine vesile olduğunu anlatır. Ardından bütün hastalıkların asıl ilacının iman olduğunu, bu ilacın tevbe, istiğfar, namaz ve dua ile kullanılacağını bildirir. Bu ders, hizmeti ve iman ilacını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz.”",
+  "risalePerspektifi": "Bediüzzaman hasta bakıcılara şöyle seslenir: “[ Yirmi dördüncü Devâ ] Ey ma‘sûm hasta çocuklara ve ma‘sûm çocuklar hükmünde olan ihtiyârlara hizmet eden hasta bakıcılar!” Çocukların hastalığının bir hikmeti vardır: “Ma‘sûm çocukların hastalıkları, o nâzik vücûdlara bir idmân ve bir riyâzettir.” Hastalık onları ileride karşılaşacakları zorluklara hazırlar ve ahiretleri için de bir sermaye olur. Yaşlılara, bilhassa anne babaya hizmet ise hem dünya hem ahiret saadetine vesiledir. Aksi ise: “bedbaht bir veled, eğer ebeveynini rencîde etse, azâb-ı uhrevîden başka, dünyada çok felâketlerle cezâsını gördüğü, çok vukūât ile sâbittir.” Ardından bütün hastalıklar için asıl ilacı gösterir: “Yani tevbe ve istiğfâr ile ve namaz ve ubûdiyetle, o tiryâk-ı kudsî olan îmânı ve îmândan gelen ilacı isti‘mâl ediniz.” Bu ilacın tesirini engelleyen şeyler de vardır: “Gaflet ve sefâhet ve hevesât-ı nefsâniye ve lehviyât-ı gayr-i meşrûa, o tiryâkın te’sîrini men‘ eder.” Hastalık ise bu engelleri kaldırır: “Hastalık mâdem gafleti kaldırıyor iştihâyı kesiyor.” Bu yüzden şöyle tavsiye eder: “Hakîkî îmânın kudsî ilaçlarından ve nûrlarından ( tevbe ve istiğfâr, duâ ve niyâzla ) isti‘mâl ediniz.” Beden ilacı bedene, iman ilacı ise ruha şifa verir.",
+  "kainattanDelil": "Yaşlı annesine yıllarca sabırla bakan bir adam, bir gün kendi oğlunun da ona aynı şefkatle davrandığını görür. 'Anneme yaptığım hizmet bana geri dönüyor' der. Hastanede yatan bir başka kişi ise ilaçlarını düzenli alırken, gece namazına ve istiğfara da başlar. Doktorun verdiği ilaç bedenini, imanın ilacı ise ruhunu iyileştirir. Gafletten uzak bir hasta yatağı, iman ilacının en iyi tesir ettiği yerdir.",
+  "hikmet": "Masum çocukların hastalıkları onların nazik bedenleri için bir idman ve riyazettir. Yaşlılara, özellikle anne babaya bakmak büyük sevaptır, dualarını almaya vesiledir. Anne babasına itaat eden bahtiyar evlat aynı muameleyi kendi evladından görür; anne babasını inciten bedbaht evlat dünyada da cezasını görür. Kudsi ilaç olan iman, tevbe, istiğfar, namaz ve ubudiyetle kullanılmalıdır. Gaflet, sefahat ve gayrimeşru eğlenceler bu ilacın tesirini engeller; hastalık ise gafleti kaldırır.",
+  "kendimize": "Anne babama ve hasta büyüklerime hizmet ediyor muyum? Ruhumun hastalıkları için iman ilacını tevbe ve istiğfarla kullanıyor muyum?",
+  "hayat": "Bugün bir büyüğüme veya hasta bir çocuğa şefkatle hizmet etmek ve gün içinde samimi bir istiğfar ile iman ilacını kullanmak bu dersin uygulamasıdır.",
+  "ders": "Anne babaya hizmet eden evlat aynı muameleyi evladından görür. Asıl ilaç imandır; tevbe, istiğfar, namaz ve dua ile kullanılır.",
+  "tefekkurSorusu": "Bugün iman ilacını hangi istiğfarla kullandım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "hastalik",
+   "iman",
+   "istigfar"
+  ],
+  "kavramlar": [
+   "Hasta bakıcı",
+   "Riyazet",
+   "Tiryak",
+   "İstiğfar",
+   "Ebeveyn"
+  ],
+  "kaynaklar": [
+   "İsrâ, 17/82",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre masum çocukların hastalıkları onlar için nedir?",
+    "secenekler": [
+     "Bir idman ve riyazet",
+     "Bir ceza",
+     "Bir talihsizlik",
+     "Bir tesadüf"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre kudsi ilaç olan iman nasıl kullanılır?",
+    "secenekler": [
+     "Tevbe, istiğfar, namaz ve ubudiyetle",
+     "Yalnız ilaçla",
+     "Eğlenceyle",
+     "Hiçbir şekilde"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre gaflet ve sefahat iman ilacının tesirini engeller.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre anne babasını inciten evlat dünyada hiçbir sıkıntı görmez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_687",
+  "kategori": "ahiret",
+  "baslik": "Vefat Eden Masum Çocuk ve Anne Babaya Teselli",
+  "giris": "Bir çocuğun vefatı, anne baba için en ağır acılardandır. Bediüzzaman, Yirmi Beşinci Lem'a'nın zeylinde, çocuğu vefat eden bir kardeşine teselli mektubu yazar. Masum çocukların ahirette anne babalarına şefaatçi olacaklarını ve bir zindandan saraya gönderildiklerini bir temsille anlatır. Bu ders, evlat acısında imanî teselliyi ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “İnanan, soyları da inançta kendilerine uyan kimselere soylarını da katarız.”",
+  "risalePerspektifi": "Bediüzzaman mektubuna şöyle başlar: “Kardeşim, senin çocuğunun vefâtı, beni müteessir etti.” Ve şöyle dua eder: “Merhumu da, size zahîre-i âhiret ve şefâatçi yapsın.” Ardından teselli için beş nokta verir: “Size ve sizin gibi müttakîlere büyük bir müjde ve hakîkî bir teselli gösterecek ( beş noktayı ) beyân ederiz.” Masum çocuklar cennette ebedî çocuklar olarak kalacak ve anne babalarına çocuk sevme lezzetini yaşatacaklardır. Sonra bir temsil getirir: “[ İkinci Nokta ] Bir zaman bir zât, bir zindanda bulunuyor.” Ve: “O bîçâre mahbûs, hem kendi elemini çekiyor, hem veledinin istirâhatini te’mîn edemediği için, onun zahmetiyle müteellim oluyordu.” Merhametli hâkim çocuğu bir saraya almak ister; adam ise ağlar. Arkadaşları ona çocuğun nereye gideceğini anlatır: “ufûnetli, sıkıntılı zindana bedel, ferahlı ve saâdetli bir saraya gidecek.” Bediüzzaman temsili şöyle uygular: “İşte bu temsîl gibi, azîz kardeşim, senin gibi mü’minlerin evlâdları vefât ettikleri vakit, şöyle düşünmeli ki, şu çocuk ma‘sûmdur.” Mümin anne baba şöyle düşünür: “Benim nâkıs terbiyeme ve şefkatime bedel, gāyet kâmil olan inâyet ve rahmetine aldı.” Ve: “Dünyanın elemli, musîbetli, meşakkatli zindanından çıkarıp Cennetü’l-Firdevs’ine gönderdi.” Çocuk büyüseydi dünyanın sıkıntılarını çekecek, belki de imanını tehlikeye atacaktı. Şimdi ise ebedî bir saadete kavuşmuş ve anne babasına şefaatçi olmuştur.",
+  "kainattanDelil": "Bebeğini birkaç aylıkken kaybeden genç bir anne, uzun süre kendine gelemez. Bir gün bir büyüğü ona şöyle der: 'Kızım, sen ona eksik bir şefkatle bakabilirdin; Rabbi onu kendi kâmil rahmetine aldı. O şimdi cennet bahçelerinde, seni bekleyen bir şefaatçi.' Anne gözyaşları içinde 'Rabbim, onu bana ahirette kavuştur' der. Acısı dinmez ama ümitle yumuşar; ayrılık ebedî değil, geçici bir bekleyiştir.",
+  "hikmet": "Bediüzzaman çocuğu vefat eden kardeşine teselli verir ve çocuğun ahirette onlar için bir azık ve şefaatçi olmasını diler. Bir zindandaki mahpus, çocuğunun zahmetiyle de acı çekerken merhametli hâkim çocuğu ferah ve saadetli bir saraya almak ister. Müminlerin çocukları vefat ettiğinde şöyle düşünülmelidir: Bu çocuk masumdur; Allah onu benim eksik terbiye ve şefkatim yerine kâmil rahmetine aldı ve dünyanın elemli zindanından çıkarıp Cennetü'l-Firdevs'e gönderdi.",
+  "kendimize": "Evlat acısı yaşayanlara imanî bir teselli verebiliyor muyum? Ayrılıkları ebedî bir kayıp olarak mı görüyorum?",
+  "hayat": "Bugün çocuğunu kaybetmiş bir tanıdığa dua etmek veya ona ahirette kavuşma ümidini hatırlatan güzel bir söz söylemek bu dersin uygulamasıdır.",
+  "ders": "Vefat eden masum çocuk dünyanın zindanından çıkıp Cennetü'l-Firdevs'e gönderilmiştir. O, anne babası için ahiret azığı ve şefaatçidir.",
+  "tefekkurSorusu": "Bugün kime ahirette kavuşma ümidini hatırlattım?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "olum",
+   "musibet",
+   "cennetCehennem"
+  ],
+  "kavramlar": [
+   "Masum",
+   "Şefaat",
+   "Zindan",
+   "Saray",
+   "Teselli"
+  ],
+  "kaynaklar": [
+   "Tûr, 52/21",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a zeylindeki temsilde çocuk zindandan nereye gönderilir?",
+    "secenekler": [
+     "Ferahlı ve saadetli bir saraya",
+     "Başka bir zindana",
+     "Bir çöle",
+     "Hiçbir yere"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre vefat eden masum çocuk anne babası için nedir?",
+    "secenekler": [
+     "Ahiret azığı ve şefaatçi",
+     "Bir yük",
+     "Bir ceza",
+     "Unutulacak biri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre Allah masum çocuğu eksik terbiye yerine kâmil rahmetine almıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre çocuğun vefatı mümin anne baba için ebedî bir ayrılıktır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_688",
+  "kategori": "nefis",
+  "baslik": "Şeytana Karşı Kale: Şeriat ve Sünnet",
+  "giris": "Yıkmak, yapmaktan her zaman daha kolaydır. Bediüzzaman, On Üçüncü Lem'a'da ehl-i hakkın neden her zaman şeytanın şerrinden Allah'a sığındığını anlatır. Şeytan küçük bir hareketle büyük tahribat yapabilir; mümin ise şeriat ve sünnet kalesine sığınarak korunur. Bu ders, şeytana karşı zırhı, siperi ve silahı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Şeytan seni dürtecek olursa Allah'a sığın, doğrusu O işitir ve bilir.”",
+  "risalePerspektifi": "Bediüzzaman şöyle bir soru sorar: “Ve ehl-i hak, her vakit şeytanların şerrinden Cenâb-ı Hakk’a sığınmasının sırrı nedir?” Cevabı şudur: Dalâlet ve şer çoğunlukla tahriptir ve tahrip kolaydır. Herkesin bildiği bir misal verir: “Herkesçe ma‘lûmdur ki, Yirmi adamın yirmi günde yaptığı bir binayı, bir adam bir günde tahrîb eder.” Bu yüzden zayıf bir güç, güçlüye bazen galip gelir: “İşte bu sırdandır ki, ehl-i dalâlet, hakîkaten zayıf bir kuvvetle pek kuvvetli ehl-i hakka bazen gālib oluyor.” Fakat ehl-i hakkın sağlam bir sığınağı vardır: “Fakat ehl-i hakkın öyle muhkem bir kal‘ası var ki, onda tahassun ettikleri zaman, o müdhiş düşmanlar yanaşamazlar ve bir halt edemezler.” O kale şudur: “O kal‘a-i metîn, o hısn-ı hasîn ise, şerîat-ı Muhammediye Aleyhissalâtü Vesselâm’dır ve sünnet-i Ahmediye Aleyhissalâtü Vesselâm’dır.” Bediüzzaman müminin silahlarını da sayar: “Bu müdhiş düşmanlarınıza karşı zırhınız:, Kur’ân’ın tezgâhında yapılan takvâdır.” Ve: “Ve siperiniz, Resûl-ü Ekrem Aleyhissalâtü Vesselâm’ın sünnet-i seniyesidir.” Ve: “Ve silâhınız, istiâze ve istiğfâr ve hıfz-ı İlâhîye ilticâdır.” Demek mümin şeytana kendi gücüyle değil, Allah'a sığınarak, takvayla, sünnete bağlanarak ve istiğfarla karşı koyar. Kalenin dışında kalan ise küçük bir saldırıyla bile perişan olabilir.",
+  "kainattanDelil": "Bir öğrenci aylarca çalışarak güzel bir alışkanlık edinir: her sabah namaza kalkmak. Bir gece arkadaşlarıyla geç saatlere kadar oturur ve bir sabah namazı kaçırır; ardından bütün düzen bir hafta içinde bozulur. Aylarca kurulan bina bir gecede yıkılmıştır. Öğrenci 'Euzü besmele' ile yeniden başlar, sünnet üzere uyumaya ve istiğfara sarılır. Kaleye geri dönen, yeniden korunur.",
+  "hikmet": "Ehl-i hakkın her vakit şeytanın şerrinden Allah'a sığınmasının sırrı, dalalet ve şerrin çoğunlukla tahrip olmasıdır. Yirmi adamın yirmi günde yaptığı binayı bir adam bir günde yıkar. Bu yüzden ehl-i dalalet zayıf bir güçle güçlü ehl-i hakka bazen galip gelir. Ehl-i hakkın sağlam kalesi şeriat-ı Muhammediye ve sünnet-i Ahmediyedir. Müminin zırhı Kur'an tezgâhında yapılan takva, siperi Peygamberimizin sünneti, silahı ise istiaze, istiğfar ve Allah'ın korumasına sığınmaktır.",
+  "kendimize": "Şeytanın küçük bir hamlesiyle güzel alışkanlıklarımın yıkılabileceğini hesaba katıyor muyum? Takva zırhını, sünnet siperini ve istiğfar silahını kullanıyor muyum?",
+  "hayat": "Bugün bir işe başlarken Euzü besmele çekmek, günlük işlerimden birini sünnete uygun yapmak ve akşam istiğfar etmek bu dersin uygulamasıdır.",
+  "ders": "Yıkmak yapmaktan kolaydır; bu yüzden şeytandan Allah'a sığınılır. Müminin kalesi şeriat ve sünnet, zırhı takva, silahı istiaze ve istiğfardır.",
+  "tefekkurSorusu": "Bugün şeytana karşı hangi silahımı kullandım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "sunnet",
+   "takva",
+   "istigfar"
+  ],
+  "kavramlar": [
+   "İstiaze",
+   "Tahrip",
+   "Kale",
+   "Takva",
+   "Sünnet"
+  ],
+  "kaynaklar": [
+   "A'râf, 7/200",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre ehl-i hakkın sağlam kalesi nedir?",
+    "secenekler": [
+     "Şeriat ve sünnet",
+     "Mal ve servet",
+     "Şöhret",
+     "Kalabalık"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre müminin zırhı nedir?",
+    "secenekler": [
+     "Kur'an tezgâhında yapılan takva",
+     "Demirden bir elbise",
+     "Zenginlik",
+     "Makam"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre yirmi adamın yirmi günde yaptığı binayı bir adam bir günde yıkabilir.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre ehl-i dalalet hiçbir zaman ehl-i hakka galip gelemez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_689",
+  "kategori": "iman",
+  "baslik": "Şeytanın Yaratılışındaki Hikmet",
+  "giris": "Allah mutlak güzel ve mutlak merhametli iken şeytanın yaratılması akla bir soru getirir. Bediüzzaman, On Üçüncü Lem'a'da bu soruya cevap verir. Şeytanın varlığında küçük şerlerle beraber büyük hayırlar vardır; insan mücahede ile yükselir. Bir şer gelmesin diye bin hayrı terk etmek hikmete aykırıdır. Bu ders, şeytanın yaratılışındaki hikmeti ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “insanlar, \"İnandık\" deyince, denenmeden bırakılacaklarını mı sanırlar?”",
+  "risalePerspektifi": "Bediüzzaman soruyu şöyle ortaya koyar: “Acaba Cemîl-i Alel’ıtlâk’ın ve Rahîm-i Mutlak’ın ve Rahmân-ı Bilhakk’ın rahmet ve cemâli, bu hadsiz çirkinliğin ve dehşetli musîbetin husûlüne nasıl müsâade ediyor?” Ve: “Şu mes’eleyi çokları sormuşlar ve çokların hâtırına geliyor.” Cevabı şudur: “[ Elcevab ] Şeytanın vücûdunda cüz’î şerlerle beraber, çok makāsıd-ı hayriye-i külliye ve kemâlât-ı insaniye vardır.” İnsanın istidatlarında sayısız mertebe vardır: “Bu isti‘dâdâtın inkişâfâtı, elbette bir hareket ister ve bir muâmele iktizâ eder.” Ve: “Ve o muâmeledeki terakkî zenbereğinin hareketi, mücâhede ile olur.” Ve: “O mücâhede ise, şeytanların ve muzır şeylerin vücûduyla olur.” Aksi hâlde: “Yoksa, melâikeler gibi insanların da makamı sâbit kalırdı.” Bir şer olmasın diye büyük hayırları terk etmek doğru değildir: “Bir şerr-i cüz’î gelmemesi için bin hayrı terketmektir ki, bu da hikmete ve adâlete münâfîdir.” Peki insanların çoğu dalalete giderse? Bediüzzaman şöyle der: “Çendân şeytan yüzünden ekser insanlar dalâlete giderler.” Ve: “Fakat ehemmiyet ve kıymet, ekseriyetle keyfiyete bakar.” Bin çekirdekten on tanesi ağaç olsa, o on ağacın faydası bozulan bin çekirdeğin zararından çok fazladır. Bir peygamberin, bir velinin değeri, sayıca çok olan ama değeri az olan nice insandan üstündür. Demek mücadele, insanı meleklerin bile gıpta edeceği makamlara yükseltir.",
+  "kainattanDelil": "Bir sporcu, hiç rakibi ve zorluğu olmayan bir antrenmanda gelişemez. Kaslarını güçlendiren şey, kaldırdığı ağırlıklardır. Bir genç de günahın cazibesine karşı direndikçe iradesi güçlenir; her 'hayır' deyişi onu biraz daha yükseltir. Şeytanın vesvesesi olmasaydı insanın sabrı, ihlası ve takvası ortaya çıkmazdı. Mücadele, insanın değerini ortaya koyan bir imtihan meydanıdır.",
+  "hikmet": "Şeytanın varlığında küçük şerlerle beraber çok büyük hayırlı gayeler ve insani kemalat vardır. İnsanın istidatlarında çekirdekten ağaca kadar olandan daha fazla mertebe vardır. Bu istidatların gelişmesi bir hareket ister; terakki mücahede ile olur; mücahede ise şeytanların ve zararlı şeylerin varlığıyla olur. Yoksa insanların makamı da melekler gibi sabit kalırdı. Bir küçük şer gelmesin diye bin hayrı terk etmek hikmete ve adalete aykırıdır. Kıymet çokluğa değil, keyfiyete bakar.",
+  "kendimize": "Vesveselerle ve nefsimle mücadelemi bir terakki vesilesi olarak görüyor muyum? Hayrı sayıya mı, keyfiyete mi bakarak ölçüyorum?",
+  "hayat": "Bugün bir kötü alışkanlığa veya vesveseye karşı mücadele edip bunu manevi bir terakki fırsatı olarak görmek bu dersin uygulamasıdır.",
+  "ders": "Şeytanın varlığında küçük şerle beraber büyük hayırlar vardır; insan mücahede ile yükselir. Bir şer için bin hayrı terk etmek hikmete aykırıdır.",
+  "tefekkurSorusu": "Bugün hangi mücadelem beni bir basamak yükseltti?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "adaletHikmet",
+   "kader",
+   "ahlak"
+  ],
+  "kavramlar": [
+   "Hikmet",
+   "Mücahede",
+   "Terakki",
+   "İstidat",
+   "Keyfiyet"
+  ],
+  "kaynaklar": [
+   "Ankebût, 29/2",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre insanın terakkisi neyle olur?",
+    "secenekler": [
+     "Mücahede ile",
+     "Tembellikle",
+     "Rahatla",
+     "Tesadüfle"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre ehemmiyet ve kıymet ekseriyetle neye bakar?",
+    "secenekler": [
+     "Keyfiyete",
+     "Sayıya",
+     "Büyüklüğe",
+     "Şöhrete"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre bir küçük şer için bin hayrı terk etmek hikmete aykırıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre şeytan olmasaydı insan daha çok terakki ederdi.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_690",
+  "kategori": "kuran",
+  "baslik": "Kur'an Neden Ehl-i Dalalete Şiddetle Şikâyet Eder?",
+  "giris": "Kur'an, aciz görünen ehl-i dalalete karşı orduları toplar gibi şiddetli tehditler ve şikâyetler yapar. Bediüzzaman, On Üçüncü Lem'a'da bunun belagatin ta kendisi olduğunu anlatır. Çünkü şeytan ve ona uyanlar küçük bir hareketle pek çok mahlukun hukukuna tecavüz eder. Bu ders, Kur'an'ın şiddetli üslubundaki hikmeti ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “esasen şeytanın hilesi zayıftır.”",
+  "risalePerspektifi": "Bediüzzaman akla gelen bir soruyu şöyle anlatır: “Âdetâ Kur’ân-ı Hakîm, âciz bir adama karşı orduları tahşîd ediyor.” Ve: “Ve o ehl-i dalâletin cüz’î bir hareketi için, binler cinâyet etmişler gibi onları tehdîd ediyor.” Ve: “Ve onların müflis ve mülkte hiç bir hisseleri olmadığı hâlde, onlara mütecâviz bir şerîk gibi mevki‘ verip, onlardan şekvâlar ediyor.” Cevabı şudur: “[ Elcevab ] Onun sır ve hikmeti şudur ki: Şeytanlar ve şeytanlara uyanlar, dalâlete sülûk ettikleri için, küçük bir hareketle çok tahrîbât yapabilirler.” Bir gemide küçük bir vazifeyi terk eden bir isyankâr, bütün yolcuların emeğini boşa çıkarabilir. Gemi sahibi onu küçük hareketi için değil, o hareketin dehşetli neticeleri için cezalandırır. Allah da yeryüzü gemisinde hizbüşşeytanın küçük görünen isyanlarının pek çok mahlukun hukukuna tecavüz ettiğini bildirir. Bu yüzden: “ve tahrîbâtlarına karşı mühim tahşîdât etmesi, ayn-ı belâgat içinde mahz-ı hikmettir.” Ve: “Ve mutâbık-ı muktezâ-yı hâldir ki, belâgatin ta‘rîfidir ve esasıdır.” Müminlere de bir ders çıkar: “Ma‘lûmdur ki, böyle az bir hareketle çok tahrîbât yapan dehşetli düşmanlara karşı gāyet metîn bir kal‘aya ilticâ etmeyen, çok perişan olur.” Şeytanın hilesi zayıftır; ama korunmasız kalan için tahribatı büyüktür.",
+  "kainattanDelil": "Bir uçağın pilot kabininde tek bir kişi, küçük bir düğmeye basarak yüzlerce yolcunun hayatını tehlikeye atabilir. Hukuk, o kişiyi parmağının hareketine göre değil, sebep olduğu felakete göre yargılar. Bir mahallede küçük bir dedikodu yayan kişi de pek çok ailenin huzurunu bozabilir. Kur'an'ın şiddetli uyarıları, küçük görünen günahların büyük tahribatına dikkat çeker.",
+  "hikmet": "Kur'an, aciz bir adama karşı orduları topluyor gibi ehl-i dalaletin küçük bir hareketi için onları binlerce cinayet işlemiş gibi tehdit eder. Bunun hikmeti, şeytanlar ve onlara uyanların küçük bir hareketle çok tahribat yapabilmesidir. Bir gemide vazifesini terk eden kişi, küçük hareketi için değil, o hareketin dehşetli neticeleri ve yolcuların hukuku namına cezalandırılır. Kur'an'ın bu şiddetli üslubu belagatin ta kendisi ve hâlin gereğine uygundur.",
+  "kendimize": "Küçük gördüğüm bir günahın başkalarına verebileceği zararı düşünüyor muyum? Az bir hareketle çok tahribat yapan düşmanlara karşı sağlam kaleye sığınıyor muyum?",
+  "hayat": "Bugün küçük gördüğüm bir kusurumun, örneğin bir dedikodunun veya bir ihmalin, başkalarına verebileceği zararı düşünüp ondan sakınmak bu dersin uygulamasıdır.",
+  "ders": "Şeytan ve ona uyanlar küçük bir hareketle çok tahribat yapabilir. Kur'an'ın şiddetli üslubu bu tahribata karşı belagatin ta kendisidir.",
+  "tefekkurSorusu": "Bugün hangi küçük kusurumun büyük zararını fark ettim?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "kuran",
+   "adalet",
+   "takva"
+  ],
+  "kavramlar": [
+   "Belagat",
+   "Tahrip",
+   "Hizbüşşeytan",
+   "Hukuk",
+   "Tahşidat"
+  ],
+  "kaynaklar": [
+   "Nisâ, 4/76",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre şeytanlar ve onlara uyanlar küçük bir hareketle ne yapabilir?",
+    "secenekler": [
+     "Çok tahribat",
+     "Hiçbir şey",
+     "Yalnız iyilik",
+     "Büyük bir bina"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre Kur'an'ın ehl-i dalalete karşı şiddetli üslubu nedir?",
+    "secenekler": [
+     "Belagatin ta kendisi",
+     "Bir abartı",
+     "Gereksiz",
+     "Hikmetsiz"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre az bir hareketle çok tahribat yapan düşmanlara karşı kaleye sığınmayan perişan olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre Kur'an'ın ehl-i dalalete karşı tehditleri belagate aykırıdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_691",
+  "kategori": "iman",
+  "baslik": "Varlık Hayırdır, Yokluk Şerdir",
+  "giris": "Kötülükler, şerler ve musibetler bazen bir varlık gibi görünür. Bediüzzaman, On Üçüncü Lem'a'da şerrin esasının yokluk, hayrın esasının ise varlık olduğunu anlatır. Şeytanın yaratmada hiçbir payı yoktur; o yalnız tahrip eder. Bu sırrı anlamayanlar iki ayrı yaratıcı vehmetmiştir. Bu ders, hayır ve şerrin mahiyetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Sana ne iyilik gelirse Allah'tandır, sana ne kötülük dokunursa kendindendir.”",
+  "risalePerspektifi": "Bediüzzaman şöyle bir esas koyar: “[ Dördüncü İşâret ] Adem şerr-i mahz, ve vücûd hayr-ı mahz olduğuna, ehl-i tahkîk ve ashâb-ı keşif ittifâk etmişler.” Ve: “Evet, ekseriyet-i mutlaka ile hayır ve mehâsin ve kemâlât, vücûda istinâd eder ve ona râci‘ olur.” Şerlerin esası ise yokluktur: “Dalâlet ve şerler ve musîbetler ve ma‘siyetler ve belâlar gibi bütün çirkinliklerin esası ve mayası ademdir, nefiydir.” Ve: “Çendân sûret-i zâhiriyede müsbet ve vücûdî de görünseler, esasları ademdir, nefiydir.” Bunu bir bina misaliyle açıklar: “Hem bilmüşâhede sâbittir ki, binâ gibi bir şeyin vücûdu, bütün eczâsının mevcûdiyetiyle takarrur eder.” Ve: “Hâlbuki onun harâbiyeti ve ademi ve inhidâmı, bir rüknün ademiyle hâsıl olur.” Şeytanlar büyük tahribat yapsalar da yaratmada payları yoktur: “Ve bir iktidâr ve bir kudretle o işleri yapmıyorlar.” Ve: “Çünkü mehâlik ve şürûr, tahrîbât nev‘inden olduğu için, illetleri, mevcûd bir iktidâr ve fâil bir îcâd olmak lâzım değildir.” Ve: “Belki bir emr-i ademîyle ve bir şartın bozulmasıyla koca tahrîbât olur.” Bu sırrı anlamayanlar yanlış bir inanca düşmüştür: “İşte bu sır Mecûsîlerde inkişâf etmediği içindir ki, kâinâtta » Yezdân « nâmıyla bir hâlik-ı hayır, diğeri » Ehrimân « nâmıyla bir hâlik-ı şer i‘tikād etmişlerdir.” Oysa şerrin yaratıcısı sanılan şey, yalnız cüz-i ihtiyarisiyle şerre sebep olan şeytandır. Yaratıcı tektir.",
+  "kainattanDelil": "Güzel bir ev yapmak için mimar, işçiler, malzeme, aylar ve büyük bir emek gerekir. O evi yakmak ise tek bir kibrit ve bir dikkatsizlikle olur. Kibriti çakan kişi bir şey yaratmamış, sadece yıkmıştır. Bir ailedeki sevgi ve güven de yıllar içinde kurulur; bir yalan onu bir anda sarsabilir. Şer, bir şey yaratmaz; sadece var olanı bozar. Varlığı veren ise yalnız Allah'tır.",
+  "hikmet": "Ehl-i tahkik ve ehl-i keşf, yokluğun salt şer, varlığın ise salt hayır olduğunda ittifak etmiştir. Hayır, güzellik ve kemalat çoğunlukla varlığa dayanır. Dalalet, şer, musibet ve günah gibi çirkinliklerin esası yokluk ve nefiydir. Bir binanın varlığı bütün parçalarının varlığıyla olur, yıkılması ise bir direğin yokluğuyla olur. Şeytanlar yaratmaya karışmaz; tahribatları bir şartın bozulmasıyla olur. Bu sırrı anlamayan Mecusiler bir hayır, bir şer yaratıcısı vehmetmişlerdir.",
+  "kendimize": "Hayatımdaki hayırları varlığın sahibine, şerleri ise kendi kusurlarıma veriyor muyum? Yıkmanın kolay, yapmanın zor olduğunu hatırlıyor muyum?",
+  "hayat": "Bugün bir hayır gördüğümde 'Bu Allah'tandır' diyerek şükretmek, bir şerre düştüğümde ise kendi kusurumu arayıp istiğfar etmek bu dersin uygulamasıdır.",
+  "ders": "Varlık salt hayır, yokluk salt şerdir. Şeytan yaratmaz, yalnız bir şartı bozarak tahrip eder; yaratıcı tektir.",
+  "tefekkurSorusu": "Bugün hangi hayrı Allah'a, hangi kusuru kendime verdim?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "tevhid",
+   "kader",
+   "iman"
+  ],
+  "kavramlar": [
+   "Vücud",
+   "Adem",
+   "Hayır",
+   "Şer",
+   "Tahrip"
+  ],
+  "kaynaklar": [
+   "Nisâ, 4/79",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre bütün çirkinliklerin esası ve mayası nedir?",
+    "secenekler": [
+     "Yokluk (adem)",
+     "Varlık",
+     "Hareket",
+     "Kudret"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre bir binanın yıkılması neyle olur?",
+    "secenekler": [
+     "Bir direğin yokluğuyla",
+     "Bütün parçaların varlığıyla",
+     "Uzun bir emekle",
+     "Bir mimarla"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre şeytanların yaratmada hiçbir payı yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre kâinatta biri hayrın biri şerrin iki ayrı yaratıcısı vardır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_692",
+  "kategori": "nefis",
+  "baslik": "Mümin Neden Şeytana Mağlup Olur?",
+  "giris": "Mümin cennetin müjdesini ve cehennemin tehdidini bilir; yine de bazen günaha düşer. Bediüzzaman, On Üçüncü Lem'a'da bunun sebebini anlatır. Şeytan küçük bir şeyle büyük tehlikelere atar, nefis şeytanı dinler, his ve heves ileriyi görmez. Bu yüzden Allah'ın Gafûr ve Rahîm isimleri müminlere yönelmiştir. Bu ders, günaha düşüşün sırrını ve istiğfarı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Onlar fena bir şey yaptıklarında veya kendilerine zulmettiklerinde Allah'ı anarlar, günahlarının bağışlanmasını dilerler.”",
+  "risalePerspektifi": "Bediüzzaman bir zaman kendisini düşündüren bir soruyu sorar: “Acaba îmân varken, Cenâb-ı Hakk’ın o kadar şiddetli tehdîdâtına ehemmiyet vermemek nasıl oluyor?” Cevabın bir kısmı şudur: “Çünkü sâbıkan dediğimiz gibi, şeytan, cüz’î bir emr-i ademî ile insanı mühim tehlikelere atar.” Ve: “Hem insandaki nefis ise, şeytânı her vakit dinler.” Ve: “İnsandaki kuvve-i şeheviye ve gadabiye ise, şeytan desîselerine hem kābile, hem nâkile iki cihaz hükmündedirler.” Bu yüzden Allah'ın rahmeti müminlere yönelmiştir: “İşte bunun içindir ki, Cenâb-ı Hakk’ın Gafûr ve Rahîm gibi iki ismi, tecellî-i a‘zamla ehl-i îmâna teveccüh ediyor.” Ve: “Ve Kur’ân-ı Hakîm’de peygamberlere en mühim ihsânı, mağfiret olduğunu gösteriyor.” Nefsin bir özelliği de şudur: “Sâniyen: Nefs-i insaniye, muaccel ve hazır bir dirhem lezzeti, müeccel ve gāib bir batman lezzete tercîh ettiği gibi..” Ve: “hazır bir tokat korkusundan, ileride bir sene azâbdan daha ziyâde çekinir.” Ve: “Hem insanda hissiyât gālib olsa, aklın muhâkemesini dinlemez.” Ve: “Çünkü tevehhüm ve heves ve his, ileriyi görmüyorlar, belki inkâr ediyorlar.” Ve: “Nefis dahi yardım etse, mahall-i îmân olan kalb ve akıl susarlar, mağlûb olurlar.” Demek günah imansızlıktan değil, his ve hevesin galebesinden gelir. Çaresi ise Gafûr ve Rahîm'e istiğfarla dönmektir.",
+  "kainattanDelil": "Sınava çalışması gereken bir öğrenci, telefonundaki küçük bir oyuna 'Beş dakika' diye başlar ve saatler geçer. Sınavdaki başarının büyük lezzetini bilir, ama hazırdaki küçük lezzet ağır basar. Aynı şekilde bir mümin de ahiretin büyük nimetini bildiği hâlde hazır bir günah lezzetine kapılabilir. Bunu fark ettiğinde ümitsizliğe değil, istiğfara koşar; çünkü Rabbi Gafûr ve Rahîm'dir.",
+  "hikmet": "İman varken Allah'ın şiddetli tehditlerine ehemmiyet vermemenin sebebi şudur: Şeytan küçük bir şeyle insanı büyük tehlikelere atar; nefis her vakit şeytanı dinler; şehvet ve öfke kuvveleri şeytanın desiselerini alıp ileten iki cihaz gibidir. Bu yüzden Allah'ın Gafûr ve Rahîm isimleri müminlere yönelmiştir. Nefis hazır bir dirhem lezzeti, ileride bir batman lezzete tercih eder. His galip gelince aklı dinlemez; vehim, heves ve his ileriyi görmez; kalp ve akıl susar.",
+  "kendimize": "Hazır küçük lezzetleri ahiretteki büyük nimetlere tercih ediyor muyum? Günaha düştüğümde ümitsizliğe mi, istiğfara mı koşuyorum?",
+  "hayat": "Bugün bir anlık bir lezzet için ileride pişman olacağım bir işten sakınmak ve gün içinde işlediğim kusurlar için Gafûr ve Rahîm olan Rabbime istiğfar etmek bu dersin uygulamasıdır.",
+  "ders": "Nefis hazır küçük lezzeti, ileriki büyük lezzete tercih eder; his ve heves ileriyi görmez. Bu yüzden Gafûr ve Rahîm isimleri müminlere yönelmiştir.",
+  "tefekkurSorusu": "Bugün hangi hazır lezzeti ahiret için terk ettim?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "takva",
+   "istigfar",
+   "ahlak"
+  ],
+  "kavramlar": [
+   "Nefis",
+   "Heves",
+   "Muaccel",
+   "Gafûr",
+   "Mağfiret"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/135",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre nefis hazır bir dirhem lezzeti neye tercih eder?",
+    "secenekler": [
+     "İleride bir batman lezzete",
+     "Hiçbir şeye",
+     "Daha küçük bir lezzete",
+     "Yalnız ibadete"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre hangi iki isim ehl-i imana büyük bir tecelliyle yönelir?",
+    "secenekler": [
+     "Gafûr ve Rahîm",
+     "Kahhâr ve Cebbâr",
+     "Mümît ve Muhyî",
+     "Bâtın ve Zâhir"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre his galip gelince aklın muhakemesini dinlemez.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre nefis şeytanı hiçbir zaman dinlemez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_693",
+  "kategori": "iman",
+  "baslik": "Hayal Edilen Küfür, Küfür Değildir",
+  "giris": "Hassas kalpli insanlar bazen zihinlerine gelen çirkin düşüncelerden dolayı imanlarını kaybettiklerini sanırlar. Bediüzzaman, On Üçüncü Lem'a'da şeytanın en tehlikeli desiselerinden birini açıklar. Aynadaki yılan ısırmaz; hayal aynasındaki küfür de imanı bozmaz. Vesvesenin ilacı ona ehemmiyet vermemektir. Bu ders, vesveseye karşı imanî bir rehber sunar.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların İlâhı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\"”",
+  "risalePerspektifi": "Bediüzzaman şeytanın bir desisesini şöyle anlatır: “[ Altıncı İşâret ] Şeytanın en tehlikeli bir desîsesi şudur ki: Bazı hassâs ve sâfî kalb insanlara, tahayyül-ü küfrîyi tasdîk-i küfrî ile iltibâs ettirir.” Sonuçta: “O vakit o bîçâre hassâs adam, kendisinin dalâlet ve küfür içine düştüğünü tevehhüm edip, îmândaki yakîninin zâil olduğunu zanneder.” Bunun esassızlığını bir misalle açıklar: “Nasıl ki aynadaki yılanın sûreti ısırmaz ve ateşin misâli yakmaz ve murdarın aksi telvîs etmez.” Ve: “Öyle de, hayâl ve fikir aynasında küfriyâtın ve şirkin akisleri ve dalâletin gölgeleri ve şetimli çirkin sözlerin hayâlleri i‘tikādı bozmaz.” Bir başka hâli de anlatır: “Hem bazen şeytan, kalb üstündeki ( lümmesi cihetinden ), Cenâb-ı Hak hakkında fenâ sözler söyler.” Ve: “O adam zanneder ki , \" Benim kalbim bozulmuş ki, böyle söylüyor \" der, titrer.” Oysa: “Hâlbuki onun titremesi ve korkması ve adem-i rızâsı delîldir ki, o sözler onun kalbinden gelmiyor.” Çaresi de açıktır: “Ve âhirdeki desîselerine karşı, istiâze ile, ehemmiyet vermemektir.” Ve: “Çünkü ehemmiyet verdikçe, nazar-ı dikkati celb ettirip büyür, şişer.” Vesveseden rahatsız olmak, imanın sağlam olduğunun delilidir.",
+  "kainattanDelil": "Namaz kılarken aklına istemediği çirkin düşünceler gelen bir genç, 'Ben iman etmiş biri olarak nasıl böyle düşünebilirim?' diye panikler ve namazı bırakmayı düşünür. Bir hocası ona şöyle der: 'Aynadaki yılan ısırmaz. Bu düşünceler senin değil; senin onlardan rahatsız olman, kalbinin temiz olduğunu gösteriyor. Euzü besmele çek ve aldırma.' Genç, vesveseye ehemmiyet vermeyi bıraktıkça o düşüncelerin azaldığını görür.",
+  "hikmet": "Şeytanın en tehlikeli desiselerinden biri, hassas kalpli insanlara küfrü hayal etmeyi küfrü tasdik etmekle karıştırtmasıdır. Mukaddes şeyler hakkında çirkin hatıraları hayaline getirir; bîçare kişi imanının gittiğini sanır. Aynadaki yılanın sureti ısırmaz, ateşin aksi yakmaz; hayal aynasındaki küfür gölgeleri de inancı bozmaz. Şeytan kalbe yakın bir noktadan fena sözler fısıldar; kişinin titremesi ve razı olmaması bu sözlerin kalbinden gelmediğinin delilidir. Çaresi istiaze ile ehemmiyet vermemektir.",
+  "kendimize": "Zihnime gelen istemediğim düşünceleri kendi inancım mı sanıyorum? Vesveseye ehemmiyet verip onu büyütüyor muyum?",
+  "hayat": "Bugün aklıma istemediğim bir vesvese geldiğinde Euzü besmele çekip ona ehemmiyet vermeden işime veya zikrime devam etmek bu dersin uygulamasıdır.",
+  "ders": "Aynadaki yılan ısırmaz; hayal edilen küfür küfür değildir. Vesveseden rahatsız olmak imanın delilidir; ilacı istiaze ile ehemmiyet vermemektir.",
+  "tefekkurSorusu": "Bugün hangi vesveseye ehemmiyet vermedim?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "vesvese",
+   "iman",
+   "zikir"
+  ],
+  "kavramlar": [
+   "Vesvese",
+   "Tahayyül",
+   "Tasdik",
+   "Lümme",
+   "İstiaze"
+  ],
+  "kaynaklar": [
+   "Nâs, 114/4",
+   "Bediüzzaman Said Nursî, Lem'alar, On Üçüncü Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Üçüncü Lem'a'ya göre aynadaki yılanın sureti ne yapmaz?",
+    "secenekler": [
+     "Isırmaz",
+     "Görünmez",
+     "Hareket etmez",
+     "Renk vermez"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Üçüncü Lem'a'ya göre vesveseye karşı çare nedir?",
+    "secenekler": [
+     "İstiaze ile ehemmiyet vermemek",
+     "Sürekli onu düşünmek",
+     "Namazı bırakmak",
+     "Korkmak"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre kişinin vesveseden titremesi o sözlerin kalbinden gelmediğinin delilidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Üçüncü Lem'a'ya göre küfrü hayal etmek küfrü tasdik etmekle aynıdır.",
+    "dogru": false
+   }
+  ]
  }
 ]
