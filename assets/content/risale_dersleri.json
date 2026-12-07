@@ -30033,5 +30033,559 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_462",
+  "kategori": "ahiret",
+  "baslik": "İmtihan Bitince: İyiler ve Kötüler Ayrılır",
+  "giris": "Bu dünyada iyilik ile kötülük, iyi insanlar ile kötü insanlar iç içe yaşar. Bu karışıklık bazen insanın kafasını karıştırır. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin yirmi beşinci âyetini tefsir ederken bu karışıklığın hikmetini ve imtihan bitince nasıl bir ayrışma olacağını anlatır. Bu ders, dünyanın bir imtihan meydanı oluşunu ve cennet ile cehennemin ebedî olarak teşekkülünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey suçlular! Bugün müminlerden ayrılın.” Takva sahipleri için ise şöyle denir: “Selam size, hoş geldiniz! Temelli olarak buraya girin” Bu âyetler, imtihan bitince iyilerle kötülerin birbirinden ayrılacağını bildirir.",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da dünyadaki karışıklığın sebebini şöyle anlatır: “Evet, mâdem ki bu âlem, nev‘-i beşerin imtihân meydanıdır ve müsâbaka yeridir.” Bu yüzden iyilikle kötülüğün iç içe olması gerekir; ta ki insanların dereceleri ortaya çıksın. Eserdeki anlatımın özetine göre, imtihan zamanı bitince kötüler ayrılma emrine, iyiler ise ebedî kalmak üzere cennete girme davetine muhatap olurlar. O vakit şöyle olur: “Vaktâ ki, imtihân perdesi kapanır.” Ardından şu gelir: “Tecrübe zamanı nihâyet bulur.” Kâinat tarlası da biçilme zamanına gelir: “Kâinât tarlasının vakt-i hasâdı hulûl eder.” Bu ayrışmayı yapan şöyle tarif edilir: “Sâni‘-i Hakîm, inâyetiyle, birbiriyle karışık yoğurduğu zıdları tasfiye eder.” Cennet de ebedî bir surette tecelli eder: “Cennet ise, esâsâtıyla beraber ebedî ve muhkem bir şekilde tecellî eder, müncelî olur.” Eserdeki anlatımın özetine göre, cennet ve cehennemi teşkil eden maddeler arasında zıddiyet değil uygunluk vardır; uygunluk düzeni, düzen de devamı sağlar. Dünyadaki cisimler ise zıt unsurlardan oluştuğu için çözülür; ahiretteki cisimlerde tam denge bulunduğundan dağılma olmaz. Demek ki dünyadaki karışıklık imtihanın gereği, ahiretteki ayrışma ise adaletin tecellisidir.",
+  "kainattanDelil": "Bir tarlada buğday ile yabani otlar birlikte büyür; hasat zamanı gelince çiftçi onları birbirinden ayırır. Altın cevheri de toprak ve taşla karışık çıkar; ateşte eritilince saf altın ayrılır. Kâinat tarlası da imtihan bitince hasat edilecek ve iyi ile kötü ayrılacaktır.",
+  "hikmet": "Dünya bir imtihan ve yarış meydanıdır; bu yüzden iyilik ile kötülük karışıktır ki insanların dereceleri ortaya çıksın. İmtihan perdesi kapanınca Allah, karışık olan zıtları ayırır. Cennet ve cehennem ebedî olarak tecelli eder. Ahiretteki varlıkların parçaları arasında tam bir denge bulunduğundan onlar bozulmaz ve dağılmaz.",
+  "kendimize": "Dünyadaki karışıklıklar karşısında imtihanda olduğumu hatırlıyor muyum? Hasat vaktinde iyilerin safında bulunmak için neler yapıyorum?",
+  "hayat": "Bugün bir haksızlık veya karışıklık karşısında, bunun bir imtihan olduğunu hatırlayıp doğru tarafta durmaya çalışmak bu dersin uygulamasıdır. Ahiretteki ayrışmayı düşünerek amellerimizi gözden geçirmek de gerekir.",
+  "ders": "Dünya imtihan meydanı olduğu için iyilik ve kötülük karışıktır. İmtihan bitince zıtlar ayrılır; cennet ve cehennem ebedî olarak tecelli eder. Ahiretteki varlıklarda tam bir denge olduğu için bozulma yoktur.",
+  "tefekkurSorusu": "Bugün hangi amelim beni hasat vaktinde iyilerin safına yaklaştırdı?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "cennetCehennem",
+   "ahiret",
+   "adalet"
+  ],
+  "kavramlar": [
+   "İmtihan",
+   "Müsabaka",
+   "Vakt-i Hasad",
+   "Tasfiye",
+   "Muvazene"
+  ],
+  "kaynaklar": [
+   "Yâsîn, 36/59",
+   "Zümer, 39/73",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 25. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre dünyada iyilik ve kötülüğün karışık olmasının sebebi nedir?",
+    "secenekler": [
+     "Dünyanın imtihan meydanı olması",
+     "Tesadüf",
+     "Allah'ın aciz olması",
+     "Hiçbir sebebi yoktur"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre ahiretteki cisimler neden bozulmaz?",
+    "secenekler": [
+     "Eczaları arasında tam muvazene olduğu için",
+     "Çok sert oldukları için",
+     "Görünmez oldukları için",
+     "Bilinmez"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre imtihan bitince Sâni-i Hakîm karışık zıtları tasfiye eder.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre cennet ve cehennemin eczası arasında zıddiyet vardır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_463",
+  "kategori": "ahiret",
+  "baslik": "Cennet Nimetleri Dünyaya Kıyas Edilmez",
+  "giris": "Kur'an-ı Kerîm cennet nimetlerini anlatırken bahçeler, ırmaklar, meyveler ve tertemiz eşlerden bahseder. Bu tasvirler, insanın tanıdığı nimetlere benzer. Peki cennetteki nimetler, dünyadakilerin aynısı mıdır? Bediüzzaman, İşârâtü'l-İ'câz'da bu soruya cevap verir. Bu ders, cennet nimetlerinin mahiyetini ve onların dünya lezzetlerinden ne kadar üstün olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “İnananlar ve yararlı işler yapanlara, kendilerine altlarından ırmaklar akan cennetler olduğunu müjdele.” Bir başka âyette ise şöyle denir: “Yaptıklarına karşılık onlar için saklanan müjdeyi kimse bilmez.” Peygamber Efendimiz de cennetin en aşağı makamını anlatırken şöyle buyurur: “Şüphesiz ki sizden birinizin cennette en aşağı makamı ona Allah'ın, 'Dile (ne dilersen)' demesidir.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da, eserdeki anlatımın özetine göre, büyük bir müjde karşısında aklın tereddüt etmemesi için âyetteki müjdenin pekiştirildiğini belirtir. Cennetteki meskenin güzelliğini de anlatır ve şöyle der: “Evet, câmid kalbleri aşk ve şevkle ihyâ eden, sönmüş rûhları şen ve şâd eden, şâirlere sermaye olarak şâirâne teşbîhleri, temsîlleri, üslûbları ilhâm eden, sular ile hadravât ve nebâtâttır.” Yiyeceklerin lezzetini artıran sebepleri de sayar: “Ve kezâ, ekil lezzetini ikmâl eden esbâbdan biri de, o rızkın kendi amelinin ücreti olduğunu bilmektir.” Bir başka sebep de şudur: “İkinci bir sebeb de, o rızkın menba‘ı dâimâ göz önünde hazır bulunmasıdır ki, kalbi mutmain olsun.” Eserdeki anlatımın özetine göre, cennet nimetleri isim olarak dünyadakilere benzese de, mahiyetleri çok farklıdır: “Ve kezâ, âlem-i ebedînin bu âleme benzetilmesi, kıyâs-ı maal-fârıktır.” Bu farkı İbn Abbas'ın sözüyle açıklar: “Yani Cennette, dünya meyvelerinin yalnız isimleri vardır.” Ve şöyle devam eder: “Yani isimleri birdir, fakat lezzetleri ayrıdır.” Demek ki dünyadaki nimetler, cennet nimetlerinin birer numunesidir.",
+  "kainattanDelil": "Bir bahçenin resmi, gerçek bahçenin kokusunu, serinliğini ve meyvelerinin tadını veremez. Resim, ancak bahçeyi hatırlatır ve ona karşı bir özlem uyandırır. Dünyadaki nimetler de cennet nimetlerinin birer gölgesi ve numunesidir; asıl lezzet ebedî âlemdedir.",
+  "hikmet": "Cennet müjdesi o kadar büyüktür ki, akıl tereddüt etmesin diye kuvvetle bildirilmiştir. Cennetteki rızkın lezzetini artıran şeylerden biri, onun amelin karşılığı olduğunu bilmek, diğeri ise kaynağının daima hazır olmasıdır. Ahiret âlemi dünyaya kıyas edilemez; cennet meyvelerinin yalnız isimleri dünyadakilere benzer, lezzetleri ise çok farklıdır.",
+  "kendimize": "Dünyadaki nimetlere bakarken onları cennet nimetlerinin birer numunesi olarak görüp şükrediyor muyum? Cennete karşı kalbimde bir özlem var mı?",
+  "hayat": "Bugün yediğimiz bir meyvenin lezzetini fark edip, onun cennet nimetlerine işaret eden bir numune olduğunu düşünerek şükretmek bu dersin uygulamasıdır. Cenneti kazandıracak bir salih amel işlemeye niyet etmek de gerekir.",
+  "ders": "Cennet müjdesi büyüktür ve pekiştirilerek bildirilmiştir. Rızkın amel karşılığı olduğunu bilmek lezzetini artırır. Cennet nimetlerinin yalnız isimleri dünyadakilere benzer, lezzetleri ise çok farklıdır.",
+  "tefekkurSorusu": "Bugün hangi nimet bana cenneti hatırlattı?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "cennetCehennem",
+   "ahiret",
+   "sukur"
+  ],
+  "kavramlar": [
+   "Tebşir",
+   "Ekil",
+   "Kıyas-ı Maal-Fârık",
+   "Me'luf",
+   "İştiyak"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/25",
+   "Secde, 32/17",
+   "Müslim, Îmân, 301",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 25. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre ahiret âleminin dünyaya benzetilmesi nasıl bir kıyastır?",
+    "secenekler": [
+     "Tam bir benzerlik",
+     "Kıyas-ı maal-fârık",
+     "Hiçbir fark yok",
+     "Doğru bir kıyas"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre cennet rızkının lezzetini artıran sebeplerden biri nedir?",
+    "secenekler": [
+     "Onun amelin ücreti olduğunu bilmek",
+     "Çok pahalı olması",
+     "Az bulunması",
+     "Uzakta olması"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre cennet meyvelerinin isimleri dünyadakilerle aynı, lezzetleri farklıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre büyük bir müjde verildiğinde akıl hiç tereddüt etmez.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_464",
+  "kategori": "ahiret",
+  "baslik": "Kâinat da Ölecek",
+  "giris": "İnsan ölür, ağaçlar kurur, yıldızlar bile bir gün söner. Peki bu koca kâinat da bir gün ölecek mi? Bediüzzaman, İşârâtü'l-İ'câz'da kıyametin, yani kâinatın harap olmasının akla uygun olduğunu anlatır. Bu ders, tekâmül kanununa tabi olan her şeyin bir eceli olduğunu ve kâinatın da bu kanundan kurtulamayacağını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm kıyamet gününü şöyle anlatır: “Güneş dürülüp ışığı kalmadığı zaman;” Bir başka âyette ise şöyle denir: “Gök yarıldığı zaman,” Ayrıca insanın hayat yolculuğu şöyle özetlenir: “Ölü idiniz sizleri diriltti, sonra öldürecek sonra tekrar diriltecek ve sonunda O'na döneceksiniz”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da kâinatın harap olmasının mümkün olup olmadığını tartışır. Önce bir kanuna dikkat çeker: “Evet, âlemde tekâmül kanunu vardır.” Bu kanuna tabi olanlar büyüme kanununa da dahildir. Ardından şöyle der: “Bu kanuna dâhil olanların bir ömr-ü tabîîsi vardır.” Ve şunu ekler: “Ömr-ü tabîîsi olanların bir ecel-i fıtrîsi vardır ki, hiç biri ecelin pençesinden kurtulamaz.” Eserdeki anlatımın özetine göre, kâinattaki türlerin ve fertlerin çoğu bu kanunlara tabidir. Bundan şu sonucu çıkarır: “Binâenaleyh, âlem-i sağîr denilen insan, kendisiyle nev‘inin ölümünden ve harâbiyetinden kurtulamadığı gibi, insan-ı kebîr denilen âlemin de ölümden necâtı yoktur.” Bir ağaç misaliyle de anlatır: “Ve kezâ, kâinâtın bir ağacı ölümden, dağılmaktan halâs olmadığı gibi, şecere-i hilkatten olan şu kâinât silsilesinin de harâbiyetten kurtuluşu yoktur.” O gün geldiğinde kâinatın hâli şöyle tasvir edilir: “Ve insan-ı kebîr denilen koca kâinât, şu boşluğu sekerâtının bağırtılarıyla dolduracaktır.” Demek ki kâinat da insan gibi bir ömre ve bir ecele sahiptir; onun ölümü, ebedî âlemin doğuşu olacaktır.",
+  "kainattanDelil": "Bir ağaç tohumdan başlar, büyür, meyve verir ve sonunda kurur. Bir yıldız doğar, uzun bir süre parlar ve sonunda söner. Bilim de yıldızların ve galaksilerin bir ömrü olduğunu gösterir. Başlangıcı olan her şeyin bir sonu vardır; kâinat da bu kanunun dışında değildir.",
+  "hikmet": "Kâinatta tekâmül kanunu vardır; bu kanuna tabi olan her şeyin bir tabii ömrü ve bir fıtri eceli bulunur. Küçük âlem olan insan ölümden kurtulamadığı gibi, büyük insan olan kâinat da ölümden kurtulamaz. Kâinat ağacının bir dalı kuruyunca bütünü de bir gün harap olacaktır. Bu harabiyet, ebedî âlemin başlangıcıdır.",
+  "kendimize": "Kâinatın bile bir sonu olduğunu düşündüğümde, dünyaya ne kadar bağlandığımı fark ediyor muyum? Kıyamet gününe hazırlık için ne yapıyorum?",
+  "hayat": "Bugün gökyüzüne bakıp güneşin ve yıldızların da bir gün sönecek olduğunu düşünmek ve kalbimizi fani olana değil, Bâkî olana bağlamak bu dersin uygulamasıdır. Kıyamet ve ahiret hakkındaki âyetleri okumak da gerekir.",
+  "ders": "Tekâmül kanununa tabi olan her şeyin bir ömrü ve bir eceli vardır. İnsan ölümden kurtulamadığı gibi kâinat da harabiyetten kurtulamaz; onun ölümü ebedî âlemin başlangıcıdır.",
+  "tefekkurSorusu": "Bugün hangi fani şeye kalbimi gereğinden fazla bağladım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "olum",
+   "ahiret",
+   "adaletHikmet"
+  ],
+  "kavramlar": [
+   "Tekâmül Kanunu",
+   "Ecel-i Fıtri",
+   "Âlem-i Sağir",
+   "İnsan-ı Kebir",
+   "Harabiyet"
+  ],
+  "kaynaklar": [
+   "Tekvîr, 81/1",
+   "İnfitâr, 82/1",
+   "Bakara, 2/28",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 25. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre ömr-ü tabiisi olanların neyi vardır?",
+    "secenekler": [
+     "Ecel-i fıtrisi",
+     "Sonsuz bekası",
+     "Hiçbir sınırı",
+     "Sadece başlangıcı"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman kâinatı neye benzetir?",
+    "secenekler": [
+     "İnsan-ı kebire",
+     "Bir taşa",
+     "Bir sese",
+     "Bir rüyaya"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre insan-ı kebir olan kâinatın da ölümden necatı yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre tekâmül kanununa tabi olanların eceli yoktur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_465",
+  "kategori": "nefis",
+  "baslik": "Ümit ve Korku: Terğib ve Terhib",
+  "giris": "İnsan, aklının doğru bulduğu şeyi her zaman yapamaz; nefsi ve hevesi onu başka yöne çeker. Nefsi aklın hükmüne bağlayacak bir kuvvete ihtiyaç vardır. Bediüzzaman, İşârâtü'l-İ'câz'da bu kuvvetin ümit ve korku olduğunu anlatır. Bu ders, Kur'an'ın neden hem müjdeleyip hem uyardığını ve Peygamberin hem korkutucu hem müjdeleyici oluşunun hikmetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm, Peygamber Efendimize şöyle emreder: “İnananlar ve yararlı işler yapanlara, kendilerine altlarından ırmaklar akan cennetler olduğunu müjdele.” Bir başka âyette ise Peygamberler şöyle tarif edilir: “Hamd, gökleri ve yeri yaratan, melekleri ikişer, üçer, dörder kanatlı elçiler kılan Allah'a mahsustur.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin yirmi beşinci âyetinin önceki âyetlerle ilişkisini anlatırken şöyle der: “Ve yine nefsi ve vicdânı aklın hükümlerine itâatlerini devam ettiren terğîb ve terhîb, yani ümîd ve korku hisleri lâzımdır.” Bu hislerin devamı da bir şarta bağlıdır: “Ve bu hislerin vücûduyla devamları, ancak terğîb ve terhîb ile, yani ümidlendirmek ve korkutmakla olur.” Eserdeki anlatımın özetine göre, önceki âyetlerde korku hissi uyandırılmış, bu âyette ise ümit hissi harekete geçirilmiştir: “İşte terğîb hissi bu âyetle uyandırılmıştır.” Ardından şöyle ekler: “Evvelki âyetlerle de terhîb hissi tahrîk edilmiştir.” Peygamber Efendimizin vazifesi de bu iki yönü kapsar: “Çünki o Hazret taraf-ı İlâhîden inzâra, tahvîfe, korkutmaya me’mûr olduğu gibi.. Allâh’ın rızâsını, lütfunu, kurbiyetini ve saâdet-i ebediye gibi tebşîrâtı da teblîğe me’mûrdur.” Müjdenin te'kidle bildirilmesinin hikmeti de şudur: “Ve kezâ neş’e ve sürûr makamları, evhâmdan hâlî olmalıdır.” Çünkü küçük bir vehim sevinci giderir: “Çünki ednâ bir vehimle, sürûr zâil olur.” Ve sonuç şudur: “Ve kezâ bu tebşîrâtın yalnız bir va‘dden ibâret olmadığına ve bir hakîkat olduğuna işârettir.” Demek ki mümin, korku ile ümit arasında dengeli bir hâlde yaşar.",
+  "kainattanDelil": "Bir kuş iki kanadıyla uçar; tek kanatla havada duramaz. Bir terazi de iki kefesiyle dengede durur. Mümin de korku ve ümit kanatlarıyla yükselir; yalnız korku ümitsizliğe, yalnız ümit ise gevşekliğe götürür.",
+  "hikmet": "Nefsin ve vicdanın aklın hükümlerine uyması için ümit ve korku hisleri gereklidir. Kur'an, bazı âyetlerde korkutarak, bazılarında müjdeleyerek bu iki hissi dengeli bir şekilde uyandırır. Peygamber Efendimiz hem uyarıcı hem de müjdeleyici olarak gönderilmiştir. Müjdenin kuvvetle bildirilmesi, sevinci vehimlerden korumak ve onun bir hakikat olduğunu göstermek içindir.",
+  "kendimize": "İmanımda korku ile ümit dengede mi? Günahlarımı düşünüp ümitsizliğe mi kapılıyorum, yoksa rahmete güvenip gevşekliğe mi düşüyorum?",
+  "hayat": "Bugün hem azap âyetlerinden hem de rahmet ve cennet âyetlerinden birer tane okuyup, korku ile ümidi kalbimizde dengelemek bu dersin uygulamasıdır. Bir günaha karşı korkuyu, bir iyiliğe karşı ise ümidi hatırlamak gerekir.",
+  "ders": "Nefsi aklın hükmüne bağlayan, ümit ve korku hisleridir. Kur'an bu iki hissi dengeli olarak uyandırır; Peygamber Efendimiz hem inzar hem tebşir ile vazifelidir.",
+  "tefekkurSorusu": "Bugün korku ile ümit arasında dengeyi hangi anda korudum?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "umit",
+   "takva",
+   "nubuvvet"
+  ],
+  "kavramlar": [
+   "Terğib",
+   "Terhib",
+   "İnzar",
+   "Tebşir",
+   "Evham"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/25",
+   "Fâtır, 35/1",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 25. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre nefsi ve vicdanı aklın hükümlerine itaatte devam ettiren nedir?",
+    "secenekler": [
+     "Terğib ve terhib",
+     "Sadece korku",
+     "Sadece servet",
+     "Unutkanlık"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre Peygamber Efendimiz nelere memurdur?",
+    "secenekler": [
+     "Sadece korkutmaya",
+     "Hem inzara hem tebşire",
+     "Sadece müjdelemeye",
+     "Hiçbirine"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre küçük bir vehimle sürur zail olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an yalnız korkutmakla yetinir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_466",
+  "kategori": "iman",
+  "baslik": "Hayat: Hakikatlerin En Temizi",
+  "giris": "Bir taş, ne kadar büyük olursa olsun, sadece bulunduğu yerle ilişkilidir. Küçücük bir arı ise hayat sahibi olduğu için bütün çevresiyle ilişki kurar. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin yirmi sekizinci âyetini tefsir ederken hayatın mahiyetini ve onun Allah'ın kudretine doğrudan delaletini anlatır. Bu ders, hayatın kıymetini ve ölümün de bir kudret mucizesi oluşunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ölü idiniz sizleri diriltti, sonra öldürecek sonra tekrar diriltecek ve sonunda O'na döneceksiniz; öyleyken Allah'ı nasıl inkar edersiniz?” Bir başka âyette ise şöyle denir: “Hanginizin daha iyi iş işlediğini belirtmek için, ölümü ve dirimi (hayatı) yaratan O'dur.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da hayatın varlığa kattığı genişliği şöyle anlatır: “Ve kezâ, hayatı olmayan bir cisim, en büyük bir dağ da olsa tektir, yetîmdir.” Hayat sahibi ise öyle değildir: “Lâkin bal arısı gibi küçük bir cisim, hayâta mazhar olduğu zaman, bütün kâinâtla münâsebetdâr olur.” Ve şöyle der: “Hatta diyebilir ki: Kâinât benim mülkümdür, benim bağımdır.” Hayatın mahiyeti hakkında ise şöyle der: “Hatta hayat, hakîkatlerin en eşrefi, en temizidir.” Hayatta hiçbir çirkin yön yoktur: “Hiç bir cihetle hısseti yoktur. Çirkin hiç bir lekesi yoktur.” Eserdeki anlatımın özetine göre, bu temizlik sebebiyle hayat ile kudret arasında görünür bir sebep bulunmaz: “Bunun içindir ki, hayat ile kudret arasında zâhirî bir sebeb tavassut etmiyor.” Ölüm de bir yokluk değildir. İnsan öldükten sonra ruhu baki kalır: “O şey de ancak ruhudur.” Ve şu hükmü verir: “Binâenaleyh mevt, hayat gibi bir mu‘cize-i kudrettir.” Bunun sebebi de şudur: “Yoksa mevtte hayâtın şartları bulunmadığından, mevt ademin dâiresine girmiş değildir.” Demek ki hayat ve ölüm, ikisi de Allah'ın kudretinin doğrudan eserleridir.",
+  "kainattanDelil": "Kocaman bir kaya yüzyıllarca aynı yerde durur; kimseyle alışveriş yapmaz. Küçük bir arı ise çiçekten çiçeğe uçar, bal yapar, bitkileri tozlaştırır ve bütün bahçeyle ilişki kurur. Hayat, küçük bir varlığı bile kâinatla bağlantılı kılan büyük bir mucizedir.",
+  "hikmet": "Hayatı olmayan bir cisim, ne kadar büyük olursa olsun yalnızdır; hayat sahibi küçük bir varlık ise bütün kâinatla ilişki kurar. Hayat, hakikatlerin en şereflisi ve en temizidir; bu yüzden kudret ile hayat arasında görünür bir sebep yoktur. Ölüm de yokluk değil, ruhun baki kaldığı ve hayat gibi bir kudret mucizesidir.",
+  "kendimize": "Bana verilen hayatın ne kadar büyük bir nimet olduğunu düşünüyor muyum? Ölümü bir yokluk olarak mı, yoksa kudretin bir eseri olarak mı görüyorum?",
+  "hayat": "Bugün bir arıyı, bir kuşu veya bir çiçeği seyrederek hayatın onu bütün çevresiyle nasıl ilişkilendirdiğini düşünmek bu dersin uygulamasıdır. Hayatımızı Allah'ın rızasına uygun yaşamaya niyet ederek bu nimete şükretmek de gerekir.",
+  "ders": "Hayat, hakikatlerin en şerefli ve en temizidir; küçük bir canlıyı bile kâinatla ilişkili kılar. Ölüm de yokluk değil, hayat gibi bir kudret mucizesidir.",
+  "tefekkurSorusu": "Bugün hayat nimetinin değerini hangi anda fark ettim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "ilimKudret",
+   "tevhid",
+   "olum"
+  ],
+  "kavramlar": [
+   "Hayat",
+   "Münasebet",
+   "Hıssat",
+   "Mu'cize-i Kudret",
+   "Mevt"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/28",
+   "Mülk, 67/2",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 28. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre hayatı olmayan bir dağ nasıldır?",
+    "secenekler": [
+     "Bütün kâinatla ilişkilidir",
+     "Tek ve yetimdir",
+     "Çok hareketlidir",
+     "Her şeyi bilir"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre ölüm nedir?",
+    "secenekler": [
+     "Bir yokluk",
+     "Hayat gibi bir mucize-i kudret",
+     "Bir tesadüf",
+     "Bir son"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre hayat, hakikatlerin en eşrefi ve en temizidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ölüm, ademin dairesine girmektir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_467",
+  "kategori": "iman",
+  "baslik": "Melekler: Göklerin Sakinleri",
+  "giris": "Gözle görülmeyen varlıklara inanmak, bazı insanlara zor gelir. Meleklerin varlığı da iman esaslarındandır. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin otuzuncu âyetini tefsir ederken meleklerin varlığını akla yaklaştıran bir temsil getirir. Bu ders, meleklerin varlığına iman etmenin akla ve kâinattaki düzene ne kadar uygun olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Hamd, gökleri ve yeri yaratan, melekleri ikişer, üçer, dörder kanatlı elçiler kılan Allah'a mahsustur.” Bir başka âyette ise müminlerin imanı şöyle anlatılır: “Hepsi Allah'a, meleklerine, kitaplarına, peygamberlerine inandı.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da meleklerin varlığını kabul etmeyen kişiyi bir temsille anlatır. Eserdeki anlatımın özetine göre bu kişi, büyük bir şehrin kenarında insanlarla dolu küçük bir ev görür; uzakta ise milyonlarca muhteşem saray vardır. Fakat küçük evdeki hayat şartlarını o saraylarda bulamadığı için onların boş olduğuna hükmeder. Melekleri tasdik eden kişinin hâli ise şöyledir: “Melâikenin vücûdunu tasdîk eden adamın meseli ise, şöyle bir şahsın meseli gibidir ki, o küçük hânenin insanlarla dolu olduğunu görür görmez, o yüksek kasırların da hayat yeri olduğuna ve onlarda da onlara münâsib sâkinler bulunduğuna hükmeder.” Bu kişi şunu da bilir: “Ve O yüksek kasırlara mahsûs ve münâsib hayat şartları vardır.” Ve şöyle der: “Fakat oraların sâkinleri pek uzak olduklarından, görünmemeleri yok olduklarına delâlet etmez, der.” Farklı düşünce ekollerinin de meleklerin manasını bir şekilde kabul ettiğini belirtir; hatta maddeciler bile onları kâinat kanunlarına nüfuz eden kuvvetler olarak ifade etmiştir. Meleklerin varlığı meselesinin bir özelliği de şudur: “Arkadaş! Melâike mes’elesi öyle mes’elelerdendir ki, bir cüz’ün sübûtuyla küll sâbit olur.” Bütün asırlarda din adamlarının icmaı da bu hakikate şahittir. Demek ki küçük yeryüzü canlılarla dolu iken, uçsuz bucaksız göklerin boş olması akla uygun değildir.",
+  "kainattanDelil": "Bir damla suda mikroskopla bakıldığında binlerce canlı görülür; toprağın bir avucunda milyonlarca canlı yaşar. Denizlerin en derin karanlıklarında bile hayat vardır. Yeryüzünün her köşesi hayatla doluyken, sonsuz gibi görünen göklerin boş olması akla uygun düşmez.",
+  "hikmet": "Yeryüzü canlılarla dolu iken, uçsuz bucaksız gökler de kendilerine uygun sakinlerle doludur; bu sakinler meleklerdir. Görünmemeleri, yok oldukları anlamına gelmez. Meleklerin varlığı meselesinde bir tanesinin varlığının ispatı, hepsinin varlığını ispat eder. Bütün asırlarda din adamları meleklerin varlığında ittifak etmiştir.",
+  "kendimize": "Görmediğim şeylerin var olamayacağı düşüncesine kapıldığım oluyor mu? Meleklerin varlığını düşündüğümde yalnız olmadığımı hissediyor muyum?",
+  "hayat": "Bugün yaptığımız amelleri melekler tarafından yazıldığını hatırlayarak işlerimize dikkat etmek bu dersin uygulamasıdır. Göğe bakıp onun sakinlerini düşünerek Allah'ı tesbih etmek de gerekir.",
+  "ders": "Yeryüzü canlılarla dolu iken gökler de kendilerine uygun sakinlerle, yani meleklerle doludur. Görünmemeleri yokluklarına delalet etmez. Bir meleğin varlığının ispatı, hepsinin varlığını ispat eder.",
+  "tefekkurSorusu": "Bugün yalnız olmadığımı ve amellerimin yazıldığını hangi anda hatırladım?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "iman",
+   "tefekkur",
+   "esma"
+  ],
+  "kavramlar": [
+   "Melaike",
+   "Temsil",
+   "Kasır",
+   "İcma",
+   "Küll"
+  ],
+  "kaynaklar": [
+   "Fâtır, 35/1",
+   "Bakara, 2/285",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 30. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre melekleri tasdik eden kişi yüksek kasırlar hakkında nasıl hükmeder?",
+    "secenekler": [
+     "Boş olduklarına",
+     "Kendilerine uygun sakinlerle dolu olduklarına",
+     "Yıkılacaklarına",
+     "Hiçbir hüküm vermez"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre melaike meselesinde bir cüzün sübutu neyi ispat eder?",
+    "secenekler": [
+     "Hiçbir şeyi",
+     "Küllün sübutunu",
+     "Sadece o cüzü",
+     "Şüpheyi"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre meleklerin görünmemesi, yok olduklarına delalet etmez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre maddeciler meleklerin manasını tamamen inkâr edebilmiştir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_468",
+  "kategori": "nefis",
+  "baslik": "İnsan: Melekten Üstün ya da Hayvandan Aşağı",
+  "giris": "Melekler, Allah'ın yeryüzünde bir halife yaratacağını öğrendiklerinde, bu varlığın fesat çıkaracağından endişe ettiler. Allah ise onların bilmediği bir hikmeti bildiğini söyledi. Bediüzzaman, İşârâtü'l-İ'câz'da bu hikmetin bir yönünü açıklar. Bu ders, insanın hem iyiliğe hem kötülüğe kabiliyetli yaratılışını ve mücahede ile nasıl yükselebileceğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle anlatır: “Rabbin meleklere \"Ben yeryüzünde bir halife var edeceğim\" demişti” Âyetin sonunda Allah şöyle buyurur: “Ben şüphesiz sizin bilmediklerinizi bilirim” Bir başka âyette ise şöyle denir: “Biz insanı en güzel şekilde yarattık,”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da meleklerin sorusuna verilen cevabı şöyle açıklar: “Yani \" Eşyâ ve ahkâm, sizin ma‘lûmâtınıza münhasır değildir.” Eserdeki anlatımın özetine göre, Allah'ın insanın yaratılışında bir hikmeti vardır ve bu hikmet için insanın fesadı göz ardı edilir. Ardından varlıkları dört kısma ayırır: “Ve kezâ Cenâb-ı Hakk, hayr-ı mahz olarak melâikeyi yaratmıştır.” Bunun zıddı da vardır: “Şerr-i mahz olarak da şeytânı yaratmıştır.” Üçüncü grup da şudur: “Hayır ve şerden mahrûm olarak behâim ve hayvanâtı halketmiştir.” Dördüncü grup ise insandır; hikmet, hem hayra hem şerre kadir bir varlığın yaratılmasını gerektirir. İnsanın durumu da şöyle açıklanır: “Hikmetin iktizâsına göre, hayır ve şerre kādir ve câmi‘ olarak dördüncü kısmı teşkîl eden beşerin yaratılması da lâzımdır ki, beşerin şeheviye ve gazabiye kuvvetleri kuvve-i akliyesine münkād ve mağlûb olursa, beşer, mücâhedesinden dolayı melâikeye tefevvuk eder.” Aksi durumda ise şöyle olur: “Aksi hâlde, hayvanâttan daha aşağı olur.” Bunun sebebi de bellidir: “Çünki özrü yoktur.” Demek ki insanın değeri, nefsiyle yaptığı mücadeleden gelir; şehvet ve öfkesini akla ve vahye boyun eğdiren insan, meleklerin bile önüne geçebilir.",
+  "kainattanDelil": "Bir nehir, kenarlarındaki setlerle yönlendirildiğinde tarlaları sular ve hayat verir; setlerini aşınca ise sel olup her şeyi yıkar. Aynı su, yönüne göre hem hayat hem felaket olabilir. İnsandaki kuvvetler de akıl ve iman ile yönlendirilirse yükseltir, başıboş bırakılırsa alçaltır.",
+  "hikmet": "Melekler saf hayır, şeytan saf şer, hayvanlar ise hayır ve şerden mahrum yaratılmıştır. İnsan ise hem hayra hem şerre kadir olarak yaratılmıştır. Şehvet ve öfke kuvvetlerini akla boyun eğdiren insan, mücahedesi sebebiyle meleklerden üstün olur; aksi hâlde hayvanlardan aşağı düşer, çünkü onun bir mazereti yoktur.",
+  "kendimize": "Şehvet ve öfkemi akla ve imana boyun eğdirmek için bir mücadele veriyor muyum? Yükselme ve alçalma imkânının ikisinin de elimde olduğunu fark ediyor muyum?",
+  "hayat": "Bugün öfkelendiğimiz bir anda kendimizi tutmak veya bir nefsî arzumuza karşı direnmek bu dersin uygulamasıdır. Her başarılı mücadeleden sonra Allah'a şükredip O'ndan yardım istemek de gerekir.",
+  "ders": "Melekler saf hayır, şeytan saf şer, hayvanlar hayır ve şerden mahrumdur. İnsan ise ikisine de kadirdir; şehvet ve öfkesini akla boyun eğdirirse meleklerden üstün, aksi hâlde hayvanlardan aşağı olur.",
+  "tefekkurSorusu": "Bugün hangi nefsî arzuma karşı mücadele ettim?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "ahlak",
+   "ene",
+   "takva"
+  ],
+  "kavramlar": [
+   "Hayr-ı Mahz",
+   "Şerr-i Mahz",
+   "Mücahede",
+   "Kuvve-i Akliye",
+   "Tefevvuk"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/30",
+   "Tîn, 95/4",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 30. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre melekler nasıl yaratılmıştır?",
+    "secenekler": [
+     "Hayr-ı mahz olarak",
+     "Şerr-i mahz olarak",
+     "Hayır ve şerden mahrum",
+     "Hem hayır hem şer"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre insan mücahedesi sebebiyle nereye yükselebilir?",
+    "secenekler": [
+     "Hayvanların seviyesine",
+     "Meleklerin üstüne",
+     "Hiçbir yere",
+     "Şeytanın seviyesine"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre insan, kuvvetlerini akla boyun eğdirmezse hayvanlardan aşağı olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre hayvanlar hem hayra hem şerre kadirdir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_469",
+  "kategori": "kuran",
+  "baslik": "Mucizeler: İnsanlığa Terakki Hedefleri",
+  "giris": "Kur'an-ı Kerîm, peygamberlerin mucizelerini anlatırken sadece geçmişte olmuş olayları haber vermez. Bediüzzaman'a göre bu mucizeler, insanlığın ileride ulaşabileceği ilerlemelerin birer örneğidir. İşârâtü'l-İ'câz'da Bakara suresinin otuz birinci âyetini tefsir ederken Âdem Aleyhisselâm'a isimlerin öğretilmesini ve bunun manasını anlatır. Bu ders, ilmin insanlık için değerini ve mucizelerin bir teşvik oluşunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ve Adem'e bütün isimleri öğretti, sonra eşyayı meleklere gösterdi.” Meleklerin cevabı ise şöyledir: “Sen münezzehsin, öğrettiğinden başka bizim bir bilgimiz yoktur. Şüphesiz Sen hem bilensin, hem Hakim'sin” Peygamber Efendimiz de şöyle buyurur: “Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Kur'an'ın peygamberlerin mucizelerini anlatmasının bir hikmetini şöyle açıklar: “Terakkıyât-ı maddiye için lâzım olan örnekleri nev‘-i beşere göstererek, o mu‘cizelerin benzerlerini meydana getirmek için nev‘-i beşeri teşvîk ve teşcî‘ etmektir.” Kur'an'ın âdeta insanlığa şöyle dediğini anlatır: “Sanki Kur’ân-ı Kerîm, Enbiyâ’nın kıssaları ve hikâyeleriyle terakkıyâtın esaslarına ve temellerine parmakla işâret ederek , \" Ey beşer!” Eserdeki anlatımın özetine göre, Kur'an bu mucizelerin birer numune olduğunu, insanlığın düşünce birikimi ve çalışmasıyla bunların benzerlerini yapabileceğini ihtar eder. Âdem Aleyhisselâm'a isimlerin öğretilmesi ise insanın yeryüzündeki büyük halifeliğine işarettir. İnsan, bütün tecellilere mazhar olan bir nüshadır: “Burada ise, bütün tecelliyâta mazhar bir nüsha-i câmia olarak gösterilmiştir.” Bunun sebebi de şudur: “Bu da hem ayrı isti‘dâdlara mâlik, hem de ilim ve istifâdelerinin yolları çok olduğundandır.” İnsanın kavrayışı da çok geniştir: “Evet, beşer zâhirî ve bâtınî havâs ve duygularıyla, bilhassa derinliğine nihâyet olmayan vicdânıyla kâinâtı ihâta etmiş bir kābiliyettedir.” Demek ki ilim, insanın halifelik vazifesinin anahtarıdır ve Kur'an, insanlığı ilim ve ilerlemeye teşvik eder.",
+  "kainattanDelil": "İnsanlık, kuşları seyrederek uçmanın yollarını aramış ve sonunda uçağı yapmıştır. Kâinattaki her mucizevi düzen, insan aklına bir hedef gösterir ve onu araştırmaya teşvik eder.",
+  "hikmet": "Kur'an'da anlatılan peygamber mucizeleri, insanlığın maddi ilerlemesi için birer örnek ve hedeftir; Kur'an bunlarla insanı çalışmaya teşvik eder. Âdem Aleyhisselâm'a isimlerin öğretilmesi, insanın ilimle yeryüzünde halife olacağına işarettir. İnsan, farklı kabiliyetleri ve sonsuz derinlikteki vicdanıyla kâinatı kuşatacak bir kabiliyettedir.",
+  "kendimize": "İlmi, Allah'ın bana verdiği halifelik vazifesinin bir gereği olarak görüyor muyum? Kabiliyetlerimi geliştirmek için yeterince çalışıyor muyum?",
+  "hayat": "Bugün faydalı bir ilimden yeni bir şey öğrenmek ve öğrendiğimizi başkasıyla paylaşmak bu dersin uygulamasıdır. İlmi Allah'ın rızası için öğrenmeye niyet etmek ve faydasız ilimden O'na sığınmak da gerekir.",
+  "ders": "Peygamber mucizeleri, insanlığın ilerlemesi için birer örnek ve teşviktir. Âdem'e isimlerin öğretilmesi, insanın ilimle yeryüzünde halife olacağına işarettir. İnsan, bütün tecellilere mazhar bir nüsha-i câmiadır.",
+  "tefekkurSorusu": "Bugün hangi faydalı bilgiyi öğrendim veya öğrettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "ilim",
+   "nubuvvet",
+   "kuran"
+  ],
+  "kavramlar": [
+   "Mucize",
+   "Terakki",
+   "Nüsha-i Câmia",
+   "Hilafet",
+   "İstidat"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/31-32",
+   "Buhârî, Fezâilü'l-Kur'ân, 21",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 31. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an peygamber mucizeleriyle insanlığı neye teşvik eder?",
+    "secenekler": [
+     "Benzerlerini meydana getirmeye",
+     "Tembelliğe",
+     "Sadece hayranlığa",
+     "Unutmaya"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre insan nasıl bir nüshadır?",
+    "secenekler": [
+     "Eksik bir nüsha",
+     "Bütün tecelliyata mazhar bir nüsha-i câmia",
+     "Sadece maddi bir nüsha",
+     "Basit bir nüsha"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre beşer, vicdanıyla kâinatı ihata etmiş bir kabiliyettedir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre mucizeler sadece geçmişe ait olaylardır, insanlığa hiçbir ders vermez.",
+    "dogru": false
+   }
+  ]
  }
 ]
