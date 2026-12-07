@@ -32247,5 +32247,557 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_494",
+  "kategori": "kainat",
+  "baslik": "Her İlim Bir İlâhî İsme Dayanır",
+  "giris": "Tıp, mühendislik, felsefe gibi ilimler, insanın kâinatı anlama çabasının birer ürünüdür. Peki bu ilimlerin hakikati nereye dayanır? Bediüzzaman, Otuz İkinci Söz'ün Üçüncü Mevkıf'ında her ilmin bir ilâhî isme dayandığını anlatır ve bunu bir sanatkâr temsiliyle açıklar. Bu ders, ilimlerin ve sanatların esmâ-yı İlâhiyeye nasıl dayandığını ve bir çiçeğin yapılışında isimlerin nasıl göründüğünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah'tan başka ilâh yoktur, en güzel isimler O'nundur.” Bir başka âyette ise şöyle denir: “O, görüleni de görülmeyeni de bilen, kendisinden başka ilâh olmayan Allah'tır.”",
+  "risalePerspektifi": "Bediüzzaman, eşyadaki sanatların isimlere dayandığını şöyle bildirir: “Eşyâdaki san‘atlar dahi, her biri birer isme dayanıyor.” Ardından ilimleri sayar: “Hatta hakîkî fenn-i hikmet Hakîm ismine ve hakîkatli fenn-i tıb Şâfî ismine ve fenn-i hendese Mukaddir ismine ve hâkezâ her bir fen bir isme dayandığı ve onda nihâyet bulduğu gibi..” Ve şöyle devam eder: “bütün fünûn ve kemâlât-ı beşeriye ve tabakāt-ı kümmelîn-i insaniyenin hakîkatleri esmâ-yı İlâhiyeye istinâd eder.” Büyük velilerin sözünü de aktarır: “Hatta muhakkikîn-i evliyânın bir kısmı demişler: Hakîkî hakāik-i eşyâ, esmâ-yı İlâhiyedir.” Bu hakikati bir temsil ile anlatır. Eserdeki anlatımın özetine göre usta bir ressam, güzel bir çiçeğin resmini yapmak istediğinde önce onun genel şeklini birkaç çizgiyle belirler. Bu tanzim bir ilim ve hikmet ile yapılır: “Tanzîm ve tahdîd fiilleri ilim ve hikmet pergeliyle dönüyor.” Sonra ilim ve hikmet pergeli kendini gösterir ve göz, kulak, yaprak gibi şeylerin tasvirine başlar. Bunlar özenle yerleştirilir: “Şimdi görüyoruz ki: içindeki pergerin harekâtıyla ta‘yîn edilen a‘zâlar, san‘atkârâne ve inâyetkârâne düşüyor.” Bunun arkasında ise sanat ve inayet vardır: “Öyle ise, o ilim ve hikmet pergerini çeviren, arkada sun‘ ve inâyet ma‘nâları var.” Demek ki her ilim, Allah'ın bir isminin tecellisini inceler; ilmin gerçek sonu, o ismi tanımaktır.",
+  "kainattanDelil": "Bir doktor, vücudun kendini nasıl iyileştirdiğini incelerken aslında Şâfî isminin tecellilerini okur. Bir mühendis, kâinattaki ölçüleri hesaplarken Mukaddir isminin takdirini keşfeder. Her ilim, kâinat kitabının bir sayfasını ve orada yazılı bir ilâhî ismi okumaktır.",
+  "hikmet": "Eşyadaki her sanat bir ilâhî isme dayanır. Hikmet ilmi Hakîm ismine, tıp Şâfî ismine, hendese Mukaddir ismine dayanır ve onda sona erer. Bütün ilimlerin ve insanî kemalatın hakikatleri ilâhî isimlere dayanır. Bir sanatkârın çiçek resmi yapışında olduğu gibi, tanzim ilim ve hikmetle, ilim ve hikmet ise sanat ve inayetle yürür.",
+  "kendimize": "Öğrendiğim ilimlerde Allah'ın isimlerini görmeye çalışıyor muyum? İlmimi Allah'ı tanımanın bir vesilesi olarak mı kullanıyorum?",
+  "hayat": "Bugün öğrendiğimiz veya uğraştığımız bir ilim dalının hangi ilâhî isme dayandığını düşünmek bu dersin uygulamasıdır. Ders çalışırken veya bir işi öğrenirken bu ismi hatırlayıp O'na şükretmek de gerekir.",
+  "ders": "Her sanat ve her ilim bir ilâhî isme dayanır: hikmet Hakîm'e, tıp Şâfî'ye, hendese Mukaddir'e. Bütün ilimlerin hakikatleri esmâ-yı İlâhiyeye istinad eder ve ilmin gerçek sonu o ismi tanımaktır.",
+  "tefekkurSorusu": "Bugün öğrendiğim bir şeyde hangi ilâhî ismi gördüm?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "ilim",
+   "esma",
+   "ilimKudret"
+  ],
+  "kavramlar": [
+   "Fen",
+   "Hakîm",
+   "Şâfî",
+   "Mukaddir",
+   "Sun' ve İnayet"
+  ],
+  "kaynaklar": [
+   "Tâhâ, 20/8",
+   "Haşr, 59/22",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre fenn-i tıb hangi isme dayanır?",
+    "secenekler": [
+     "Şâfî",
+     "Mukaddir",
+     "Hakîm",
+     "Kerîm"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre muhakkikin-i evliyanın bir kısmına göre hakiki hakaik-i eşya nedir?",
+    "secenekler": [
+     "Esma-yı İlâhiye",
+     "Madde",
+     "Tesadüf",
+     "Tabiat"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre fenn-i hendese Mukaddir ismine dayanır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ilimlerin hakikatleri esmaya dayanmaz.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_495",
+  "kategori": "iman",
+  "baslik": "Süsün Arkasında Rahmet, Rahmetin Arkasında Cemal",
+  "giris": "Bir sanatkâr eserini süslediğinde, bunu neden yapar? Süslemenin arkasında ikram etme isteği, onun arkasında kendini tanıtma ve sevdirme isteği, onun da arkasında merhamet vardır. Bediüzzaman, Otuz İkinci Söz'deki sanatkâr temsilinin devamında bu manaları birbirine bağlar. Bu ders, kâinattaki süslerin ve nimetlerin arkasındaki rahmet ve cemali tanımayı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Size gelen her nimet Allah'tandır.” Bir başka âyette ise şöyle denir: “Kendisinden isteyebileceğiniz her şeyi size vermiştir. Allah'ın nimetini sayacak olsanız bitiremezsiniz.”",
+  "risalePerspektifi": "Bediüzzaman, sanatkâr temsilinin devamında süslemeye geçer: “Öyle ise, onlar hükmediyorlar ki, tezyîne, tenvîre başladı.” Bu süslemenin arkasında lütuf ve kerem vardır: “Elbette şu tahsîn ve tenvîr ma‘nâsını çalıştıran, lütuf ve kerem ma‘nâsıdır.” Ve şöyle der: “Evet, o iki ma‘nâ onda o derece hükmeder ki: âdetâ o çiçek bir lütf-u mücessem, o heykel bir kerem-i mütecessiddir.” Lütuf ve keremin arkasında ise kendini tanıtma ve sevdirme isteği vardır: “Yani kendini hüneri ile tanıttırmak ve halka kendini sevdirmek ma‘nâları, arkada hükmediyor.” Bunun kaynağı da merhamettir: “Bu tanıttırmak ve sevdirmek, elbette meyl-i merhamet ve irâde-i ni‘metten ileri geliyor.” Eserdeki anlatımın özetine göre sanatkâr heykelin ellerini ve kucağını kıymetli nimetlerle doldurur, çiçeğe de kırmızı bir mücevher takar. Bu rahmeti harekete geçiren de acıma ve şefkattir: “Yani acımak ve şefkat etmek ma‘nâsı, rahmet ve ni‘meti tahrîk ediyor.” Ve en arkada cemal vardır: “Ve o müstağnî ve hiç bir kimseye ihtiyacı olmayan zâtta olan terahhum ve tahannün ma‘nâsını tahrîk eden ve izhâra sevk eden, elbette o zâttaki ma‘nevî cemâl ve kemâldir ki: tezâhür etmek isterler.” Demek ki her nimet ve her süs, onu verenin rahmetinden ve cemalinden bir lem'a taşır.",
+  "kainattanDelil": "Bir anne, çocuğu için hazırladığı sofrayı özenle süsler. Bu süsün arkasında çocuğuna ikram etme isteği, onun arkasında çocuğunun onu sevmesi arzusu, en arkada ise kalbindeki şefkat vardır. Allah'ın sofrasındaki süs ve nimetler de O'nun rahmetinin ve cemalinin işaretleridir.",
+  "hikmet": "Süslemenin arkasında lütuf ve kerem, onun arkasında kendini tanıtma ve sevdirme, onun arkasında merhamet ve nimet verme isteği vardır. Rahmeti harekete geçiren şefkat, şefkati harekete geçiren ise hiçbir şeye muhtaç olmayan Zât'taki cemal ve kemaldir. Her süslü nimet, o cemalden bir lem'a taşır.",
+  "kendimize": "Bir nimete bakarken onun arkasındaki rahmeti ve cemali görebiliyor muyum? Allah'ın kendini bana tanıtmak ve sevdirmek istediğini fark ediyor muyum?",
+  "hayat": "Bugün sofradaki bir yemeğin rengine, kokusuna ve tadına dikkat edip onun arkasındaki rahmeti düşünmek bu dersin uygulamasıdır. Bu nimetler vasıtasıyla kendini tanıtan Rabbimize muhabbetle şükretmek de gerekir.",
+  "ders": "Süsün arkasında lütuf ve kerem, onun arkasında tanıtma ve sevdirme, onun arkasında rahmet, rahmetin arkasında şefkat, en arkada ise cemal ve kemal vardır. Her nimet bu cemalden bir lem'a taşır.",
+  "tefekkurSorusu": "Bugün hangi nimette Allah'ın kendini bana sevdirdiğini hissettim?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "rahmet",
+   "esma",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Tezyin",
+   "Lütf-u Mücessem",
+   "Teveddüd",
+   "Taarrüf",
+   "Terahhum"
+  ],
+  "kaynaklar": [
+   "Nahl, 16/53",
+   "İbrâhîm, 14/34",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre tahsin ve tenviri çalıştıran mana nedir?",
+    "secenekler": [
+     "Lütuf ve kerem",
+     "Tesadüf",
+     "Kıskançlık",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre terahhum ve tahannünü izhara sevk eden nedir?",
+    "secenekler": [
+     "Zâttaki manevi cemal ve kemal",
+     "İhtiyaç",
+     "Korku",
+     "Başkasının zorlaması"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre tanıttırmak ve sevdirmek, meyl-i merhamet ve irade-i nimetten ileri gelir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre o müstağni zât, nimetleri bir ihtiyacından dolayı verir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_496",
+  "kategori": "kainat",
+  "baslik": "İsimlerin Birbirine Bağlı Tecellisi",
+  "giris": "Allah'ın isimleri birbirinden kopuk değildir; biri ötekini gerektirir ve bir varlıkta pek çoğu birden görünür. Bediüzzaman, Otuz İkinci Söz'de sanatkâr temsilini bütün kâinata uygular ve isimlerin birbirine nasıl bağlandığını gösterir. Bu ders, cemal ve kemalden başlayıp Musavvir ismine kadar uzanan isimler zincirini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “De ki: \"İster Allah deyin, ister Rahman deyin, hangisini derseniz deyin, en güzel isimler O'nundur.\"” Bir başka âyette ise şöyle denir: “O, vareden, güzel yaratan, yarattıklarına şekil veren, en güzel adlar kendisinin olan Allah'tır.”",
+  "risalePerspektifi": "Bediüzzaman, temsilin kâinattaki karşılığını şöyle başlatır: “Aynen öyle de, Sâni‘-i Hakîm cenneti ve dünyayı, semâvâtı ve zemîni, nebâtât ve hayvanâtı, cin ve insî, melek ve rûhâniyâtı, küllî ve cüz’î bütün eşyâyı cilve-i esmâsıyla eşkâlini tahdîd ediyor, tanzîm ediyor.” Eserdeki anlatımın özetine göre bu tanzimde önce Mukaddir, Munazzım ve Musavvir isimleri, sonra Alîm ve Hakîm, ardından Sâni ve Kerîm, sonra Latîf, Vedûd ve Ma'rûf isimleri okunur. Bu zinciri sondan başa şöyle özetler: “Demek Sâni‘-i Zülcelâl’in ve Hakîm-i Zülcemâl’in ve Kadîr-i Zülkemâl’in zâtındaki cemâl-i zâtî ve kemâlât-ı zâtiyesi terahhum ve tahannün ister.” Ardından: “Ve Rahmân ve Hannân isimlerini tecellîye sevk eder.” Devam eder: “Terahhum ve tahannün ise, rahmet ve ni‘meti göstermekle Rahîm ve Mün‘im isimlerini cilveye sevk eder.” Sonra: “Rahmet ve ni‘met ise, teveddüd ve taarrüf şe’nlerini iktizâ edip Vedûd ve Ma‘rûf isimlerini tecellîye sevk eder.” Bunu da şu takip eder: “Teveddüd ve taarrüf ise, lütuf ve kerem ma‘nâlarını tahrîk eder.” Ve zincir şöyle iner: “Ve o sun‘ ve inâyet ise, bir ilim ve hikmeti iktizâ eder.” Sonunda şekle ulaşır: “Musavvir ve Mukaddir isimlerini masnûun hey’etiyle, şekliyle okutturur, gösterir.” Demek ki bir varlığın şeklinden başlayan tefekkür, isimler zinciriyle en sonunda zatî cemal ve kemale ulaşır.",
+  "kainattanDelil": "Bir nehrin kaynağına doğru yürüyen kişi, önce geniş yatağı, sonra daralan kolları, en sonunda da suyun fışkırdığı pınarı görür. Bir varlığa bakan mümin de onun şeklinden başlar; isimler zincirini takip ederek rahmet, şefkat ve en sonunda zatî cemal pınarına ulaşır.",
+  "hikmet": "Allah, bütün varlıkların şekillerini isimlerinin cilvesiyle belirler ve düzenler. Zatındaki cemal ve kemal, şefkati gerektirir ve Rahmân, Hannân isimlerini tecelliye sevk eder. Şefkat rahmeti, rahmet tanıtma ve sevdirmeyi, bu da lütuf ve keremi, sonra süslemeyi, sanatı, ilmi ve hikmeti, en sonunda da şekil vermeyi gerektirir. Böylece her varlık pek çok ismi birden okutur.",
+  "kendimize": "Bir varlığa bakarken sadece şekliyle mi yetiniyorum, yoksa onun arkasındaki isimleri ve en sonunda cemal ve kemali düşünebiliyor muyum?",
+  "hayat": "Bugün bir canlıya bakarak önce şeklini, sonra düzenini, sonra süsünü ve faydasını düşünüp bunların hangi isimlere işaret ettiğini sıralamak bu dersin uygulamasıdır. Her ismi andıktan sonra Allah'ı tesbih etmek de gerekir.",
+  "ders": "İlâhî isimler birbirine bağlıdır. Zatî cemal ve kemal şefkati, şefkat rahmeti, rahmet tanıtmayı, tanıtma lütfu, lütuf süslemeyi, süsleme sanatı ve ilmi, ilim de şekil vermeyi gerektirir.",
+  "tefekkurSorusu": "Bugün bir varlıkta hangi isimler zincirini okudum?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "esma",
+   "tevhid",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "Cilve-i Esma",
+   "Musavvir",
+   "Vedud",
+   "Ma'ruf",
+   "Hannan"
+  ],
+  "kaynaklar": [
+   "İsrâ, 17/110",
+   "Haşr, 59/24",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre zâttaki cemal ve kemal neyi ister?",
+    "secenekler": [
+     "Terahhum ve tahannünü",
+     "Hiçbir şeyi",
+     "Gizlenmeyi",
+     "Yokluğu"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre rahmet ve nimet hangi isimleri tecelliye sevk eder?",
+    "secenekler": [
+     "Vedud ve Ma'ruf",
+     "Kahhar ve Cebbar",
+     "Mümit ve Muhyi",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre sun' ve inayet bir ilim ve hikmeti iktiza eder.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ilâhî isimler birbirinden tamamen bağımsız tecelli eder.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_497",
+  "kategori": "kainat",
+  "baslik": "Bir Çiçeğin Yirmi Gömleği",
+  "giris": "Bir çiçeğe bakan insan çoğu zaman sadece rengini ve kokusunu fark eder. Oysa o çiçek, katman katman pek çok ilâhî ismi okutan bir kitap gibidir. Bediüzzaman, Otuz İkinci Söz'de her varlığın, özellikle canlıların, birbiri üstünde yirmi gömlek giymiş gibi pek çok ismi gösterdiğini anlatır. Bu ders, bir çiçeğin ve bir insanın sayfalarında okunan isimleri ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Onlar ayakta iken, otururken, yan yatarken Allah'ı anarlar; göklerin ve yerin yaratılışını düşünürler: \"Rabbimiz! Sen bunu boşuna yaratmadın, Sen münezzehsin. Bizi ateşin azabından koru\"”",
+  "risalePerspektifi": "Bediüzzaman, varlıkların pek çok ismi okuttuğunu şöyle anlatır: “İşte, Sâni‘-i Zülcelâl bütün masnûâtını öyle bir tarzda yapmış ki: ekserîsi, hususan zîhayat kısmı çok esmâ-yı İlâhiyeyi okutturur.” Ve şöyle der: “Güyâ her bir masnûuna ayrı, birbiri üstünde yirmi gömlek giydirmiş.” Eserdeki anlatımın özetine göre güzel bir çiçek ile güzel bir insanın sadece görünen yaratılışında pek çok sayfa vardır. İlk sayfa şekildir: “[ Birinci sahîfe ] Umûmî şekil ve mikdârını gösteren hey’ettir ki: Yâ Musavvir!” Sonraki sayfalarda azalar açılır, süslenir ve Alîm, Hakîm, Sâni, Bârî gibi isimler okunur. Dördüncü sayfa şöyledir: “[ Dördüncü sahîfe ] Öyle bir ziynet ve hüsün o iki masnûa veriliyor ki, güyâ lütuf ve kerem tecessüm etmiş, Onlar olmuş.” Beşinci sayfada çiçeğe meyveler, insana evlatlar ve güzel ahlak takılır ve Vedûd ismi okunur. Altıncı sayfa ise şöyledir: “[ Altıncı sahîfe ] O in‘âm ve ihsân sahîfesinde Yâ Rahmân!” Ve şöyle sorar: “İşte yalnız bir güzel çiçek ve hasnâ bir insan ve yalnız maddî ve zâhir sûretinde bu kadar esmâyı gösterir ise, acaba umûm çiçekler ve bütün zîhayat ve büyük ve küllî mevcûdât ne derece ulvî ve küllî esmâyı okutuyor, kıyâs edebilirsin.” Son olarak şu tavsiyeyi verir: “Eğer bir çiçekte esmâyı okuyamıyorsan ve vâzıh göremiyorsan, cennete bak, bahara dikkat et.” Demek ki her çiçek bir kitap, her bahar ise rahmetin büyük bir çiçeğidir.",
+  "kainattanDelil": "Bir gül, önce şekliyle, sonra yapraklarının düzeniyle, sonra rengi ve kokusuyla, en sonunda da tohumuyla ayrı ayrı mesajlar verir. Bir bebek de yüzüyle, organlarıyla, gülüşüyle ve ailesine verdiği sevinçle katman katman isimleri gösterir. Her canlı, sayfaları açıldıkça okunan bir kitaptır.",
+  "hikmet": "Allah, varlıkları, özellikle canlıları, pek çok ismi okutacak tarzda yaratmıştır; sanki her birine birbiri üstünde yirmi gömlek giydirmiştir. Bir çiçek ile bir insanın şeklinde Musavvir, düzeninde Alîm ve Hakîm, süsünde Sâni ve Bârî, meyve ve evlatlarında Vedûd, nimetlerinde Rahmân isimleri okunur. Bir çiçekte isimleri okuyamayan, bahara ve cennete bakmalıdır.",
+  "kendimize": "Bir çiçeğe veya bir bebeğe baktığımda sadece görünüşüyle mi yetiniyorum, yoksa onun sayfalarında okunan isimleri düşünebiliyor muyum?",
+  "hayat": "Bugün bir çiçeğe yakından bakıp şeklinde, düzeninde, renginde ve kokusunda hangi isimlerin okunduğunu sırayla düşünmek bu dersin uygulamasıdır. Bu isimleri anarak Allah'a şükretmek de gerekir.",
+  "ders": "Her canlı, birbiri üstünde yirmi gömlek giymiş gibi pek çok ismi okutur. Bir çiçeğin şeklinde Musavvir, süsünde lütuf ve kerem, nimetinde Rahmân okunur. Çiçekte okuyamayan bahara bakmalıdır.",
+  "tefekkurSorusu": "Bugün hangi canlının sayfalarında Allah'ın isimlerini okudum?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "esma",
+   "tefekkur",
+   "sukur"
+  ],
+  "kavramlar": [
+   "Masnu",
+   "Sahife",
+   "Musavvir",
+   "Vedud",
+   "Hasna"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/191",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre birinci sahifede hangi isim okunur?",
+    "secenekler": [
+     "Musavvir",
+     "Rahmân",
+     "Vedud",
+     "Kahhar"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bir çiçekte esmayı okuyamayan ne yapmalıdır?",
+    "secenekler": [
+     "Cennete bakmalı, bahara dikkat etmeli",
+     "Okumaktan vazgeçmeli",
+     "Gözlerini kapamalı",
+     "Hiçbir şey"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Sâni-i Zülcelâl her masnuuna birbiri üstünde yirmi gömlek giydirmiş gibidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre canlılar ilâhî isimlerden ancak birini gösterebilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_498",
+  "kategori": "nefis",
+  "baslik": "İmansız Hayatın Ağır Yükü",
+  "giris": "İmanı olmayan bir insan, kendi hayatını tamamen kendi omuzlarında taşımak zorunda kalır. Hem kendisi hem de bütün insanların dertleri onun için bir yük olur. Bediüzzaman, Otuz İkinci Söz'de şirk ve dalaletin yolunu, Kur'an'ın yoluyla karşılaştırır. Bu ders, dalalet yolunun insana yüklediği ağır yükü ve iç azabı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Onlar inanmışlar, kalbleri Allah'ı anmakla huzura kavuşmuştur. Dikkat edin, kalbler ancak Allah'ı anmakla huzura kavuşur.” Peygamber Efendimiz de şöyle buyurur: “Gaflete dalarak gülüp oynayan ve kabirleri ve toprak altında çürümeyi unutan kul ne bedbahttır!”",
+  "risalePerspektifi": "Bediüzzaman, insanın önünde iki yol olduğunu belirtir: “Birisi, ehl-i dalâletin vekîlinin gösterdiği şekāvetli yoldur.” Ve ekler: “Diğeri, Kur’ân-ı Hakîm’in ta‘rîf ettiği saâdetli yoldur.” Dalalet yolunun neticesini şöyle anlatır: “Şöyle ki: Şirk ve dalâletin ve fısk ve sefâhetin yolu, insanı nihâyet derecede sukūt ettirir.” Bu yoldaki insanın hâli şöyledir: “Hem müddet-i hayatında gāyet cüz’î bir ihtiyâr ve küçük bir iktidâr ve kısacık bir hayat ve az bir ömür ve sönük bir fikir ile nihâyetsiz elemler ile ve emeller ile fâidesiz çarpışır.” Ve şöyle der: “Hem kendi vücûdunu yüklenemediği hâlde, koca dünya yükünü bîçâre beline ve kafasına yüklenir.” Bu azabı his etmemek için gaflete başvurur: “Evet, şu elîm elemi ve dehşetli ma‘nevî azâbı hissetmemek için, ehl-i dalâlet ibtâl-i his nev‘inden gaflet sarhoşluğuyla muvakkaten hissetmez.” Fakat bu uzun sürmez: “Fakat hissedeceği zaman, yani kabre yakın olduğu vakit birden hisseder.” Eserdeki anlatımın özetine göre böyle bir insan, mikroptan depreme kadar binlerce düşmanı hayatına saldırır vaziyette görür ve korkuyla kabir kapısına bakar. Dünyayı ve insanları tesadüfe havale ettiği için, kendi elemiyle beraber bütün insanların elemini de çeker: “Kendi elemiyle beraber insanların elemini de çeker.” Demek ki iman, insanı bu dayanılmaz yükten kurtaran en büyük nimettir.",
+  "kainattanDelil": "Bir yolcu, ağır bir yükü sırtında taşırken yanından geçen bir aracın onu almak istediğini görse ve yine de yükünü kendisi taşımakta ısrar etse, kendine zulmetmiş olur. İmansız insan da hayatın ağır yükünü, onu taşımaya hazır bir Kadîr-i Rahîm'e teslim etmeyip kendi zayıf omuzlarında taşır.",
+  "hikmet": "İnsanın önünde iki yol vardır: dalaletin bedbahtlık yolu ve Kur'an'ın saadet yolu. Dalalet yolu insanı en aşağı derecelere düşürür. Bu yoldaki insan, küçük iradesi ve kısa ömrüyle sonsuz elem ve emellerle boş yere çarpışır; kendi varlığını taşıyamazken bütün dünya yükünü sırtına alır. Gaflet sarhoşluğuyla bunu geçici olarak hissetmese de kabre yaklaşınca birden hisseder.",
+  "kendimize": "Hayatın yükünü kendi omuzlarımda mı taşıyorum, yoksa onu Allah'a teslim edip rahatlıyor muyum? Gaflet sarhoşluğuyla gerçekleri görmezden geldiğim oluyor mu?",
+  "hayat": "Bugün bizi endişelendiren bir yükü, bir derdi Allah'a havale edip “Hasbünallah ve ni'mel vekil” demek bu dersin uygulamasıdır. Başkalarını da Rahîm Rabbe emanet etmek gerekir.",
+  "ders": "Dalalet yolu insanı en aşağıya düşürür. İmansız insan küçük iradesiyle sonsuz elemlerle çarpışır ve bütün dünya yükünü sırtına alır. Gaflet bu azabı geçici olarak örter, fakat kabre yaklaşınca hissedilir.",
+  "tefekkurSorusu": "Bugün hangi yükümü Allah'a teslim ettim?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "iman",
+   "dunya",
+   "musibet"
+  ],
+  "kavramlar": [
+   "Dalalet",
+   "Sukut",
+   "İbtal-i His",
+   "Gaflet",
+   "İz'ac"
+  ],
+  "kaynaklar": [
+   "Ra'd, 13/28",
+   "Tirmizî, Sıfatü'l-kıyâme, 17",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre ehl-i dalalet manevi azabı neden geçici olarak hissetmez?",
+    "secenekler": [
+     "Gaflet sarhoşluğuyla ibtal-i his yaptığı için",
+     "Azap olmadığı için",
+     "Çok güçlü olduğu için",
+     "Hiçbir sebeple"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre ehl-i dalalet bu azabı ne zaman birden hisseder?",
+    "secenekler": [
+     "Kabre yakın olduğu vakit",
+     "Hiçbir zaman",
+     "Çocukken",
+     "Sadece rüyada"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre dalalet ehli kendi elemiyle beraber insanların elemini de çeker.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre şirk ve dalalet yolu insanı yükseltir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_499",
+  "kategori": "nefis",
+  "baslik": "Yanlış Yere Verilen Muhabbetin Cezası",
+  "giris": "İnsanın fıtratında sonsuz bir sevgi kabiliyeti vardır. Bu sevgi, asıl sahibine yöneltildiğinde insanı mutlu eder; fakat yanlış yere verildiğinde insanı azaba sokar. Bediüzzaman, Otuz İkinci Söz'de ehl-i dalaletin sevgisini nefse ve dünyaya vermesinin neticelerini anlatır. Bu ders, gayr-i meşru muhabbetin cezasını ve sevginin doğru yönünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Hevesini kendine ilâh edineni gördün mü? Ona sen mi vekil olacaksın?” Bir başka âyette ise şöyle denir: “Yeryüzünde bulunan her şey fanidir. Ancak, yüce ve cömert olan Rabbinin varlığı bakidir.”",
+  "risalePerspektifi": "Bediüzzaman, ehl-i dalaletin azabının sebebini şöyle açıklar: “Gayr-i meşrû‘ bir muhabbetin netîcesi, merhametsiz azâb çekmektir, kāidesi sırrınca, siz fıtratınızdaki Cenâb-ı Hakk’ın zât ve sıfât ve esmâsına sarf edilecek muhabbet ve ma‘rifet isti‘dâdını ve şükür ve ibâdât cihâzâtını, nefsinize ve dünyaya gayr-i meşrû‘ bir sûrette sarf ettiğinizden bilistihkāk cezâsını çekiyorsunuz.” Ve şöyle devam eder: “Çünkü Cenâb-ı Hakk’a âit muhabbeti nefsinize verdiniz.” Bunun neticesi de şudur: “Mahbûbunuz olan nefsinizin hadsiz belâsını çekiyorsunuz.” Sebebini de açıklar: “Çünkü hakîkî bir rahatı o mahbûbunuza vermiyorsunuz.” Ve şöyle der: “Hem onu hakîkî mahbûb olan Kadîr-i Mutlak’a tevekkül ile teslîm etmiyorsunuz.” Dünyaya verilen muhabbetin de cezası vardır: “Hem Cenâb-ı Hakk’ın esmâ ve sıfâtına âit muhabbeti dünyaya verdiğinizden ve âsâr-ı san‘atını âlemin esbâbına taksîm ettiğinizden belâsını çekiyorsunuz.” Bu belanın mahiyeti de şudur: “Dâimâ hadsiz firâklardan ve ümidsiz dönmemek üzere zevâllerden azâb çekiyorsunuz.” Eserdeki anlatımın özetine göre, ehl-i dalaletin hayat saadeti, medeniyet güzelliği ve hürriyet lezzeti dedikleri şeylerin iç yüzü budur. Demek ki sevgi kabiliyeti bâkî olana verildiğinde ebedî bir lezzete, fâni olana verildiğinde ise sonu gelmeyen ayrılıklara dönüşür.",
+  "kainattanDelil": "Bir kişi bütün servetini, her gün değeri biraz daha düşen bir şeye yatırırsa, sonunda elinde hiçbir şey kalmaz ve büyük bir üzüntü yaşar. Sevgi de böyledir; fâni olana yatırılan sevgi, ayrılık acısıyla biter. Bâkî olana yatırılan sevgi ise hiç kaybolmaz.",
+  "hikmet": "Gayr-i meşru muhabbetin neticesi merhametsiz bir azaptır. Allah'ın zat, sıfat ve isimlerine verilmesi gereken muhabbet ve marifet kabiliyetini nefse ve dünyaya verenler, bunun cezasını çeker. Nefsini seven, onun sonsuz belasını taşır; çünkü onu Kadîr-i Mutlak'a teslim etmez. Dünyayı seven ise sonsuz ayrılık ve geri dönmeyen kayıplarla azap çeker.",
+  "kendimize": "Kalbimdeki sevginin asıl sahibine mi, yoksa nefsime ve dünyaya mı yöneldiğini düşünüyor muyum? Sevdiklerimi Allah için mi seviyorum?",
+  "hayat": "Bugün sevdiğimiz bir şeyi veya kişiyi düşünüp onu Allah'ın bir nimeti ve isimlerinin aynası olarak sevmeye niyet etmek bu dersin uygulamasıdır. Nefsimizi Allah'a teslim ederek onun yükünden kurtulmak da gerekir.",
+  "ders": "Allah'a ait muhabbeti nefse ve dünyaya vermek gayr-i meşrudur ve azap getirir. Nefsini seven onun belasını, dünyayı seven sonsuz ayrılıkları çeker. Sevgi bâkî olana verildiğinde ebedî lezzete dönüşür.",
+  "tefekkurSorusu": "Bugün sevgimi hangi şeyde Allah'a yönelttim?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "ene",
+   "dunya",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Gayr-i Meşru",
+   "Muhabbet",
+   "İstidat",
+   "Firak",
+   "Zeval"
+  ],
+  "kaynaklar": [
+   "Furkân, 25/43",
+   "Rahmân, 55/26-27",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre gayr-i meşru bir muhabbetin neticesi nedir?",
+    "secenekler": [
+     "Merhametsiz azap çekmek",
+     "Ebedi lezzet",
+     "Huzur",
+     "Hiçbir şey"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre dünyayı sevenler neden azap çeker?",
+    "secenekler": [
+     "Hadsiz firaklardan ve dönmeyen zevallerden",
+     "Çok mutlu oldukları için",
+     "Zengin oldukları için",
+     "Hiç azap çekmezler"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Allah'a ait muhabbeti nefse vermek, onun hadsiz belasını çekmeye sebep olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ehl-i dalaletin medeniyet ve hürriyet lezzeti dedikleri şey hakiki saadettir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_500",
+  "kategori": "iman",
+  "baslik": "Kur'an Yolu: Kabir Bir Bahçe Kapısıdır",
+  "giris": "Dalalet yolu insana ağır yükler ve korkular yüklerken, Kur'an'ın nurlu yolu bu yaraları iman hakikatleriyle tedavi eder. Bediüzzaman, Otuz İkinci Söz'de Kur'an yolunun insanı nasıl rahatlattığını, dünyayı nasıl bir misafirhaneye ve kabri nasıl bir bahçe kapısına çevirdiğini anlatır. Bu ders, imanın insanın en derin korkularını nasıl giderdiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey huzur içinde olan can! O, senden, sen de O'ndan hoşnut olarak Rabbine dön!” Peygamber Efendimiz de kabir ziyaretinde şöyle buyurur: “Selâm size ey bu diyarın mümin ve Müslüman olan halkı! Bizler de inşallah size katılacağız.”",
+  "risalePerspektifi": "Bediüzzaman, Kur'an yolunun tedavisini şöyle anlatır: “Ama Kur’ân’ın cadde-i nûrâniyesi ise, bütün ehl-i dalâletin çektiği yaraları hakāik-i îmâniye ile tedâvi eder.” İlk tedavi tevekküldür: “Şöyle ki: İnsanın zaaf ve aczini, fakr ve ihtiyâcını bir Kadîr-i Rahîm’e tevekkül ile tedâvi eder.” Ve şöyle der: “Hayat ve vücûdun yükünü onun kudretine, rahmetine teslîm edip, kendine yüklemeyip, belki kendisi o hayatına ve nefsine biner hükmünde bir râhat makam bulur.” İnsana gerçek değerini de gösterir: “Kendisinin nâtık bir hayvan değil, belki hakîkî bir insan ve makbûl bir misâfir-i Rahmân olduğunu bildirir.” Dünyaya bakışı da değiştirir: “Dünyayı bir misâfirhâne-i Rahmân olduğunu göstermekle ve dünyadaki mevcûdât ise, esmâ-yı İlâhiyenin aynaları olduklarını ve masnûâtı ise, her vakit tazelenen mektûbât-ı samedâniye olduklarını bildirmekle, insanın fenâ-yı dünyâdan ve zevâl-i eşyâdan ve hubb-u fâniyâttan gelen yaralarını güzelce tedâvi eder.” Ölüme bakışı da değişir: “Hem mevt ve eceli, âlem-i berzaha giden ve âlem-i bekāda olan ahbâblara visâl ve mülâkāt mukaddemesi olarak gösterir.” Eserdeki anlatımın özetine göre Kur'an, kabrin rahmet âlemine açılan bir kapı olduğunu ispat ederek insanın en büyük korkusunu giderir: “Yani kabir ejderha ağzı olmadığını, belki bâğistân-ı rahmete açılan bir kapı olduğunu gösterir.” Demek ki iman, hayatın yükünü hafifletir, dünyayı misafirhaneye, kabri de bahçe kapısına çevirir.",
+  "kainattanDelil": "Bir misafir, kendisini davet eden cömert bir ev sahibinin evinde rahatça kalır; yemeğini, yatağını düşünmez. Mümin de dünyada Rahmân'ın misafiridir ve kabir, onu sevdiklerine kavuşturan bir kapıdır.",
+  "hikmet": "Kur'an'ın nurlu yolu, dalaletin açtığı yaraları iman hakikatleriyle tedavi eder. İnsanın acizliğini tevekkülle tedavi eder ve hayatın yükünü Allah'a teslim ettirir. İnsanın Rahmân'ın makbul bir misafiri, dünyanın bir misafirhane olduğunu bildirir. Ölümü sevdiklere kavuşmanın başlangıcı, kabri ise rahmet bahçesine açılan bir kapı olarak gösterir.",
+  "kendimize": "Kendimi dünyada Rahmân'ın bir misafiri olarak görüyor muyum? Ölüm ve kabir düşüncesi beni korkutuyor mu, yoksa sevdiklerime kavuşma ümidi mi veriyor?",
+  "hayat": "Bugün ahirete göçmüş bir yakınımızı hatırlayıp ona dua etmek ve kabrin bir kavuşma kapısı olduğunu düşünmek bu dersin uygulamasıdır. Hayatımızın yüklerini Allah'a teslim edip tevekkül etmek de gerekir.",
+  "ders": "Kur'an yolu, insanın acizliğini tevekkülle tedavi eder. İnsanı Rahmân'ın misafiri, dünyayı misafirhane, ölümü kavuşma başlangıcı ve kabri rahmet bahçesine açılan bir kapı olarak gösterir.",
+  "tefekkurSorusu": "Bugün kendimi dünyada bir misafir olarak hissettiğim an hangisiydi?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "iman",
+   "olum",
+   "umit"
+  ],
+  "kavramlar": [
+   "Cadde-i Nuraniye",
+   "Misafir-i Rahman",
+   "Misafirhane",
+   "Visal",
+   "Bağistan-ı Rahmet"
+  ],
+  "kaynaklar": [
+   "Fecr, 89/27-28",
+   "Müslim, Cenâiz, 104",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre Kur'an insanın zaaf ve aczini neyle tedavi eder?",
+    "secenekler": [
+     "Kadîr-i Rahîm'e tevekkül ile",
+     "Servetle",
+     "Unutmakla",
+     "Hiçbir şeyle"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre Kur'an kabri nasıl gösterir?",
+    "secenekler": [
+     "Bağistan-ı rahmete açılan bir kapı",
+     "Ejderha ağzı",
+     "Ebedi bir karanlık",
+     "Bir son"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an, insanın natık bir hayvan değil, makbul bir misafir-i Rahman olduğunu bildirir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an yolu insanın yükünü artırır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_501",
+  "kategori": "nefis",
+  "baslik": "Mümine Kur'an'ın Müjdeleri",
+  "giris": "İnsanın iradesi küçük, gücü sınırlı, arzuları ise sonsuzdur. Bu durum, insanı büyük bir sıkıntıya sokabilir. Bediüzzaman, Otuz İkinci Söz'de Kur'an'ın mümine verdiği müjdeleri ve tavsiyeleri sıralar. Bu ders, küçük iradeyi büyük iradeye bırakmanın, sınırlı gücü sonsuz kudrete dayandırmanın ve dünya yükünü omuzlardan indirmenin yolunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah'a güvenen kimseye O yeter.” Bir başka âyette ise şöyle denir: “De ki: \"Ey kendilerine kötülük edip aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin.” Peygamber Efendimiz de evden çıkarken şöyle denmesini tavsiye eder: “Kişi evinden çıkacağı zaman, 'Bismillâh, tevekkeltü alellâh, lâ havle velâ kuvvete illâ billâh' (Allah'ın adıyla. Allah'a tevekkül ettim. Güç ve kuvvet sadece Allah'tandır.) dediğinde”",
+  "risalePerspektifi": "Bediüzzaman, Kur'an'ın mümine söylediklerini şöyle aktarır: “Hem mü’mine der: İhtiyârın cüz’î ise, sen kendi mâlikinin irâde-i külliyesine işini bırak.” Ve devam eder: “İktidârın küçük ise, Kadîr-i Mutlak’ın kudretine i‘timâd et.” Elemlere karşı müjde verir: “Hem hadsiz emellerin elemlerin varsa, nihâyetsiz bir sevâb ve hadsiz bir rahmet seni bekliyor.” Ve şöyle der: “Sen kudreti nihâyetsiz bir Kadîr, rahmeti hadsiz bir Rahîm-i Zât-ı Zülcelâl’in memlûküsün.” Ardından şu tavsiyeleri sıralar: “Öyle ise, sen kendi hayatını kendine yükleyip zahmet çekme.” Bir diğeri de şudur: “Sen kendi kafana dünya yükünü yükleterek, ehvâlini düşünüp merâk etme.” Eserdeki anlatımın özetine göre insanlar ve hayvanlar başıboş değildir; onların acılarını düşünüp Hâlik-ı Rahîm'in rahmetinden daha ileri bir şefkat göstermeye kalkmamak gerekir. Çünkü bütün eşyanın dizginleri O'nun elindedir: “Hem sana düşmanlık vaz‘iyeti alan mikroptan, tâ tâûn ve tûfân ve kaht ve zelzeleye kadar bütün eşyânın dizginleri, o Rahîm-i Hakîm’in elindedirler.” Demek ki mümin, küçük iradesini Allah'ın iradesine bırakarak ve O'nun kudretine dayanarak gerçek bir huzur bulur.",
+  "kainattanDelil": "Küçük bir çocuk, babasının elini tuttuğu zaman kalabalık bir caddede korkmadan yürür. Kendi gücünün yetmediğini bilir, fakat babasının gücüne güvenir. Mümin de küçük iradesini ve sınırlı gücünü, kudreti sonsuz ve rahmeti hadsiz olan Rabbine dayandırarak huzur bulur.",
+  "hikmet": "Kur'an mümine şunu söyler: İraden küçükse işini Allah'ın külli iradesine bırak; gücün azsa Kadîr-i Mutlak'ın kudretine dayan. Sınırsız elemlerin varsa, sınırsız sevap ve rahmet seni bekliyor. Hayatının ve dünyanın yükünü kendine yükleme; mikroptan depreme kadar her şeyin dizgini Rahîm-i Hakîm'in elindedir.",
+  "kendimize": "Kendi küçük iradem ve sınırlı gücümle her şeyi kontrol etmeye mi çalışıyorum? Dünyanın bütün dertlerini kafama yükleyip boş yere üzülüyor muyum?",
+  "hayat": "Bugün evden çıkarken “Bismillâh, tevekkeltü alellâh” diyerek işimizi Allah'a havale etmek bu dersin uygulamasıdır. Bizi endişelendiren bir meseleyi, dizgininin Rahîm-i Hakîm'in elinde olduğunu düşünerek O'na bırakmak da gerekir.",
+  "ders": "Küçük iradeni Allah'ın külli iradesine bırak, sınırlı gücünü Kadîr-i Mutlak'a dayandır. Hayatın ve dünyanın yükünü kendine yükleme; her şeyin dizgini O'nun elindedir.",
+  "tefekkurSorusu": "Bugün hangi endişemi Allah'a bıraktım?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "umit",
+   "kader",
+   "rahmet"
+  ],
+  "kavramlar": [
+   "İhtiyar-ı Cüz'i",
+   "İrade-i Külliye",
+   "İtimad",
+   "Memlûk",
+   "Dizgin"
+  ],
+  "kaynaklar": [
+   "Talâk, 65/3",
+   "Zümer, 39/53",
+   "Ebû Dâvûd, Edeb, 102-103",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre ihtiyarı cüzi olan mümin ne yapmalıdır?",
+    "secenekler": [
+     "İşini malikinin irade-i külliyesine bırakmalı",
+     "Her şeyi kendisi yapmalı",
+     "Ümitsizliğe düşmeli",
+     "Hiçbir şey"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre iktidarı küçük olan mümin neye itimat etmelidir?",
+    "secenekler": [
+     "Kadîr-i Mutlak'ın kudretine",
+     "Kendi gücüne",
+     "Tesadüfe",
+     "Hiçbir şeye"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre mikroptan zelzeleye kadar bütün eşyanın dizginleri Rahîm-i Hakîm'in elindedir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre mümin, dünya yükünü kendi kafasına yüklemelidir.",
+    "dogru": false
+   }
+  ]
  }
 ]
