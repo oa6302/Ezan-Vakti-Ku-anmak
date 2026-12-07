@@ -10558,5 +10558,665 @@
    "iman",
    "adalet"
   ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Eğer desen: Muhtelif tarîkatlarda vardır, muhtelif âyînler, ibâdet şekli giymiş. Derim: Üç şartı varsa, bir niyet-i hayır ile, belki de zarar vermez.",
+  "osmanlica": "اگر دیسەڭ: مختلف طریقتلردە واردر، مختلف آیینلر، عبادت شكلی كییمش. دیرم: اوچ شرطی وارسە، بر نیت خیر ایلە، بلكە دە ضرر ویرمز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Birinci şartı şudur: O münâfî olmamak kat‘an vakâr-ı zikre, hem âdâb-ı huzûra. İkincisi: Menhî olan ef‘âlin içinde bulunmamak, menhî olsa hiç olmaz.",
+  "osmanlica": "برنجی شرطی شودر: او منافی اولمامق قطعًا وقار ذكرە، هم آداب حضورە. ایكنجیسی: منهی اولان افعالڭ ایچندە بولونمامق، منهی اولسە هیچ اولماز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O ef‘âl ve hareket kasdî birer ibâdet nazarıyla yapmamak. Evet, hâl ve harekât ihtiyârî ve kasdîden daha ziyâde, olmalı şuûrsuz, incizâbî, ızdırârî başka çeşit yakışmaz.",
+  "osmanlica": "او افعال و حركت قصدی برر عبادت نظریلە یاپمامق. اوت، حال و حركات اختیاری و قصدیدن داها زیادە، اولملی شعورسز، انجذابی، اضطراری باشقە چشید یاقیشماز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Zîrâ asıl ibâdet bizzât nefs-i zikirdir. O ahvâl-i mübâha bir vesîle-i müşevvik. Harekâtı ta‘yînde ihtiyâr-ı zâkiri, âyet serbest bırakmış, mübâhda takyîd etmez.",
+  "osmanlica": "زیرا اصل عبادت بالذّات نفس ذكردر. او احوال مباحە بر وسیلۀ مشوق. حركاتی تعییندە اختیارِ ذاكری، آیت سربست بیراقمش، مباح دە تقیید ایتمز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O ef‘âl hiç benzemez şer‘an muayyen ibâdât ef‘âline. Zîrâ ef‘âl-i şer‘î bir ceviz-i hinde benzer , ( süt-misâl lübbü ) gibi, beyaz kışrı da lübdür, cevizimize benzemez.",
+  "osmanlica": "او افعال هیچ بڭزەمز شرعًا معیّن عبادات افعالنە. زیرا افعال شرعی بر جویز هندە بڭزر ، ( سوت مثال لُبّی ) كبی، بیاض قشری دە لُبْدر، جویزیمزە بڭزەمز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Fakat âyîn-i zikirde olan ef‘âl ve ahvâl, cevizimize benziyor. Kışrı bir gılâfdır, hiç bir vakit yenilmez. Ceviz-i hinde benzemez, ona makîs olamaz.",
+  "osmanlica": "فقط آیین ذكردە اولان افعال و احوال، جویزیمزە بڭزەیور. قشری بر غلافدر، هیچ بر وقت یینیلمز. جویز هندە بڭزەمز، اوڭا مَقٖیسْ اولاماز.",
+  "konular": [
+   "zikir",
+   "sunnet",
+   "ibadet"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bir hikmet-i ezelî.. dest-i kudret, fıtratta bilkuvveden bilfiile çıkarmak, hem kuvvetten amele geçirmek için bir fa‘âliyet derc etmiş.",
+  "osmanlica": "بر حكمت أزلی.. دست قدرت، فطرتدە بالقوّەدن بالفعلە چیقارمق، هم قوّتدن عملە كچیرمك ایچون بر فعّالیت درج ایتمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O fa‘âliyet içinde şedîd bir lezzeti mezcetmiş. Mütenevvi‘ her şeyde müstetir olan lezzeti tagayyür-ü âleme mühim bir maya yapmış.",
+  "osmanlica": "او فعّالیت ایچندە شدید بر لذّتی مزج ایتمش. متنوّع هر شیدە مستتر اولان لذّتی تغیّر عالمە مهم بر مایە یاپمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O mayayı kānûn-u tekâmül ve nümüvve bir tane nüve etmiş. O nüveye kudreti vücûd verir, hikmeti bir sûreti giydirir, rahmet onu beslermiş.",
+  "osmanlica": "او مایەی قانون تكامل و نموە بر دانە نُوَە ایتمش. او نوەیە قدرتی وجود ویرر، حكمتی بر صورتی كییدیرر، رحمت اونی بسلرمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Nasıl ki zindandan geniş bostana çıkmak, adama bir lezzettir. Öyle dahi, taneden sünbüle geçmek olmak, o münkabız taneye münbasit bir lezzetmiş.",
+  "osmanlica": "ناصلكە زنداندن كنیش بوستانە چیقمق، آدمە بر لذّتدر. اویلە دخی، دانەدن سنبلە كچمك اولمق، او منقبض دانەیە منبسط بر لذّتمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "İmtizâc-ı kimyevî istihâleye geçirir, ziyâ harâret verir. Öyle de, fa‘âliyet istihâleye geçerse, lezzet tezâyüd eder, etrafa da taşarmış.",
+  "osmanlica": "امتزاج كیمیوی استحالەیە كچیرر، ضیا حرارت ویرر. اویلە دە، فعّالیت استحالەیە كچرسە، لذّت تزاید ایدر، اطرافە دە طاشارمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Vazîfede külfeti taşıttıran o tattır. Şevki veren o lezzet. Zîşuûra nisbeten gayette olan kemâl ne kadar câzib imiş.",
+  "osmanlica": "وظیفەدە كلفتی طاشیتدیران او طاتدر. شوقی ویرن او لذّت. ذی شعورە نسبتًا غایتدە اولان كمال نە قدر جاذب ایمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Gayr-i müdrike nisbet bizzât o fa‘âliyet, öyle câzibedârdır. Sa‘ye onu sevk eder, tesbîhle şükreder.. zîrâ Hâlik’ını tanırmış.",
+  "osmanlica": "غیر مُدْرِكَە نسبت بالذّات او فعّالیت، اویلە جاذبەداردر. سعیە اونی سوق ایدر، تسبیحلە شكر ایدر.. زیرا خالقنی طانیرمش.",
+  "konular": [
+   "hizmet",
+   "tefekkur",
+   "ilimKudret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "hem bir şuûr-u küllî verilmek lâzım idi. Hem itkānın eseri, hem san‘atın kemâli muhtelif olacaktı.",
+  "osmanlica": "هم بر شعور كلّی ویریلمك لازم ایدی. هم اتقانڭ اثری، هم صنعتڭ كمالی مختلف اولاجقدی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Hâlbuki en âdîden en âlî, en küçükten en büyüğe kadar, hiç bir vakitte nazar fütûr, kusur görmedi.",
+  "osmanlica": "حالبوكە اڭ عادیدن اڭ عالی، اڭ كوچكدن اڭ بیوگە قدر، هیچ بر وقتدە نظر فتور، قصور كورمدی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Her şeyde itkānı, her şe’nde ihtimâm derece-i kemâlde. Her mâhiyet kāmeti nisbetinde biçilmiş, giydirmiştir mûcidi.",
+  "osmanlica": "هر شیدە اتقانی، هر شأندە اهتمام درجۀ كمالدە. هر ماهیت قامتی نسبتندە بیچیلمش، كییدیرمشدر موجدی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Demek müessir-i hakîkî olan Zât-ı Vâcib’den, te’sîri noktasında denilmez: Bazı karîb, bir kısmı da baîd veya eb‘addı.",
+  "osmanlica": "دیمك مؤثّر حقیقی اولان ذات واجبدن، تأثیری نقطەسندە دینیلمز: بعض قریب، بر قسمی دە بعید ویا أبعددی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "İtkān kat‘an gösterir, bir kısmı vâsıtasız, kısmen vâsıta ile, kısmen vesâitiyle olmamıştır îcâdı.",
+  "osmanlica": "اتقان قطعًا كوستریر، بر قسمی واسطەسز، قسمًا واسطە ایلە، قسمًا وسائطیلە اولمامشدر ایجادی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "İnsanda ihtiyâr var, zîrâ eserinde noksân var. İtkānsızlık gösterir: Cebir yok, ihtiyâr var, o teklîfin imâdı.",
+  "osmanlica": "انساندە اختیار وار، زیرا اثرندە نقصان وار. اتّقانسزلق كوستریر: جبر یوق، اختیار وار، او تكلیفڭ عمادی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Demek câzibe-i umûmî hangi kalem yazmıştır, cevâhir-i ferde de küçücük câzibeler, o kalemden damladı, zerrelere serpildi.",
+  "osmanlica": "دیمك جاذبۀ عمومی هانكی قلم یازمشدر، جواهر فردە دە كوچوجك جاذبەلر، او قلمدن طاملادی، ذرّەلرە سرپیلدی.",
+  "konular": [
+   "tevhid",
+   "tefekkur",
+   "kader"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Ma‘sûm ekalliyet, günâhkâr bir ekserin musîbetinden olur hissedâr azâbı. Zîrâ teklîf nazarî kalsa, kalır ihtiyâr.",
+  "osmanlica": "معصوم اقلّیت، كناهكار بر اكثرڭ مصیبتندن اولور حصّەدار عذابی. زیرا تكلیف نظری قالسە، قالیر اختیار.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Sırr-ı teklîf-i şer‘î, hem hikmet-i ibtilâ kat‘an tahakkuk eder, teklîfin telkîninde. Bedâhet ve zarûret olsa olur ızdırâr,",
+  "osmanlica": "سرّ تكلیف شرعی، هم حكمت ابتلا قطعًا تحقّق ایدر، تكلیفڭ تلقینندە. بداهت و ضرورت اولسە اولور اضطرار،",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": ".. Bu sır sebeb olmuştur teklîfte nazariyet, telakkîde meşakkat. Cihâd ve müsâbakat.. nûr içinde bir nâr.",
+  "osmanlica": ".. بو سرّ سبب اولمشدر تكلیفدە نظریت، تلقّیدە مشقّت. جهاد و مسابقت.. نور ایچندە بر نار.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O nâr ise hem tehzîb, hem tezhîb ve tasaffî ervâh-ı âliyeyi ervâh-ı sâfileden. Tane oldu bir şecer, şecer oldu meyvedâr.",
+  "osmanlica": "او نار ایسە هم تهذیب، هم تذهیب و تصفّی ارواح عالیەیی ارواح سافلەدن. دانە اولدی بر شجر، شجر اولدی میوەدار.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Yeis ile sû’-i zandan zaaf-ı kalb neş’et eder. Öyle adam görüyor, zâlimin darbeleri bir mazlumu dövüyor.",
+  "osmanlica": "یأس ایلە سٓوء ظندن ضعف قلب نشئت ایدر. اویلە آدم كورویور، ظالمڭ ضربەلری بر مظلومی دوگویور.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Elîm darbe iniyor. O mazlûmun âlâmı tabîî aksediyor, o zaîfin kalbine teellümât veriyor.",
+  "osmanlica": "الیم ضربە اینییور. او مظلومڭ آلامی طبیعی عكس ایدییور، او ضعیفڭ قلبنە تألمّات ویرییور.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Teellümât incitir, zaafı tahammül etmez, ondan kurtulmak ister. Rahat-ı kalbi için mazlûmun istihkākı darbe arzu ediyor.",
+  "osmanlica": "تألمّات اینجیتیر، ضعفی تحمّل ایتمز، اوندن قورتولمق ایستر. راحت قلبی ایچون مظلومڭ استحقاقی ضربە آرزو ایدییور.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Günâhkâr hevâperest rahat-ı kalbi için cehennemi istemez. Cehennem aleyhinde her şeyi alkışlıyor. Bu arzuyla git gide inkâra kadar gider.",
+  "osmanlica": "كناهكار هوا پرست راحت قلبی ایچون جهنّمی ایستەمز. جهنّم علیهندە هر شیئی آلقیشلایور. بو آرزویلە كیت كیدە انكارە قدر كیدر.",
+  "konular": [
+   "kader",
+   "adalet",
+   "ahiret"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "En müdhiş marazımız, hem ma‘nevî musîbet, cerbeze ve gurura dayanan şu tenkîddir. O tenkîdi işleten ger insafın eliyse,",
+  "osmanlica": "اڭ مدهش مرضمز، هم معنوی مصیبت، جربزە و غرورە طایانان شو تنقیددر. او تنقیدی ایشلتن كر انصافڭ ألیسە،",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "hakîkati rendeşler. Ger o tenkîd gurur istihdâm etse, tahrîb eder, parçalar. O müdhişin müdhişi şöyle tenkîd, ger girse,",
+  "osmanlica": "حقیقتی رندشلر. كر او تنقید غرور استخدام ایتسە، تخریب ایدر، پارچەلار. او مدهشڭ مدهشی شویلە تنقید، كر كیرسە،",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "iltizamla beraber ma‘nevî imtisâldir. Şöyle tenkîd kırıyor teslîm ve imtisâli, iz‘ân ve iltizâmı. Çendân bir şekk vermezse,",
+  "osmanlica": "التزاملە برابر معنوی امتثالدر. شویلە تنقید قیرییور تسلیم و امتثالی، اذعان و التزامی. چندان بر شك ویرمزسە،",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "müsbet efkârı, müşevvik beyânâtı hüsn-ü zanla temâşâ, tedkîk etmek gerektir. Avrupa kâselîsi beynindeyse,",
+  "osmanlica": "مثبت افكاری، مشوِّق بیاناتی حسن ظنلە تماشا، تدقیق ایتمك كركدر. آوروپە كاسەلیسی بینندەیسە،",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "o tavrı takabilir. Lâkin yüzde doksana böyle terbiye vermek, bir hasmı kazanmadan kırk müslim fedâ olur, her biri bir vesvese.",
+  "osmanlica": "او طوری طاقابیلیر. لكن یوزدە طقسانە بویلە تربیە ویرمك، بر خصمی قزانمدن قرق مسلم فدا اولور، هر بری بر وسوسە.",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bir menba‘-ı dalâlet, gurûr-u fikriyedir. Gurur onu çıkarır cadde-i cumhûrîden, açık yerde bırakır. Kendine cadde yapmak, onu mecbûr ediyor.",
+  "osmanlica": "بر منبع ضلالت، غرور فكریّەدر. غرور اونی چیقاریر جادّۀ جمهوریدن، آچیق یردە بیراقیر. كندینە جادّە یاپمق، اونی مجبور ایدییور.",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Menhec-i cumhûrîden çıkmış şükûk ve evhâm, iki taraf atılmış yanında cadde yapsa, o evhâmla çarpışmak, ona zarûrî olur.",
+  "osmanlica": "منهج جمهوریدن چیقمش شكوك و اوهام، ایكی طرف آتیلمش یانندە جادّە یاپسە، او اوهاملە چارپیشمق، اوڭا ضروری اولور.",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "O mağrûr serseri hasenât-ı cumhûrdan mahrûm kaldığı hâlde, cumhûrun evhâmına dâim mübtelâ olur. Onlarla da çarpışır, binden biri kurtulur.",
+  "osmanlica": "او مغرور سرسری حسنات جمهوردن محروم قالدیغی حالدە، جمهورڭ اوهامنە دائم مبتلا اولور. اونلرلە دە چارپیشیر، بیڭدن بری قورتولور.",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Ey tâlib-i hidâyet! Şu gururun başını ayak altına al ez, hısn-ı hasîn-i îmân-ı cumhûrun menhecine gel, teslîm ile gir, gör, gez.",
+  "osmanlica": "ای طالب هدایت! شو غرورڭ باشنی آیاق آلتنە آل أز، حِصنِ حصینِ ایمانِ جمهورڭ منهجنە كل، تسلیم ایلە كیر، كور، كز.",
+  "konular": [
+   "ene",
+   "iman",
+   "vesvese"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "istihfâf, iskât etmeden, tam bir ihtiyârla serbest şerri işlemez. Bundandır İslâm dîni, fâsıkı hâin bilir, hem görür onu cânî.",
+  "osmanlica": "استخفاف، اسكات ایتمدن، تام بر اختیارلە سربست شرّی ایشلەمز. بوندندر اسلام دینی، فاسقی خائن بیلیر، هم كورور اونی جانی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "rûh ile de beraber müteessir olsunlar, imtisâl de etsinler. Yoksa yalnız kanun nizâm nâmına olsa, yalnız müteessir olur vehm-i insânî.",
+  "osmanlica": "روح ایلە دە برابر متأثّر اولسونلر، امتثال دە ایتسینلر. یوقسە یالڭز قانون نظام نامنە اولسە، یالڭز متأثّر اولور وهمِ انسانی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Hem vehim-âlûd bir aklı müteessir ediyor. Vaktâ şerre meyletse, onun vehmî düşünür hükûmet cezâsını, te’dîbin kamçısını.",
+  "osmanlica": "هم وهم آلود بر عقلی متأثّر ایدییور. وقتا شرّە میل ایتسە، اونڭ وهمی دوشونور حكومت جزاسنی، تأدیبڭ قامچیسنی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Yalnız ondan korkar. Eğer tahakkuk etse tahkîkteki işkâli, o vehmî teşcî‘ eder. Yâhûd itâb-ı nâstan utanır çeker elini,",
+  "osmanlica": "یالڭز اوندن قورقار. اگر تحقّق ایتسە تحقیقدەكی اِشكالی، او وهمی تشجیع ایدر. یاخود عتاب ناسدن اوتانیر چكر ألنی،",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "şâyet tebeyyün etse. Tebeyyün her vakit olmaz, ona teselli verir. Bu sır sebeb olmuştur: İçimizde adâlet, gayb etmiş hürmetini.",
+  "osmanlica": "شاید تبیّن ایتسە. تبیّن هر وقت اولماز، اوڭا تسلّی ویرر. بو سرّ سبب اولمشدر: ایچمزدە عدالت، غیب ایتمش حرمتنی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Şer‘-i şerîf nâmına olmayan adâlet çendân mahzıysa, öyle namaza benzer, ya niyetsiz oluyor, ya kıblesiz oluyor, ya abdestsiz kılıyor, o bâtıl namazını.",
+  "osmanlica": "شرع شریف نامنە اولمایان عدالت چندان محضیسە، اویلە نمازە بڭزر، یا نیّتسز اولویور، یا قبلەسز اولویور، یا آبدستسز قیلییور، او باطل نمازینی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Dîn nâmına olursa, herkesin kafasında bir yasakçı bulunur. Bir şerre rast gelirse, îmân yasakçısı men‘ eder, olur emniyetin te’mîni.",
+  "osmanlica": "دین نامنە اولورسە، هركسڭ قفاسندە بر یاساقجی بولونور. بر شرّە راست كلیرسە، ایمان یاساقجیسی منع ایدر، اولور امنیّتڭ تأمینی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bu sırdandır ki binler câsûs hafiye, resmî me’mûrlar millete yük olmuşlar. Dîn nâmına olsa idi, bir tek me’mûr men‘ ederdi şerrini.",
+  "osmanlica": "بو سردندركە بیڭلر جاسوس خفیّە، رسمی مأمورلر ملّتە یوك اولمشلر. دین نامنە اولسە ایدی، بر تك مأمور منع ایدردی شرّینی.",
+  "konular": [
+   "adalet",
+   "takva",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Muhammed dîni nedir? Dedim: İşte Kur’ân’dır. Erkân-ı sitte-i îmân, erkân-ı hamse-i İslâm, esas-ı maksad-ı Kur’ân. Der ikincisinde:",
+  "osmanlica": "محمّدؐ دینی نەدر؟ دیدم: ایشتە قرآندر. اركان ستّۀ ایمان، اركان خمسۀ اسلام، اساس مقصد قرآن. دیر ایكنجیسندە:",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Şerîat arştan indi, beşerden de çıkardı, nûrânî bir ibâdet. İbâdetten beş namaz, başlarında ezanlar. Namaz ile ezanı,",
+  "osmanlica": "شریعت عرشدن ایندی، بشردن دە چیقاردی، نورانی بر عبادت. عبادتدن بش نماز، باشلرندە اذانلر. نماز ایلە اذانی،",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "tane olmuştur, birbirine muttasıl. Hem âlem-i gayb ile, hem de Arş-ı A‘zam’la insan ile zemîni bağlatmış da tutturmuş, o beş hayt-ı nûrânî.",
+  "osmanlica": "دانە دانە اولمشدر، بربرینە متّصل. هم عالم غیب ایلە، هم دە عرش اعظملە انسان ایلە زمینی باغلاتمش دە طوتدیرمش، او بش خیط نورانی.",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Başı evkāt-ı hamse, nihâyeti Arş ve gayb, aynı zamanda olmuş râbıta-i ittisâl, şehâdeti gayb ile, zemîn ile insanı, insan ile âsumânı.",
+  "osmanlica": "باشی اَوْقات خمسە، نهایتی عرش و غیب، عین زماندە اولمش رابطۀ اتّصال، شهادتی غیب ایلە، زمین ایلە انسانی، انسان ایلە آسمانی.",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bir ân-ı vâhidde beşi birdir beraber. Ziyâ-yı şemse benzer, hem de ayrı ayrılır, kavs-i kuzah misâli, o nûrânî elvânı.",
+  "osmanlica": "بر آن واحددە بشی بردر برابر. ضیای شمسە بڭزر، هم دە آیری آیریلیر، قَوْسِ قُزَحْ مثالی، او نورانی الوانی.",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bir nokta-i vâhidde hem Arş ile bağlanır, hem küreyi bağlıyor, hayat verir, döndürür. Ger gömleği yırtılsa, küre-i sergerdânı",
+  "osmanlica": "بر نقطۀ واحددە هم عرش ایلە باغلانیر، هم كرەیی باغلایور، حیات ویرر، دوندیرر. كر كوملگی ییرتیلسە، كرۀ سركردانی",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Arzımızı senevî, yevmî dâiresinde şu hayt-ı semâvîdir, tutmuş da döndürüyor. Küreye ağır basmış, hem dahi ona binmiş, bırakmıyor isyanı.",
+  "osmanlica": "ارضمزی سنوی، یومی دائرەسندە شو خیط سماویدر، طوتمش دە دوندیرییور. كرەیە آغیر باصمش، هم دخی اوڭا بینمش، بیراقمییور عصیانی.",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "veya ipi bir kopsa, seyreyle gümbürtüyü [ حاشیە ]. Zulmet soğuğu basar, o da incimâd eder. O vakit mevti geliyor, kıyâmeti kopuyor, dehhâş zelzele-i cihânı. [ Hâşiye ] Evet, yalnız Arabî ezân, hem yalnız bir memlekette kopmasıyla dehşetli bir zelzele ve dehşetli bir harb ile öyle bir gümbürtü kopardı, zemînin başını sersem eyledi.",
+  "osmanlica": "ویا ایپی بر قوپسە، سیر أیلە گومبورتی یی [ حاشیە ]. ظلمت صوغوغی باصار، او دە انجماد ایدر. او وقت موتی كلییور، قیامتی قوپویور، دهّاش زلزلۀ جهانی. [ حاشیە ] اوت، یالڭز عربی اذان، هم یالڭز بر مملكتدە قوپمەسیلە دهشتلی بر زلزلە و دهشتلی بر حرب ایلە اویلە بر گومبورتی قوپاردی، زمینڭ باشنی سرسم أیلەدی.",
+  "konular": [
+   "namaz",
+   "ibadet",
+   "iman"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Biri dedi: Nedendir haml-i emânet olan mertebe-i azîme, yalnız insanoğlu onunla tekrîm edilmiş, onunla halîfe olmuş?",
+  "osmanlica": "بری دیدی: نەدندر حمل امانت اولان مرتبۀ عظیمە، یالڭز انسان اوغلی اونڭلە تكریم ایدیلمش، اونڭلە خلیفە اولمش؟",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Cesîm kaidesinde şemsü’ş-şümûsa kadar nûrânî bir kutru var. Tam kutrun ortasında, insan ayakta durmuş, emâneti beklermiş.",
+  "osmanlica": "جسیم قاعدەسندە شمس الشّموسە قدر نورانی بر قُطری وار. تام قطرڭ اورتەسندە، انسان آیاقدە طورمش، امانتی بكلرمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "İnsandan tâ zerreye, hem ondan tâ o şemse olan iki mesâfe, birbirine müsâvî, kılâde-i hilkatte bir cevher-i ferîdmiş.",
+  "osmanlica": "انساندن تا ذرّەیە، هم اوندن تا او شمسە اولان ایكی مسافە، بربرینە مساوی، قِلادۀ خلقتدە بر جوهر فریدمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Zîrâ o cevher-i yegâne ( Muhammedü’l-Hâşimî ) olan dürr-ü yetîme bir sadef-i latîftir. İnsan enmûzec-i câmi‘dir, gayb ve şehâdet tutmuş.",
+  "osmanlica": "زیرا او جوهر یگانە ( محمّد الهاشمیؐ ) اولان درّ یتیمە بر صدف لطیفدر. انسان انموذج جامعدر، غیب و شهادت طوتمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Bütün avâlimlere birer penceresi var, onunla onlara bakar. Ma‘lûm bâtın ve zâhir on hâssesinden başka, çok hâsseleri varmış.",
+  "osmanlica": "بتون عوالملرە برر پنجرەسی وار، اونڭلە اونلرە باقار. معلوم باطن و ظاهر اون حاسّەسندن باشقە، چوق حاسّەلری وارمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Şâmme, zâika gibi, sâika da bir hisdir, şâika diğer bir his. İkisi de pek hassâs, akıl ve nazar girmemiş çok yerlerde gezermiş.",
+  "osmanlica": "شامّە، ذائقە كبی، سائقەدە بر حسدر، شائقە دیگر بر حسّ. ایكیسی دە پك حسّاس، عقل و نظر كیرمەمش چوق یرلردە كزرمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
+ },
+ {
+  "eser": "Sözler",
+  "bolum": "Otuz Üçüncü Söz · Lemeât",
+  "latin": "Hiss-i kablelvukū‘la, rüya-yı sâdık ile, hem de keşf-i sahîh ile derk olunan çok şeyler, miftâhları bu hisler, ellerinde tutarmış.",
+  "osmanlica": "حسّ قبل الوقوعلە، رؤیای صادق ایلە، هم دە كشف صحیح ایلە درك اولونان چوق شیلر، مفتاحلری بو حسلر، اللرندە طوتارمش.",
+  "konular": [
+   "iman",
+   "peygamber",
+   "ilim"
+  ]
  }
 ]
