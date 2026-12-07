@@ -43773,5 +43773,549 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_662",
+  "kategori": "iman",
+  "baslik": "Marifet Nuruna Kalp Gözüyle Bakmak",
+  "giris": "Allah'ı tanımaya giden yolda insanın karşısına çıkan nurlar vardır. Bediüzzaman, On Yedinci Lem'a'nın Onuncu ve On Birinci Notalarında bu nurlara tenkit parmaklarıyla, maddi ellerle uzanılmaması gerektiğini anlatır. Marifet nuru tereddütle yoklanınca gizlenir, kalbin gözüyle karşılanınca ise parlar. Bu ders, marifet nuruna nasıl bakılacağını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah göklerin ve yerin Nur'udur.”",
+  "risalePerspektifi": "Bediüzzaman marifet yolunda bir edebi öğretir. Allah'ın nurunu âyetlerin aynalarında görmek isteyen kişiye şöyle der: “Sana ışıklanan bir nûru, tutmak için elini uzatma!” Çünkü marifetin delilleri farklı farklıdır: “Çünkü ben müşâhede ettim ki, Ma‘rifetullâhın şâhidleri ve burhânları, üç çeşittir.” Bir kısmı akılla tartılan deliller, bir kısmı ise rahmet esintisi gibi gelip geçen ilhamlardır. O esintiye karşı tavır şudur: “Ona karşı sen, yüzün ve ağzın ve ruhunla o rahmet nesîmine karşı teveccüh et.” Şüpheci bir el ise o nuru kaçırır: “Tereddüd ile baksan, tenkîd ile el atsan, o yürür, gider.” Bu yüzden insan kalbiyle yönelmelidir: “Öyle ise, sen kalbinin gözüyle, ruhunun nazarıyla kendini ona mukābil tut.” Maddi ölçü ise burada işe yaramaz: “Eğer harîs ve maddî elini uzatsan ve maddî mîzânla tartsan, sönmese de gizlenir.” Sebebi de açıktır: “Çünkü öyle nûr, maddîde hapse râzı olmadığı gibi, kayda da giremez.” Nur maddeye hapsolmaz, kayda girmez; ancak saf bir kalbe ve teslim olmuş bir ruha görünür. Böylece marifette akıl ve kalp birlikte çalışır; akıl delilleri tartar, kalp ise gelen ilhamı edeple karşılar. Kibirli bir tenkit, nuru söndürmese de perdeler.",
+  "kainattanDelil": "Bir sabah vakti pencereden giren güneş ışığını avucunuzla yakalamaya çalışsanız ışık avucunuzda kalmaz; ama yüzünüzü ona çevirdiğinizde bütün sıcaklığını hissedersiniz. Namazdan sonra kalbe gelen bir huzuru, bir ferahlığı hemen 'bu nedir, nereden geldi' diye didiklemeye başlayan kişi o hâli kaybeder. Aynı hâli şükürle karşılayan ise onu derinleştirir. Marifet nuru da böyledir; yakalanmaz, karşılanır.",
+  "hikmet": "Marifet yolunda insana görünen nurlara tenkit parmaklarıyla uzanılmamalıdır. Marifetullahın şahitleri ve burhanları üç çeşittir; bir kısmı rahmet esintisi gibi gelir. Ona yüzle, dille ve ruhla yönelmek gerekir. Tereddütle bakılır, tenkitle el atılırsa o nur gider. Kalbin gözüyle, ruhun nazarıyla karşılanmalıdır. Maddi elle uzanılıp maddi ölçüyle tartılırsa sönmese de gizlenir; çünkü öyle bir nur maddeye hapsolmaz, kayda girmez.",
+  "kendimize": "Kalbime gelen güzel bir hâli şüpheyle yoklayıp kaçırdığım oluyor mu? Marifet nurlarını maddi ölçülerle tartmaya mı çalışıyorum?",
+  "hayat": "Bugün ibadetten sonra kalbime gelen bir huzuru didiklemeden şükürle karşılamak, Rabbime kalbimin gözüyle yönelmek bu dersin uygulamasıdır.",
+  "ders": "Marifet nuru tenkit eliyle yakalanmaz; kalbin gözüyle ve ruhun nazarıyla karşılanır. Maddi ölçüyle tartılırsa gizlenir.",
+  "tefekkurSorusu": "Bugün kalbime gelen hangi nuru şükürle karşıladım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "marifet",
+   "tefekkur",
+   "iman"
+  ],
+  "kavramlar": [
+   "Marifet",
+   "Nur",
+   "Tenkit",
+   "Kalp",
+   "Nesim"
+  ],
+  "kaynaklar": [
+   "Nûr, 24/35",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre marifetullahın şahitleri ve burhanları kaç çeşittir?",
+    "secenekler": [
+     "Üç",
+     "Bir",
+     "On",
+     "Yedi"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre marifet nuruna nasıl karşı durulmalıdır?",
+    "secenekler": [
+     "Kalbin gözü ve ruhun nazarıyla",
+     "Tenkit parmaklarıyla",
+     "Maddi ölçüyle",
+     "Tereddütle"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre tenkit ile el atılırsa o nur gider.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre marifet nuru maddi bir ölçüyle tam olarak tartılabilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_663",
+  "kategori": "kuran",
+  "baslik": "Kur'an'ın Şefkatli Üslubu",
+  "giris": "Kur'an, insanları en büyük hakikatlere çağırırken herkesin anlayabileceği bir dil kullanır. Bediüzzaman, On Yedinci Lem'a'nın On Birinci Notasında Kur'an'ın ifadesindeki şefkati anlatır. Kur'an, ince şeyleri göremeyen geniş halk kitlesi için göklerin ve yerin yüzündeki büyük âyetleri tekrar tekrar okur. Bu ders, Kur'an'ın şefkatli ve fıtri üslubunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah'ın rahmetinin belirtilerine bir bak, yeryüzünü ölümünden sonra nasıl diriltiyor?”",
+  "risalePerspektifi": "Bediüzzaman şöyle başlar: “Kur’ân-ı Mu‘cizü’l-Beyân’ın ifadesinde çok şefkat ve merhamet vardır.” Çünkü Kur'an'ın muhatabı yalnız âlimler değil, insanların büyük çoğunluğudur. Onların hâline merhamet eder: “Nazarları dakîk şeyleri göremediğinden, onların besâtat-ı efkârlarını okşamak için, semâvât ve arzın yüzlerine yazılan âyetleri tekrar ediyor.” Göklerin yaratılışı, yerin dirilmesi, yağmurun yağması gibi herkesin gözüyle gördüğü büyük harfleri okur. İnce noktalara ise az yer verir: “O hurûf-u kebîre içinde küçük harflerle yazılan ince âyâta nazarları nâdiren çevirir.” Böylece çoban da filozof da aynı âyetten payını alır. Kur'an'ın üslubu da zorlama değil, akıcıdır: “Hem üslûb-u Kur’ânîde öyle bir cezâlet ve selâset ve fıtrîlik var ki, güyâ Kur’ân bir hâfızdır.” Bu hâfızın okuduğu kitap ise kâinattır: “Kudret kalemiyle kâinât sahîfelerinde yazılan âyâtı okuyor.” Demek Kur'an, kâinat kitabının en doğru okuyucusu ve tercümanıdır. Kâinatta yazılı olanı okur, insanın gözünü ona açar ve her şeyin bir yazarı olduğunu gösterir. Bu üslupta bir zorlama, bir yapmacık yoktur; fıtrata uygun, tabii ve tatlı bir akış vardır.",
+  "kainattanDelil": "Bir baba, küçük çocuğuna gece gökyüzünü gösterirken önce ay ile yıldızları gösterir; yıldızların uzaklığını, ışığın hızını sonra anlatır. Çocuk önce gördüğü büyük şeye hayran kalır, sonra inceliklere geçer. Kur'an da önce herkesin gördüğü yağmuru, baharı, dağları ve denizleri gösterir. Bir köylü de bir astronom da o âyetlerden kendi anlayışına göre bir ders alır; kimse dışarıda kalmaz.",
+  "hikmet": "Kur'an'ın ifadesinde çok şefkat ve merhamet vardır. İnce şeyleri göremeyen insanların basit düşüncelerini okşamak için göklerin ve yerin yüzündeki büyük âyetleri tekrar eder. Büyük harfler içindeki ince âyetlere nadiren bakar. Kur'an'ın üslubunda bir sağlamlık, akıcılık ve fıtrilik vardır; sanki Kur'an bir hâfızdır ve kudret kalemiyle kâinat sayfalarına yazılan âyetleri okuyor.",
+  "kendimize": "Kur'an'ın gösterdiği yağmur, bahar ve gök gibi büyük âyetlere dikkatle bakıyor muyum? Kâinatı Kur'an'ın okuduğu bir kitap olarak görebiliyor muyum?",
+  "hayat": "Bugün yağmur, bitki veya gökyüzü gibi Kur'an'ın sık andığı bir âyeti seyredip onu kudret kaleminin bir yazısı olarak düşünmek bu dersin uygulamasıdır.",
+  "ders": "Kur'an şefkatle herkesin göreceği büyük âyetleri tekrar eder; sanki bir hâfız gibi kâinat sayfalarındaki âyetleri okur.",
+  "tefekkurSorusu": "Bugün kâinat kitabında hangi âyeti okudum?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "kuran",
+   "rahmet",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "Şefkat",
+   "Üslup",
+   "Hâfız",
+   "Kâinat",
+   "Âyet"
+  ],
+  "kaynaklar": [
+   "Rûm, 30/50",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre Kur'an'ın ifadesinde çok bulunan nedir?",
+    "secenekler": [
+     "Şefkat ve merhamet",
+     "Sertlik",
+     "Karmaşa",
+     "Belirsizlik"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre Kur'an kudret kalemiyle nereye yazılan âyetleri okur?",
+    "secenekler": [
+     "Kâinat sayfalarına",
+     "Taşlara",
+     "Kâğıtlara",
+     "Hiçbir yere"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre Kur'an göklerin ve yerin yüzündeki âyetleri tekrar eder.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre Kur'an'ın üslubu zorlama ve yapaydır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_664",
+  "kategori": "ibadet",
+  "baslik": "El-Emân: Rahmet Kapısına Sığınmak",
+  "giris": "İnsan ömrünün sonunda geriye dönüp baktığında elinde çoğu zaman kusurlar ve pişmanlıklar görür. Bediüzzaman, On Yedinci Lem'a'nın On İkinci Notasında Rabbine olan münacatını yazar. Bu münacat, dünyanın geçiciliğini, kabrin ilk kapı olduğunu ve Allah'tan başka sığınak bulunmadığını anlatır. Bu ders, el-Emân diyerek rahmet kapısına sığınmayı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah'ın rahmetinden umudunuzu kesmeyin. Doğrusu Allah günahların hepsini bağışlar.”",
+  "risalePerspektifi": "Bediüzzaman kabrin mahiyetini şöyle anlatır: “O kabir, bu dâr-ı fânîden firâk-ı ebedî ile ebedü’l-âbâd yolunda kurulmuş ve açılmış evvelki menzil ve birinci kapıdır.” Dünyanın hâli de açıktır: “Bu bağlandığım ve meftûn olduğum şu dâr-ı dünyâyı, kat‘î bir yakîn ile anladım ki, hâliktir gider.” Ve: “Ve bilmüşâhede içindeki mevcûdât dahi, birbiri arkasından kafile göçüp gider, kaybolur.” Nefsine uyan için dünya bir tuzaktır: “Hususan benim gibi nefs-i emmâreyi taşıyanlara, şu dünya çok gaddardır, çok mekkârdır.” Bu durumda tek çıkar yol Allah'a sığınmaktır: “Ve bilmüşâhede gördüm ki, senden başka melce’ ve mence’ yoktur.” Şikâyetin yönü de doğru olmalıdır: “Senden şekvâ değil, belki nefsimi ve hâlimi sana şekvâ ediyorum.” Kul günahını itiraf eder ve rahmete güvenir: “Eğer kemâl-i rahmetinle onu kabûl etsen, mağfiret edip rahmet etsen, zâten o senin şe’nindir.” Ve: “Eğer kabûl etmezsen, senin kapından başka hangi kapıya gideyim?” Münacat şu tevhid cümlesiyle biter: “Senden başka hak ma‘bûd yok ki, ona ilticâ edilsin .” Bu münacatın ruhu şudur: kul kusurunu saklamaz, Rabbinden de umudunu kesmez. Kabre giden yolda tek emniyet, Rabbin rahmet kapısıdır.",
+  "kainattanDelil": "Yolunu kaybetmiş bir çocuk, karanlık bir sokakta ağlarken annesinin sesini duyunca ona koşar; o anda başka hiçbir kapı onun gözüne görünmez. Gece yarısı kalkıp seccadesine oturan bir mümin de geçmiş günahlarını hatırlayınca 'Senden başka gidecek kapım yok' der. Bu itiraf onu ümitsizliğe değil, rahmete yaklaştırır. Kusurunu bilen ve yine de Rabbinin kapısını bırakmayan kul, el-Emân diyerek huzur bulur.",
+  "hikmet": "Kabir, ebedî yolda açılmış ilk menzil ve birinci kapıdır. Dünya geçicidir ve içindekiler kafile kafile göçüp gider. Nefs-i emmareyi taşıyanlara dünya çok gaddar ve aldatıcıdır. Allah'tan başka sığınak ve kurtuluş yeri yoktur. Kul Allah'tan değil, nefsinden ve hâlinden Allah'a şikâyet eder. Allah kabul edip bağışlarsa bu O'nun şanıdır; kabul etmezse kulun gidecek başka kapısı yoktur. O'ndan başka hak mabud yoktur ki ona sığınılsın.",
+  "kendimize": "Hâlimi Rabbime mi şikâyet ediyorum, yoksa Rabbimden mi? Günahlarımı itiraf edip rahmet kapısına sığınıyor muyum?",
+  "hayat": "Bugün bir vakit namazından sonra kusurlarımı Rabbime itiraf edip 'Senin kapından başka hangi kapıya gideyim' diyerek istiğfar etmek bu dersin uygulamasıdır.",
+  "ders": "Kabir ebedî yolun ilk kapısıdır; dünya geçicidir. Allah'tan başka sığınak yoktur; kul hâlini O'na şikâyet eder ve rahmetine sığınır.",
+  "tefekkurSorusu": "Bugün hangi kusurumu Rabbime itiraf ettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "dua",
+   "istigfar",
+   "olum"
+  ],
+  "kavramlar": [
+   "Münacat",
+   "El-Emân",
+   "Melce",
+   "Kabir",
+   "İstiğfar"
+  ],
+  "kaynaklar": [
+   "Zümer, 39/53",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre kabir ebedî yolda neyin ilk kapısıdır?",
+    "secenekler": [
+     "Ebedî yolculuğun",
+     "Dünya hayatının",
+     "Gençliğin",
+     "Ticaretin"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre kul neyi Allah'a şikâyet eder?",
+    "secenekler": [
+     "Nefsini ve hâlini",
+     "Allah'ın takdirini",
+     "Kâinatı",
+     "Kimseyi"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre Allah'tan başka sığınak ve kurtuluş yeri yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre dünya nefs-i emmareyi taşıyanlara karşı çok sadıktır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_665",
+  "kategori": "nefis",
+  "baslik": "Allah'ı Tecrübe Etmemek, Kendi Vazifesini Yapmak",
+  "giris": "Hak yolunda çalışanlar bazen sonucu kendileri belirlemek ister. Bediüzzaman, On Yedinci Lem'a'nın On Üçüncü Notasının Birinci Meselesinde, kulun yalnız kendi vazifesini düşünmesi gerektiğini, Allah'a ait vazifeye karışmaması gerektiğini anlatır. Sonuç Allah'a aittir; kula düşen ise çalışmaktır. Bu ders, vazife ile netice arasındaki farkı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Onları affet, onlara mağfiret dile, iş hakkında onlara danış, fakat karar verdin mi Allah'a güven, doğrusu Allah güvenenleri sever.”",
+  "risalePerspektifi": "Bediüzzaman yaygın bir hatayı şöyle tespit eder: “Tarîk-i hakta çalışanlar ve mücâhede edenler, yalnız kendi vazîfelerini düşünmeleri lâzım gelirken, Cenâb-ı Hakk’a âit vazîfeyi düşünüp, harekâtlarını ona binâ ederek hatâya düşerler.” Ardından Hazret-i Îsâ ile şeytan arasındaki bir hadiseyi nakleder. Şeytan, her şey kaderle olduğuna göre kendini yüksekten atmasını teklif eder. Hazret-i Îsâ ise kulun Allah'ı denemeye kalkışamayacağını söyler. Bediüzzaman bunu şöyle açıklar: “Fakat abdin hakkı yoktur ve haddi değildir ki, Cenâb-ı Hakk’ı tecrübe etsin ve desin: Yâ Rabbi!” Tarihten bir misal de verir. Celâleddîn-i Hârzemşâh'a zafer müjdelendiğinde şöyle cevap vermiştir: “O demiş: Ben Allâh’ın emriyle, cihâd yolunda hareket etmekle vazîfedârım.” Zafer ise Allah'ın vazifesidir. Bediüzzaman bu dersi kendi talebelerine de uygular: “Meselâ, kardeşlerimizden bir kısmı, halkların Risâle-i Nûr’a iltihâkları şevklerini ziyâdeleştiriyor, gayrete getiriyor.” Ve: “Dinlemedikleri vakit, zayıfların kuvve-i ma‘neviyeleri kırılıyor.” Bu yüzden şöyle uyarır: “Siz de, size âit olmayan vazîfeye harekâtınızı binâ etmekle karışmayınız ve Hâlik’ınıza karşı tecrübe vaz‘iyetini almayınız.” Kul tebliğ eder, kabul ettirmek ise Allah'a aittir.",
+  "kainattanDelil": "Bir öğretmen bütün emeğini verip dersini güzelce anlatır; ama sınıfın bir kısmı dinlemeyince hevesi kırılır ve 'Bunca yorgunluk boşa gitti' der. Oysa onun vazifesi anlatmaktı; kalplere ulaştırmak Allah'ın işidir. Bir çiftçi de tohumu eker, suyu verir; yağmuru ve hasadı Allah'a bırakır. Sonucu kendi vazifesi sanan kişi, istediği olmayınca yılgınlığa düşer; vazifesini bilen ise her hâlde huzurludur.",
+  "hikmet": "Hak yolunda çalışanlar yalnız kendi vazifelerini düşünmelidir; Allah'a ait vazifeyi düşünüp hareketlerini ona bina edenler hataya düşer. Kulun hakkı ve haddi değildir ki Allah'ı tecrübe etsin. Celâleddîn-i Hârzemşâh, kendi vazifesinin Allah'ın emriyle cihad yolunda hareket etmek olduğunu, zaferin ise Allah'a ait olduğunu söylemiştir. İnsanların dinlememesi zayıfların manevi gücünü kırmamalıdır. Kendine ait olmayan vazifeye karışmamak gerekir.",
+  "kendimize": "Çalışmalarımı sonuca mı bağlıyorum, yoksa vazifeye mi? İstediğim netice çıkmayınca hevesim kırılıyor mu?",
+  "hayat": "Bugün yaptığım bir iyiliğin sonucunu Allah'a bırakıp yalnız kendi vazifemi ihlasla yapmak bu dersin uygulamasıdır.",
+  "ders": "Kul yalnız kendi vazifesini düşünür; netice Allah'a aittir. Allah'ı tecrübe etmek kulun haddi değildir.",
+  "tefekkurSorusu": "Bugün hangi işin neticesini Allah'a bıraktım?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kader",
+   "hizmet",
+   "ihlas"
+  ],
+  "kavramlar": [
+   "Vazife",
+   "Tecrübe",
+   "Netice",
+   "Teslimiyet",
+   "Hizmet"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/159",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre hak yolunda çalışanlar neyi düşünmelidir?",
+    "secenekler": [
+     "Yalnız kendi vazifelerini",
+     "Allah'a ait vazifeyi",
+     "Başkalarının işini",
+     "Yalnız neticeyi"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre Celâleddîn-i Hârzemşâh kendi vazifesini ne olarak görmüştür?",
+    "secenekler": [
+     "Allah'ın emriyle cihad yolunda hareket etmek",
+     "Zaferi garanti etmek",
+     "Savaşmamak",
+     "Sonucu belirlemek"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre kulun Allah'ı tecrübe etmeye hakkı yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre insanlar dinlemeyince çalışmayı bırakmak gerekir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_666",
+  "kategori": "ibadet",
+  "baslik": "Ubudiyet Emre Bakar, Faydaya Değil",
+  "giris": "Bazı dua ve virdlerin dünyevi faydaları rivayet edilir. Bediüzzaman, On Yedinci Lem'a'nın On Üçüncü Notasının İkinci Meselesinde bu faydaların ibadetin asıl sebebi olamayacağını anlatır. İbadetin sebebi Allah'ın emri, neticesi ise O'nun rızasıdır. Dünyevi fayda ancak istenmeden gelen bir meyve olabilir. Bu ders, ibadette niyetin saflığını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Oysa onlar, doğruya yönelerek, dini yalnız Allah'a has kılarak O'na kulluk etmek, namazı kılmak ve zekatı vermekle emrolunmuşlardı.”",
+  "risalePerspektifi": "Bediüzzaman ibadetin esasını şöyle koyar: “Ubûdiyet, emr-i İlâhîye ve rızâ-yı İlâhîye bakar.” Ancak bir incelik vardır: “Fakat ille-i gāiye olmamak, hem kasden istenilmemek şartıyla, dünyaya âit fâideler ve kendi kendine terettüb eden ve istenilmeyerek verilen semereler, ubûdiyete münâfî olmaz.” Hatta bu faydalar bir teşvik de olabilir: “Belki, zayıflar için müşevvik ve müreccih hükmüne geçer.” Fakat fayda niyetin merkezine oturursa ibadet zarar görür: “Eğer o dünyaya âit fâideler ve menfaatler, o ubûdiyete ve o virde veya o zikre illet veya illetin bir cüz’ü olsa, o ubûdiyeti kısmen ibtâl eder.” Ve: “Belki, o hâsiyetli virdi akîm bırakır, netice vermez.” Zayıf insanların durumu da göz önüne alınır: “Yalnız bu kadar var ki, böyle hâsiyetli evrâdı okumak için zayıf insanlar bir şevk ve bir müreccihe muhtâçtırlar.” Çözüm şudur: “O fâideleri düşünüp, şevke gelip, o evrâdı sırf rızâ-yı İlâhî için ve âhiret için okusa zarar vermez.” Bu sırrı anlamayanlar ise şüpheye düşer: “İşte bu hikmet anlaşılmadığından, çokları, aktâbdan ve selef-i sâlihînden mervî olan fâideleri göremediklerinden şübheye düşerler, hatta inkâr da ederler.” Demek fayda gözetilerek yapılan vird, istenen faydayı da kaçırır.",
+  "kainattanDelil": "Bir genç, sınavını kazanmak için her gün belli bir duayı okumaya başlar. Sınavdan sonra duayı bırakırsa, okuduğu şeyin asıl sebebinin sınav olduğu ortaya çıkar. Oysa duayı Allah emrettiği için ve O'nun rızası için okusaydı, sınav ister iyi ister kötü geçsin duasını bırakmazdı. Sabah namazını sağlıklı olmak için değil Allah emrettiği için kılan kişi, sağlığı da bir lütuf olarak alır ve kulluğu bozulmaz.",
+  "hikmet": "Ubudiyet Allah'ın emrine ve rızasına bakar. Asıl sebep olmamak ve kasten istenmemek şartıyla dünyaya ait faydalar ibadete aykırı değildir; zayıflar için bir teşvik olur. Dünyevi faydalar vird veya zikrin sebebi ya da sebebin bir parçası olursa ibadeti kısmen iptal eder ve o virdi neticesiz bırakır. Zayıf insanlar şevke muhtaçtır; faydaları düşünüp şevke gelip virdi sırf Allah rızası ve ahiret için okumak zarar vermez.",
+  "kendimize": "Okuduğum dua ve virdleri neye bağlıyorum? Dünyevi faydası görülmeyince ibadetimi bırakıyor muyum?",
+  "hayat": "Bugün okuduğum bir duayı yalnız Allah emrettiği için ve O'nun rızası için okumaya niyet etmek bu dersin uygulamasıdır.",
+  "ders": "İbadetin sebebi Allah'ın emri, neticesi O'nun rızasıdır. Dünyevi fayda ancak istenmeden gelen bir meyvedir; sebep yapılırsa ibadeti bozar.",
+  "tefekkurSorusu": "Bugün hangi ibadetimi yalnız Allah rızası için yaptım?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "ibadet",
+   "niyet",
+   "ihlas"
+  ],
+  "kavramlar": [
+   "Ubudiyet",
+   "Emr-i İlâhî",
+   "Rıza",
+   "Vird",
+   "Niyet"
+  ],
+  "kaynaklar": [
+   "Beyyine, 98/5",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre ubudiyet neye bakar?",
+    "secenekler": [
+     "Allah'ın emrine ve rızasına",
+     "Dünyevi faydaya",
+     "İnsanların övgüsüne",
+     "Paraya"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre dünyevi fayda virdin sebebi olursa ne olur?",
+    "secenekler": [
+     "İbadeti kısmen iptal eder",
+     "İbadeti güçlendirir",
+     "Hiçbir şey olmaz",
+     "Sevabı artar"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre istenmeden gelen dünyevi faydalar ibadete aykırı değildir.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre virdi dünyevi fayda için okumak onu daha etkili kılar.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_667",
+  "kategori": "nefis",
+  "baslik": "Haddini Bilmek ve Bir Zerre İhlas",
+  "giris": "Her şey güneşi kendi kabiliyeti kadar yansıtır. Bediüzzaman, On Yedinci Lem'a'nın On Üçüncü Notasının Üçüncü Meselesinde, mertebelerin farklılığını ve ihlasın değerini anlatır. Bir katre su güneşin aksini taşır ama deniz olduğunu iddia edemez. İhlaslı bir zerre amel, ihlassız yığınlardan üstündür. Bu ders, haddini bilmeyi ve ihlasın kıymetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Biz sizi ancak Allah rızası için doyuruyoruz, bir karşılık ve teşekkür beklemiyoruz.”",
+  "risalePerspektifi": "Bediüzzaman mertebeleri bir misalle anlatır: “Nasıl bir zerre camdan, bir katre sudan, bir havuzdan, denizden, kamerden, tâ seyyârelere kadar güneşin cilveleri var.” Ve: “Her birisi kābiliyetine göre güneşin aksini ve misâlini tutuyor ve haddini biliyor.” Küçük olan büyüklük iddia etmez: “Bir katre su, kendi kābiliyetine göre : \" Güneşin bir aksi bende vardır \" der.” Ve: “Fakat , \" Ben de deniz gibi bir aynayım \" diyemez.” Velilerin mertebeleri de böyledir; herkes payını alır ama haddini aşmaz. Ardından ihlasın değerini anlatır: “Bir zerre ihlâslı amel, batmanlarla hâlis olmayan amele müreccahtır.” Sevgi de bu ölçüye tabidir: “Hatta muhabbetin de ihlâs ile bir zerresi, batmanlarla resmî ve ücretli muhabbete tereccüh eder.” Bunun en güzel misali annelerdir: “Vâlideler o sırr-ı şefkat ile, evlâdlarına karşı muhabbetlerine bir mükâfât ve bir rüşvet istemediklerine ve taleb etmediklerine delîl, ruhunu, belki saadet-i uhreviyesini de onlar için fedâ etmeleridir.” Annenin sevgisi karşılık beklemediği için hâlistir ve bu yüzden en güçlü sevgidir. Karşılık bekleyen sevgi ise zayıf ve devamsızdır. Bir katre ihlas, gösteriş için yapılan bir deniz amelden daha kıymetlidir.",
+  "kainattanDelil": "Bir anne, gece boyunca hasta çocuğunun başında bekler; sabah olunca kimseye 'Bütün gece uyumadım' diye söylemez. Onun sevgisinde bir ücret, bir alkış beklentisi yoktur. Bir başkası ise sosyal medyada paylaşmak için büyük bir yardım organize eder; ama alkış gelmeyince hevesi kaçar. Annenin sessiz bir gecesi, gösterişli bir yığın amelden daha ağırdır. Bir katre su da güneşi yansıttığı için değerlidir, deniz olduğunu iddia ettiği için değil.",
+  "hikmet": "Camdan, katreden, havuzdan, denizden, aydan, gezegenlere kadar her şeyde güneşin cilveleri vardır. Her biri kabiliyetine göre güneşin aksini tutar ve haddini bilir. Bir katre su 'Güneşin bir aksi bende var' der ama 'Ben de deniz gibi bir aynayım' diyemez. Bir zerre ihlaslı amel, yığınlarca hâlis olmayan amelden üstündür. İhlaslı bir zerre sevgi, resmî ve ücretli sevgiden üstündür. Anneler evlatlarına sevgilerine bir karşılık istemez; onlar için canlarını feda ederler.",
+  "kendimize": "Kendi payımı tanıyıp haddimi biliyor muyum? Sevgimde ve amellerimde bir karşılık bekliyor muyum?",
+  "hayat": "Bugün kimsenin bilmeyeceği küçük bir iyiliği yalnız Allah rızası için yapmak ve annemin karşılıksız sevgisini hatırlayıp ona dua etmek bu dersin uygulamasıdır.",
+  "ders": "Her şey güneşi kabiliyeti kadar yansıtır ve haddini bilir. Bir zerre ihlaslı amel, yığınlarca ihlassız amelden üstündür.",
+  "tefekkurSorusu": "Bugün hangi amelimi karşılık beklemeden yaptım?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "ihlas",
+   "ene",
+   "anneBaba"
+  ],
+  "kavramlar": [
+   "İhlas",
+   "Had",
+   "Kabiliyet",
+   "Şefkat",
+   "Muhabbet"
+  ],
+  "kaynaklar": [
+   "İnsân, 76/9",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre bir katre su ne diyemez?",
+    "secenekler": [
+     "Ben de deniz gibi bir aynayım",
+     "Güneşin bir aksi bende var",
+     "Ben suyum",
+     "Ben küçüğüm"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre bir zerre ihlaslı amel neye üstündür?",
+    "secenekler": [
+     "Yığınlarca hâlis olmayan amele",
+     "Hiçbir şeye",
+     "Yalnız bir başka zerreye",
+     "Sadece namaza"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre anneler sevgilerine bir karşılık istemez.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre karşılık beklenen sevgi en güçlü ve en kalıcı sevgidir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_668",
+  "kategori": "iman",
+  "baslik": "Nimeti Sebeplere Değil, Allah'a Vermek",
+  "giris": "Nimetler bize çoğu zaman bir sebebin elinden gelir. Bediüzzaman, On Yedinci Lem'a'nın On Üçüncü Notasının Dördüncü Meselesinde, sebeplerin eliyle gelen nimetlerin sebepler hesabına alınmaması gerektiğini anlatır. Bir nimetin yokluğu tek bir şartın yokluğuyla olur, ama varlığı yüzlerce şartın bir araya gelmesine bağlıdır. Bu ders, şükrün doğru adrese gitmesini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Size gelen her nimet Allah'tandır.”",
+  "risalePerspektifi": "Bediüzzaman şöyle başlar: “Esbâb-ı zâhiriye eliyle gelen ni‘metleri, o esbâb hesabına almamak gerektir.” İradesi olmayan sebepler zaten bir vasıtadır: “Eğer o sebeb ihtiyâr sâhibi değilse, meselâ hayvan ve ağaç gibi, doğrudan doğruya o ni‘meti Cenâb-ı Hak hesabına verir.” Sebeplere tapanları aldatan bir yanılgı vardır: “Hem her bir şeyin ademi, bir ni‘metin ma‘dûm olmasına illet olduğundan, tevehhüm eder ki, O şeyin vücûdu dahi, o ni‘metin vücûduna illettir, der.” Oysa durum farklıdır: “Hâlbuki o ni‘metin ademi, bir tek şartın ademiyle olur.” Bir misal verir: “Meselâ, bir bahçeyi sulayan cedvelin deliğini açmayan adam, o bahçenin kurumasına ve o ni‘metlerin ademine sebeb ve illet olur.” Ama bahçenin varlığı ondan değildir: “Fakat o bahçenin ni‘metlerinin vücûdu, o adamın hizmetinden başka, yüzer şerâitin vücûduna tevakkufla beraber, illet-i hakîkiye olan kudret ve irâde-i Rabbâniye ile vücûda gelir.” Bu yüzden şöyle der: “Ve esbâbperestlerin de ne kadar hatâ ettiklerini bil!” İyilik yapan insanın niyeti de bir vesiledir: “Fakat bir insanın sana karşı ihsân niyeti, o ni‘mete mukārin olmuş, fakat illet olmamış.” Bediüzzaman talebelerine de şöyle der: “Ben size teşekkür değil, belki sizi tebrîk ediyorum.” Ve: “Siz de bana minnetdârlığa bedel, duâ ve beni tebrîk ediniz.”",
+  "kainattanDelil": "Bir çiftçi tarlasına su verir ve bol bir hasat alır. Komşusu ona 'Senin sayende bu ürün oldu' der. Çiftçi ise şöyle düşünür: suyu vermeseydim tarla kururdu, doğru; ama toprağı, güneşi, tohumdaki hayatı, yağmuru ve yüzlerce şartı ben vermedim. Bir öğretmenden ders alan öğrenci de öğretmenine minnettar olur; öğretmen ise 'Allah ikimize de bu nimeti birlikte verdi' der. Teşekkür vesileye, asıl şükür nimetin sahibine gider.",
+  "hikmet": "Görünen sebepler eliyle gelen nimetler o sebepler hesabına alınmamalıdır. İradesi olmayan sebepler nimeti doğrudan Allah hesabına verir. Bir şeyin yokluğu bir nimetin yokluğuna sebep olduğundan, onun varlığının da nimete sebep olduğu sanılır; bu bir yanılgıdır. Nimetin yokluğu tek bir şartın yokluğuyla olur; varlığı ise yüzlerce şarta ve Allah'ın kudret ve iradesine bağlıdır. İyilik yapanın niyeti nimete eşlik eder ama onun sebebi değildir.",
+  "kendimize": "Bana gelen nimetleri sebeplere mi veriyorum, yoksa Allah'a mı? İyilik yapanlara teşekkür ederken asıl nimet sahibini unutuyor muyum?",
+  "hayat": "Bugün bana iyilik yapan birine teşekkür ederken içimden 'Bu nimet Allah'tandır' deyip asıl şükrü Rabbime yöneltmek bu dersin uygulamasıdır.",
+  "ders": "Nimetin yokluğu tek bir şartın yokluğuyla olur, varlığı ise yüzlerce şarta ve Allah'ın kudretine bağlıdır. Şükür asıl nimet sahibine gider.",
+  "tefekkurSorusu": "Bugün hangi nimeti asıl sahibine verdim?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "sukur",
+   "tevhid",
+   "hizmet"
+  ],
+  "kavramlar": [
+   "Esbab",
+   "Nimet",
+   "Şükür",
+   "İllet",
+   "Vesile"
+  ],
+  "kaynaklar": [
+   "Nahl, 16/53",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre bir nimetin yokluğu neyle olur?",
+    "secenekler": [
+     "Tek bir şartın yokluğuyla",
+     "Yüzlerce şartın yokluğuyla",
+     "Hiçbir şeyle",
+     "Allah'ın iradesi olmadan"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre iyilik yapanın niyeti nimete göre nedir?",
+    "secenekler": [
+     "Eşlik eder ama sebebi değildir",
+     "Nimetin gerçek sebebidir",
+     "Nimeti engeller",
+     "Hiçbir ilgisi yoktur"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre bahçenin nimetleri yüzlerce şarta ve Allah'ın kudretine bağlıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre sebeplerin eliyle gelen nimetleri sebepler hesabına almak gerekir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_669",
+  "kategori": "risaleler",
+  "baslik": "Üstad Kaynak Değil, Aynadır",
+  "giris": "İnsan kendisine hakikati öğreten kişiye büyük bir sevgi ve bağlılık duyar. Bediüzzaman, On Yedinci Lem'a'nın On Üçüncü Notasının Beşinci Meselesinde, üstad ve mürşidin feyzin kaynağı değil, bir aynası olduğunu anlatır. Bir cemaatin hakkını bir kişiye vermek zulümdür. Bu ders, hizmette vesileye hak ettiği yeri vermeyi ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Sen, sevdiğini doğru yola eriştiremezsin, ama Allah, dilediğini doğru yola eriştirir.”",
+  "risalePerspektifi": "Bediüzzaman bir adalet ölçüsüyle başlar: “Nasıl ki bir cemâatin malı bir adama verilse zulüm olur.” Ve: “Veya cemâate âit vakıfları bir adam zabtetse, zulüm olur.” Toplu bir hizmetin meyvesi de böyledir: “Evet, bir kal‘ayı fetheden bir taburun ganîmetini ve muzafferiyet ve şerefini, binbaşısı alamaz.” Bu ölçüyü üstad ve mürşide uygular: “Evet, üstâd ve mürşid, masdar ve menba‘ telakkî edilmemeli.” Ve: “Belki mazhar ve ma‘kes olduklarını bilmek lâzımdır.” Güneş misali verir: “Meselâ, harâret ve ziyâ sana bir ayna vâsıtasıyla gelir.” Ve: “Senden, güneşe minnetdâr olmaya bedel, aynayı masdar telakkî edip, güneşi unutmak ve aynaya minnetdâr olmak, dîvâneliktir.” Üstadın vazifesi bir vesileliktir: “Cenâb-ı Hak’tan gelen feyze ma‘kes olur, mürîdine aksedilmesine de vesîle olur.” Ve: “Vesîlelikten fazla feyiz noktasında makam verilmemelidir.” Bazen daha ilginç bir durum olur: “Hatta bazen olur ki, masdar telakkî edilen bir üstâd, ne mazhardır, ne masdar!” Mürid, kendi ihlası ve bağlılığıyla başka yoldan aldığı feyzi üstadından gelmiş zanneder. Sonuç olarak: “Onun içindir ki, bazen nâkıs bir şeyhin hâlis bir mürîdi, şeyhinden daha ziyâde kâmil olabilir.” Hizmetin şerefi bir kişinin değil, bütün cemaatindir.",
+  "kainattanDelil": "Bir camide güzel bir vaaz dinleyen cemaat, vaizin elini öpmek için sıraya girer. Vaiz ise kalbinden şöyle der: 'Bu sözler benden değil; ben ancak Kur'an'dan gelen bir nuru aktaran bir aynayım.' Bir ekip olarak yürütülen bir yardım kampanyası başarıya ulaştığında da bütün övgüyü başkana vermek, emeği geçen herkese haksızlık olur. Ayna kıymetlidir, ama ışığın kaynağı güneştir.",
+  "hikmet": "Bir cemaatin malını bir kişiye vermek veya cemaate ait vakfı bir kişinin zapt etmesi zulümdür. Bir kaleyi fetheden taburun şerefini binbaşı tek başına alamaz. Üstad ve mürşid kaynak telakki edilmemeli, ayna ve yansıtıcı olduğu bilinmelidir. Güneşi unutup aynaya minnettar olmak divaneliktir. Üstad Allah'tan gelen feyzin aynası ve vesilesidir; vesilelikten fazla makam verilmemelidir. Bazen kusurlu bir şeyhin hâlis bir müridi şeyhinden daha kâmil olabilir.",
+  "kendimize": "Bana hakikati öğretenlere hak ettiklerinden fazla bir makam veriyor muyum? Ortak bir hizmetin şerefini kendime mal ediyor muyum?",
+  "hayat": "Bugün hocalarıma ve hizmet arkadaşlarıma dua edip öğrendiğim her güzelliğin asıl kaynağının Allah olduğunu hatırlamak bu dersin uygulamasıdır.",
+  "ders": "Üstad feyzin kaynağı değil, aynası ve vesilesidir. Ortak hizmetin şerefi bir kişiye verilmez; asıl minnet güneşe, yani Allah'adır.",
+  "tefekkurSorusu": "Bugün hangi vesileyi aşıp asıl kaynağı hatırladım?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "hizmet",
+   "tevhid",
+   "ihlas"
+  ],
+  "kavramlar": [
+   "Üstad",
+   "Ayna",
+   "Vesile",
+   "Feyz",
+   "Cemaat"
+  ],
+  "kaynaklar": [
+   "Kasas, 28/56",
+   "Bediüzzaman Said Nursî, Lem'alar, On Yedinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "On Yedinci Lem'a'ya göre üstad ve mürşid nasıl telakki edilmelidir?",
+    "secenekler": [
+     "Ayna ve yansıtıcı olarak",
+     "Kaynak olarak",
+     "Hiçbir şey olarak",
+     "Peygamber olarak"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "On Yedinci Lem'a'ya göre güneşi unutup aynaya minnettar olmak nedir?",
+    "secenekler": [
+     "Divaneliktir",
+     "Edeptir",
+     "Vefadır",
+     "Zorunluluktur"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "On Yedinci Lem'a'ya göre bazen kusurlu bir şeyhin hâlis bir müridi şeyhinden daha kâmil olabilir.",
+    "dogru": true
+   },
+   {
+    "ifade": "On Yedinci Lem'a'ya göre bir kaleyi fetheden taburun şerefi yalnız binbaşıya aittir.",
+    "dogru": false
+   }
+  ]
  }
 ]
