@@ -32799,5 +32799,558 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_502",
+  "kategori": "ahiret",
+  "baslik": "Gökler ve Yer Kimin İçin Ağlar?",
+  "giris": "Kur'an-ı Kerîm, helak edilen bir kavim için göklerin ve yerin gözyaşı dökmediğini bildirir. Bediüzzaman, Otuz İkinci Söz'de bu âyetin hem açık hem de zımni manasını açıklar. Bu ders, göklerin ve yerin inkârcılar için ağlamamasının, müminlerin vefatında ise mahzun olmasının sırrını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Gök ve yer, onlar için gözyaşı dökmedi, onlar erteye bırakılmamışlardı.” Bir başka âyette ise şöyle denir: “Yedi gök, yer ve bunlarda bulunanlar O'nu tesbih eder; O'nu hamd ile tesbih etmeyen hiçbir şey yoktur; fakat siz onların tesbihlerini anlamazsınız.”",
+  "risalePerspektifi": "Bediüzzaman, bu âyetin ifade ettiği hakikati şöyle açıklar: “Şöyle ki: Şu âyet mefhûm-u muvâfık ile şöyle ferman ediyor: Ehl-i dalâletin ölmesiyle semâvât ve zemîn onların üstünde ağlamıyorlar.” Zımni manasını da şöyle bildirir: “Ve mefhûm-u muhâlif ile delâlet ediyor ki: Ehl-i îmânın dünyadan gitmesiyle, semâvât ve zemîn onların üstünde ağlıyor.” Ehl-i dalalet için ağlanmamasının sebebi şudur: “Yani ehl-i dalâlet, mâdem semâvât ve arzın vazîfelerini inkâr ediyor.” Ve şöyle der: “Elbette semâvât ve zemîn onlara ağlamak değil, belki onlara binlerle nefrîn, yani bedduâ ederler.” Müminlerin durumu ise farklıdır: “Zîrâ ehl-i îmân ise, çünkü semâvât ve arzın vazîfelerini bilir.” Ve şöyle devam eder: “Ve onların ifade ettikleri ma‘nâları îmân ile anlıyor.” Mümin, onlara bakarak takdir eder: “Ne kadar güzel yapılmışlar, ne kadar güzel hizmet ediyorlar, diyor.” Ve onları Allah hesabına sever: “Cenâb-ı Hakk hesabına onlara ve onlar ayna oldukları esmâya muhabbet ediyor.” Netice olarak şöyle der: “İşte bu sır içindir ki, semâvât ve zemîn ağlar gibi ehl-i îmânın zevâline mahzûn oluyorlar.” Eserdeki anlatımın özetine göre bu, Kur'an'ın iki yolu karşılaştırmasındaki yüce bir hakikattir. Demek ki mümin, kâinatın vazifelerini takdir eden bir dost olduğu için, kâinat da onun gidişine mahzun olur.",
+  "kainattanDelil": "Bir bahçıvan, bahçesindeki çiçekleri sever, onlara özenle bakar ve güzelliklerini takdir eder. O bahçıvan vefat ettiğinde, bahçe adeta yetim kalır. Bahçeyi tahrip eden birinin gidişi ise bahçe için bir kurtuluştur. Kâinat da kendisini takdir eden müminin gidişine mahzun olur.",
+  "hikmet": "Âyet, ehl-i dalaletin ölümüyle göklerin ve yerin ağlamadığını açıkça bildirir; zımnen ise müminlerin ölümüyle ağladıklarını gösterir. Ehl-i dalalet, göklerin ve yerin vazifelerini inkâr ettiği için onlar ona ağlamaz, belki bedduâ eder. Mümin ise onların vazifelerini bilir, manalarını anlar ve onları Allah hesabına sever; bu yüzden gökler ve yer onun gidişine mahzun olur.",
+  "kendimize": "Kâinattaki varlıkların vazifelerini takdir eden bir gözle mi bakıyorum? Gökler ve yer benim gidişime mahzun olacak bir hayat mı yaşıyorum?",
+  "hayat": "Bugün gökyüzüne, ağaçlara veya bir hayvana bakıp “Ne kadar güzel yapılmış, ne kadar güzel hizmet ediyor” diyerek onları Allah hesabına takdir etmek bu dersin uygulamasıdır. Kâinatın tesbihine katılarak Allah'ı anmak da gerekir.",
+  "ders": "Gökler ve yer, vazifelerini inkâr eden ehl-i dalalet için ağlamaz. Mümin ise onların vazifelerini bilir ve onları Allah hesabına sever; bu yüzden gökler ve yer müminin gidişine mahzun olur.",
+  "tefekkurSorusu": "Bugün kâinattaki hangi varlığın hizmetini takdir ettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "olum",
+   "iman",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "Mefhum-u Muvafık",
+   "Mefhum-u Muhalif",
+   "Nefrin",
+   "Vazife",
+   "Mahzun"
+  ],
+  "kaynaklar": [
+   "Duhân, 44/29",
+   "İsrâ, 17/44",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre semavat ve zemin ehl-i dalalete neden ağlamaz?",
+    "secenekler": [
+     "Onların vazifelerini inkâr ettiği için",
+     "Göremedikleri için",
+     "Ağlayamadıkları için",
+     "Hiçbir sebeple"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre ehl-i iman semavat ve arza nasıl bakar?",
+    "secenekler": [
+     "Vazifelerini bilir ve Allah hesabına sever",
+     "Onları inkâr eder",
+     "Onlardan korkar",
+     "Hiç bakmaz"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre âyet, mefhum-u muhalif ile ehl-i imanın ölümünde semavat ve zeminin ağladığını gösterir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre semavat ve zemin ehl-i dalaletin ölümüne mahzun olur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_503",
+  "kategori": "nefis",
+  "baslik": "Mana-yı Harfiyle Sevmek",
+  "giris": "İnsan, yiyecekleri, ailesini, dostlarını ve güzel şeyleri sever; bu sevgi fıtridir ve ihtiyari değildir. O hâlde bu sevgileri nasıl Allah'a yöneltebilir? Bediüzzaman, Otuz İkinci Söz'de bu soruya cevap verir ve sevginin yönünün nasıl değiştirilebileceğini anlatır. Bu ders, sevdiklerimizi Allah hesabına ve mana-yı harfiyle sevmenin ne demek olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey İnananlar! Sizi rızıklandırdığımızın temizlerinden yiyin; yalnız Allah'a kulluk ediyorsanız, O'na şükredin.” Bir başka âyette ise şöyle denir: “yiyin için fakat israf etmeyin, çünkü Allah müsrifleri sevmez.”",
+  "risalePerspektifi": "Bediüzzaman, sorulan suali şöyle aktarır: “[ Mühim Bir Suâl ] Diyorsunuz ki: Muhabbet ihtiyârî değil.” Ve soruyu tamamlar: “Nasıl bütün bu muhabbetleri Cenâb-ı Hakk’ın zât ve sıfât ve esmâsına verebilirim?” Cevabında muhabbetin yönünün değişebileceğini söyler: “Fakat ihtiyâr ile muhabbetin yüzü bir mahbûbdan diğer bir mahbûba dönebilir.” Ardından şöyle der: “[ İkinci Nükte ] Ta‘dâd ettiğin sevdiklerini sevme demiyoruz.” Ve devam eder: “belki Onları Cenâb-ı Hakk’ın hesabına ve onun muhabbeti nâmına sev deriz.” Yiyecekler için bir misal verir: “Meselâ, lezîz taâmları, güzel meyveleri Cenâb-ı Hakk’ın ihsânı ve o Rahmân-ı Rahîm’in in‘âmı cihetinde sevmek, Rahmân ve Mün‘im isimlerini sevmektir.” Bu sevginin alameti de şudur: “Şu muhabbet, yalnız nefis hesabına olmadığını ve Rahmân nâmına olduğunu gösteren, meşrû‘ dâiresinde kanâatkârâne kazanmak ve mütefekkirâne, müteşekkirâne yemektir.” Ve bütün bunları şöyle özetler: “[ Elhâsıl ] Dünyayı ve ondaki mahlûkātı ma‘nâ-yı harfiyle sev, Ma‘nâ-yı ismiyle sevme.” Bunun nasıl olacağını da şöyle anlatır: “Ne kadar güzel yapılmış de, Ne kadar güzeldir, deme.” Eserdeki anlatımın özetine göre, bu şekilde sevilen her şey elemsiz bir lezzet verir. Demek ki sevgiyi bırakmak değil, onu yaratana bağlamak gerekir.",
+  "kainattanDelil": "Bir pencereye bakan insan, camın kendisine değil, ardındaki manzaraya bakar. Cam, manzarayı göstermek için oradadır. Mana-yı harfiyle sevmek de böyledir; sevdiğimiz şeyde onu yaratanın sanatını ve ikramını görmektir.",
+  "hikmet": "Muhabbet ihtiyari olmasa da, irade ile bir sevgiliden diğerine çevrilebilir. Sevdiklerimizi sevmeyi bırakmamız istenmez; onları Allah hesabına ve O'nun muhabbeti namına sevmemiz istenir. Lezzetli yiyecekleri Allah'ın ihsanı olarak sevmek, Rahmân ve Mün'im isimlerini sevmektir. Dünyayı ve içindekileri mana-yı harfiyle sevmeli; “Ne kadar güzeldir” değil, “Ne kadar güzel yapılmış” demelidir.",
+  "kendimize": "Sevdiğim şeylere bakarken onları yaratanı mı, yoksa yalnız kendilerini mi görüyorum? Yemek yerken nefsim için mi, yoksa Rahmân'ın ikramı olarak mı yiyorum?",
+  "hayat": "Bugün sevdiğimiz bir yemeği yerken veya güzel bir şeye bakarken “Ne kadar güzel yapılmış” diyerek onu yaratanı anmak bu dersin uygulamasıdır. Helal dairesinde kanaatkârâne kazanmak ve şükrederek yemek de gerekir.",
+  "ders": "Muhabbetin yönü irade ile değiştirilebilir. Sevdiklerimizi Allah hesabına sevmeli, dünyayı mana-yı harfiyle sevmeliyiz. “Ne kadar güzeldir” değil, “Ne kadar güzel yapılmış” demelidir.",
+  "tefekkurSorusu": "Bugün hangi sevdiğim şeyde onu yaratanı gördüm?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "ihlas",
+   "sukur",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Mana-yı Harfi",
+   "Mana-yı İsmi",
+   "Muhabbet",
+   "Mün'im",
+   "Kanaat"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/172",
+   "A'râf, 7/31",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre dünya ve mahlukat nasıl sevilmelidir?",
+    "secenekler": [
+     "Mana-yı harfiyle",
+     "Mana-yı ismiyle",
+     "Hiç sevilmemeli",
+     "Sadece nefis için"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre lezzetli taamları Allah'ın ihsanı cihetinde sevmek neyi sevmektir?",
+    "secenekler": [
+     "Rahmân ve Mün'im isimlerini",
+     "Sadece yemeği",
+     "Nefsi",
+     "Dünyayı"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre ihtiyar ile muhabbetin yüzü bir mahbubdan diğerine dönebilir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre insanın sevdiklerini sevmeyi tamamen bırakması gerekir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_504",
+  "kategori": "nefis",
+  "baslik": "Anne Babayı Allah İçin Sevmenin Alameti",
+  "giris": "Anne ve babayı sevmek fıtri bir duygudur. Fakat bu sevginin Allah için olup olmadığını gösteren bir alamet vardır. Bediüzzaman, Otuz İkinci Söz'de anne babaya karşı muhabbetin ölçüsünü ve onların hakkının Kur'an'daki önemini anlatır. Bu ders, anne babaya hürmet ve şefkatin ihtiyarlıklarında nasıl artması gerektiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Eğer ikisinden biri veya her ikisi, senin yanında iken ihtiyarlayacak olursa, onlara karşı \"Öf\" bile demeyesin, onları azarlamayasın. İkisine de hep tatlı söz söyleyesin.” Peygamber Efendimiz de şöyle buyurur: “Rabbin hoşnutluğu anne babanın hoşnutluğuna bağlıdır. Rabbin öfkesi ise, anne babanın öfkesine bağlıdır.”",
+  "risalePerspektifi": "Bediüzzaman, anne babaya muhabbetin Allah için olduğunun alametini şöyle bildirir: “O muhabbet ve hürmet ve şefkat, lillâh için olduğuna alâmeti şudur ki: onlar ihtiyâr oldukları ve sana hiç bir fâideleri kalmadığı ve seni zahmet ve meşakkate attıkları zaman, daha ziyâde muhabbet ve hürmet ve şefkat etmektir .” Eserdeki anlatımın özetine göre, Kur'an'ın öf bile demeyi yasaklayan âyeti, evladı beş mertebe hürmet ve şefkate davet eder ve bu, anne baba haklarının ne kadar önemli olduğunu gösterir. Evlat ise babasına karşı hak iddia edemez: “Ona mukābil veled dahi pedere karşı hak da‘vâ edemez.” Bu muhabbetin dünyadaki neticesini de şöyle anlatır: “Peder ve vâlideye karşı muhabbetin Cenâb-ı Hakk hesabına olduğu için hem bir ibâdet, hem de onlar ihtiyârlandıkça hürmet ve muhabbeti ziyâdeleştirirsin.” Bu muhabbetle hareket eden şöyle yapar: “En âlî bir his ile, en merdâne bir himmet ile onların tûl-ü ömrünü ciddî arzu edip bekālarına duâ etmek.” Ve şöyle devam eder: “tâ onların yüzünden daha ziyâde sevâb kazanayım diye samîmî hürmetle onların elini öpmek, ulvî bir lezzet-i rûhânî almaktır.” Bunun zıddı ise şöyledir: “ve en alçak bir his ile vücûdlarını istiskāl etmek, sebeb-i hayatın olan o muhterem zâtların mevtlerini arzu etmek gibi vahşi ve kederli ve rûhânî bir elemdir.” Demek ki anne babaya muhabbetin Allah için olduğunu, onların en zayıf zamanlarında gösterilen hürmet ispat eder.",
+  "kainattanDelil": "Bir ağaç meyve verirken herkes ona ilgi gösterir; meyvesi azaldığında ise çoğu kişi onu unutur. Fakat o ağacın gölgesinde büyümüş olan, onun yaşlandığında daha çok bakıma muhtaç olduğunu bilir. Anne baba da yaşlandıkça daha çok hürmete layık olur.",
+  "hikmet": "Anne babaya muhabbetin Allah için olduğunun alameti, onlar yaşlanıp faydaları kalmadığında ve evladı zahmete soktuklarında daha çok muhabbet, hürmet ve şefkat göstermektir. Evlat babasına karşı hak iddia edemez; aralarında fıtraten bir çekişme sebebi yoktur. Onların uzun ömrünü istemek ve ellerini öpmek ruhani bir lezzettir; onlardan bıkmak ise vahşi bir elemdir.",
+  "kendimize": "Anne ve babama karşı hürmetim, onlar yaşlandıkça artıyor mu? Onlara olan muhabbetim Allah için mi, yoksa onlardan gördüğüm fayda için mi?",
+  "hayat": "Bugün anne ve babamızı arayıp hâllerini sormak, ellerini öpmek veya onlara dua etmek bu dersin uygulamasıdır. Vefat etmişlerse onlara dua etmek gerekir.",
+  "ders": "Anne babaya muhabbetin Allah için olduğunun alameti, onlar yaşlandıkça hürmet ve şefkati artırmaktır. Onların uzun ömrüne dua etmek ve ellerini öpmek ruhani bir lezzettir.",
+  "tefekkurSorusu": "Bugün anne ve babam için ne yaptım?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "anneBaba",
+   "ihlas",
+   "aile"
+  ],
+  "kavramlar": [
+   "Lillah",
+   "Valideyn",
+   "Hürmet",
+   "İstiskal",
+   "Tul-ü Ömür"
+  ],
+  "kaynaklar": [
+   "İsrâ, 17/23",
+   "Tirmizî, Birr, 3",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre anne babaya muhabbetin lillah için olduğunun alameti nedir?",
+    "secenekler": [
+     "İhtiyarlıklarında daha ziyade muhabbet ve hürmet etmek",
+     "Onlardan fayda beklemek",
+     "Onları unutmak",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre anne babanın elini öpmek nasıl bir lezzettir?",
+    "secenekler": [
+     "Ulvi bir lezzet-i ruhani",
+     "Bir angarya",
+     "Faydasız bir şey",
+     "Elemli bir iş"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre veled pedere karşı hak dava edemez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre anne babanın ihtiyarlığında hürmet azalabilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_505",
+  "kategori": "nefis",
+  "baslik": "Evlat ve Eş: Allah'ın Hediyeleri",
+  "giris": "Evlatlar ve eş, insanın hayatındaki en kıymetli nimetler arasındadır. Bu nimetleri nasıl sevmek gerektiği ve onları kaybettiğimizde nasıl davranmamız gerektiği önemli bir sorudur. Bediüzzaman, Otuz İkinci Söz'de evlatları ve hayat arkadaşını Allah'ın hediyeleri olarak sevmenin ölçüsünü anlatır. Bu ders, aile fertlerini sevmenin doğru yolunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “İçinizden, kendileriyle huzura kavuşacağınız eşler yaratıp; aranızda muhabbet ve rahmet var etmesi, O'nun varlığının belgelerindendir.” Bir başka âyette ise şöyle denir: “Rabbimiz! Bize eşlerimizden ve çocuklarımızdan gözümüzün aydınlığı olacak insanlar ihsan et”",
+  "risalePerspektifi": "Bediüzzaman, evlat sevgisinin ölçüsünü şöyle anlatır: “Ve evlâdlarını, o Zât-ı Rahîm-i Kerîm’in hediyeleri olduğu için kemâl-i şefkat ve merhamet ile sevmek ve muhâfaza etmek, yine Hakk’a âittir.” Bu sevginin Allah hesabına olduğunun alameti de şudur: “Ve o muhabbet ise, Cenâb-ı Hakk’ın hesabına olduğunu gösteren alâmet ise, vefatlarında sabır ile şükürdür.” Eserdeki anlatımın özetine göre, böyle bir kişi evladı vefat ettiğinde şöyle düşünür: “Hâlikımın benim nezâretime verdiği sevimli bir mahlûku idi.” Ve şöyle der: “Benim o memlûkte bir zâhirî hissem varsa, hakîkî bin hisse onun Hâlik’ına âittir.” Hayat arkadaşı için ise şöyle tavsiye eder: “Hem refîka-i hayatını rahmet-i İlâhiyenin mûnis, latîf bir hediyesi olduğu cihetiyle sev ve muhabbet et.” Fakat şöyle uyarır: “Fakat çabuk bozulan hüsn-ü sûretine muhabbetini bağlama.” Asıl güzellik başkadır: “Ve en kıymetdâr ve en şirin cemâli ise, ulvî, ciddî, samîmî, nûrânî şefkatidir.” Ve bu güzelliğin kalıcılığını anlatır: “Şu cemâl-i şefkat ve hüsn-ü sîret âhir hayatına kadar devam eder, ziyâdeleşir.” Aksi hâlde şöyle olur: “Yoksa hüsn-ü sûretin zevâliyle en muhtâç olduğu bir zamanda bîçâre hakkını kaybeder.” Demek ki aile fertlerini Allah'ın hediyesi olarak sevmek, hem onların hakkını korur hem de ayrılık acısını hafifletir.",
+  "kainattanDelil": "Bir emanetçi, kendisine bırakılan değerli bir eşyayı özenle korur. Sahibi gelip emanetini geri istediğinde, onu üzülerek ama teslimiyetle verir; çünkü asıl sahibinin o olduğunu bilir. Evlatlar da Allah'ın bize emanet ettiği hediyelerdir.",
+  "hikmet": "Evlatları, Allah'ın hediyeleri olarak tam bir şefkatle sevmek ve korumak Hakk'a aittir. Bu sevginin alameti, onların vefatında sabır ve şükürdür; çünkü onlar Allah'ın nezaretimize verdiği sevimli mahluklardır. Hayat arkadaşı da rahmetin bir hediyesi olarak sevilmeli; muhabbet çabuk bozulan dış güzelliğe değil, ömür boyu artan şefkat ve güzel ahlaka bağlanmalıdır.",
+  "kendimize": "Evlatlarımı ve eşimi Allah'ın bana emanet ettiği hediyeler olarak mı görüyorum? Eşime olan sevgim dış güzelliğe mi, yoksa ahlakına ve şefkatine mi bağlı?",
+  "hayat": "Bugün eşimize veya evlatlarımıza onların Allah'ın bir hediyesi olduğunu hatırlayarak şefkatle davranmak ve onlar için dua etmek bu dersin uygulamasıdır. Bir kayıp yaşadıysak, sabır ve şükürle onu Allah'a havale etmek gerekir.",
+  "ders": "Evlatlar Allah'ın hediyeleridir; onların vefatında sabır ve şükür, sevginin Allah için olduğunu gösterir. Hayat arkadaşına muhabbet, geçici güzelliğe değil, ömür boyu artan şefkat ve ahlaka bağlanmalıdır.",
+  "tefekkurSorusu": "Bugün ailemden kime Allah'ın hediyesi olarak davrandım?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "aile",
+   "rahmet",
+   "musibet"
+  ],
+  "kavramlar": [
+   "Hediye",
+   "Nezaret",
+   "Refika-i Hayat",
+   "Hüsn-ü Suret",
+   "Hüsn-ü Siret"
+  ],
+  "kaynaklar": [
+   "Rûm, 30/21",
+   "Furkân, 25/74",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre evlada muhabbetin Allah hesabına olduğunun alameti nedir?",
+    "secenekler": [
+     "Vefatlarında sabır ile şükür",
+     "Onları hiç sevmemek",
+     "Onlardan fayda beklemek",
+     "İsyan etmek"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre kadının en kıymetli cemali nedir?",
+    "secenekler": [
+     "Ulvi, ciddi, samimi, nurani şefkati",
+     "Sadece dış güzelliği",
+     "Serveti",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre cemal-i şefkat ve hüsn-ü siret ahir hayata kadar devam eder ve ziyadeleşir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre muhabbet, çabuk bozulan hüsn-ü surete bağlanmalıdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_506",
+  "kategori": "nefis",
+  "baslik": "Padişahın Elması: İki Türlü Sevgi",
+  "giris": "Bir hediyeyi iki türlü sevmek mümkündür: ya sadece hediyenin kendisini, ya da onu verenin iltifatını. Bediüzzaman, Otuz İkinci Söz'ün bir hâşiyesinde bir padişahın iki aşiret reisine verdiği elma hikâyesiyle bu farkı anlatır. Bu ders, nimetleri nefsani bir sevgiyle mi yoksa Allah'ın iltifatı olarak mı sevdiğimizi ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey İnananlar! Sizi rızıklandırdığımızın temizlerinden yiyin; yalnız Allah'a kulluk ediyorsanız, O'na şükredin.” Bir başka âyette ise şöyle denir: “Kendisinden isteyebileceğiniz her şeyi size vermiştir. Allah'ın nimetini sayacak olsanız bitiremezsiniz.”",
+  "risalePerspektifi": "Bediüzzaman, bu farkı bir hikâyeyle anlatır: “[ Hâşiye ] Bir zaman iki aşîret reîsi bir padişahın huzûruna girmişler.” Eserdeki anlatımın özetine göre padişah her ikisine birer elma verir. Birincisi elmayı hemen yer: “Belki huzûrunda o elmayı ağzına atıp yiyen adam, padişahı değil, elmayı sever.” Bu sevginin neticesi de şöyledir: “Bazen olur ki padişah, o nefisperverâne olan muhabbeti beğenmez.” Ve şöyle der: “Elmayı yedikten sonra o lezzet dahi gider, bir teessüf kalır.” İkinci reisin sevgisi ise farklıdır: “İkinci muhabbet ise, elma içinde olan ve elma ile gösterilen iltifâtât-ı şâhânedir.” O, elmayı başına koyar: “Güyâ o elma, iltifât-ı şâhânenin numûnesi ve mücessemidir diye başına koyan adam, padişahı sevdiğini izhâr eder.” Bu meyvenin lezzeti de başkadır: “Hem iltifâtın gılâfı olan o meyvede öyle bir lezzet var ki, bin elma lezzetinin fevkındedir.” Bu hikâyeyi nimetlere uygular: “Aynen bunun gibi bütün ni‘metlere ve meyvelere, eğer onların lezzetleri için muhabbet edilse, yalnız maddî lezzetleriyle gāfilâne telezzüz etse, o muhabbet nefsânîdir.” Doğru sevgi ise şöyledir: “Eğer Cenâb-ı Hakk’ın iltifâtât-ı rahmeti ve ihsânâtının meyveleri cihetiyle sevse ve o ihsân veiltifâtâtın derece-i lütuflarını takdîr etmek sûretinde kemâl-i iştihâ ile lezzet alsa, hem ma‘nevî bir şükür, hem elemsiz bir lezzettir.” Demek ki nimeti verenin iltifatını görmek, lezzeti bin kat artırır.",
+  "kainattanDelil": "Bir annenin hazırladığı yemek, bir lokantadakinden daha sade olabilir; fakat çocuk onu yerken annesinin sevgisini de tadar. Bu yüzden annenin yemeği bin lokanta yemeğinden daha lezzetli gelir. Nimetlerde Allah'ın iltifatını görmek de lezzeti böyle artırır.",
+  "hikmet": "İki aşiret reisinden biri padişahın verdiği elmayı hemen yer; o, padişahı değil elmayı sever ve lezzet gidince geriye bir teessüf kalır. Diğeri ise elmayı padişahın iltifatının bir numunesi olarak başına koyar; bu elmada bin elmanın lezzetinden üstün bir lezzet vardır. Nimetleri sadece maddi lezzetleri için sevmek nefsanidir; Allah'ın iltifatı olarak sevmek ise hem şükür hem elemsiz bir lezzettir.",
+  "kendimize": "Nimetleri yerken sadece lezzetlerine mi odaklanıyorum, yoksa onları bana veren Rabbimin iltifatını da görüyor muyum?",
+  "hayat": "Bugün bir nimeti yemeden önce “Bismillah” deyip onun Allah'ın bir iltifatı olduğunu düşünmek, yedikten sonra da “Elhamdülillah” diyerek şükretmek bu dersin uygulamasıdır.",
+  "ders": "Nimeti sadece lezzeti için sevmek nefsanidir ve lezzet gidince teessüf kalır. Nimeti Allah'ın iltifatı olarak sevmek ise hem manevi bir şükür hem de bin kat üstün, elemsiz bir lezzettir.",
+  "tefekkurSorusu": "Bugün hangi nimette Allah'ın iltifatını hissettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "sukur",
+   "marifet",
+   "ihlas"
+  ],
+  "kavramlar": [
+   "İltifat",
+   "Nefisperverane",
+   "Teessüf",
+   "Gılaf",
+   "Telezzüz"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/172",
+   "İbrâhîm, 14/34",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf, Hâşiye"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre elmayı hemen yiyen reis neyi sever?",
+    "secenekler": [
+     "Padişahı değil, elmayı",
+     "Padişahı",
+     "İkisini de",
+     "Hiçbirini"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre iltifatın gılafı olan meyvedeki lezzet nasıldır?",
+    "secenekler": [
+     "Bin elma lezzetinin fevkinde",
+     "Normal bir elma kadar",
+     "Daha az",
+     "Hiç lezzet yok"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre nimetleri Allah'ın iltifatı cihetiyle sevmek hem manevi bir şükür hem elemsiz bir lezzettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre nimetleri sadece maddi lezzetleri için sevmek en yüksek muhabbettir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_507",
+  "kategori": "iman",
+  "baslik": "İnsan Bin Bir İsme Muhtaçtır",
+  "giris": "İnsan, sevdiklerinin ihtiyaçlarını karşılayamadığında ve onları kaybettiğinde derin bir acizlik hisseder. İşte o anda bazı ilâhî isimler, kalbe en tatlı bir teselli olur. Bediüzzaman, Otuz İkinci Söz'de insanın fıtratı gereği bin bir isme muhtaç olduğunu anlatır. Bu ders, esmâya muhabbetin mertebelerini ve insanın ihtiyaçları ile isimler arasındaki bağı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey insanlar! Siz Allah'a muhtaçsınız, Allah ise müstağnidir, övülmeğe layık olandır.” Bir başka âyette ise şöyle denir: “En güzel isimler Allah'ındır, O'na o isimlerle dua edin”",
+  "risalePerspektifi": "Bediüzzaman, esmâya muhabbetin farklı tabakaları olduğunu söyler: “[ Üçüncü Nükte ] Cenâb-ı Hakk’ın esmâsına karşı olan muhabbetin tabakātı var.” Bu tabakaları sayar: “Bazen esmâyı kemâlât-ı İlâhiyenin ünvânları olduğu cihetle sever.” Ve şöyle ekler: “Bazen insan câmiiyet-i mâhiyet cihetiyle hadsiz ihtiyâcât noktasında esmâya muhtâç ve müştâk olur.” Bir misal verir: “Meselâ sen bütün şefkat ettiğin akraba ve fukarâ ve zayıf ve muhtâç mahlûkāta karşı, âcizâne istimdâd ihtiyâcını hissettiğin hâlde..” Eserdeki anlatımın özetine göre, böyle bir anda onların ihtiyaçlarını karşılayan bir Zât'ın varlığı kalbe büyük bir ferahlık verir: “o zâtın in‘âm edici ünvânı ve kerîm ismi ne kadar senin hoşuna gider, ne kadar o zâtı o ünvân ile seversin.” Sevdiklerin ölümünde ise başka isimler teselli verir: “Bâkî, Kerîm, Muhyî ve Muhsin ünvanlarına ne kadar rûhun muhtâç olduğunu dikkat etsen anlarsın.” Bu ihtiyacın sebebi de şudur: “İşte insanın mâhiyeti ulviye ve fıtratı câmia olduğundan, binler envâ‘-ı hâcât ile bin bir esmâ-yı İlâhiyeye, her bir ismin çok mertebelerine fıtraten muhtâçtır.” Ve şöyle devam eder: “Rûhun tekemmülâtına göre merâtib-i muhabbet, merâtib-i esmâya göre inkişâf eder.” Demek ki her ihtiyaç, insanı bir ilâhî isme yöneltir ve o ismi sevdirir; bütün isimlere muhabbet de en sonunda Zât-ı Zülcelâl'e muhabbete döner.",
+  "kainattanDelil": "Bir çocuk, karnı acıktığında annesinin yemek yapan elini, düştüğünde onu kaldıran kollarını, korktuğunda ise sığındığı kucağını sever. Her ihtiyaç, annesinin ayrı bir yönünü sevdirir. İnsan da her ihtiyacında Allah'ın ayrı bir ismine muhtaç olur ve o ismi sever.",
+  "hikmet": "Allah'ın isimlerine muhabbetin tabakaları vardır: bazen eserler vasıtasıyla, bazen kemalatın unvanları olduğu için, bazen de insanın sonsuz ihtiyaçları sebebiyle sevilir. Şefkat ettiğimiz muhtaçlara yardım edemediğimizde Kerîm ismi, sevdiklerimizi kaybettiğimizde Bâkî, Vâris ve Muhyî isimleri kalbe en tatlı gelir. İnsanın fıtratı camia olduğundan bin bir isme muhtaçtır.",
+  "kendimize": "Hangi ihtiyacım beni hangi ilâhî isme yöneltiyor? Dua ederken ihtiyacıma uygun isimle Allah'a yöneliyor muyum?",
+  "hayat": "Bugün bir ihtiyacımızı düşünüp ona uygun bir ilâhî isimle dua etmek bu dersin uygulamasıdır: rızık için Rezzâk, şifa için Şâfî, af için Gafûr. Sevdiklerimizin ihtiyaçlarını da Kerîm olan Rabbimize havale etmek gerekir.",
+  "ders": "Esmâya muhabbetin tabakaları vardır. İnsanın fıtratı camia olduğundan sonsuz ihtiyaçlarıyla bin bir isme muhtaçtır. Her ihtiyaç bir ismi sevdirir; bütün isimlere muhabbet de Zât'a muhabbete döner.",
+  "tefekkurSorusu": "Bugün hangi ihtiyacımla hangi ilâhî isme yöneldim?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "esma",
+   "dua",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Tabakat",
+   "Camiiyet",
+   "İstimdad",
+   "Hacat",
+   "İnkişaf"
+  ],
+  "kaynaklar": [
+   "Fâtır, 35/15",
+   "A'râf, 7/180",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre insan neden bin bir esmaya muhtaçtır?",
+    "secenekler": [
+     "Mahiyeti ulviye ve fıtratı camia olduğu için",
+     "Zayıf olduğu için değil",
+     "Tesadüfen",
+     "Hiç muhtaç değildir"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre merâtib-i muhabbet neye göre inkişaf eder?",
+    "secenekler": [
+     "Ruhun tekemmülatına göre",
+     "Servete göre",
+     "Yaşa göre",
+     "Hiçbir şeye"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Cenab-ı Hakk'ın esmasına karşı muhabbetin tabakatı vardır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre insan sadece birkaç ilâhî isme muhtaçtır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_508",
+  "kategori": "kainat",
+  "baslik": "Baharın Dört Yüz Bin Milletlik Ordusu",
+  "giris": "Bir orduda farklı milletlerden askerler bulunsa, her birine ayrı elbise, ayrı yiyecek ve ayrı silah vermek çok zor olur. Bediüzzaman, Otuz İkinci Söz'de bu temsili kullanarak baharda yeryüzündeki bitki ve hayvan ordusuna dikkat çeker. Bu ders, bu muazzam ordunun hiçbirini şaşırmadan idare edilmesindeki adalet, hikmet ve rahmeti ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Yeryüzünde yaşayan bütün canlıların rızkı ancak Allah'a aittir.” Bir başka âyette ise şöyle denir: “Nice canlılar vardır ki, rızıklarını kendileri elde edemezler. Sizin de onların da rızkını Allah verir. O, işitir ve bilir.”",
+  "risalePerspektifi": "Bediüzzaman, bu temsili şöyle başlatır: “Hikmet ve adl içindeki Rahmânü’r-Rahîm ve Hakk ismini a‘zamî bir dâirede görmek istersen, şu temsîle bak.” Eserdeki anlatımın özetine göre bir orduda dört yüz farklı taife bulunur; her birinin beğendiği elbise, sevdiği yiyecek, kullandığı silah ve ilacı ayrıdır. Üstelik bu taifeler ayrı bölüklere ayrılmamış, birbirine karışıktır. Normalde bu imkânsızdır: “Çünkü bir taburda on milletten efrâd bulunsa, onları ayrı giydirmek ve techîz etmek çok müşkil olduğundan, bilmecbûriye ne cinsten olursa olsun, bir tarzda techîz edilir.” Ardından bahara bakmayı tavsiye eder: “İşte öyle de, Cenâb-ı Hakk’ın adl ve hikmet içindeki ism-i Hakk ve Rahmânü’r-Rahîm’in cilvesini görmek istersen, bahar mevsiminde zemînin yüzünde çadırları kurulmuş muhteşem dört yüz bin milletten mürekkeb nebâtât ve hayvanât ordusuna bak ki, bütün o milletler, o tâifeler birbiri içinde oldukları hâlde..” Bu ordu kusursuz idare edilir: “Nasıl hiç birini şaşırmayarak, unutmayarak, iltibâs etmeyerek, terbiye ve tedbîr ve idare eder.” Ve şöyle sorar: “İşte böyle hayret verici muhît bir intizâm ve mîzân ile yapılan bir işe başkalarının parmakları karışabilir mi?” Cevabı da açıktır: “Vâhid-i Ehad ve Hakîm-i Mutlak ve Kādir-i Küll-i Şey’den başka bu vaz‘iyete, bu tedbîre, bu rubûbiyete, bu tedvîre hangi şey elini uzatabilir?” Demek ki baharın her köşesi, Allah'ın adalet, hikmet ve rahmetinin büyük bir sergisidir.",
+  "kainattanDelil": "Bir okulda yüz öğrencinin her birine ayrı ders programı, ayrı yemek ve ayrı kıyafet hazırlamak bile çok zordur. Baharda ise milyonlarca türün her birine ayrı rızık verilir. Bu, ancak sonsuz ilim ve kudret sahibinin işidir.",
+  "hikmet": "Bir orduda farklı milletlerden askerleri ayrı ayrı donatmak çok zordur. Oysa baharda yeryüzünde dört yüz bin milletten oluşan bitki ve hayvan ordusu, birbirine karışık olduğu hâlde, her birinin elbisesi, rızkı, silahı ve yaşayış tarzı ayrı ayrı verilerek, hiçbiri şaşırılmadan ve unutulmadan idare edilir. Bu işe Vâhid-i Ehad'den başkası el uzatamaz.",
+  "kendimize": "Baharda yeryüzündeki canlıların her birine ayrı ayrı rızık verildiğini düşündüğümde, kendi rızkım için endişelenmeye gerek olduğunu düşünüyor muyum?",
+  "hayat": "Bugün çevremizdeki farklı bitkileri ve hayvanları gözlemleyerek her birine nasıl ayrı bir rızık ve korunma imkânı verildiğini düşünmek bu dersin uygulamasıdır.",
+  "ders": "Baharda yeryüzündeki dört yüz bin milletlik bitki ve hayvan ordusu, karışık olduğu hâlde, her birine ayrı rızık, elbise ve silah verilerek şaşırılmadan idare edilir. Bu, Allah'ın adalet, hikmet ve rahmetinin cilvesidir.",
+  "tefekkurSorusu": "Bugün hangi canlıya verilen rızıkta Allah'ın rahmetini gördüm?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "rahmet",
+   "adaletHikmet",
+   "tevhid"
+  ],
+  "kavramlar": [
+   "Taife",
+   "Techiz",
+   "İltibas",
+   "Tedbir",
+   "Tedvir"
+  ],
+  "kaynaklar": [
+   "Hûd, 11/6",
+   "Ankebût, 29/60",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre baharda yeryüzündeki ordu kaç milletten mürekkeptir?",
+    "secenekler": [
+     "Dört yüz bin",
+     "On",
+     "Yüz",
+     "Bir"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bu ordu nasıl idare edilir?",
+    "secenekler": [
+     "Hiçbirini şaşırmayarak, unutmayarak, iltibas etmeyerek",
+     "Rastgele",
+     "Bazıları unutularak",
+     "Hiç idare edilmez"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre bahar ordusu birbiri içinde karışık olduğu hâlde ayrı ayrı idare edilir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre bahar ordusunun idaresine başkalarının parmakları karışabilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_509",
+  "kategori": "nefis",
+  "baslik": "Dostları, Velileri ve Gençliği Allah İçin Sevmek",
+  "giris": "İnsan dostlarını sever, büyük insanlara hayranlık duyar ve gençliğinin güzelliğine bağlanır. Fakat bu sevgilerin hepsi bir gün ayrılık ve kayıpla sınanır. Bediüzzaman, Otuz İkinci Söz'de bu sevgiler Allah için olduğunda dünyada nasıl güzel neticeler verdiğini anlatır. Bu ders, dostluk, peygamber ve veli sevgisi ile gençlik muhabbetinin doğru yolunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “O gün Allah'a karşı gelmekten sakınanlar dışında, dost olanlar birbirine düşman olurlar.” Bir başka âyette ise şöyle denir: “işte onlar Allah'ın nimetine eriştirdiği peygamberlerle, dosdoğru olanlar, şehidler ve iyilerle beraberdirler. Onlar ne iyi arkadaştırlar!” Peygamber Efendimiz de şöyle buyurur: “Müslüman, Müslüman'ın kardeşidir.”",
+  "risalePerspektifi": "Bediüzzaman, Allah için olan dostluğun neticesini şöyle anlatır: “Ahbâblara muhabbetin ise, mâdem Allâh içindir, o ahbâbların firâkları, hatta ölümleri, sohbetinize ve uhuvvetinize mâni‘ olmadığı için, o ma‘nevî muhabbet ve rûhânî irtibâttan istifâde edersin.” Aksi durumda ise şöyle olur: “Eğer Allâh için olmazsa, bir günlük mülâkāt lezzeti yüz günlük firâk elemini netice verir.” Peygamberlere ve velilere muhabbetin neticesini de anlatır: “Enbiyâ ve evliyâya muhabbetin ise, ehl-i gaflete karanlıklı bir vahşetgâh görünen âlem-i berzah o nûrânîlerin vücûdlarıyla tenevvür etmiş menzilgâhları sûretinde sana göründüğü için, o âleme gitmeye tevahhuş, tedehhüş değil, belki bilakis temâyül ve iştiyâk hissini verir.” Gençlik sevgisi için ise şöyle der: “Öyle ise o gençlikte kazandığın ibâdetler, o fânî gençliğin bâkî meyveleridir.” Ve şöyle devam eder: “Sen ihtiyârlandıkça gençliğin iyilikleri olan bâkî meyvelerini elde ettiğin hâlde, gençliğin zararlarından, taşkınlıklarından kurtulursun.” Aksi hâlde ise şöyle olur: “Ehl-i gaflet gibi beş on senelik bir gençlik lezzetine mukābil, elli senede Eyvâh gençliğim gitti, diye teessüf edip gençliğe ağlamayacaksın.” Demek ki Allah için sevilen her şey, ayrılıkla bitmez; bâkî bir meyve olarak kalır.",
+  "kainattanDelil": "İki dost, aralarındaki sevgiyi Allah'a bağladıklarında, biri uzak bir şehre taşınsa veya vefat etse bile dualarıyla birbirlerine bağlı kalırlar. Gençliğini ibadetle geçiren bir yaşlı da geçmişe ağlamaz; çünkü o yıllar, sevabıyla kendisine kalmıştır.",
+  "hikmet": "Allah için olan dostlukta ayrılık ve ölüm, manevi bağa engel olmaz; Allah için olmayan dostlukta ise bir günlük buluşma lezzeti yüz günlük ayrılık acısı doğurur. Peygamberlere ve velilere muhabbet, berzah âlemini onların nuruyla aydınlanmış bir menzil olarak gösterir ve oraya gitmeye iştiyak verir. Gençlikte yapılan ibadetler, fâni gençliğin bâkî meyveleridir.",
+  "kendimize": "Dostluklarım Allah için mi? Gençliğimi bâkî meyveler kazanacak şekilde mi geçiriyorum? Peygamberleri ve velileri sevmek bana berzaha gitme iştiyakı veriyor mu?",
+  "hayat": "Bugün bir dostumuzu Allah için sevdiğimizi hatırlayarak ona dua etmek ve gençliğimizin bir saatini ibadete ayırmak bu dersin uygulamasıdır. Vefat etmiş dostlarımızı da dua ile anmak gerekir.",
+  "ders": "Allah için olan dostlukta ayrılık manevi bağı koparmaz. Peygamber ve veli sevgisi berzahı nurlu bir menzil gösterir. Gençlikte yapılan ibadetler, fâni gençliğin bâkî meyveleridir.",
+  "tefekkurSorusu": "Bugün hangi dostumu Allah için andım?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "uhuvvet",
+   "genclik",
+   "olum"
+  ],
+  "kavramlar": [
+   "Ahbap",
+   "Firak",
+   "Uhuvvet",
+   "Berzah",
+   "Baki Meyve"
+  ],
+  "kaynaklar": [
+   "Zuhruf, 43/67",
+   "Nisâ, 4/69",
+   "Müslim, Birr ve sıla, 32",
+   "Bediüzzaman Said Nursî, Sözler, Otuz İkinci Söz, Üçüncü Mevkıf"
+  ],
+  "sinav": [
+   {
+    "soru": "Otuz İkinci Söz'e göre Allah için olmayan dostluk ne netice verir?",
+    "secenekler": [
+     "Bir günlük mülakat lezzeti yüz günlük firak elemi",
+     "Ebedi bir dostluk",
+     "Hiçbir şey",
+     "Sadece lezzet"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre gençlikte kazanılan ibadetler nedir?",
+    "secenekler": [
+     "Fani gençliğin baki meyveleri",
+     "Boş zaman kaybı",
+     "Sadece yorgunluk",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre enbiya ve evliyaya muhabbet, berzah âlemine gitmeye iştiyak verir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Allah için olan dostlukta ölüm sohbete ve uhuvvete mani olur.",
+    "dogru": false
+   }
+  ]
  }
 ]
