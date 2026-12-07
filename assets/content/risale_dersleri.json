@@ -44861,5 +44861,549 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_678",
+  "kategori": "ibadet",
+  "baslik": "Hastalık Dua Musluğunu Açar",
+  "giris": "İnsan acizliğini en çok hastalıkta hisseder. Bediüzzaman, Yirmi Beşinci Lem'a'nın On İkinci ve On Yedinci Devalarında, Allah'ın insana sonsuz bir acz ve zaaf verdiğini, bunun da duaya kapı açtığını anlatır. Hastanın duası, acz ve ihtiyaçtan doğduğu için kabule çok yakındır. Bu ders, hastalık ile dua arasındaki bağı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “İbadetiniz (duanız) olmasa Rabbim size ne diye değer versin?”",
+  "risalePerspektifi": "Bediüzzaman insanın yaratılışındaki bir sırrı şöyle anlatır: “Cenâb-ı Hak, insana hadsiz bir acz ve nihâyetsiz bir zaaf vermiş.” Gayesi de şudur: “tâ ki, dâimî bir sûrette dergâh-ı İlâhî’ye ilticâ edip niyâz etsin, duâ etsin .” Samimi duanın en büyük sebeplerinden biri hastalıktır; bu yüzden hasta şikâyet değil, şükretmelidir. Hastanın duasının ayrı bir değeri vardır: “Hastanın duâsının makbûliyeti, ehemmiyetli bir mes’eledir.” Bediüzzaman kendi tecrübesini de söyler: “Ben anladım ki, hastalık duâ etmekliğim için verilmiş.” Ve: “Belki Cenâb-ı Hakîm-i Rahîm şifâ verirse, fazlından verir.” Duanın kendisi bir ibadettir, sonucu ise Allah'a aittir. Bir incelik vardır: “Evet, bir kısım hastalıklar duânın sebeb-i vücûdu iken, duâ hastalığın ademine sebeb olsa, duânın vücûdu, kendi ademine sebeb olur.” Dua istenen şekilde kabul olmazsa ümitsizliğe düşülmez: “Hâlik-ı Hakîm daha iyi biliyor, menfaatimize hayırlı ne ise onu verir.” Ve: “Bazen dünyaya âit duâlarımızı, menfaatimiz için âhiretimize çevirir, öyle kabûl eder.” Hastanın duası özeldir: “Her ne ise, Hastalık sırrıyla hulûsiyet kazanan, hususan zaaf ve aczden ve tezellül ve ihtiyâçtan gelen bir duâ kabûle çok yakındır.” Ve: “Hem dîndâr olan hasta, hem hastaya bakan mü’minler, bu duâdan istifâde etmelidirler.”",
+  "kainattanDelil": "Uzun süredir hasta yatan bir anne, her gece yatağından ellerini açar ve hem kendisi hem çocukları için dua eder. Sağlıklıyken koşturmaktan dua etmeye pek vakit bulamazdı. Şimdi her nefesi bir yakarışa dönüşmüştür. Çocukları ona bakarken onun duasını alır ve 'Annemin bu hastalığı evimize dua kapısını açtı' derler. Şifa gecikse de dua boşa gitmez; ya dünyada ya ahirette karşılığını bulur.",
+  "hikmet": "Allah insana sonsuz bir acz ve zaaf vermiştir; tâ ki daima O'nun dergâhına sığınıp dua etsin. Hastanın duasının kabulü önemli bir meseledir. Hastalık bazen dua etmek için verilir; Allah şifa verirse fazlından verir. Bazı hastalıklar duanın sebebi iken, dua hastalığın yok olmasına sebep olsa, duanın varlığı kendi yokluğuna sebep olur. Allah hayırlı olanı verir; bazen dünyaya ait duaları ahirete çevirir. Acz ve ihtiyaçtan gelen dua kabule çok yakındır.",
+  "kendimize": "Hastalığımda şikâyet mi ediyorum, yoksa dua mı? Duam istediğim gibi kabul olmayınca duayı bırakıyor muyum?",
+  "hayat": "Bugün bir hastanın yanında veya kendi rahatsızlığımda aczimi itiraf edip samimi bir dua etmek, hastaların duasını almaya çalışmak bu dersin uygulamasıdır.",
+  "ders": "Allah insana sonsuz bir acz vermiştir ki daima dua etsin. Hastanın duası acz ve ihtiyaçtan geldiği için kabule çok yakındır.",
+  "tefekkurSorusu": "Bugün aczimi hangi duayla Rabbime arz ettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "dua",
+   "hastalik",
+   "ibadet"
+  ],
+  "kavramlar": [
+   "Acz",
+   "Zaaf",
+   "Dua",
+   "Kabul",
+   "Niyaz"
+  ],
+  "kaynaklar": [
+   "Furkân, 25/77",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre Allah insana neden sonsuz bir acz ve zaaf vermiştir?",
+    "secenekler": [
+     "Daima O'na sığınıp dua etsin diye",
+     "Hiç çalışmasın diye",
+     "Ümitsiz olsun diye",
+     "Kimseye muhtaç olmasın diye"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre Allah bazen dünyaya ait duaları neye çevirir?",
+    "secenekler": [
+     "Ahirete",
+     "Belaya",
+     "Unutulmaya",
+     "Cezaya"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre acz ve ihtiyaçtan gelen dua kabule çok yakındır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre dua istenen şekilde kabul olmazsa makbul olmamış demektir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_679",
+  "kategori": "nefis",
+  "baslik": "Allah Sevdiği Kullarına Hastalık Verir",
+  "giris": "Hastalık bir ceza gibi görünse de en sevilen kullar en çok hastalık ve musibet çekenlerdir. Bediüzzaman, Yirmi Beşinci Lem'a'nın On Dördüncü ve On Beşinci Devalarında, ecelin gizli tutulmasının hikmetini ve peygamberlerle velilerin hastalıklara nasıl baktığını anlatır. Hastalık, kısa zamanda büyük kazanç sağlayabilir. Bu ders, hastalığın kıymetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Eyyub da: \"Başıma bir bela geldi, (Sana sığındım), Sen merhametlilerin merhametlisisin\" diye Rabbine nida etmişti.”",
+  "risalePerspektifi": "Bediüzzaman ecelin gizliliğinin hikmetini şöyle açıklar: Allah, insanı her an ölüme hazır tutmak ve onun dünya ve ahiretini korumak için “ve hem dünya ve âhiretini muhâfaza ettirmek için, hikmetiyle eceli gizlemiş.” Çünkü: “eğer ölüm insanı gaflet içinde yakalasa, ebedî hayatına çok zarar verebilir.” Hastalık insanı uyandırır ve bazen büyük kazanç sağlar: “Bazen öyle bir kazancı olur ki, yirmi senede kazanamadığı bir mertebeyi yirmi günde kazanır.” Bediüzzaman iki genç talebesini örnek verir. Her ikisinde de ciddi bir hastalık vardı ve bu hastalık onları takvaya ve hizmete yöneltti: “İnşâallâh iki senelik hastalık zahmeti, milyonlar sene hayât-ı ebediyenin saâdetine medâr oldu.” Hastalığa karşı doğru tavır şudur: “ondan şekvâ değil, tevekkül ve sabır ile şükredip, rahmet-i İlâhiyeye i‘timâd etmektir.” Hastalığın güzel bir manası olduğunun delili şudur: “Eğer hastalığın ma‘nâsı güzel bir şey olmasa idi, Hâlik-ı Rahîm en sevdiği ibâdına hastalıkları vermezdi.” Peygamberler ve veliler hastalığı bir şifa ameliyatı gibi görmüşlerdir: “Hâlik-ı Rahîm’in rahmetinden gelmiş birer ameliyât-ı cerrâhiye nev‘inden görmüşler.” Bu yüzden şöyle bir davet yapar: “Bu nûrânî kāfileye iltihâk etmek istersen, sabır içinde şükret.” Ve: “Yoksa şekvâ etsen, onlar seni kāfilelerine almayacaklar.”",
+  "kainattanDelil": "Yıllarca ağır bir hastalıkla yaşayan bir delikanlı, akranları eğlenceye koşarken namazlarını kılar, Kur'an okur ve çevresine güzel örnek olur. Vefat ettiğinde cenazesine katılanlar onun kısa ömrüne ne kadar çok hayır sığdırdığını hayretle konuşur. Hastalık onu gafletten korumuş, Eyyub aleyhisselâmın sabır kafilesine katmıştır. Şikâyet etmeyen hasta, nurani bir yolculuğun yolcusudur.",
+  "hikmet": "Allah insanın dünya ve ahiretini korumak için eceli gizlemiştir; ölüm insanı gaflet içinde yakalarsa ebedî hayatına zarar verebilir. Hastalık bazen yirmi senede kazanılamayan bir mertebeyi yirmi günde kazandırır. İki yıllık bir hastalık zahmeti ebedî saadete vesile olabilir. Hastalıktan şikâyet değil, tevekkül ve sabırla şükretmek gerekir. Hastalığın manası güzel olmasaydı Allah onu en sevdiği kullarına vermezdi. Peygamberler ve veliler hastalığı rahmetten gelen bir ameliyat olarak görmüşlerdir.",
+  "kendimize": "Hastalığı bir ceza olarak mı, yoksa bir rahmet ameliyatı olarak mı görüyorum? Şikâyetimle nurani kafileden uzaklaşıyor muyum?",
+  "hayat": "Bugün Eyyub aleyhisselâmın duasını okuyup kendi sıkıntılarımı sabırla ve şükürle karşılamaya niyet etmek bu dersin uygulamasıdır.",
+  "ders": "Hastalığın manası güzel olmasaydı Allah onu en sevdiği kullarına vermezdi. Sabırla şükreden, peygamberlerin ve velilerin nurani kafilesine katılır.",
+  "tefekkurSorusu": "Bugün hangi sıkıntımı sabır ve şükürle karşıladım?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "hastalik",
+   "peygamber",
+   "musibet"
+  ],
+  "kavramlar": [
+   "Ecel",
+   "Sabır",
+   "Kafile",
+   "Ameliyat",
+   "Takva"
+  ],
+  "kaynaklar": [
+   "Enbiyâ, 21/83",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre Allah eceli neden gizlemiştir?",
+    "secenekler": [
+     "İnsanın dünya ve ahiretini korumak için",
+     "İnsanı korkutmak için",
+     "Hiçbir sebep yoktur",
+     "İnsanı tembel kılmak için"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre peygamberler ve veliler hastalıkları ne olarak görmüşlerdir?",
+    "secenekler": [
+     "Rahmetten gelen bir ameliyat",
+     "Bir ceza",
+     "Bir talihsizlik",
+     "Bir tesadüf"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre hastalık bazen yirmi senede kazanılamayan bir mertebeyi yirmi günde kazandırır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre şikâyet eden hasta da nurani kafileye kabul edilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_680",
+  "kategori": "nefis",
+  "baslik": "Hastalık Merhamet Duygusunu Uyandırır",
+  "giris": "Hiç sıkıntı görmeyen insan, sıkıntıdakilerin hâlini anlamakta zorlanır. Bediüzzaman, Yirmi Beşinci Lem'a'nın On Altıncı Devasında hastalığın insanı istiğnadan kurtardığını ve içinde merhamet duygusunu uyandırdığını anlatır. Hasta olan, musibetzedelere acımayı öğrenir. Bu ders, hastalığın ahlaka kazandırdığı şefkati ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Şüphesiz müminler birbiri ile kardeştirler; öyle ise dargın olan kardeşlerinizin arasını düzeltin; Allah'tan sakının ki size acısın.”",
+  "risalePerspektifi": "Bediüzzaman şikâyet eden hastaya şöyle seslenir: “[ On altıncı Devâ ] Ey sıkıntıdan şekvâ eden hasta!” Hastalığın önemli bir faydasını anlatır: Hastalık insanı ihtiyaçsızlık duygusundan kurtarır. Çünkü: “Çünkü insanı vahşete ve merhametsizliğe sevkeden istiğnâdan kurtarır.” Sağlıklı ve kendini kimseye muhtaç görmeyen insanın hâli şudur: “Ve şâyân-ı merhamet ve şefkat olan musîbetzedelere ve hastalıklılara merhameti duymaz.” Fakat hastalık gelince durum değişir: “Ne vakit hasta olsa, o hastalıkta aczini ve fakrını anlar.” O zaman çevresindekilerin kıymetini bilir: “Ziyâretine gelen veya ona yardım eden mü’min kardeşlerine karşı hürmeti hisseder.” İçinde bir şefkat uyanır: “Ve rikkat-i cinsiyeden gelen şefkat-i insaniye ve en mühim bir haslet-i İslâmiye olan musîbetzedelere karşı merhameti hisseder.” Artık musibetzedeleri kendine kıyas eder: “ve onları nefsine kıyâs ederek, onlara tam ma‘nâsıyla acır, şefkat eder.” Ve bu merhametini amele döker: “hiç olmazsa, şer‘an sünnet olan keyfini sormak için ziyâretine gider, sevâb kazanır.” Demek hastalık, kalbi yumuşatan ve insanı kardeşlerine yaklaştıran bir öğretmendir. Hasta yatağında acziyle tanışan insan, kalktığında daha şefkatli bir mümin olur. Böylece hastalık, uhuvveti kuvvetlendiren bir vesileye dönüşür.",
+  "kainattanDelil": "Hiç hastanede yatmamış bir genç, hasta ziyaretlerini hep ertelerdi. Bir kaza geçirip haftalarca yattığında, kendisini ziyarete gelen her arkadaşının ne büyük bir iyilik yaptığını anladı. İyileştikten sonra komşusunun hasta annesini sık sık ziyaret etmeye başladı. Hastalık ona, başkalarının acısını kendi acısı gibi hissetmeyi öğretmişti.",
+  "hikmet": "Hastalık, insanı vahşete ve merhametsizliğe sevk eden istiğnadan, yani kendini muhtaç görmemekten kurtarır. Kendini muhtaç görmeyen kişi merhamete layık musibetzedelere ve hastalara merhamet duymaz. Hasta olunca aczini ve fakrını anlar. Ziyaretine gelen ve yardım eden mümin kardeşlerine hürmet hisseder. Musibetzedelere karşı en önemli İslâmî hasletlerden olan merhameti hisseder; onları kendine kıyas edip tam manasıyla acır ve sünnet olan hasta ziyaretine gider.",
+  "kendimize": "Kendimi kimseye muhtaç görmeyip merhametsizleşiyor muyum? Hastalığım bana başkalarına karşı şefkat öğretti mi?",
+  "hayat": "Bugün hasta bir akrabamı, komşumu veya arkadaşımı ziyaret etmek ya da arayıp hâlini sormak bu dersin uygulamasıdır.",
+  "ders": "Hastalık insanı merhametsizliğe sevk eden istiğnadan kurtarır. Hasta olan, musibetzedeleri kendine kıyas edip onlara acır.",
+  "tefekkurSorusu": "Bugün kimin acısını kendi acım gibi hissettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "hastalik",
+   "uhuvvet",
+   "rahmet"
+  ],
+  "kavramlar": [
+   "İstiğna",
+   "Merhamet",
+   "Şefkat",
+   "Ziyaret",
+   "Uhuvvet"
+  ],
+  "kaynaklar": [
+   "Hucurât, 49/10",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre hastalık insanı neden kurtarır?",
+    "secenekler": [
+     "Merhametsizliğe sevk eden istiğnadan",
+     "İbadetten",
+     "Kardeşlerinden",
+     "Duadan"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre hasta ziyaret edenlere karşı ne hisseder?",
+    "secenekler": [
+     "Hürmet",
+     "Öfke",
+     "Kıskançlık",
+     "İlgisizlik"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre hasta olan, musibetzedeleri kendine kıyas edip onlara acır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre kendini muhtaç görmeyen insan musibetzedelere daha çok merhamet eder.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_681",
+  "kategori": "ibadet",
+  "baslik": "Hastaya Bakmak ve Anne Babanın Duası",
+  "giris": "Hastalık yalnız hastaya değil, ona bakanlara da sevap kapısı açar. Bediüzzaman, Yirmi Beşinci Lem'a'nın On Yedinci Devasında, hastalık yüzünden hayır yapamamaktan şikâyet eden hastaya teselli verir. Hasta ziyareti sünnettir; anne babaya hastalıklarında hizmet ise büyük bir ibadettir. Bu ders, hasta bakımının ve evlat vefasının değerini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Rabbin, yalnız Kendisine tapmanızı ve ana babaya iyilik etmeyi buyurmuştur.”",
+  "risalePerspektifi": "Bediüzzaman hayır yapamadığını düşünen hastaya şöyle der: “[ On yedinci Devâ ] Ey hastalık vâsıtasıyla hayrât yapamamaktan şekvâ eden hasta!” Ve: “Şükret, hayrâtın en hâlisinin kapısını sana açan, hastalıktır.” Hastalık hem hastaya hem bakıcıya sevap kazandırır: “Hastalık mütemâdiyen hastaya ve lillâh için hastaya bakıcılara sevâb kazandırmakla beraber, duânın makbûliyetine en mühim bir vesîledir.” Ve: “Evet, hastalara bakmak, ehl-i îmân için mühim sevâbı vardır.” Ziyaretin bir edebi de vardır: “Hastaların keyfini sormak, fakat hastayı sıkmamak şartıyla ziyâret etmek, sünnet-i seniyedir, keffâretü’z-zünûb olur.” Hasta akraba olursa sevap daha da artar: “Bâhusûs hasta, akrabadan olsa, hususan peder ve vâlide olsalar, onlara hizmet mühim bir ibâdettir, mühim bir sevabdır.” Hastanın gönlünü almak da bir hayırdır: “ve teselli vermek, mühim bir sadaka hükmüne geçer.” Bediüzzaman iyi evladı şöyle müjdeler: “Bahtiyardır o evlâd ki, peder ve vâlidesinin hastalık zamanında, onların serîütteessür olan kalblerini memnûn edip hayır duâlarını alır.” Anne baba, çocuklarına bir ömür şefkat göstermiştir; hastalıkları zamanında onlara hürmet ve şefkatle karşılık vermek, insaniyetin yüceliğini gösteren güzel bir vefa tablosudur. Hasta yatağı, hem hastanın hem de bakanın cennete giden yolu olabilir.",
+  "kainattanDelil": "Yaşlı babası felç geçiren bir kız, işinden arta kalan her vakti onun yanında geçirir. Yemeğini yedirir, ilaçlarını verir, gönlünü hoş tutacak sözler söyler. Babası bir gün elini tutup 'Allah senden razı olsun kızım' der. O cümle, kızın bütün yorgunluğunu alır. Komşular da babayı ziyarete gelir, kısa tutar, dua edip giderler. Bir hasta yatağının etrafında böylece bir sevap halkası oluşur.",
+  "hikmet": "Hastalık hayırların en hâlisinin kapısını açar. Hastaya ve Allah rızası için hastaya bakanlara sürekli sevap kazandırır; duanın kabulüne en önemli vesiledir. Hastaya bakmanın müminler için büyük sevabı vardır. Hastayı sıkmamak şartıyla ziyaret etmek sünnettir ve günahlara kefarettir. Hasta akraba, özellikle anne baba olursa onlara hizmet büyük bir ibadettir. Teselli vermek bir sadakadır. Anne babasının hastalığında kalplerini memnun edip hayır dualarını alan evlat bahtiyardır.",
+  "kendimize": "Hasta ziyaretini sünnet olarak görüp yapıyor muyum? Anne babamın hayır dualarını almak için onlara hizmet ediyor muyum?",
+  "hayat": "Bugün annemi, babamı veya hasta bir büyüğümü arayıp gönlünü almak, ona küçük bir hizmette bulunup duasını istemek bu dersin uygulamasıdır.",
+  "ders": "Hastalık hayırların en hâlisinin kapısını açar. Hasta ziyareti sünnettir; anne babaya hastalıklarında hizmet büyük bir ibadettir.",
+  "tefekkurSorusu": "Bugün kimin hayır duasını aldım?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "anneBaba",
+   "hastalik",
+   "sunnet"
+  ],
+  "kavramlar": [
+   "Ziyaret",
+   "Hizmet",
+   "Teselli",
+   "Sadaka",
+   "Vefa"
+  ],
+  "kaynaklar": [
+   "İsrâ, 17/23",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre hastayı ziyaret etmenin şartı nedir?",
+    "secenekler": [
+     "Hastayı sıkmamak",
+     "Uzun kalmak",
+     "Hediye götürmek",
+     "Hiçbir şart yoktur"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre teselli vermek neyin hükmüne geçer?",
+    "secenekler": [
+     "Önemli bir sadakanın",
+     "Bir borcun",
+     "Bir günahın",
+     "Bir eğlencenin"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre hastaların keyfini sormak sünnettir ve günahlara kefarettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre hastalık hayır yapmanın bütün kapılarını kapatır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_682",
+  "kategori": "nefis",
+  "baslik": "Şikâyet Değil Şükür: Minare Temsili",
+  "giris": "İnsan çoğu zaman elindekini unutup elinden gideni düşünür. Bediüzzaman, Yirmi Beşinci Lem'a'nın On Sekizinci Devasında, şükrü bırakıp şikâyete giden hastaya seslenir. Nimette aşağıya, musibette ise daha büyük musibet çekenlere bakmayı öğretir. Minarenin her basamağında hediye alan adam misali, nankörlüğün çirkinliğini gösterir. Bu ders, şükrün ölçüsünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Rabbiniz: \"Şükrederseniz and olsun ki, size karşılığını artıracağım; nankörlük ederseniz bilin ki azabım pek çetindir\" diye bildirmişti.”",
+  "risalePerspektifi": "Bediüzzaman şöyle başlar: “[ On sekizinci Devâ ] Ey şükrü bırakıp şekvâya giden hasta!” Ve: “Senin bir hakkın zâyi‘ olmamış ki şekvâ ediyorsun.” Ve: “Belki senin üstünde hak olan çok şükürler var, yapmadın.” Bakış yönü değişmelidir: “Belki sen, sıhhat noktasında kendinden aşağı derecelerde bulunan bîçâre hastalara bakıp şükretmekle mükellefsin.” Ve: “Bir gözün yoksa, iki gözü de olmayan a‘mâlara bak!” Bir ölçü koyar: “Evet, ni‘mette kendinden yukarıya bakıp şekvâ etmeye hiç kimsenin hakkı yoktur.” Ve: “Ve musîbette herkesin hakkı, musîbet noktasında kendinden daha yukarı olanlara bakmaktır ki şükretsin.” Sonra bir temsil getirir: “Bir zât, bir bîçâreyi bir minârenin başına çıkarır.” Ve: “Minârenin her basamağında ayrı birer ihsân, birer hediye verir.” Ve: “Tam minârenin başında da en büyük bir hediyeyi verir.” O adam bütün bu hediyeleri unutup minarenin daha yüksek olmamasından şikâyet etse, ne kadar büyük bir nankörlük olur. İnsan da yokluktan varlığa gelmiş, taş ve hayvan değil insan ve Müslüman olmuştur; uzun zaman sağlık nimeti görmüştür. Küçük bir arıza yüzünden şikâyet etmek ise maddi hastalıktan daha büyük, manevi bir hastalıktır. Sonuç şudur: “Kırılmış el ile dövüşmek gibi, şikâyetiyle hastalığını ziyâdeleştirir.”",
+  "kainattanDelil": "Dizindeki ağrıdan şikâyet eden bir adam, hastanenin bekleme salonunda tekerlekli sandalyede oturan genç bir adamı görür. O genç gülümseyerek yanındakiyle sohbet etmektedir. Adam, yürüyebildiği yıllar için hiç şükretmediğini fark eder ve utanır. O günden sonra ağrı geldikçe 'Elhamdülillah, yürüyebiliyorum' der. Bakış yönünü değiştiren, şikâyeti şükre çevirir.",
+  "hikmet": "Hastanın kaybolmuş bir hakkı yoktur ki şikâyet etsin; üzerinde yapmadığı çok şükürler vardır. Sağlıkta kendinden aşağıdaki hastalara bakıp şükretmekle mükelleftir. Bir gözü olmayan, iki gözü olmayanlara bakmalıdır. Nimette yukarıya bakıp şikâyet etmeye kimsenin hakkı yoktur; musibette ise daha büyük musibet çekenlere bakmak gerekir. Minarenin her basamağında hediye alan adamın, minare daha yüksek değil diye şikâyet etmesi büyük bir nankörlüktür. Şikâyet, kırık elle dövüşmek gibi hastalığı artırır.",
+  "kendimize": "Nimette yukarıya mı, aşağıya mı bakıyorum? Elimdeki basamak basamak hediyeleri unutup şikâyet ediyor muyum?",
+  "hayat": "Bugün şikâyet etmek üzere olduğum bir durumda, benden daha zor hâldekileri düşünüp sahip olduğum üç nimet için şükretmek bu dersin uygulamasıdır.",
+  "ders": "Nimette aşağıya, musibette daha büyük musibet çekenlere bakılır. Şikâyet, kırık elle dövüşmek gibi hastalığı artırır.",
+  "tefekkurSorusu": "Bugün minaremin hangi basamağındaki hediyeyi fark ettim?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "sukur",
+   "hastalik",
+   "musibet"
+  ],
+  "kavramlar": [
+   "Şükür",
+   "Şekva",
+   "Minare",
+   "Nimet",
+   "Küfran"
+  ],
+  "kaynaklar": [
+   "İbrâhîm, 14/7",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre nimette kime bakmak gerekir?",
+    "secenekler": [
+     "Kendinden aşağıdakilere",
+     "Kendinden yukarıdakilere",
+     "Hiç kimseye",
+     "Yalnız zenginlere"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre şikâyet hastalığı ne yapar?",
+    "secenekler": [
+     "Artırır",
+     "Azaltır",
+     "İyileştirir",
+     "Değiştirmez"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre bir gözü olmayan, iki gözü olmayanlara bakmalıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre nimette yukarıya bakıp şikâyet etmek herkesin hakkıdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_683",
+  "kategori": "kainat",
+  "baslik": "Tekdüze Hayat Sıkar, Meşakkat Ömrü Kıymetlendirir",
+  "giris": "Hep aynı hâlde geçen bir hayat insana sıkıntı verir. Bediüzzaman, Yirmi Beşinci Lem'a'nın On Dokuzuncu Devasında, Allah'ın bütün isimlerinin güzel olduğunu ve hayatın farklı hâllerle bu isimlerin nakışlarını gösterdiğini anlatır. Meşakkat ve çalışma ömrün kıymetini hissettirir; işsizlik ve rahat ise ömrü acılaştırır. Bu ders, hayatın değişimindeki hikmeti ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “En güzel isimler Allah'ındır, O'na o isimlerle dua edin, O'nun isimleri konusunda eğriliğe sapanları bırakın.”",
+  "risalePerspektifi": "Bediüzzaman şöyle başlar: “[ On dokuzuncu Devâ ] Cemîl-i Zülcelâl’in bütün isimleri » esmâ-yı hüsnâ « ta‘bîr-i Samedânîsiyle gösteriyor ki, güzeldirler.” Hayat bu isimlerin aynasıdır; tek düze bir hayat ise eksik bir aynadır: “Hayat, dâimâ sıhhat ve âfiyette yeknesak gitse, nâkıs bir ayna olur.” Ve: “Belki bir cihette ademi, yokluğu ve hiçliği ihsâs edip sıkıntı verir.” Böyle bir hayatta insan vakit öldürmeye başlar: “Hapis müddeti gibi, kıymetdâr ömrüne adâvet edip, çabuk öldürmek, çabuk geçirmek ister.” Değişen bir hayat ise farklıdır: “Fakat tahavvülde ve harekette ve ayrı tavırlar içinde yuvarlanmakta olan bir hayat, kıymetini ihsâs ediyor.” Ve: “Meşakkatte ve musîbette dahi olsa, ömrün geçmesini istemiyor .” Zengin ve işsiz birine hâlini sorsan şikâyet duyarsın; çalışan bir fakire sorsan ise şöyle der: “Keşke güneş çabuk gitmese idi, bu işi de bitirse idim.” Sonuç şudur: “Demek meşakkat ve çalışmakla, ömrün lezzetini ve hayâtın kıymetini anlıyor.” Ve: “İstirâhat ve sıhhat ise, ömrü acılaştırıyor ki, geçmesini arzu ediyor.” Bunun sırrı da şudur: “Bil ki, başka risâlelerde tafsîlâtıyla kat‘î bir sûrette isbat edildiği gibi, musîbetlerin, şerlerin, hatta günahların aslı ve mayası ademdir.” Ve: “Yeknesak istirâhat, sükût, sükûnet, tevakkuf gibi hâletler ademe, hiçliğe yakınlığı içindir ki: ademdeki karanlığı ihsâs edip sıkıntı veriyor.”",
+  "kainattanDelil": "Emekli olup bütün gün evde oturan bir adam, ilk haftalar dinlenmenin tadını çıkarır; sonra günler uzamaya, can sıkıntısı artmaya başlar. Bir gün mahallesindeki camide gönüllü olarak çocuklara Kur'an öğretmeye başlar. Akşam eve dönerken 'Gün ne çabuk geçti' der. Hareket ve hizmet ona ömrünün kıymetini yeniden hissettirmiştir. Durgunluk sıkıntı, hareket ise lezzet verir.",
+  "hikmet": "Allah'ın bütün isimleri güzeldir. Hayat daima sağlık ve afiyette tekdüze gitse eksik bir ayna olur; yokluğu hissettirip sıkıntı verir. Böyle bir insan ömrünü hapis süresi gibi çabuk geçirmek ister. Değişim ve hareket içindeki hayat ise kıymetini hissettirir; meşakkatte bile ömrün geçmesini istemez. Çalışan insan ömrün lezzetini anlar, rahat ise ömrü acılaştırır. Musibetlerin, şerlerin ve günahların aslı yokluktur; tekdüze rahat ve durgunluk yokluğa yakın olduğu için sıkıntı verir.",
+  "kendimize": "Ömrümü öldürülecek bir vakit gibi mi görüyorum? Hayatımdaki değişimleri ve meşakkatleri isimlerin tecellisi olarak görebiliyor muyum?",
+  "hayat": "Bugün boş geçecek bir vaktimi bir hizmet veya faydalı bir işle doldurmak, meşakkatli bir işi şikâyet etmeden yapmak bu dersin uygulamasıdır.",
+  "ders": "Tekdüze rahat hayat yokluğa yakın olduğu için sıkıntı verir. Meşakkat ve çalışma ömrün lezzetini ve hayatın kıymetini hissettirir.",
+  "tefekkurSorusu": "Bugün hangi meşakkat ömrümün kıymetini hissettirdi?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "esma",
+   "musibet",
+   "hizmet"
+  ],
+  "kavramlar": [
+   "Esma-yı Hüsna",
+   "Yeknesak",
+   "Meşakkat",
+   "Adem",
+   "Ömür"
+  ],
+  "kaynaklar": [
+   "A'râf, 7/180",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre daima sağlıkta tekdüze giden hayat nasıl bir aynadır?",
+    "secenekler": [
+     "Eksik bir ayna",
+     "Mükemmel bir ayna",
+     "Kırık bir cam",
+     "Hiçbir şey"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre musibetlerin, şerlerin ve günahların aslı nedir?",
+    "secenekler": [
+     "Yokluk (adem)",
+     "Varlık",
+     "Hareket",
+     "Hizmet"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre meşakkat ve çalışmakla ömrün lezzeti anlaşılır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre rahat ve işsizlik ömrü tatlılaştırır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_684",
+  "kategori": "nefis",
+  "baslik": "Tedavi Meşrudur, Şifa Allah'tandır",
+  "giris": "Hastalık karşısında ilaç kullanmak tevekküle aykırı değildir. Bediüzzaman, Yirmi Beşinci Lem'a'nın Yirminci ve Yirmi Birinci Devalarında, Allah'ın yeryüzü eczanesinde her derde bir deva koyduğunu, ilaç kullanmanın meşru olduğunu ama şifayı Allah'tan bilmek gerektiğini anlatır. Vehmî hastalığın ilacı ise ona ehemmiyet vermemektir. Bu ders, tedavinin edebini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey insanlar! Rabbinizden size bir öğüt ve kalblerde olana şifa, inananlara doğruyu gösteren bir rehber ve rahmet gelmiştir.”",
+  "risalePerspektifi": "Bediüzzaman hastalığın bir misafir olduğunu hatırlatır: “ve Sâni‘-i Hakîm’in ayrı isimlerinin nakışlarını göstermek gibi çok vazîfeler için, o hastalık senin vücûduna misâfir olarak gönderilmiştir.” Gerçek hastalıklar için Allah dünyayı bir eczane yapmıştır: “Hakîkî kısmı ise, Şâfî-i Hakîm-i Zülcelâl, küre-i arz olan eczahâne-i kübrâsında, her derde bir devâ istif etmiş.” Ve: “Tedâvi için ilaçları almak, isti‘mâl etmek meşrû‘dur.” Ve: “Fakat te’sîri ve şifâyı, Cenâb-ı Hak’tan bilmek gerektir.” Hekimin tavsiyesi önemlidir: “Hâzık ve mütedeyyin hekimlerin tavsiyelerini tutmak, ehemmiyetli bir ilaçtır.” Ve: “Çünkü ekser hastalıklar sû’-i isti‘mâlâttan, perhizsizlikten ve israftan ve hatîâttan ve sefâhetten ve dikkatsizlikten geliyor.” Dindar bir hekim hastaya teselli de verir: “Hasta, o vesâyâ ve o teselliye i‘timâd edip hastalığı hafifleşir.” Vehmî hastalığın ilacı ise farklıdır: “Ama vehmî hastalık ise, onun en müessir ilacı, ehemmiyet vermemektir.” Bunu bir misalle anlatır: “Hem karanlıkta gözüne sallanan bir ipten gelen bir hayâle ehemmiyet verdikçe büyür.” Ve: “ehemmiyet vermezse, âdî bir ipin yılan olmadığını görür.” Vehim uzarsa tehlikelidir: “Bu vehmî hastalık çok devam etse, hakîkate inkılâb eder.” İnsafsız yarım hekimler ise vehmi daha da artırabilir.",
+  "kainattanDelil": "Sürekli baş ağrısı çeken bir kadın, internette okuduklarıyla korkuya kapılır ve her ağrıyı büyük bir hastalık sanar. Güvendiği, dindar bir doktora gider; doktor onu muayene eder, uykusunu ve beslenmesini düzeltmesini tavsiye eder, 'Endişelenecek bir şey yok' der. Kadın ilacını Bismillah diyerek içer, şifayı Allah'tan bekler ve vehme kulak asmamaya başlar. Birkaç hafta içinde hem ağrıları hem korkuları azalır.",
+  "hikmet": "Hastalık, Allah'ın farklı isimlerinin nakışlarını göstermek gibi vazifeler için bedene misafir olarak gönderilmiştir. Allah yeryüzü eczanesinde her derde bir deva koymuştur. İlaç kullanmak meşrudur ama tesiri ve şifayı Allah'tan bilmek gerekir. Mahir ve dindar hekimlerin tavsiyelerine uymak önemli bir ilaçtır; çünkü hastalıkların çoğu kötü kullanım, perhizsizlik, israf ve dikkatsizlikten gelir. Vehmî hastalığın en tesirli ilacı ona ehemmiyet vermemektir; karanlıktaki ip, önem verilmezse yılan olmadığı görülür.",
+  "kendimize": "Tedaviye başvururken şifayı Allah'tan biliyor muyum? Vehimlerime ehemmiyet verip onları büyütüyor muyum?",
+  "hayat": "Bugün aldığım bir ilacı Bismillah diyerek ve şifayı Allah'tan bilerek almak, sağlığıma israf ve perhizsizlikle zarar vermemeye dikkat etmek bu dersin uygulamasıdır.",
+  "ders": "Allah her derde bir deva koymuştur; ilaç kullanmak meşrudur ama şifa Allah'tandır. Vehmî hastalığın ilacı ona ehemmiyet vermemektir.",
+  "tefekkurSorusu": "Bugün hangi vehme ehemmiyet vermedim?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "hastalik",
+   "vesvese",
+   "tevhid"
+  ],
+  "kavramlar": [
+   "Deva",
+   "Eczane",
+   "Şifa",
+   "Hekim",
+   "Vehim"
+  ],
+  "kaynaklar": [
+   "Yûnus, 10/57",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre vehmî hastalığın en tesirli ilacı nedir?",
+    "secenekler": [
+     "Ehemmiyet vermemek",
+     "Sürekli düşünmek",
+     "Herkese anlatmak",
+     "Korkmak"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre hastalıkların çoğu nereden gelir?",
+    "secenekler": [
+     "Kötü kullanım, perhizsizlik ve israftan",
+     "Yalnız tesadüften",
+     "Hiçbir sebepten",
+     "Yalnız havadan"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre tedavi için ilaç kullanmak meşrudur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre ilacın tesiri ve şifa ilacın kendisindendir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_685",
+  "kategori": "nefis",
+  "baslik": "Ağır Hastalık ve Kimsesizlikte Rahmete Sığınmak",
+  "giris": "Ağır hastalıklar ve kimsesizlik insanın en zor imtihanlarındandır. Bediüzzaman, Yirmi Beşinci Lem'a'nın Yirmi İkinci ve Yirmi Üçüncü Devalarında, ağır hastalığın ehlullahın çilelerine benzer bir fayda verdiğini ve kimsesiz hastanın Rahîm olan Rabbine dayanarak en güçlü dostu bulduğunu anlatır. Bu ders, ağır hastalıkta ve gurbette teselliyi ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kullarım sana Beni sorarlarsa, bilsinler ki Ben, şüphesiz onlara yakınım.”",
+  "risalePerspektifi": "Bediüzzaman hastalığın getirdiği manevi kazançları sayar: “Hem sen müftehirâne hizmet ettiğin ve iltifâtlarını kazanmaya çalıştığın zâtlar, hastalığın hükmüyle sana merhametkârâne hizmetkârlık ettiklerinden, efendilerine efendi oldun.” Ve: “Elbette senin bu cüz’î elemin, bu ma‘nevî lezzetlere karşı seni şekvâya değil, şükre sevketmelidir.” Ağır hastalığa yakalanana müjde verir: “Evvelâ sana müjde ediyorum ki, mü’min için nüzûl, mübârek sayılıyor.” Ehlullahın yolunu anlatır: “Bir sırrı şöyle kalbime geliyor ki: Ehlullâh, Cenâb-ı Hakk’a vâsıl olmak ve dünyanın azîm ma‘nevî tehlikelerinden kurtulmak ve saâdet-i ebediyeyi te’mîn etmek için, iki esası ihtiyâren ta‘kîb etmişler.” Birincisi ölümü düşünmektir: “Yani dünya fânî olduğu gibi, kendisi de içinde vazîfedâr fânî bir misâfir bulunduğunu düşünmekle, hayât-ı ebediyelerine o sûretle çalışmışlar.” İkincisi nefsi terbiyedir. Ağır hastaya ise bu iki esas ihtiyarsız verilmiştir: “Ve yarım insan vaz‘iyetindeki bir zâtı, nefs-i emmâre, elbette hevesât-ı rezîle ile ve nefsânî müştehiyât ile aldatamaz.” Sonra kimsesiz hastaya seslenir: “[ Yirmi üçüncü Devâ ] Ey kimsesiz, garîb, bîçâre hasta!” Kimsesizlik bile insanların kalplerini yumuşatır; Rahîm olan Rabbe dayanan ise asla yalnız değildir. Gerçek kimsesiz kimdir? “Asıl gurbette ve kimsesizlikte kalan odur ki, îmân ve teslîmiyetle ona intisâb etmesin.”",
+  "kainattanDelil": "Felç geçirip yatağa bağlanan bir adam, önceleri kimseye yük olmak istemediği için çok üzülür. Zamanla oğlunun, gelininin ve torunlarının etrafında pervane olduğunu görür. Yataktan dünyanın geçiciliğini her gün hatırlar, dilinden zikir eksik olmaz. Yalnız yaşayan bir başka yaşlı kadın ise hastalığında komşularının şefkatiyle kuşatılır ve 'Rabbim beni hiç yalnız bırakmadı' der. İmanla Rabbine bağlanan kimsesiz değildir.",
+  "hikmet": "Hastalık nedeniyle hizmet edip iltifatlarını aradığın kişiler sana hizmet ederler; böylece efendilerine efendi olursun. Bu manevi lezzetler insanı şükre sevk etmelidir. Mümin için ağır hastalık mübarek sayılır. Ehlullah, dünyanın fâni ve kendilerinin vazifeli birer misafir olduğunu düşünmek ve nefsi terbiye etmek gibi iki esası takip etmişlerdir. Ağır hastaya bu iki esas ihtiyarsız verilmiştir; nefs-i emmare onu hevesatla kolay aldatamaz. Asıl kimsesiz, iman ve teslimiyetle Allah'a bağlanmayandır.",
+  "kendimize": "Hastalıkta veya yalnızlıkta kendimi kimsesiz mi hissediyorum? Rahîm olan Rabbime iman ve teslimiyetle bağlı mıyım?",
+  "hayat": "Bugün yalnız yaşayan bir yaşlıyı veya ağır bir hastayı ziyaret edip ona Rabbinin yakınlığını hatırlatmak bu dersin uygulamasıdır.",
+  "ders": "Ağır hastalık, ehlullahın çileleri gibi dünyanın fâniliğini hatırlatır. Asıl kimsesiz, iman ve teslimiyetle Allah'a bağlanmayandır.",
+  "tefekkurSorusu": "Bugün Rabbimin yakınlığını hangi anımda hissettim?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "hastalik",
+   "rahmet",
+   "dunya"
+  ],
+  "kavramlar": [
+   "Nüzul",
+   "Ehlullah",
+   "Misafir",
+   "Kimsesizlik",
+   "İntisab"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/186",
+   "Bediüzzaman Said Nursî, Lem'alar, Yirmi Beşinci Lem'a"
+  ],
+  "sinav": [
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre mümin için ağır hastalık nasıl sayılır?",
+    "secenekler": [
+     "Mübarek",
+     "Lanet",
+     "Ceza",
+     "Talihsizlik"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Yirmi Beşinci Lem'a'ya göre asıl gurbette ve kimsesizlikte kalan kimdir?",
+    "secenekler": [
+     "İman ve teslimiyetle Allah'a bağlanmayan",
+     "Hasta olan",
+     "Yalnız yaşayan",
+     "Yaşlı olan"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre ehlullah dünyanın fâni ve kendilerinin vazifeli misafir olduğunu düşünmüşlerdir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Yirmi Beşinci Lem'a'ya göre ağır hastalık mümin için hiçbir fayda taşımaz.",
+    "dogru": false
+   }
+  ]
  }
 ]
