@@ -34458,5 +34458,555 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_526",
+  "kategori": "ibadet",
+  "baslik": "İbadet, Adalet ve Peygambere İhtiyaç",
+  "giris": "İnsan tek başına yaşayamaz; yiyeceğini, giyeceğini ve barınağını başkalarıyla iş bölümü yaparak temin eder. Ancak birlikte yaşamak, haksızlık ve çatışma ihtimalini de beraberinde getirir. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara Sûresi'nin 21. âyetini tefsir ederken ibadetin hikmetlerini sayar ve insanın toplum hayatından başlayarak adalete, şeriata ve peygambere olan ihtiyacını adım adım ortaya koyar.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk ediniz ki, O'na karşı gelmekten korunmuş olabilesiniz.” Bir başka âyette ise şöyle denir: “insanların doğru (adaletli) hareket etmeleri için peygamberlere kitap ve ölçü indirdik”",
+  "risalePerspektifi": "Bediüzzaman birlikte yaşamanın tehlikesini anlatır: “Fakat insandaki kuvve-i şeheviye, kuvve-i gadabiye, kuvve-i akliye Sâni‘ tarafından tahdîd edilmediğinden ve insanın cüz’-i ihtiyârîsiyle terakkîsini te’mîn etmek için bu kuvvetler başıboş bırakıldığından, muâmelâtta zulüm ve tecâvüzler vukū‘a gelir.” Çare adalettir: “Bu tecâvüzleri önlemek için, cemâat-i insaniye, çalışmalarının semerelerini mübâdele etmekte adâlete muhtâçtır.” Ancak adaleti tek tek akıllar bulamaz: “Lâkin her ferdin aklı, adâleti idrâkten âciz olduğundan, küllî bir akla ihtiyâç vardır ki, ferdler, o küllî akıldan istifâde etsinler.” O küllî akıl şeriattır ve onun da bir sahibi gerekir: “Sonra, o şerîatın te’sîrini, icrâsını, tatbîkini te’mîn edecek bir merci‘ ve bir sâhib lâzımdır.” Bu sahip peygamberdir. Emirlere itaatin kalıcı olması için Allah'ın azameti zihne yerleşmelidir: “Bu tesbît de, ancak akāid ile, yani ahkâm-ı îmâniyenin tecellîsiyle olur.” İmanı canlı tutan ise ibadettir: “Ahkâm-ı îmâniyenin takviye ve inkişâf ettirilmesi de, ancak tekerrür ile teceddüd eden ibâdetle olur.” Böylece adaletli bir toplumun kökünde, tekrarlanan ibadetle tazelenen iman bulunur.",
+  "kainattanDelil": "Bir şehirde trafik kuralları vardır; ama kurallar yalnızca kâğıtta kalırsa kimse uymaz. Kuralı koyan otoriteye saygı ve kuralın niçin konduğuna inanç gerekir. İnsanların birbirine haksızlık etmemesi için de Allah'ın azametini kalpte canlı tutan bir şey lazımdır; o da her gün tekrarlanan ibadettir.",
+  "hikmet": "İnsan medeni yaratılmıştır ve ihtiyaçlarını iş bölümüyle karşılar. Şehvet, öfke ve akıl kuvvetleri fıtraten sınırlanmadığı için zulüm ortaya çıkar. Bunu önlemek için adalete, adaleti bulmak için küllî bir akla, yani şeriata, şeriatı tebliğ ve tatbik edecek bir peygambere ihtiyaç vardır. Emirlere itaatin kalıcı olması Allah'ın azametinin zihinlere yerleşmesiyle, bu da iman esaslarıyla, iman ise tekrarlanan ibadetle güçlenir.",
+  "kendimize": "Namazımı yalnız kişisel bir iş mi görüyorum, yoksa toplumdaki adaletle bağını fark ediyor muyum? Haksızlık yapmaktan beni alıkoyan şey nedir?",
+  "hayat": "Bugün kıldığım her namazda Allah'ın azametini hatırlayıp gün içinde kimsenin hakkına girmemeye dikkat etmek bu dersin uygulamasıdır.",
+  "ders": "İnsanın kuvvetleri sınırsız bırakıldığından zulüm doğar; zulmü önleyen adalet, adaleti bildiren şeriat ve peygamberdir. Emirlere itaati sağlayan iman, imanı güçlendiren ise tekrarlanan ibadettir.",
+  "tefekkurSorusu": "Bugün ibadetim, başkalarına karşı davranışımı nasıl etkiledi?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "ibadet",
+   "adalet",
+   "nubuvvet"
+  ],
+  "kavramlar": [
+   "Kuvve-i Şeheviye",
+   "Kuvve-i Gadabiye",
+   "Küllî Akıl",
+   "Akaid",
+   "İnkıyad"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/21",
+   "Hadîd, 57/25",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre muamelatta zulüm ve tecavüz neden vuku bulur?",
+    "secenekler": [
+     "İnsandaki kuvvetler tahdid edilmediği için",
+     "İnsan yalnız yaşadığı için",
+     "Sanatlar az olduğu için",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre iman esaslarının takviyesi neyle olur?",
+    "secenekler": [
+     "Tekerrür ile teceddüd eden ibadetle",
+     "Yalnız okumakla",
+     "Tartışmakla",
+     "Unutmakla"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre her ferdin aklı adaleti idrakten aciz olduğundan küllî bir akla ihtiyaç vardır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre şeriatın tatbiki için bir merci ve sahibe ihtiyaç yoktur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_527",
+  "kategori": "ibadet",
+  "baslik": "İbadetin Kazandırdığı Nizam ve İhlas",
+  "giris": "İbadet yalnız kul ile Allah arasındaki bir bağ değildir; insanın iç dünyasını düzene sokar, onu topluma bağlar ve kâinattaki büyük nizamla uyumlu kılar. Bediüzzaman, İşârâtü'l-İ'câz'da ibadetin hikmetlerini sayarken bu boyutlara dikkat çeker ve ibadetin değerini koruyan ihlası tarif eder. Bu ders, ibadetin ferdi bir topluluk hükmüne nasıl taşıdığını ve ihlasın inceliğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Öyle ise dini Allah için halis kılarak O'na kulluk et.” Bir başka âyette ise şöyle denir: “Oysa onlar, doğruya yönelerek, dini yalnız Allah'a has kılarak O'na kulluk etmek, namazı kılmak ve zekatı vermekle emrolunmuşlardı.”",
+  "risalePerspektifi": "Bediüzzaman'a göre ibadet, fikirleri Hakîm olan Yaratıcı'ya çevirir. Bunun neticesini şöyle anlatır: “Abdin Sâni‘-i Hakîm’e olan teveccühü, itâat ve inkıyâdını intâc eder.” İtaat ise insanı düzene sokar: “İtâat ve inkıyâd ise, abdi intizâm-ı ekmel altına idhâl eder.” Bu düzenin kazancı büyüktür: “Abdin intizâm altına girmesiyle ve nizâma ittibâ‘ etmesiyle, hikmetin sırrı tahakkuk eder.” Kâinattaki ilahî kanunlara aykırı yaşayan ise zarar görür: “Ve tabakāt-ı âlemde deverân eden dolapların hareketlerine muhâlefetle, o dolapların çarkları altında ezilmesin.” İbadet ferdi topluma da bağlar. Eserdeki anlatımın özetine göre emirlere uyan ve yasaklardan kaçan kişi, toplumla pek çok yönden ilgi kurar. Sonra şöyle der: “Bilhassa ahkâm-ı dîniye ve mesâlih-i umûmiye husûsunda bir ferd, bir nev‘ hükmüne geçer.” Bu ne demektir: “Yani pek çok hukuklar, haysiyetler, irşâdlar, ta‘lîmler, ıslahlar gibi vazîfeler bir şahsa yüklenir.” Kaçınan olursa kayıp büyüktür: “Eğer evâmiri imtisâl, nevâhîden ictinâb eden o şahıs olmasa, o vazîfeler tamâmen pây-i mâl olur.” İbadetin özü ise ihlastır: “İhlâs ise, yapılan ibâdetin yalnız emredildiği için yapılmasıdır.” Faydalar ibadetin sebebi yapılamaz: “Yalnız fâideler, hikmetler müreccih olabilirler, illet olamazlar.”",
+  "kainattanDelil": "Bir ordunun içinde tek bir asker düzene uyduğunda kendini değil bütün birliği korur. Saftan çıkan asker hem kendini tehlikeye atar hem de birliği zayıflatır. İbadet eden mümin de böyledir; o, İslam toplumunun bir halkasıdır ve onun kulluğu, birçok kardeşinin hakkını taşır.",
+  "hikmet": "İbadet fikirleri Yaratıcı'ya çevirir; bu yöneliş itaati, itaat de kâinattaki en mükemmel nizama girmeyi doğurur. Kâinattaki ilahî kanunlara muhalefet eden, o dolapların çarkları altında ezilir. Emirlere uyan fert, din ve kamu yararı konusunda bir topluluk hükmüne geçer. İhlas, ibadetin yalnız emredildiği için yapılmasıdır; faydalar ibadeti tercih ettirebilir ama sebebi olamaz.",
+  "kendimize": "İbadetlerimi neden yapıyorum: emredildiği için mi, yoksa sağlayacağı dünyevi faydalar için mi? Kulluğumun kardeşlerime de dokunduğunu hissediyor muyum?",
+  "hayat": "Bugün bir ibadete başlarken niyetimi tazeleyip onu yalnız Allah emrettiği için yaptığımı hatırlamak bu dersin uygulamasıdır. Cemaatle kılınan bir namaza katılmak da toplumla bağımı güçlendirir.",
+  "ders": "İbadet insanı ilahî nizama sokar ve ferdi, toplumun hukuklarını taşıyan bir topluluk hükmüne geçirir. İhlas, ibadetin yalnız emredildiği için yapılmasıdır; faydalar sebep değil, tercih ettiricidir.",
+  "tefekkurSorusu": "Bugün hangi ibadetimi yalnız Allah rızası için yaptım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "ibadet",
+   "ihlas",
+   "uhuvvet"
+  ],
+  "kavramlar": [
+   "Teveccüh",
+   "İntizam",
+   "İhlas",
+   "İllet",
+   "Müreccih"
+  ],
+  "kaynaklar": [
+   "Zümer, 39/2",
+   "Beyyine, 98/5",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre ihlas nedir?",
+    "secenekler": [
+     "İbadetin yalnız emredildiği için yapılması",
+     "İbadetin fayda için yapılması",
+     "İbadetin gösteriş için yapılması",
+     "İbadeti terk etmek"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre faydalar ve hikmetler ibadet için ne olabilir?",
+    "secenekler": [
+     "Müreccih olabilir, illet olamaz",
+     "İllet olabilir",
+     "Hiçbir rolü yoktur",
+     "Tek sebeptir"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre itaat ve inkıyad, abdi intizam-ı ekmel altına idhal eder.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre bir faydayı illet göstererek yapılan ibadet daha makbuldür.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_528",
+  "kategori": "iman",
+  "baslik": "İnayet Delili ve Fenlerin Şehadeti",
+  "giris": "Duman ateşi, eser de ustasını gösterir. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara Sûresi'nin 21. âyetindeki tevhid delillerinden birini inayet delili olarak adlandırır. Bu delil, kâinatı dağılmaktan koruyan ve her şeye faydalı bir düzen veren nizamdır. Bu ders, kâinattaki nizamın bir Nâzım'a, ilimlerin kurallarının da o nizamın yüksekliğine nasıl şahitlik ettiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Şüphesiz Biz her şeyi bir ölçüye göre yaratmışızdır.” Bir başka âyette ise şöyle denir: “Rahman'ın bu yaratmasında bir düzensizlik bulamazsın. Gözünü bir çevir bak, bir çatlak görebilir misin?”",
+  "risalePerspektifi": "Eserdeki anlatımın özetine göre sebepten sonuca yapılan akıl yürütmeye lümmî, eserden müessire yapılana ise innî burhan denir. Bediüzzaman sonra şöyle der: “Bu âyetin, Sâni‘in vücûd ve vahdetine işâret eden delillerinden biri de ( inâyet delîli ) dir.” Bu delili şöyle tarif eder: “Bu delîl, kâinâtı ve kâinâtın eczâsını ve envâını ihtilâlden, ihtilâftan, dağılmaktan kurtarıp, bütün hususatını intizâm altına almakla kâinâta hayat veren nizâmdan ibârettir.” Faydaların kaynağı bu nizamdır: “Bütün maslahatların, hikmetlerin, fâidelerin, menfaatlerin menşei, bu nizâmdır.” Kur'an da bu nizama bakar: “Menfaatlerden, maslahatlardan bahseden bütün âyât-ı Kur’âniye, bu nizâm üzerine yürüyor.” Nizam ise tesadüfü reddeder: “o nâzımın kasıd ve hikmetine de delâlet etmekle, kör tesâdüfün vehimlerini nefyeder.” İlimler de bu nizamın şahididir: “Evet, kâinâtın her bir nev‘ine dâir bir fen teşekkül etmiş veya etmektedir.” Kuralların genelliği nizamı gösterir: “Kāidenin külliyeti ise, nizâmın yüksekliğine ve güzelliğine delâlet eder.” Her ilim bir delildir: “Ve her bir fen nûrlu bir burhân olup, mevcûdâtın silsilelerinde salkımlar gibi asılıp sallanan maslahat semerelerini ve ahvâlin değişmesinde gizli olan fâideleri göstermekle, Sâni‘in kasıd ve hikmetini i‘lân ediyorlar.” Ve vehimleri kovar: “Yani bâtıl vehimleri delip yakan birer yıldızdırlar.”",
+  "kainattanDelil": "Bir kütüphanede kitaplar konularına göre raflara dizilmiş, her rafın bir numarası ve her kitabın bir yeri vardır. Bu düzeni gören kimse, kitapların rüzgârla oraya dağıldığını düşünmez. Kâinattaki her türün kendine ait kurallı bir ilim doğurması da onu düzenleyen bir ilmin varlığını gösterir.",
+  "hikmet": "İnayet delili, kâinatı dağılmaktan koruyup her şeyi düzene sokan ve hayat veren nizamdır. Bütün faydaların ve hikmetlerin kaynağı bu nizamdır; o hem bir Nâzım'ın varlığına hem de O'nun kasıt ve hikmetine delalet ederek tesadüf vehmini reddeder. Kâinatın her türüne dair bir ilim doğmuştur; kuralların genelliği nizamın yüksekliğini gösterir ve her ilim, vehimleri yakan bir yıldız gibidir.",
+  "kendimize": "Okuduğum fen bilgilerinde bir düzen ve hikmet görüyor muyum? İlmi, Yaratıcı'yı tanımanın bir yolu olarak kullanabiliyor muyum?",
+  "hayat": "Bugün öğrendiğim bir bilimsel kanunu ele alıp onun ardındaki düzeni ve hikmeti düşünmek bu dersin uygulamasıdır. Çocuklara da ilimleri bu gözle anlatmak gerekir.",
+  "ders": "Kâinata hayat veren nizam, bir Nâzım'ın varlığına ve hikmetine delildir. Her ilim, kurallarının genelliğiyle bu nizamı ilan eden nurlu bir burhan ve vehimleri yakan bir yıldızdır.",
+  "tefekkurSorusu": "Bugün hangi düzen bana Yaratıcı'yı hatırlattı?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "tevhid",
+   "ilim",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "İnayet Delili",
+   "Burhan-ı Lümmî",
+   "Burhan-ı İnnî",
+   "Nizam",
+   "Necm-i Sakıb"
+  ],
+  "kaynaklar": [
+   "Kamer, 54/49",
+   "Mülk, 67/3",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre inayet delili nedir?",
+    "secenekler": [
+     "Kâinata hayat veren nizam",
+     "Bir tarihî olay",
+     "Bir rüya",
+     "Bir şiir"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman her bir fenni neye benzetir?",
+    "secenekler": [
+     "Bâtıl vehimleri delip yakan yıldıza",
+     "Bir duvara",
+     "Bir perdeye",
+     "Bir zincire"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre kaidenin külliyeti, nizamın yüksekliğine ve güzelliğine delalet eder.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre kâinattaki nizam tesadüf vehmini güçlendirir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_529",
+  "kategori": "iman",
+  "baslik": "Mikroptaki Makine ve Sebeplerin Aczi",
+  "giris": "Göz ile görülmeyen bir canlı bile, içinde en gelişmiş fabrikalardan daha ince bir düzen taşır. Bediüzzaman, İşârâtü'l-İ'câz'da kâinatı baştan sona araştırmaya gerek kalmadan nizamı bulmak için küçük bir mikrobu misal verir. Bu ders, mikroptaki düzenin ilimsiz ve şuursuz sebeplere verilemeyeceğini, oradan bakışı kâinata ve Kur'an'ın âyetlerine çevirmeyi ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Sizlerin Allah'ı bırakıp taptıklarınız bir araya gelseler, bir sinek bile yaratamıyacaklardır.” Bir başka âyette ise şöyle denir: “Rahman'ın bu yaratmasında bir düzensizlik bulamazsın.”",
+  "risalePerspektifi": "Bediüzzaman yol gösterir: “O nizâmı bulmak için umûm kâinâtı araştırmaktan ise, şu misâle dikkat et, matlûbun hâsıl olur.” Misal şudur: “Göz ile görünmeyen bir mikrop, bir hayvancık, küçüklüğüyle beraber pek ince ve garîb bir makine-i İlahîyi hâvîdir.” Bu makine kendi kendine var olamaz: “O makine mümkinâttan olduğundan, vücûd ve ademî mütesâvîdir.” Öyleyse bir sebebe muhtaçtır: “O makinenin bir illetten vücûda geldiği zarûrîdir.” Bu sebep ilim sahibi olmalıdır: “Çünki o makinedeki ince nizâm bir ilmin ve bir şuûrun eseridir.” Tabii sebepler ise bundan yoksundur: “Esbâb-ı tabîiye ise, ilimsiz şuûrsuz câmid şeylerdir.” Eserdeki anlatımın özetine göre bu makineyi sebeplere veren kişi, her zerreye büyük filozofların ilmini vermek ve zerreler arasında haberleşme olduğunu kabul etmek zorunda kalır. Bunun hükmü açıktır: “Bu ise öyle bir safsata ve öyle bir hurâfedir ki, meşhûr sofestaiyi bile utandırıyor.” Sonra bakışı genişletir: “Misâl olarak gösterdiğim o küçük hurdebînî hayvancığın, yani mikrobun büyük fabrikasındaki nizâm ve intizâmı aklın ile gördüğün takdîrde başını kaldır, kâinâta bak.” Ve teminat verir: “Emîn ol ki, kâinâtın vuzûh ve zuhûru nisbetinde o yüksek nizâmı, kâinâtın sahîfelerinde pek zâhir ve okunaklı bir şekilde görüp okuyacaksın.” Kur'an'daki nimet âyetleri de bunu anlatır: “Ve ni‘metleri ve fâideleri sayan âyetleri dahi delîlü’l-inâye denilen o yüksek nizâmın semerelerinden bahsediyorlar.”",
+  "kainattanDelil": "Bir saatin içini açan kişi, minicik çarkların birbirine ne kadar hassas oturduğunu görür. Kimse bu çarkların metal parçalarının kendi aklıyla birleştiğini söylemez. Bir mikrobun içindeki düzen ise en hassas saatten daha incedir; onu cansız sebeplere vermek, saati maden ocağına vermekten daha akıl dışıdır.",
+  "hikmet": "Kâinattaki nizamı bulmak için her şeyi araştırmaya gerek yoktur; gözle görülmeyen bir mikrop bile ince bir ilahî makine taşır. Bu makine var olmaya da yok olmaya da eşit olduğundan bir sebebe muhtaçtır ve içindeki nizam ilim ve şuur eseridir. Tabii sebepler ise ilimsiz ve şuursuzdur. Mikroptaki nizamı gören göz, başını kaldırıp kâinata baktığında aynı nizamı daha açık okur.",
+  "kendimize": "Küçük canlılardaki düzeni hiç düşündüm mü? Sebeplere, sahip olmadıkları ilim ve iradeyi yüklüyor muyum?",
+  "hayat": "Bugün bir mikroskop görüntüsünü veya bir hücre resmini inceleyip içindeki düzeni düşünmek bu dersin uygulamasıdır.",
+  "ders": "Gözle görülmeyen mikrop bile ince bir ilahî makine taşır; bu nizam ilim ve şuur eseridir, ilimsiz sebeplere verilemez. Mikroptaki nizamı gören, kâinatın sahifelerinde onu daha açık okur.",
+  "tefekkurSorusu": "Bugün hangi küçük varlıkta büyük bir düzen gördüm?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "ilimKudret",
+   "tevhid",
+   "ilim"
+  ],
+  "kavramlar": [
+   "Mikrop",
+   "Makine-i İlahî",
+   "Mümkinat",
+   "Esbab-ı Tabiiye",
+   "Sofestai"
+  ],
+  "kaynaklar": [
+   "Hac, 22/73",
+   "Mülk, 67/3",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre mikroptaki ince nizam neyin eseridir?",
+    "secenekler": [
+     "Bir ilmin ve bir şuurun",
+     "Tesadüfün",
+     "Câmid sebeplerin",
+     "Hiçbirinin"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre esbab-ı tabiiye nasıldır?",
+    "secenekler": [
+     "İlimsiz, şuursuz câmid şeyler",
+     "Her şeyi bilen",
+     "İradeli",
+     "Yaratıcı"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre mikroptaki nizamı gören kişi başını kaldırıp kâinata bakmalıdır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre mikrop makinesinin tabii sebeplerden olduğu iddiası makul bir görüştür.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_530",
+  "kategori": "kainat",
+  "baslik": "Türlerin İlk Babaları ve Kudretin Şehadeti",
+  "giris": "Yeryüzünde yüz binlerce canlı türü vardır ve her biri nesilden nesile devam eder. Peki bu zincirlerin başı nerededir? Bediüzzaman, İşârâtü'l-İ'câz'da her türün sonsuz geçmişe uzanamayacağını, bir ilk babada kesilmesi gerektiğini anlatır. Bu ders, canlı türlerinin ilk fertlerinin doğrudan kudret-i ilahiyeden geldiğini ve bütün türlerin Yaratıcı'nın varlığına nasıl şahitlik ettiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah bütün canlıları sudan yaratmıştır. Kimi karnı üzerinde sürünür, kimi iki ayakla yürür, kimi dört ayakla yürür. Allah dilediğini yaratır, Allah şüphesiz herşeye Kadir'dir.”",
+  "risalePerspektifi": "Bediüzzaman her varlığa ayrı bir hüviyet verildiğini söyler: “Cenâb-ı Hakk, husûsî eserlerine menşe’ ve kendisine lâyık kemâlâtına me’haz olmak üzere, her ferde ve her nev‘e hâs ve müstakil bir vücûd vermiştir.” Hiçbir türün başlangıcı sonsuz değildir: “Hiç bir nev‘, ezel cihetine sonsuz olarak uzanıp gitmez.” Sebebini şöyle açıklar: “Çünki bütün envâ‘, imkândan vücûb dâiresine çıkmamışlardır.” Türlerin sayısı çoktur: “Ve kezâ, ilmü’l-hayvânât ve ilmü’n-nebâtâtta isbat edildiği gibi, envâın sayısı iki yüz bine bâliğdir.” Her birinin bir başı olmalıdır: “Bu nev‘ler için birer evvel-âdem ve birer evvel-baba lâzımdır.” O ilk babalar ise doğrudan kudretten gelir: “Bu evvel-babaların ve âdemlerin dâire-i vücûbda olmayıp, ancak mümkinâttan olduklarına nazaran, behemehâl vâsıtasız, kudret-i İlâhiyeden vücûda geldikleri zarûrîdir.” Zincirin sonsuzluğu da imkânsızdır: “Çünki bu nev‘lerin teselsülü, yani sonsuz uzanıp gitmeleri bâtıldır.” Bu zincirleri sebeplere vermek de mümkün değildir: “Evet, şuûrsuz, ihtiyârsız, câmid, basît olan esbâb-ı tabîiyenin, bütün akılları hayrette bırakan o envâ‘ silsilelerinin îcâdına kābiliyeti olduğu, dâire-i imkândan hâriçtir.” Netice şudur: “Binâenaleyh, o silsileleri teşkîl eden envâ‘ ile efrâdı, hudûs ve imkân lisânıyla Hâliklarının vücûb-u vücûduna kat‘î bir şehâdetle şehâdet ediyorlar.”",
+  "kainattanDelil": "Bir zincirin her halkası bir öncekine asılıdır. Halkaları sonsuza kadar uzatsanız da, zincir bir yere bağlı değilse düşer. Canlı türlerinin nesil zincirleri de böyledir; her birinin ilk halkası, kendi kendine değil, doğrudan Yaratıcı'nın kudretine bağlıdır.",
+  "hikmet": "Allah her ferde ve her türe kendine has bir varlık vermiştir. Hiçbir tür sonsuz geçmişe uzanamaz; çünkü türler zorunlu varlık değil, mümkün varlıklardır ve değişip yenilenmeleri gözle görülür. Yüz binlerce türün her biri için bir ilk baba gerekir ve bu ilk babalar vasıtasız kudret-i ilahiyeden gelmiştir. Şuursuz ve câmid sebepler bu zincirleri meydana getiremez; bütün türler Yaratıcı'nın varlığına şahitlik eder.",
+  "kendimize": "Etrafımdaki canlıların her birinin bir ilk babası olduğunu ve onun doğrudan yaratıldığını düşündüm mü? Canlıların çeşitliliği bana neyi hatırlatıyor?",
+  "hayat": "Bugün gördüğüm bir hayvan veya bitki türünü düşünüp onun nesil zincirinin ilk halkasının Allah'ın kudretiyle var olduğunu tefekkür etmek bu dersin uygulamasıdır.",
+  "ders": "Hiçbir tür sonsuz geçmişe uzanamaz; her türün ilk babası vasıtasız kudret-i ilahiyeden gelmiştir. Bütün türler ve fertleri, hudûs ve imkân diliyle Yaratıcı'nın varlığına şahitlik eder.",
+  "tefekkurSorusu": "Bugün hangi canlı bana Yaratıcı'nın kudretini hatırlattı?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran vesebbit ekdâmenâ ve-unsurnâ 'alâ l-kavmi l-kâfirîn",
+   "anlam": "Calut ve ordusuna karşı savaş meydanına çıktıkları zaman da şöyle dediler: «Ey Rabbimiz! Üzerlerimize sabır dök, ayaklarımızı sabit tut ve kâfirler topluluğuna karşı bize yardım et!»",
+   "kaynak": "Bakara, 2/250"
+  },
+  "konular": [
+   "iman",
+   "ilimKudret",
+   "tevhid"
+  ],
+  "kavramlar": [
+   "Nev",
+   "Evvel-Baba",
+   "Hudûs",
+   "Teselsül",
+   "Vücub-u Vücud"
+  ],
+  "kaynaklar": [
+   "Nûr, 24/45",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre türlerin evvel-babaları nereden vücuda gelmiştir?",
+    "secenekler": [
+     "Vasıtasız kudret-i ilahiyeden",
+     "Tesadüften",
+     "Başka türlerden",
+     "Sonsuz bir zincirden"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre türlerin sayısı kaça baliğdir?",
+    "secenekler": [
+     "İki yüz bine",
+     "Yüze",
+     "Bine",
+     "Ona"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre hiçbir nev ezel cihetine sonsuz olarak uzanıp gitmez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre câmid sebepler tür silsilelerini icat edebilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_531",
+  "kategori": "iman",
+  "baslik": "Sathî Nazar ve Hilali Arayan İhtiyar",
+  "giris": "Deliller açık olduğu hâlde bazı insanlar neden inkâra düşer? Bediüzzaman, İşârâtü'l-İ'câz'da bu soruyu sorar ve cevabı insanın bakışında arar. Dikkatsiz ve yüzeysel bir bakış, imkânsız olanı mümkün gibi gösterebilir. Bu ders, bayram akşamı hilali ararken kendi kirpiğini hilal sanan ihtiyar misaliyle, sathî nazarın insanı nasıl yanılttığını ve dikkatli bakışın nasıl hakikate ulaştırdığını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Yeryüzünde dolaşmıyorlar mı ki, orada olanları akledecek kalbleri, işitecek kulakları olsun. Ama yalnız gözler kör olmaz, fakat göğüslerde olan kalbler de körleşir.”",
+  "risalePerspektifi": "Eserdeki anlatımın özetine göre Bediüzzaman, bütün türler Yaratıcı'ya şahitlik ederken bazılarının maddenin ezelî olduğu fikrine neden düştüğünü sorar. Cevap şudur: kasıtlı ve dikkatli değil, yüzeysel ve dikkatsiz bir bakışla imkânsıza mümkün gözüyle bakılabilir. Misal verir: “Meselâ, bir bayram akşamı, gökte ay ve hilâli arayanlar içinde ihtiyâr bir zât bulunur.” Sonra ne olduğunu anlatır: “Bu zât, gökteki hilâli görmek için bütün kasıd ve dikkatiyle nazarını göğe tevcîh edip hilâli araştırmakla meşgul iken, gözünün kirpiklerinden uzanan ve gözünün hadekası üzerine eğilen beyaz bir kıl nasılsa gözüne ilişir.” İhtiyar o kılı hilal sanır. İnsan da böyle yanılabilir: “İşte sathî ve dikkatsiz nazarlar, bu gibi hatâlara düştükleri gibi, yüksek bir cevhere ve mükerrem bir mâhiyete mâlik olan insan, kasdı ve dikkati ile dâimâ hak ve hakîkati ararken, bazen sathî ve dikkatsiz bir nazarla bâtıla bakar.” Bu bâtıl istemeden gelir: “O bâtıl da ihtiyârsız, talebsiz, da‘vetsiz fikrine gelir.” Bir misal daha verir: “Hüseyin-i Cisrî’nin dediği gibi, âsâr-ı medeniyetle müzeyyen ve bütün ziynetlere müştemil bir eve giren bir adam, ev sâhibini göremediğinden, o ziyneti, o esâsâtı tesâdüfe ve tabiata isnâd etmeye mecbûr olmuştur.” Dikkatli bakan ise aldanmaz: “Fakat tâlib ve müşteri sıfatıyla, kasden, dikkatle, bizzât bakacak olursa, onların hikemiyât dedikleri o bâtıl mes’elelerden hiç birisini de kabûl etmez.”",
+  "kainattanDelil": "Bir kişi gece yolda yürürken yerdeki ipi yılan sanıp korkabilir. Sabah aynı yere dikkatle baktığında onun sadece bir ip olduğunu görür. Dikkatli bakış yanılgıyı dağıtır.",
+  "hikmet": "Deliller açık olduğu hâlde bazıları maddenin ezelî olduğu vehmine düşer. Bunun sebebi yüzeysel ve dikkatsiz bakıştır. Hilali ararken kendi kirpiğini hilal sanan ihtiyar gibi, insan da hakikati ararken bazen dikkatsizce bâtıla bakar ve o bâtıl istemeden zihnine gelir. Ev sahibini göremeyen kişinin evin süslerini tesadüfe vermesi de böyledir. Hakikati samimiyetle ve dikkatle arayan ise bu bâtıl fikirlerin hiçbirini kabul etmez.",
+  "kendimize": "Zihnime gelen şüpheleri dikkatle mi inceliyorum, yoksa yüzeysel bir bakışla mı kabul ediyorum? Gördüğüm şey hilal mi, yoksa kendi kirpiğim mi?",
+  "hayat": "Bugün aklıma gelen bir şüpheyi hemen kabul etmek yerine onu dikkatle ve samimiyetle incelemek bu dersin uygulamasıdır.",
+  "ders": "Sathî ve dikkatsiz bakış imkânsızı mümkün gösterebilir; hilali ararken kirpiğini hilal sanan ihtiyar gibi. Hakikati samimiyetle ve dikkatle arayan ise bâtıl fikirleri kabul etmez.",
+  "tefekkurSorusu": "Bugün hangi düşünceme daha dikkatle bakmam gerekti?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "vesvese",
+   "tefekkur",
+   "iman"
+  ],
+  "kavramlar": [
+   "Sathî Nazar",
+   "Kasdî Nazar",
+   "Hilal",
+   "Hadeka",
+   "Hüseyin-i Cisrî"
+  ],
+  "kaynaklar": [
+   "Hac, 22/46",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'daki misalde ihtiyar zat neyi hilal sanır?",
+    "secenekler": [
+     "Kirpiğinden uzanan beyaz bir kılı",
+     "Bir yıldızı",
+     "Bir bulutu",
+     "Bir kuşu"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bâtıl fikir insanın zihnine nasıl gelir?",
+    "secenekler": [
+     "İhtiyarsız, talebsiz, davetsiz",
+     "Dikkatli araştırmayla",
+     "Samimi niyetle",
+     "Hiç gelmez"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre talip ve müşteri sıfatıyla dikkatle bakan kişi bâtıl meseleleri kabul etmez.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre sathî nazar insanı daima hakikate ulaştırır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_532",
+  "kategori": "kainat",
+  "baslik": "Tabiat Bir Matbaadır, Tabi Değil",
+  "giris": "Tabiat kelimesi çoğu zaman her şeyi yapan bir güç gibi kullanılır. Bediüzzaman, İşârâtü'l-İ'câz'da tabiatın ne olduğunu sorar ve onun bir yazar değil, bir matbaa olduğunu söyler. Bu ders, tabiatın insan fiillerini düzenleyen şeriat gibi kâinattaki fiilleri düzenleyen ilahî bir şeriat-ı fıtriye, yani Allah'ın âdetullah denilen kanunları olduğunu ve sebeplerin müessir değil şart olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Zira Allah'ın yaratışında değişme yoktur; işte dosdoğru din budur, fakat insanların çoğu bilmezler.” Bir başka âyette ise şöyle denir: “Sen Allah'ın yasasında bir değişiklik bulamazsın.”",
+  "risalePerspektifi": "Bediüzzaman önce sebeplerin hükmünü şöyle koyar: “Bunlar ancak şart ve sebeb olabilirler, illet-i müessire olamazlar.” Sonra övünülen tabiatın ne olduğunu sorar. Eserdeki anlatımın özetine göre tabiat bir matbaadır, kendisi baskıyı yapan değildir. Bunu şeriatla karşılaştırır: “Yâhûd, nasıl ki bildiğimiz şerîat, insanlardan sudûr eden ef‘âl-i ihtiyâriyeyi bir nizâm ve bir intizâm altına alıp tahdîd eden kaidelerin hulâsasıdır.” Devlet kanunları da böyledir: “Veya devletin işlerini tanzîm eden nizâmların, düstûrların, kanunların mecmûasıdır.” Tabiat da bunlara benzer: “Kezâlik, tabiat denilen şey de, âlem-i şehâdetin uzuvlarından ve eczâlarından sudûr eden ef‘âl arasında bir nizâm ve bir intizâmı îkā‘ eden İlâhî bir şerîat-ı fıtriyedir.” Kanun ise itibarî bir şeydir: “Binâenaleyh, şerîat ile devlet nizâmı ma‘kūl ve i‘tibârî emirlerden oldukları gibi..” Aynı şekilde: “tabiat dahi i‘tibârî bir emir olup, hilkatte, yani yaratılışta cârî olan âdâtullâhdan ibârettir.” Tabiatı müessir sanmak ise vahşi bir bakıştır: “Binâenaleyh, vicdânı ve aklı vahşi olan bir adam, sathî ve tebeî bir nazarla, devam ve istimrârını muhâfaza eden tabiatın müessir bir mevcûd-u hâricî olduğuna ihtimâl verebilir.” Netice açıktır: “Hulâsa, tabiat, Allâh’ın san‘atı ve şerîat-ı fıtriyesidir.”",
+  "kainattanDelil": "Bir kişi trafik kanununu görüp de arabaları kanunun sürdüğünü sansa ne kadar yanılmış olur. Kanun yalnızca bir düzendir; arabaları süren sürücülerdir. Kâinattaki kanunlar da böyledir; onlar Allah'ın koyduğu düzenin adıdır, işi yapan değildir.",
+  "hikmet": "Sebepler ancak şart olabilir, gerçek tesir sahibi olamaz. Tabiat bir matbaadır, baskıyı yapan değildir. Şeriat insanın iradeli fiillerini düzene sokan kuralların, devlet nizamı da kamu işlerini düzenleyen kanunların özeti olduğu gibi, tabiat da kâinattaki fiilleri düzenleyen ilahî bir şeriat-ı fıtriyedir. Bu kanunlar itibarî şeylerdir; yaratılışta cari olan âdetullahtan ibarettir. Tabiat, Allah'ın sanatı ve fıtrî şeriatıdır.",
+  "kendimize": "Konuşurken her şeyi tabiata mı veriyorum, yoksa tabiatın Allah'ın koyduğu bir düzen olduğunu hatırlıyor muyum? Kanunu, kanunu koyandan ayırabiliyor muyum?",
+  "hayat": "Bugün yağmur, rüzgâr veya büyüme gibi bir olayı anlatırken onu Allah'ın kanunu olarak ifade etmeye dikkat etmek bu dersin uygulamasıdır. Dilimizi bu ölçüyle düzeltmek imanı korur.",
+  "ders": "Tabiat bir matbaadır, tabi değildir; o, kâinattaki fiilleri düzenleyen ilahî bir şeriat-ı fıtriyedir. Sebepler şarttır, müessir değildir; tabiat Allah'ın sanatı ve âdetullahıdır.",
+  "tefekkurSorusu": "Bugün hangi olayın ardında Allah'ın kanununu gördüm?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kader",
+   "tevhid",
+   "ilimKudret"
+  ],
+  "kavramlar": [
+   "Tabiat",
+   "Matbaa",
+   "Şeriat-ı Fıtriye",
+   "Âdetullah",
+   "İllet-i Müessire"
+  ],
+  "kaynaklar": [
+   "Rûm, 30/30",
+   "Fâtır, 35/43",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre tabiat nedir?",
+    "secenekler": [
+     "Allah'ın sanatı ve şeriat-ı fıtriyesi",
+     "Kendi kendine bir yaratıcı",
+     "Tesadüf",
+     "Bir hayal"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre sebepler ne olabilir?",
+    "secenekler": [
+     "Şart ve sebep olabilir, illet-i müessire olamaz",
+     "İllet-i müessire olabilir",
+     "Yaratıcı olabilir",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre tabiat, yaratılışta cari olan âdetullahtan ibarettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre tabiat müessir bir mevcud-u haricidir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_533",
+  "kategori": "iman",
+  "baslik": "Sâni'in Cemali ve Zerrenin Yolculuğu",
+  "giris": "Kâinattaki her güzellik, onu yaratanın güzelliğinden bir gölgedir; her zerrenin hareketi de bir kasıt ve hikmeti gösterir. Bediüzzaman, İşârâtü'l-İ'câz'da Kur'an'ın tevhid delillerinden hiçbirini terk etmediğini söyler, sonra Yaratıcı'nın cemalini ve noksanlıklardan münezzeh oluşunu anlatır. Bu ders, Allah'ın sıfatlarının yüceliğini ve tek bir zerrenin bile O'nun varlığına nasıl delalet ettiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Hiçbir şey O'na denk değildir.” Bir başka âyette ise şöyle denir: “Allah onların koştukları eşlerden (ortaklardan) münezzehtir.”",
+  "risalePerspektifi": "Bediüzzaman önce şöyle der: “Kur’ân-ı Kerîm, Sâni‘in vahdetine dâir delîllerden hiç bir şey terk etmemiştir.” Eserdeki anlatımın özetine göre yer ile gökün, insanların ve hayvanların rızkı için birbirine yardım etmesi, Yaratıcı'nın bir olduğunu ilan eder. Sonra Yaratıcı'nın cemalini anlatır: “Öyle ise, Sâni‘de bulunan cemâl, kemâl, hüsün umûm kâinâtta bulunan umûm cemâllerden, kemâllerden, hüsünlerden gayr-i mütenâhî derecelerle yüksektir.” O, noksanlıktan uzaktır: “Ve kezâ, Sâni‘-i Zülcelâl, bütün nevâkıstan pâk ve münezzehtir.” Eksiklik, maddenin kabiliyetinin azlığından gelir. Cisimlerin özelliklerinden de münezzehtir: “Ve kezâ, Sâni‘-i Kadîm-i Ezelî, kâinâtın ihtivâ ettiği eşyânın cismiyet, cihetiyet, tagayyür, temekkün gibi istilzâm ettikleri levâzım ve evsâftan berî ve münezzehtir.” Eserdeki anlatıma göre her zerre sonsuz yol arasından belli bir yolu tutar. Bediüzzaman sorar: “Acaba o kadar yollar ve ihtimâller arasında o zerrenin mâcerâsı, lisân-ı hâliyle, Sâni‘in kasıd ve hikmetine delâlet etmez mi?” Bir zerre nereye girerse girsin delaletini korur: “İşte her bir zerre, müstakillen, kendi başıyla Sâni‘in vücûduna delâlet ettiği gibi, küçük-büyük herhangi bir teşekküle girerse veya hangi bir mürekkebe cüz’ olursa, girdiği ve cüz’ olduğu o makamlarda kazandığı nisbete göre Sâni‘ine olan delâletini muhâfaza eder.”",
+  "kainattanDelil": "Bir ressamın tablosundaki güzellik, ressamın sanatındaki güzelliğin ancak küçük bir yansımasıdır. Kâinattaki bütün güzellikler de Yaratıcı'nın sonsuz cemalinden küçük birer yansımadır ve O, eserlerindeki eksikliklerden münezzehtir.",
+  "hikmet": "Kur'an, tevhid delillerinin hiçbirini terk etmemiştir; yer ile gökün rızık için yardımlaşması da Yaratıcı'nın birliğini gösterir. Yaratıcı'nın cemali, kemali ve güzelliği kâinattaki bütün güzelliklerden sonsuz derece yüksektir. O, bütün eksikliklerden ve cisim, yön, değişme, yer tutma gibi maddi özelliklerden münezzehtir. Sonsuz ihtimal arasında belli bir yolu tutan her zerre, Yaratıcı'nın kasıt ve hikmetine delalet eder.",
+  "kendimize": "Gördüğüm güzelliklerden onları yaratanın sonsuz güzelliğine geçebiliyor muyum? Allah'ı yarattıklarının özelliklerine benzetmekten sakınıyor muyum?",
+  "hayat": "Bugün güzel bir manzara veya çiçek karşısında onun güzelliğinin Yaratıcı'nın cemalinden bir gölge olduğunu düşünüp Sübhanallah demek bu dersin uygulamasıdır.",
+  "ders": "Yaratıcı'nın cemali kâinattaki bütün güzelliklerden sonsuz yüksektir ve O, her eksiklikten ve maddi özellikten münezzehtir. Sonsuz ihtimal içinde belli bir yolu tutan her zerre O'nun hikmetine delildir.",
+  "tefekkurSorusu": "Bugün gördüğüm hangi güzellik bana Yaratıcı'nın cemalini hatırlattı?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "esma",
+   "zat",
+   "tevhid"
+  ],
+  "kavramlar": [
+   "Cemal",
+   "Kemal",
+   "Münezzeh",
+   "Nevakıs",
+   "Zerre"
+  ],
+  "kaynaklar": [
+   "İhlâs, 112/4",
+   "Haşr, 59/23",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre noksaniyet neden ileri gelir?",
+    "secenekler": [
+     "Maddiyatın mahiyetlerindeki istidadın kılletinden",
+     "Yaratıcı'dan",
+     "Tesadüften",
+     "Hiçbirinden"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bir zerre bir mürekkebe cüz olursa ne olur?",
+    "secenekler": [
+     "Sâni'ine olan delaletini muhafaza eder",
+     "Delaletini kaybeder",
+     "Yok olur",
+     "Müstakil olur"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an, Sâni'in vahdetine dair delillerden hiçbir şey terk etmemiştir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Sâni'in cemali kâinattaki güzelliklere eşittir.",
+    "dogru": false
+   }
+  ]
  }
 ]
