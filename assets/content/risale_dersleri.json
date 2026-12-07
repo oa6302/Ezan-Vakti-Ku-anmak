@@ -35558,5 +35558,556 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_542",
+  "kategori": "kuran",
+  "baslik": "Taklit Edilemeyen Üslup",
+  "giris": "On dört asırdır Arapça milyonlarca kitap yazıldı; dost da düşman da Kur'an'ın üslubuna özendi. Bediüzzaman, İşârâtü'l-İ'câz'da bu kitapların hiçbirinin Kur'an'ın üslubunu taklit edemediğine dikkat çeker. Bu ders, Kur'an'ın meydan okumasının geçmişe ve geleceğe uzanan genişliğini, Kur'an ile diğer kitaplar arasındaki mukayesenin neticesini ve bu meydan okumanın beşerin aczini nasıl ortaya koyduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kulumuza indirdiğimiz Kuran'dan şüphe ediyorsanız, siz de onun benzeri bir sure meydana getirin; eğer doğru sözlü iseniz, Allah'tan başka, güvendiklerinizi de yardıma çağırın.” Bir başka âyette ise şöyle denir: “Kuran'ı durup düşünmüyorlar mı? Eğer o Allah'tan başkasından gelseydi, onda çok aykırılıklar bulurlardı.”",
+  "risalePerspektifi": "Bediüzzaman şöyle der: “Bakınız, şimdiye kadar yazılmış milyonlarla Arabî kitaplar meydanda duruyor.” Bu kitapların yazarlarının hâli şudur: “Ve bütün müellifler, dost olsun, düşman olsun, Kur’ân’ın üslûbunu taklîd etmeye fevkalâde müştâk oldukları hâlde, hiç bir müellif, hiç bir kitabında Kur’ân-ı Kerîm’in üslûbunu taklîd etmeye muvaffak olamamıştır.” Netice açıktır: “Binâenaleyh, Kur’ân-ı Kerîm, ya bütün kitapların altındadır - böyle demek gülünç bir sözdür - veya fevka’l-küll bir nâdiredir.” Meydan okumanın muhatapları sıradan insanlar değildi: “( Üçüncü Vecih: ) Sanki Kur’ân-ı Kerîm diyor ki: Sizler, fesâhatin ümerâsı olduğunuz ve herkesten ziyâde fesâhate muhtâç olduğunuz hâlde, muârazaya kādir olamadığınız gibi, beşer de hiç bir zaman Kur’ân’ın muârazasına kādir olamaz.” Bu meydan okuma geleceğe de uzanır: “Ve kezâ, Kur’ân’ın netîcesi olan İslâmiyet’e bir nazîrenin yapılmasına zaman-ı mâzî kādir olamadığı gibi, istikbâl zamanı da onun mislinden âciz kalacağına bir işârettir.” Amaç şudur: “Tâ onlar, kendi mâzîlerini süsleten belîğ hitâbelerinin ve altın ile yazılan muallakātlarının, Kur’ân’ın yakınına bile gelemediklerini görsünler.” Sonunda şöyle der: “Kur’ân-ı Kerîm’den en kısa bir sûreye muâraza etmekten beşerin âciz olduğu, şu mezkûr îzâhât ile sâbit oldu.”",
+  "kainattanDelil": "Bir koşu yarışında en hızlı koşucular yüzyıllar boyunca bir rekoru kırmaya çalışsa, ama kimse yaklaşamasa, o rekorun sıradan bir insana ait olmadığı anlaşılır. Kur'an'ın meydan okuması da on dört asırdır açıktır; en usta edipler bile ona yaklaşamamıştır.",
+  "hikmet": "Arapça yazılmış milyonlarca kitabın hiçbiri, yazarları ne kadar istese de Kur'an'ın üslubunu taklit edememiştir. Öyleyse Kur'an ya bütün kitapların altındadır ki bu gülünçtür, ya da hepsinin üstünde eşsiz bir eserdir. Fesahatin ustaları bile ona karşılık veremediği gibi, geçmiş zaman da gelecek zaman da onun benzerini getirmekten acizdir. En kısa bir surenin bile benzerini getirmekten beşerin aczi sabittir.",
+  "kendimize": "Kur'an'ı okurken onun üslubundaki eşsizliği fark edebiliyor muyum? Onun meydan okumasının bugün de geçerli olduğunu düşündüm mü?",
+  "hayat": "Bugün kısa bir sureyi meâli ve tefsiriyle okuyup onun üslubundaki inceliği düşünmek bu dersin uygulamasıdır.",
+  "ders": "Milyonlarca Arapça kitabın hiçbiri Kur'an'ın üslubunu taklit edememiştir. Geçmiş de gelecek de onun benzerini getirmekten acizdir; Kur'an bütün kitapların üstünde eşsiz bir eserdir.",
+  "tefekkurSorusu": "Bugün Kur'an'ın hangi ifadesinin eşsizliğini hissettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kuran",
+   "nubuvvet",
+   "ilim"
+  ],
+  "kavramlar": [
+   "Muaraza",
+   "Fesahat",
+   "Nadire",
+   "Muallakat",
+   "Nazire"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/23",
+   "Nisâ, 4/82",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 24. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an-ı Kerîm bütün kitaplarla karşılaştırıldığında nedir?",
+    "secenekler": [
+     "Fevka'l-küll bir nadire",
+     "Sıradan bir kitap",
+     "Diğerlerinin aynısı",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre gelecek zaman Kur'an'ın misli karşısında ne olacaktır?",
+    "secenekler": [
+     "Aciz kalacaktır",
+     "Benzerini getirecektir",
+     "Onu unutacaktır",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre hiçbir müellif Kur'an'ın üslubunu taklit etmeye muvaffak olamamıştır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre beşer Kur'an'ın en kısa suresine muaraza edebilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_543",
+  "kategori": "kuran",
+  "baslik": "Bir Çeşmeden İçen ve Şüphe Kuyusu",
+  "giris": "Kur'an'a karşı şüphe besleyenler, her şüpheleri için ayrı bir cevap beklerler. Bediüzzaman, İşârâtü'l-İ'câz'da bütün şüphelere tek bir kapsamlı cevap olduğunu söyler: Kur'an'ın i'cazı. Bu ders, bir çeşmeden içenin bütün çeşmeleri denemeye ihtiyaç duymadığını, Kur'an'ın parça parça inişinin şüpheye sebep sayılmasına verilen cevabı ve hakkı ararken değil, şüpheye koşarken kuyuya düşenlerin hâlini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Bu Kuran, Allah'tandır, başkası tarafından uydurulmuş değildir. Ancak kendinden öncekini doğrular ve O Kitap'ı açıklar. Alemlerin Rabbinden geldiğinden şüphe yoktur.”",
+  "risalePerspektifi": "Bediüzzaman, Kur'an'ın şüphecilere şöyle dediğini anlatır: “Her bir raybinize mahsûs birer cevâb vermek lâzım değildir.” Çünkü: “Hangi çareye başvursanız, alacağınız cevâb Kur’ân’ın i‘câzıdır.” Bunu bir misalle açıklar: “Evet, bir çeşmeden su içen ve o suyun tatlılığını anlayan bir adam, o çeşmeden teşa‘ub eden bütün çeşmeleri tecrübe etmeye hakkı yoktur.” Aynı şekilde: “Kezâlik, bir sûrenin muârazasından âciz kalan bir adamın, bütün Kur’ân’ı tecrübe etmeye hakkı yoktur.” Âyette sûre kelimesinin seçilmesinin de bir sebebi vardır: “Şöyle ki: Onları şübheye düşürten, güyâ Kur’ân’ın def‘aten nâzil olmamasıdır.” Onlara göre: “Demek Kur’ân def‘aten nâzil olmuş olsa idi, Allâh’ın kelâmı olduğunda şübheleri olmayacaktı.” Gerçekte ise: “Lâkin Kur’ân’ın parça nâzil olması, onların şübhelerini bâis olmuştur.” Eserdeki anlatımın özetine göre Kur'an, onların kolay sandığı yoldan, yani parça hâlinde bir surenin benzerini isteyerek onları susturmuştur. Ama asıl mesele bitmiş değildir: “Zîrâ yalnız Kur’ân’ın mislini getirmekle mes’ele bitmiş olmuyor.” Bediüzzaman, şüphecilerin hâlini şöyle tasvir eder: “Evet, siz hakkı taleb ederken rayb kuyusuna, yani şekk ve şübhe kuyusuna düşmediniz.” Asıl durum şudur: “Ancak raybe, yani şekk ve şübhelere koşarken onların içine düşmüş kafasız adamlarsınız.”",
+  "kainattanDelil": "Bir pınardan içtiğiniz suyun tatlı olduğunu bildiğinizde, o pınardan ayrılan her arığın suyunu tek tek tatmanıza gerek yoktur. Kaynağın temizliği, kollarının temizliğine yeter. Kur'an'ın bir suresindeki i'cazı gören, bütününün aynı kaynaktan geldiğini anlar.",
+  "hikmet": "Kur'an, her şüpheye ayrı cevap vermez; hangi yola başvurulursa başvurulsun cevap onun i'cazıdır. Bir çeşmeden içip tatlılığını anlayan, ondan ayrılan bütün çeşmeleri denemek zorunda değildir; bir surenin benzerini getiremeyen de bütün Kur'an'ı denemek zorunda değildir. Kur'an'ın parça parça inişi şüphe sebebi sayılmıştı; Kur'an onlardan kolay sandıkları yoldan bir surenin benzerini istemiştir. Şüpheciler hakkı ararken değil, şüpheye koşarken kuyuya düşmüşlerdir.",
+  "kendimize": "Şüphelerimi hakkı bulmak için mi soruyorum, yoksa şüpheye koşarken mi? Kaynağın sağlamlığını gördüğüm hâlde her şeyi tek tek denemek mi istiyorum?",
+  "hayat": "Bugün aklıma gelen bir şüpheyi, Kur'an'ın i'cazını gösteren bir ders veya bir âyet üzerinden değerlendirmek bu dersin uygulamasıdır.",
+  "ders": "Kur'an'a dair bütün şüphelere tek cevap onun i'cazıdır. Bir çeşmeden içip tatlılığını bilen, bütün kollarını denemez. Şüpheciler hakkı ararken değil, şüpheye koşarken kuyuya düşerler.",
+  "tefekkurSorusu": "Bugün hangi şüphemi kaynağa dönerek giderdim?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "kuran",
+   "vesvese",
+   "iman"
+  ],
+  "kavramlar": [
+   "Rayb",
+   "İ'caz",
+   "Teşaub",
+   "Def'aten",
+   "Muaraza"
+  ],
+  "kaynaklar": [
+   "Yûnus, 10/37",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 23-24. Âyetler"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre şüphecilerin her raybine verilecek cevap nedir?",
+    "secenekler": [
+     "Kur'an'ın i'cazı",
+     "Ayrı ayrı cevaplar",
+     "Susmak",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre şüphecilerin şüphesine sebep olan neydi?",
+    "secenekler": [
+     "Kur'an'ın parça parça nazil olması",
+     "Kur'an'ın kısa olması",
+     "Kur'an'ın Arapça olması",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre bir surenin muarazasından aciz kalanın bütün Kur'an'ı tecrübe etmeye hakkı yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre şüpheciler hakkı talep ederken şüphe kuyusuna düşmüşlerdir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_544",
+  "kategori": "kuran",
+  "baslik": "Hükmündeki Emniyet: Davetin Ciddiyeti",
+  "giris": "Bir kimse, en zor bir davada muhaliflerine benzerini asla getiremeyeceksiniz diyorsa, ya kendinden emindir ya da büyük bir tehlikeye atılmıştır. Bediüzzaman, İşârâtü'l-İ'câz'da Kur'an'ın bu kesin hükmünün onu tebliğ eden Zat'ın emniyet ve samimiyetine delil olduğunu söyler. Bu ders, Kur'an'ın meydan okumasındaki ciddiyeti ve muhataplarının yardımcılarını, şahitlerini ve ilahlarını bile çağırmalarına izin vermesinin hikmetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Yapamazsanız ki yapamayacaksınız o takdirde, inkar edenler için hazırlanan ve yakıtı insanlarla taş olan ateşten sakının.” Bir başka âyette ise şöyle denir: “O, kendiliğinden konuşmamaktadır.”",
+  "risalePerspektifi": "Bediüzzaman şöyle der: “( İkinci Vecih: ) Böyle büyük bir da‘vâda, müşkil bir makamda, onların a‘sâblarını tahrîk edip izzet-i nefislerini kırmak sûretiyle ( Yapamayacaksınız ) diye kat‘iyetle verdiği hüküm, onun emniyetli, mutmain ve i‘timâdlı olduğuna bir delîldir.” Bunu şöyle açar: “Demek bu cümlenin kāili, pek büyük bir itmi’nân ve bir ciddiyet ile, şekk ve şübhe etmeyerek bu hükmü vermiştir.” Ve sonucu: “Bundan anlaşılıyor ki, o zâtın işlerinde hile yoktur.” Kur'an muhataplarına edebiyatçılarını çağırma imkânı da verir. Eserdeki anlatıma göre onların büyük edip ve hocaları vardır: “Şübhesiz aranızda irtibât, hürmet ve muhabbet vardır.” Öyleyse: “Eğer onların bu dehşetli muârazaya kudretleri olsa idi, her hâlde sizlere yardım edeceklerdi.” Netice: “Demek onlar da sizler gibi âcizlerdir, kusurlulardır.” Şahitler için de durum aynıdır: “Fakat onlar böyle bedîhî bâtıl bir da‘vânızda yalan şehâdete cesâret edemezler.” Taptıkları ilahlara gelince: “Fakat sizler de bilirsiniz ki, onların canları ve şuûrları olmadığı gibi, hiç bir şeye de kādir değillerdir.” Şahit çağırmanın da bir manası vardır: “Çünki bir mes’elede âciz ve mağlûb olan, yemîn eder, şâhidleri gösterir.” Sonunda şu kıyas kurulur: “Öyle ise, hasmınız olan Resûl-ü Ekrem Aleyhissalâtü Vesselâm sâdıktır.”",
+  "kainattanDelil": "Bir satranç ustası rakiplerine, isterseniz bütün ustalarınızı çağırın, yine de beni yenemezsiniz dese ve yıllarca kimse onu yenemese, onun bu sözü kibir değil, kendine olan sarsılmaz güveninin ifadesidir. Kur'an'ın meydan okuması da, onu tebliğ edenin samimiyetini ve emniyetini gösterir.",
+  "hikmet": "Kur'an'ın en zor bir davada muhataplarının gururunu kırarak yapamayacaksınız diye kesin hüküm vermesi, onun emniyet ve itminanına delildir; bu hükmü veren şüphesiz bir ciddiyetle konuşmuştur ve işinde hile yoktur. Muhatapların büyük edipleri onlara yardım etmemiştir; demek onlar da acizdir. Şahitleri yalan şahitliğe cesaret edemez, taptıkları ilahlar ise hiçbir şeye kadir değildir. Netice, Resûl-i Ekrem'in sadık olduğudur.",
+  "kendimize": "Peygamberimizin davetindeki ciddiyeti ve samimiyeti düşünüyor muyum? Kendi sözlerimde ve davalarımda bu kadar emin ve samimi miyim?",
+  "hayat": "Bugün söylediğim her sözde doğruluğa dikkat etmek ve emin olmadığım bir konuda kesin hüküm vermekten kaçınmak bu dersin uygulamasıdır.",
+  "ders": "Kur'an'ın kesin meydan okuması, onu tebliğ edenin emniyetine ve işinde hile olmadığına delildir. Ediplerin, şahitlerin ve ilahların aczi, Resûl-i Ekrem'in sadık olduğunu gösterir.",
+  "tefekkurSorusu": "Bugün hangi sözümde sıdka dikkat ettim?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "sidk",
+   "nubuvvet",
+   "kuran"
+  ],
+  "kavramlar": [
+   "İtminan",
+   "Ciddiyet",
+   "Hile",
+   "Şehadet",
+   "Sâdık"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/24",
+   "Necm, 53/3",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 23-24. Âyetler"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre kesin Yapamayacaksınız hükmü neye delildir?",
+    "secenekler": [
+     "Kailinin emniyetli, mutmain ve itimatlı olduğuna",
+     "Acizliğine",
+     "Kibrine",
+     "Hiçbirine"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre muhatapların taptıkları ilahlar nasıldır?",
+    "secenekler": [
+     "Hiçbir şeye kadir değildir",
+     "Her şeye kadirdir",
+     "Yardım ederler",
+     "Konuşurlar"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre bu hükmü verenin işlerinde hile yoktur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre muhatapların büyük edipleri Kur'an'a muaraza etmeye kadirdi.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_545",
+  "kategori": "ahiret",
+  "baslik": "İ'cazdan İbadete, İbadetten Kurtuluşa",
+  "giris": "Bakara Sûresi'nin 24. âyeti, Kur'an'a benzer getirememekten hemen ateşten sakınmaya geçer. İlk bakışta bu iki şey arasındaki bağ açık değildir. Bediüzzaman, İşârâtü'l-İ'câz'da aradaki gizli halkaları gösterir. Bu ders, i'cazdan Kur'an'ın Allah kelamı olduğuna, oradan emirlere uymaya ve ibadete, ibadetten de ateşten kurtuluşa uzanan zinciri ve ateşin dehşetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey inananlar! Kendinizi ve çoluk çocuğunuzu cehennem ateşinden koruyun; onun yakıtı, insanlar ve taşlardır” Bir başka âyette ise şöyle denir: “İnkar edenler için hazırlanmış ateşten sakının.”",
+  "risalePerspektifi": "Bediüzzaman önce bir soruyu ele alır: “Hâlbuki muârazanın yapılmaması, ateşten sakınmayı istilzâm etmez.” Cevap, kısaltılmış halkalardadır: “Binâenaleyh, ihtisâr için ortadan kaldırılan cümlelere mürâcaat etmekle, bu lüzûmu arayıp bulacağız.” Eserdeki anlatımın özetine göre zincir şöyledir: Muarazanın yapılmamasından Kur'an'ın i'cazı, i'cazdan Allah'ın kelamı olduğu, bundan emirlerine uymak, emirlere uymaktan ibadet, ibadetten de ateşe girmemek lazım gelir. Bu kısaltma da bir güzelliktir: “Ve bu yapılan îcâz ve ihtisârdan i‘câzın bir şuâ‘ı meydana gelmiştir.” Ateşin yakıtının insanlar ve taşlar olması dehşetini artırır: “Zîrâ odunu insanlar ile taşlar olan bir ateşin heybeti, dehşeti, havfı, elbette daha şedîddir.” Taş ifadesinde bir uyarı da vardır: “Ve kezâ, bu cümle ile de, sanemlere ibâdet edenleri zecir ve men‘ için işâret edilmiştir.” Yani: “Allâh’ın emirlerine imtisâl etmeyip, bilhassa taşlara ve câmid şeylere ibâdet yaparsanız, muhakkak biliniz ki, tapanlar ile taptıkları şeyleri yiyip yutacak olan bir ateşe gireceksiniz.” Bu ateş genel bir afet değildir: “Hem bu ateş, tûfân ve sâir musîbetler gibi, mü’min ve kâfir bütün insanlara şâmil musîbetlerden değildir.” Onu çağıranlar bellidir: “Ancak bu ateş musîbetini celb edenler, ehl-i küfür ve ehl-i inkâr olanlardır.” Kurtuluş yolu da bellidir: “Onların bu belâdan kurtulmaları, ancak Kur’ân-ı Kerîm’e imtisâl etmeleriyle mümkündür.”",
+  "kainattanDelil": "Bir köprünün önünde tehlike levhası vardır; levhayı okuyan kişi, onu yazanın uzman olduğunu bilir, uyarıya uyar ve yolunu değiştirir. Levhayı küçümseyen ise kendi seçimiyle tehlikeye girer. Kur'an'ın i'cazı onun Allah kelamı olduğunu gösterir; uyarısına uyan kurtulur.",
+  "hikmet": "Âyette Kur'an'a benzer getirememekten ateşten sakınmaya geçişin arasında kısaltılmış halkalar vardır: i'caz, Allah kelamı oluş, emirlere uyma, ibadet ve ateşten kurtuluş. Bu kısaltma i'cazın bir şuâıdır. Yakıtı insanlar ve taşlar olan ateşin dehşeti daha şiddetlidir; taş ifadesi putlara tapanlara bir uyarıdır. Bu ateş herkese dokunan bir afet değildir; onu küfür çağırır, kurtuluş ise Kur'an'a uymakladır.",
+  "kendimize": "Kur'an'ın Allah kelamı olduğuna inanıyorsam, emirlerine uymakta ne kadar gayretliyim? Ateşten korunmayı yalnız kendim için mi, ailem için de mi düşünüyorum?",
+  "hayat": "Bugün ihmal ettiğim bir emri yerine getirmek ve ailemle birlikte bir ibadet yapmak bu dersin uygulamasıdır.",
+  "ders": "Kur'an'ın i'cazı onun Allah kelamı olduğunu, bu da emirlerine uymayı ve ibadeti gerektirir. İbadet ateşten korunmaya vesiledir; ateşi küfür çağırır, kurtuluş Kur'an'a uymakladır.",
+  "tefekkurSorusu": "Bugün Kur'an'ın hangi emrine uyarak kendimi korudum?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "cennetCehennem",
+   "ibadet",
+   "kuran"
+  ],
+  "kavramlar": [
+   "İhtisar",
+   "İmtisal",
+   "Lüzum",
+   "Sanem",
+   "Zecir"
+  ],
+  "kaynaklar": [
+   "Tahrîm, 66/6",
+   "Âl-i İmrân, 3/131",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 24. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre ateş musibetini kimler celbeder?",
+    "secenekler": [
+     "Ehl-i küfür ve ehl-i inkâr",
+     "Bütün insanlar",
+     "Yalnız müminler",
+     "Hiç kimse"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre bu beladan kurtuluş neyle mümkündür?",
+    "secenekler": [
+     "Kur'an-ı Kerîm'e imtisal etmekle",
+     "Mal biriktirmekle",
+     "Kaçmakla",
+     "Hiçbiriyle"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre âyetteki ihtisardan i'cazın bir şuâı meydana gelmiştir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre bu ateş tufan gibi mümin ve kâfir herkese şamil bir musibettir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_546",
+  "kategori": "ahiret",
+  "baslik": "Ateş Ağacının Meyvesi",
+  "giris": "Ateş, kâinatın her yerine yayılmış büyük bir unsurdur; yıldızlarda, yerin derinliklerinde, canlıların bedenlerinde onun izleri vardır. Bediüzzaman, İşârâtü'l-İ'câz'da bu yayılışı bir ağaca benzetir ve bu ağacın sonunda büyük bir meyvesi olması gerektiğini söyler. Bu ders, ateş ağacının meyvesi olarak cehennemi, onun şimdiki varlığını ve dünyaya nispetle küçük, ahirete nispetle büyük görünüşünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Biz onu bir ibret ve çölde konaklayanlar için yararlı kıldık.” Bir başka âyette ise ateşten şöyle söz edilir: “İnkar edenler için hazırlanmış ateşten sakının.”",
+  "risalePerspektifi": "Bediüzzaman şöyle der: “Ateş unsuru, kâinâtın bütün kısımlarını istîlâ etmiş pek büyük bir unsurdur.” Bu unsur bir ağaç gibidir: “Bir damar gibi kâinâtın yaratılışından başlayarak, her tarafa dal-budak salıp gelen şu şecere-i nâriyeye nazar-ı hikmetle dikkat edilirse, bu şecerenin nihâyetinde büyük bir meyvesinin bulunduğu anlaşılır.” Bir misal verir: “Evet, toprağın içinde büyük ve uzun damar gibi bir kökü gören bir adam, o kökün başında kavun gibi bir meyvenin bulunduğunu zannettiği gibi..” Aynı şekilde: “âlemin her tarafında pek kesretle damarları bulunan şu şecere-i nâriyenin de, cehennem gibi bir meyvesinin bulunduğuna bilhadsi’s-sâdık, yani doğru bir tahmîn ile hükmedilebilir.” Eserdeki anlatıma göre Ehl-i Sünnet, cehennemin şimdi de mevcut olduğuna inanır. Bir hadise göre soğukla yakan bir ateş de vardır. Bunu şöyle açıklar: “Hikmet-i tabîiyede takarrur ettiği gibi, ateş bazen öyle bir dereceye gelir ki, yakınında bulunan şeylerden harâretleri tamâmen celb ve cezb eder, onları burûdet ile yakar.” Cehennemin büyüklüğüne gelince, dünyaya göre küçük gösterilir. Fakat: “Fakat âlem-i âhirete nazaran, cehennem öyle azamet peydâ eder ki, binlerle arzları içine alır, doymaz.” Şimdiki hâli ise şöyledir: “Ve bu âlem-i şehâdet, bir perde gibi onun tevessüüne mâni‘ olmuştur.” Öyleyse: “Binâenaleyh, arzın içindeki cehennemden maksad, cehennemin kalbi ve cehennemin çekirdeğidir.”",
+  "kainattanDelil": "Bir bahçıvan toprağın altında uzanıp giden kalın bir kök görse, o kökün ucunda büyük bir meyve olduğunu tahmin eder. Kâinatın her yanına uzanan ateş damarları da, bu ağacın sonunda büyük bir meyvenin, yani cehennemin varlığına işaret eder.",
+  "hikmet": "Ateş unsuru kâinatın her yerine yayılmış büyük bir unsurdur. Her tarafa dal budak salan bu ateş ağacının sonunda, büyük bir kökün ucundaki kavun gibi, cehennem gibi bir meyvenin bulunduğuna doğru bir tahminle hükmedilebilir. Ehl-i Sünnet cehennemin şimdi de mevcut olduğuna inanır. Bu dünyaya göre küçük görünen cehennem, ahirette binlerce dünyayı içine alacak kadar büyür; şimdi bu âlem bir perde gibi onun genişlemesine engeldir.",
+  "kendimize": "Dünyadaki ateşi gördüğümde ahiretteki ateşi hatırlıyor muyum? Kâinattaki unsurlara ahireti hatırlatan birer işaret olarak bakabiliyor muyum?",
+  "hayat": "Bugün bir ateş veya sıcaklık gördüğümde cehennem ateşini hatırlayıp Allah'a sığınmak ve bir günahımdan tövbe etmek bu dersin uygulamasıdır.",
+  "ders": "Kâinatın her yanına yayılmış ateş ağacının sonunda cehennem gibi bir meyve vardır. Cehennem şimdi de mevcuttur; bu âlem bir perde gibi onun genişlemesine engel olmaktadır.",
+  "tefekkurSorusu": "Bugün dünyadaki hangi şey bana ahireti hatırlattı?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "cennetCehennem",
+   "ahiret",
+   "tefekkur"
+  ],
+  "kavramlar": [
+   "Şecere-i Nariye",
+   "Hads-i Sadık",
+   "Zemherir",
+   "Tevessü",
+   "Çekirdek"
+  ],
+  "kaynaklar": [
+   "Vâkıa, 56/73",
+   "Âl-i İmrân, 3/131",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 24. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre şecere-i nariyenin meyvesi nedir?",
+    "secenekler": [
+     "Cehennem",
+     "Güneş",
+     "Yıldızlar",
+     "Volkanlar"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre cehennemin tevessüüne şimdi ne mani olmuştur?",
+    "secenekler": [
+     "Âlem-i şehadet bir perde gibi",
+     "Denizler",
+     "Yıldızlar",
+     "Hiçbir şey"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre âlem-i ahirete nazaran cehennem binlerle arzları içine alır, doymaz.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre ateş unsuru kâinatın yalnız küçük bir kısmında bulunur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_547",
+  "kategori": "kuran",
+  "baslik": "Sivrisinekle Misal Vermek",
+  "giris": "Kur'an sivrisinekten, örümcekten, sinekten misaller verir. Bunu gören bazıları, büyük bir zatın böyle küçük şeylerden bahsetmeye tenezzül etmeyeceğini söylediler. Bediüzzaman, İşârâtü'l-İ'câz'da bu itirazın Allah'ı insana kıyas etmekten doğduğunu gösterir. Bu ders, Allah'ın sıfatlarının küllî ve kuşatıcı oluşunu, O'nun azametinin ölçüsünün bütün eserleri olduğunu ve kelimelerinin bitmeyişini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah sivrisineği ve onun üstününü misal olarak vermekten çekinmez. İnananlar bunun Rablerinden bir gerçek olduğunu bilirler.” Bir başka âyette ise şöyle denir: “Eğer yeryüzündeki ağaçlar kalem olsa, denizler mürekkep olsa ve yedi misli deniz de yedekte bulunup yazılsa yine de Allah'ın sözleri bitmezdi.”",
+  "risalePerspektifi": "Bediüzzaman âyetin ardından gelenle bağını şöyle anlatır: “Mâba‘dine olan vech-i irtibâtı: Vaktâ ki Kur’ân-ı Azîmüşşân sinekten, ankebûttan misâl getirdi.” Bunun üzerine: “Müşrikler, münâfıklar, Yahûdîler i‘tirâz için fırsat buldular.” İtirazları şuydu: “Ve ahmakāne dediler ki: Allâh, azametiyle beraber, böyle hasîs ve hakîr şeylerden bahsetmeye tenezzül eder mi?” Ve eklediler: “Hâlbuki ashâb-ı kemâl, bu gibi kıymetsiz şeylerden bahsetmeye tenezzül etmezler, hayâ ederler, dediler.” Cevap geldi: “Kur’ân-ı Kerîm bu âyetle onların ağızlarını vurarak kapattı.” Eserdeki anlatımın özetine göre onlar, Allah'ı insanlara kıyas ettiler. Bediüzzaman sorar: “Acaba o süfehâ takımı, Allâh’ın irâdesi, ilmi, kudreti gibi sâir sıfatlarının da küllî, umûmî, şâmil, muhît olduklarını bilmezler mi?” Ve: “Ve yine onlar bilmezler mi ki, Cenâb-ı Hakk’ın azametine mikyâs, ancak mecmû‘ âsârıdır.” Allah'ın kelimeleri ikiye ayrılır: “Evet, biri kāl, diğeri hâl olmak üzere iki lisân vardır.” Ve: “Lisân-ı kālin kelimâtı elfâz ise, lisân-ı hâlin kelimâtı da ahvâldir.” Netice şudur: “Demek Cenâb-ı Hakk’ın kelimâtı, yani Cenâb-ı Hakk’ın azametine delâlet eden kelimât-ı hâliyesi bitmez.”",
+  "kainattanDelil": "Bir anne, yeni doğmuş bebeğiyle de en büyük çocuğuyla da ilgilenir; küçükle ilgilenmesi onun annelik büyüklüğünü azaltmaz, aksine gösterir. Allah'ın sivrisinekten bahsetmesi de O'nun ilminin ve kudretinin en küçük şeyleri bile kuşattığını gösterir.",
+  "hikmet": "Kur'an sinek ve örümcekten misal verince bazıları, büyük bir zatın böyle küçük şeylerden bahsetmeyeceğini söyleyerek itiraz ettiler. Bu itiraz, Allah'ı insana kıyas etmekten doğar. Oysa Allah'ın ilmi, iradesi ve kudreti küllî ve kuşatıcıdır; O'nun azametinin ölçüsü bütün eserleridir. Kelimeler sözle olduğu gibi hâl ile de olur; Allah'ın azametine delalet eden hâl kelimeleri hiç bitmez.",
+  "kendimize": "Küçük şeyleri değersiz görüp Allah'ın onlardaki sanatını gözden kaçırıyor muyum? Allah'ı kendi ölçülerimle mi değerlendiriyorum?",
+  "hayat": "Bugün küçük bir canlıya, bir böceğe veya bir yaprağa bakıp onda Allah'ın ilmini ve kudretini tefekkür etmek bu dersin uygulamasıdır.",
+  "ders": "Allah'ın sivrisinekle misal vermesi O'nun azametine aykırı değildir; çünkü sıfatları küllî ve kuşatıcıdır. O'nun azametinin ölçüsü bütün eserleridir ve hâl kelimeleri bitmez.",
+  "tefekkurSorusu": "Bugün hangi küçük varlıkta büyük bir sanat gördüm?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "kuran",
+   "esma",
+   "celal"
+  ],
+  "kavramlar": [
+   "Temsil",
+   "Tenezzül",
+   "Mikyas",
+   "Lisan-ı Hal",
+   "Kelimat"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/26",
+   "Lokmân, 31/27",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 26. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Cenab-ı Hakk'ın azametine mikyas nedir?",
+    "secenekler": [
+     "Mecmu âsârı",
+     "Tek bir eseri",
+     "İnsanların sözleri",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre lisan-ı halin kelimatı nelerdir?",
+    "secenekler": [
+     "Ahvâl",
+     "Elfaz",
+     "Harfler",
+     "Sesler"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre Allah'ın ilmi, iradesi ve kudreti küllî ve muhittir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Cenab-ı Hakk'ın kelimat-ı haliyesi bir gün biter.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_548",
+  "kategori": "iman",
+  "baslik": "Kudrete Nispeten Zerre ile Güneş",
+  "giris": "İnsan için büyük işler zor, küçük işler kolaydır. Fakat sonsuz bir kudrete göre böyle bir fark var mıdır? Bediüzzaman, İşârâtü'l-İ'câz'da Allah'ın kudretinde zerre ile güneş arasında fark olmadığını terazi misaliyle açıklar. Bu ders, kudretin zâtî oluşunu, aczin ona giremeyişini ve sivrisineğin file galip kılınmasındaki sanatı ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Ey insanlar! Sizin yaratılmanız ve tekrar dirilmeniz tek bir nefsin yaratılması ve tekrar diriltilmesi gibidir.” Bir başka âyette ise şöyle denir: “Bir şeyi dilediği zaman, O'nun buyruğu sadece, o şeye \"Ol\" demektir, hemen olur.”",
+  "risalePerspektifi": "Bediüzzaman şöyle der: “Binâenaleyh, gāyet büyük olan bu âlemi, büyük bir san‘at ile ve büyük bir ihtimâm ile halkettiği gibi..” Aynı şekilde: “cevher-i ferd ile ta‘bîr edilen zerre de, onun destgâh-ı kudretinden çıkan bir eser-i san‘atıdır.” Sebebi şudur: “Çünki o büyük kudretin nazarında cevâhirü’l-ferd, yani zerrelerle, nücûmü’s-seyyâre, yani gezici yıldızlar müsâvîdirler.” Kudret zâtîdir: “Zîrâ o büyük Allâh’ın kudreti, ilmi, irâdesi, kelâmı zâtî sıfatlarıdır.” Acz giremez: “Maa-hâzâ acz, bu sıfatların zıddı olduğundan, acz onların içine girip oturamaz.” Öyleyse: “Binâenaleyh, kudret-i İlâhiyede zerre ile şems arasında fark yoktur.” Bir misal verir: “Meselâ, terâzinin her iki gözünde iki güneş veya iki zerre bulunduğu farz edilse, terâzinin iki gözü arasında müsâvât ve muvâzene bulunduğundan, hâriçten bir kuvvet bir gözüne basarsa, öteki gözü havaya kalkar.” Mümkün varlıklar da böyledir: “Kezâlik, mümkün olan bir şeyin tarafeyni, yani vücûd ve ademi aralarında, terâzinin gözleri gibi müsâvât olduğundan, kudret-i ezeliye hangi tarafa basarsa, öteki taraf hebâ gibi havaya kalkar.” Sivrisineğe dair bir hâşiyede de şöyle der: “Sivrisineğin başında mızrak gibi bir hortum vardır.” Ve: “Fil hiç bir sûretle sivrisineğin elinden kurtulamaz.” Netice: “Binâenaleyh, sivrisinek file nisbetle, hilkatçe pek küçük olmakla beraber, san‘atça filden aşağı kalmadığı gibi, cesâret hususunda da file fâiktir.”",
+  "kainattanDelil": "Güneş ışığı için bir okyanusu aydınlatmakla bir damlayı aydınlatmak arasında zorluk farkı yoktur; ışık her yere aynı kolaylıkla ulaşır. Allah'ın kudreti de zâtîdir; onun için zerre ile güneş, bir canlı ile bütün canlılar aynı kolaylıktadır.",
+  "hikmet": "Allah büyük âlemi büyük bir sanatla yarattığı gibi, zerre de O'nun kudretinin bir eseridir; kudretin nazarında zerreler ile yıldızlar eşittir. Kudret, ilim, irade ve kelam zâtî sıfatlardır; acz onların zıddı olduğundan onlara giremez. Terazinin iki gözü eşitken dışarıdan bir kuvvet hangisine basarsa o ağır basar; mümkün varlıkların var ve yok olması da eşittir ve kudret hangisini dilerse o olur. Küçük sivrisinek bile sanatta filden aşağı değildir.",
+  "kendimize": "Allah'tan bir şey isterken onu büyük veya küçük diye ayırıyor muyum?",
+  "hayat": "Bugün çok zor gördüğüm bir işimi, Allah'ın kudretine nispetle kolay olduğunu düşünerek dua ile O'na havale etmek bu dersin uygulamasıdır.",
+  "ders": "Allah'ın kudreti zâtîdir ve acz ona giremez; bu yüzden kudretine nispetle zerre ile güneş arasında fark yoktur. Mümkünün varlığı ve yokluğu eşittir; kudret dilediği tarafı var eder.",
+  "tefekkurSorusu": "Bugün hangi zorluğu Allah'ın kudretine havale ettim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "ilimKudret",
+   "tevhid",
+   "celal"
+  ],
+  "kavramlar": [
+   "Cevher-i Ferd",
+   "Zâtî Sıfat",
+   "Acz",
+   "Tarafeyn",
+   "Müsavat"
+  ],
+  "kaynaklar": [
+   "Lokmân, 31/28",
+   "Yâsîn, 36/82",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 26. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre kudret-i İlâhiyede zerre ile şems arasında ne vardır?",
+    "secenekler": [
+     "Fark yoktur",
+     "Büyük fark vardır",
+     "Az fark vardır",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre acz neden Allah'ın sıfatlarına giremez?",
+    "secenekler": [
+     "Bu sıfatların zıddı olduğundan",
+     "Çok küçük olduğundan",
+     "Uzak olduğundan",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre sivrisinek sanatça filden aşağı kalmaz.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Allah'ın kudreti için büyük şeyler küçük şeylerden zordur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_549",
+  "kategori": "kuran",
+  "baslik": "Çocukla Çocuk Diliyle Konuşmak",
+  "giris": "Kur'an'da gündelik konuşmalara benzeyen ifadeler, basit misaller ve insan duygularına hitap eden üsluplar vardır. Bazıları bunu Kur'an'ın beşer sözü olduğuna alamet saydı. Bediüzzaman, İşârâtü'l-İ'câz'da bunun tam aksine ilahî bir rahmet ve belagatin gereği olduğunu söyler. Bu ders, Allah'ın insanlara anlayacakları dilde hitap etmesinin hikmetini, çocukla onun diliyle konuşan bir büyük misaliyle ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kendilerine apaçık anlatabilsin diye, her peygamberi kendi milletinin diliyle gönderdik.” Bir başka âyette ise şöyle denir: “Biz bu Kuran'da insanlara her türlü misali, belki öğüt alırlar diye, and olsun ki verdik.”",
+  "risalePerspektifi": "Bediüzzaman itirazcılara şöyle cevap verir: “Bu câhil herifler bilmezler ki, söylenilen bir kelâm bir cihetten mütekellime bakarsa, birkaç cihetten de muhâtaba bakar.” Çünkü: “Çünki muhâtabın ahvâlini nazara almak lâzımdır ki, söylenilen söz muhâtabın ahvâlinin iktizâsı üzerine söylensin.” Kur'an da böyle yapar: “Buna binâendir ki, belâgatin iktizâsı üzerine Kur’ân, beşerin hissiyâtıyla memzûc olan üslûblarını giyer ve şîvesiyle söyler ki, beşerin fehmi söylenilen sözlerden tevahhuş edip ürkmesin.” Bir misal verir: “Evet, yüksek bir insan, bir çocukla konuştuğu zaman çocukların şîvesiyle konuşursa, çocuğun zihnini okşamış olur.” Böylece: “Çocuğun fehmi, kendisinin söylediği gibi sözlerle ünsiyet peydâ eder.” Aksi hâlde: “Aksi hâlde, o insan ile o çocuk arasında bir ma‘lûmât alış verişi olmaz.” Allah ile insan arasında da durum budur: “Allâh ile beşer arasındaki ahz ve i‘tâlar da böyledir.” Çünkü: “Çünki beşer, ancak alışmış olduğu terâzisinin dilinden anlar.” Eserdeki anlatıma göre Kur'an'ın inişindeki maksat halkın çoğunluğunu irşattır. Bu bir lütuftur: “Bunun için Cenâb-ı Hakk, lütuf ve ihsânıyla, hakîkatleri onların ülfet ettikleri bir libâs ile, bir şîve ile göstermiştir ki, tevahhuş edip ürkmesinler.” Ve şöyle der: “Bir çocukla konuşup söz anlatmak, bir feylesofla konuşmaktan aşağı değildir.”",
+  "kainattanDelil": "Bir profesör, küçük torununa yıldızları anlatırken teknik terimler kullanmaz; gökyüzündeki parlak lambalar der ve çocuk anlar. Bu, profesörün ilmini küçültmez, şefkatini gösterir. Kur'an'ın insan diliyle ve misallerle konuşması da Allah'ın rahmetinin bir tecellisidir.",
+  "hikmet": "Söz yalnız söyleyene değil, muhataba da bakar; muhatabın hâline göre söylenmelidir. Kur'an, belagatin gereği olarak insan duygularıyla karışık üslupları giyer ki insan aklı ürkmesin. Yüksek bir insanın çocukla onun diliyle konuşması gibi, Allah da insana onun anlayacağı ölçüde hitap eder. Kur'an'ın maksadı halkın çoğunluğunu irşattır; hakikatleri onların alıştığı bir elbiseyle göstermek ilahî bir lütuftur.",
+  "kendimize": "İnsanlarla konuşurken onların anlayış seviyesini gözetiyor muyum? Kur'an'ın bana anlayacağım dille hitap etmesindeki rahmeti fark ediyor muyum?",
+  "hayat": "Bugün çocuklara veya dinî bilgisi az olan birine bir hakikati onların anlayacağı basit bir misalle anlatmak bu dersin uygulamasıdır.",
+  "ders": "Söz muhatabın hâline göre söylenmelidir. Kur'an'ın insan diliyle ve misallerle konuşması, çocukla çocuk diliyle konuşan bir büyük gibi, Allah'ın lütfu ve halkın irşadı içindir.",
+  "tefekkurSorusu": "Bugün bir hakikati kime, nasıl bir dille anlattım?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "kuran",
+   "rahmet",
+   "marifet"
+  ],
+  "kavramlar": [
+   "Mütekellim",
+   "Muhatap",
+   "Şive",
+   "Tevahhuş",
+   "Ünsiyet"
+  ],
+  "kaynaklar": [
+   "İbrâhîm, 14/4",
+   "Zümer, 39/27",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 26. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an'ı inzal etmekten maksat nedir?",
+    "secenekler": [
+     "Cumhur-u nâsı irşad etmek",
+     "Yalnız âlimlere hitap etmek",
+     "Felsefe yapmak",
+     "Hiçbiri"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman Kur'an'ın üslubunu hangi misalle açıklar?",
+    "secenekler": [
+     "Bir çocukla çocuk şivesiyle konuşan yüksek insan",
+     "Bir savaş",
+     "Bir ticaret",
+     "Bir yolculuk"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre beşer ancak alışmış olduğu terazisinin dilinden anlar.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre bir çocukla konuşmak bir feylesofla konuşmaktan aşağıdır.",
+    "dogru": false
+   }
+  ]
  }
 ]
