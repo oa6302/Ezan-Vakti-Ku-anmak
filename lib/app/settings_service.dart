@@ -5,19 +5,14 @@ import 'app_settings.dart';
 class SettingsService {
   static const _keyLocale = 'app_locale';
   static const _keyFontStyle = 'arabic_font_style';
-  static const _keyRikaGecis = 'arabic_font_rika_gecis_v1';
 
   static Future<void> loadAll() async {
     final prefs = await SharedPreferences.getInstance();
     final code = prefs.getString(_keyLocale) ?? 'tr';
-    // Tek seferlik gecis: tum Arapca metinler Rika hattina alinir.
-    if (!(prefs.getBool(_keyRikaGecis) ?? false)) {
-      await prefs.setString(_keyFontStyle, 'rika');
-      await prefs.setBool(_keyRikaGecis, true);
-    }
-    final font = prefs.getString(_keyFontStyle) ?? 'rika';
+    // Uygulama acilinca ve widget'larda her zaman Matbu hat kullanilir.
+    await prefs.setString(_keyFontStyle, 'matbu');
     AppSettings.instance.locale.value = Locale(code);
-    AppSettings.instance.fontStyle.value = font;
+    AppSettings.instance.fontStyle.value = 'matbu';
   }
 
   static Future<void> saveLocale(String code) async {

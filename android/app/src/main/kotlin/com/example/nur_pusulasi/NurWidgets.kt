@@ -221,7 +221,7 @@ class PrayerTimesWidgetProvider : AppWidgetProvider() {
                 }
                 views.setOnClickPendingIntent(
                     R.id.widget_prayer_root,
-                    launchApp(context, 101)
+                    launchApp(context, 101, "vakit")
                 )
                 manager.updateAppWidget(id, views)
             }
@@ -324,7 +324,7 @@ object GunlukWidget {
                 k?.optString("metin") ?: context.getString(R.string.widget_daily_waiting)
             )
             yaz(views, R.id.widget_daily_source, k?.optString("kaynak") ?: "")
-            views.setOnClickPendingIntent(R.id.widget_daily_root, launchApp(context, tur.istek))
+            views.setOnClickPendingIntent(R.id.widget_daily_root, launchApp(context, tur.istek, tur.anahtar))
             manager.updateAppWidget(id, views)
         }
         geceYarisiKur(context)
@@ -410,7 +410,11 @@ class DhikrWidgetProvider : AppWidgetProvider() {
                     PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
                 )
                 views.setOnClickPendingIntent(R.id.widget_dhikr_button, pending)
-                views.setOnClickPendingIntent(R.id.widget_dhikr_root, pending)
+                // Butona basinca sayar; widget'in geri kalani zikir sayfasini acar.
+                views.setOnClickPendingIntent(
+                    R.id.widget_dhikr_root,
+                    launchApp(context, 110, "zikir")
+                )
                 manager.updateAppWidget(id, views)
             }
         }
@@ -457,9 +461,11 @@ class DhikrWidgetProvider : AppWidgetProvider() {
     }
 }
 
-private fun launchApp(context: Context, requestCode: Int): PendingIntent {
+/// Uygulamayi acar; [hedef] uygulamada acilacak bolumdur (MainActivity.EK_HEDEF).
+private fun launchApp(context: Context, requestCode: Int, hedef: String): PendingIntent {
     val intent = Intent(context, MainActivity::class.java).apply {
         flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        putExtra(MainActivity.EK_HEDEF, hedef)
     }
     return PendingIntent.getActivity(
         context,

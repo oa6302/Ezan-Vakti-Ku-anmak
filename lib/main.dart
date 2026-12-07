@@ -11,6 +11,8 @@ import 'app/settings_service.dart';
 import 'app/app_settings.dart';
 import 'app/state/app_state.dart';
 import 'app/widget_sync_service.dart';
+import 'app/widget_hedef_servisi.dart';
+import 'features/combo/pages/combo_page.dart';
 import 'app/content_service.dart';
 import 'app/gunluk_plan.dart';
 import 'app/hakikat_servisi.dart';
@@ -160,15 +162,35 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     WidgetsBinding.instance.addObserver(this);
     ContentService.instance.addListener(_icerikDegisti);
     GunlukPlanServisi.instance.addListener(_icerikDegisti);
+    WidgetHedefServisi.instance.hedef.addListener(_widgetHedefi);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       _refreshNotifications();
+      WidgetHedefServisi.instance.baslat();
     });
+  }
+
+  /// Ana ekran widget'ina dokunulunca ilgili bolum acilir: zikir sayfasi ya
+  /// da ana sayfadaki ilgili kart.
+  void _widgetHedefi() {
+    final servis = WidgetHedefServisi.instance;
+    final hedef = servis.hedef.value;
+    if (hedef == null || !mounted) return;
+    servis.hedef.value = null;
+    final nav = Navigator.of(context);
+    nav.popUntil((r) => r.isFirst);
+    if (hedef == 'zikir') {
+      nav.push(MaterialPageRoute<void>(builder: (_) => const ComboPage()));
+      return;
+    }
+    context.read<AppState>().setLastTab(2);
+    WidgetsBinding.instance.addPostFrameCallback((_) => servis.kaydir(hedef));
   }
 
   @override
   void dispose() {
     _widgetEsitleme?.cancel();
+    WidgetHedefServisi.instance.hedef.removeListener(_widgetHedefi);
     ContentService.instance.removeListener(_icerikDegisti);
     GunlukPlanServisi.instance.removeListener(_icerikDegisti);
     WidgetsBinding.instance.removeObserver(this);

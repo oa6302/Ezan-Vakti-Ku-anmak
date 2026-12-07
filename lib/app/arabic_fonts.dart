@@ -13,8 +13,7 @@ class ArabicFonts {
   /// Rika'da olmayan isaretler (or. ayet sonu) Matbu'dan cizilir.
   static const yedek = <String>[matbu];
 
-  /// Tum Arapca/Osmanlica metinlerin ortak yazi tipi (Gunun Vecizesi ile
-  /// ayni). Varsayilan Rika; ayarlardan Matbu secilebilir.
+  /// Tum Arapca/Osmanlica metinlerin ortak yazi tipi; her zaman Matbu.
   static String aktif() =>
       AppSettings.instance.fontStyle.value == 'matbu' ? matbu : rika;
 

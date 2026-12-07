@@ -340,7 +340,6 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
             ),
           ),
           const SizedBox(height: 10),
-          _fontTile('rika', 'Rika (El yazısı)', 'الرقعة — El yazması hat'),
           _fontTile(
               'matbu', 'Matbu (Basılı)', 'المطبوع — Kitap ve matbaa hattı'),
           const SizedBox(height: 24),

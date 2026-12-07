@@ -16,7 +16,7 @@ import android.text.style.MetricAffectingSpan
 
 /// Widget'lar ozel yazi tipi kullanamaz; Arapca/Osmanlica metin uygulamadaki
 /// hatla resme cizilir. Rika'da isareti olmayan kelime Amiri ile yazilir.
-/// Ayarlarda Matbu seciliyse (uygulamadaki gibi) tamami Amiri olur.
+/// Uygulama her zaman Matbu (Amiri) hattini kullanir; widget'lar da oyle.
 object ArapcaCizim {
     private const val KLASOR = "flutter_assets/assets/fonts/"
     private var rika: Typeface? = null
@@ -75,8 +75,7 @@ object ArapcaCizim {
         if (metin.isBlank() || en <= 0 || boy <= 0) return null
         return try {
             yukle(context)
-            val matbu = context.getSharedPreferences("FlutterSharedPreferences", Context.MODE_PRIVATE)
-                .getString("flutter.arabic_font_style", "rika") == "matbu"
+            val matbu = true
             val yazi = bicimle(metin, matbu)
             val sp = context.resources.displayMetrics.scaledDensity
             val boya = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
