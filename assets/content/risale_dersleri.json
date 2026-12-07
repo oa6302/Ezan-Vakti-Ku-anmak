@@ -28923,5 +28923,559 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_446",
+  "kategori": "ibadet",
+  "baslik": "Sadakanın Altı Şartı",
+  "giris": "Sadaka vermek güzel bir ameldir, fakat her verilen sadaka yerini bulmaz. Kur'an-ı Kerîm, Bakara suresinin başında müminleri tarif ederken onların rızıktan infak ettiklerini bildirir. Bediüzzaman, İşârâtü'l-İ'câz tefsirinde bu kısa ifadenin içinde sadakanın makbul olması için gereken altı şarta işaret edildiğini anlatır. Bu ders, sadakanın nasıl verilmesi gerektiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm müminleri şöyle tarif eder: “Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler.” Bir başka âyette ise şöyle buyurur: “Mallarını Allah yolunda sarfedip sonra sarfettikleri şeyin ardından başa kakmayan ve eza etmeyenlerin ecirleri Rablerinin katındadır.” Peygamber Efendimiz de şöyle teşvik eder: “Yarım hurma (sadaka) ile bile olsa cehennemden korunun.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin üçüncü âyetini tefsir ederken şöyle der: “Zekât ile sadakanın lâyık oldukları mevki‘lerini bulmak için ( birkaç şart ) vardır:” Eserdeki anlatımın özetine göre, bu şartların ilki sadaka verirken israf etmemek, ikincisi başkasından alıp başkasına vermek yerine kendi malından vermektir. Üçüncüsü minnetle iyiliği bozmamaktır. Dördüncü şart şudur: “Fakîr olmak korkusuyla sadakanın terk edilmemesi” Beşinci şart, sadakanın kapsamını genişletir: “Sadakanın yalnız mala ve paraya münhasır olmadığı bilinmesiyle, ilim, fikir, kuvvet, amel gibi şeylerde de muhtâç olanlara sadakanın verilmesi” Altıncı şart ise alanla ilgilidir: “Sadakayı alan adam, o sadakayı sefâhette değil, hâcât-ı zarûriyesinde sarf etmesi lâzımdır.” Bu şartların âyetin kelimelerinden nasıl çıktığını da açıklar. Rızkın Allah'a nispet edilmesi minnetin olmamasına işarettir: “Çünki veren Allah’dır, kul ise bir vâsıtadır” Rızkın genel olarak zikredilmesi de şuna işarettir: “Rızkın âmm ve mutlak olarak zikredilmesi, sadakanın ilim ve fikir gibi şeylere de şâmil olmasına” Böylece âyetin kısa bir cümlesi, sadakanın bütün adabını içinde taşır.",
+  "kainattanDelil": "Bir bulut, yağmurunu ölçüyle bırakır; ne seli taşır ne de toprağı susuz bırakır. Bir ağaç meyvesini dalında tutmaz, olgunlaşınca başkalarına sunar. Güneş de ışığını minnet etmeden herkese verir. Kâinattaki bu cömertlik, verilen her şeyin aslında Rabbin ikramı olduğunu gösterir.",
+  "hikmet": "Sadakanın makbul olması için israf olmamalı, verilen kendi malımızdan olmalı, minnet edilmemeli, fakirlik korkusuyla terk edilmemeli, yalnız malla sınırlı tutulmamalı ve alan kişi onu zaruri ihtiyaçlarına harcamalıdır. Veren Allah'tır, kul ise bir vasıtadır; bu yüzden sadakada minnete yer yoktur.",
+  "kendimize": "Verdiğim sadakaları başa kakarak veya karşılık bekleyerek bozuyor muyum? Bilgimi, vaktimi ve gücümü de ihtiyaç sahipleriyle paylaşıyor muyum?",
+  "hayat": "Bugün bir ihtiyaç sahibine kimseye söylemeden ve minnet etmeden yardım etmek bu dersin uygulamasıdır. Maddi imkânımız yoksa bir kişiye bildiğimiz faydalı bir şeyi öğretmek veya bir işinde ona yardım etmek de sadakadır.",
+  "ders": "Sadakanın altı şartı vardır: israf olmamak, kendi malından vermek, minnet etmemek, fakirlik korkusuyla terk etmemek, ilim ve emek gibi şeyleri de kapsamak ve alanın onu zaruri ihtiyacına harcaması.",
+  "tefekkurSorusu": "Bugün malımdan, ilmimden veya emeğimden kime sadaka verdim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+   "okunus": "Allâhümme'kfinî bihalâlike an harâmike veağninî bifadlike ammen sivâk",
+   "anlam": "Allah'ım! Helalinle beni haramından müstağni kıl; lütfunla beni senden başkasına muhtaç etme.",
+   "kaynak": "Tirmizî, 3563"
+  },
+  "konular": [
+   "zekat",
+   "iktisat",
+   "ihlas"
+  ],
+  "kavramlar": [
+   "İnfak",
+   "Sadaka",
+   "Minnet",
+   "Vasıta",
+   "Hâcât-ı Zaruriye"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/3",
+   "Bakara, 2/262",
+   "Müslim, Zekât, 68",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre sadakada minnet neden olmamalıdır?",
+    "secenekler": [
+     "Çünkü veren Allah'tır, kul vasıtadır",
+     "Çünkü sadaka azdır",
+     "Çünkü alan zengindir",
+     "Çünkü gizli verilir"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre sadaka yalnız neyle sınırlı değildir?",
+    "secenekler": [
+     "Mal ve parayla",
+     "Namazla",
+     "Oruçla",
+     "Duayla"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre fakir olmak korkusuyla sadaka terk edilmemelidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre sadakayı alan onu sefahette harcayabilir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_447",
+  "kategori": "ibadet",
+  "baslik": "Zekât Köprüsü ve Faizin Haramlığı",
+  "giris": "Toplumlarda zengin ile fakir, yüksek ile alt tabaka arasındaki uçurum büyüdükçe huzur kaybolur. Bediüzzaman, İşârâtü'l-İ'câz'da insanlık tarihindeki fesatların iki cümleden doğduğunu ve bu iki cümlenin ilacının zekât ile faizin haram kılınması olduğunu söyler. Bu ders, zekâtın toplum hayatındaki yerini ve faizin zararlarını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Allah faizi eksiltir, sadakaları bereketlendirir.” Peygamber Efendimiz de şöyle uyarır: “Faiz yoluyla mal çoğaltan hiç kimse yoktur ki, sonunda durumu (malında) azalmaya dönüşmesin.” Bir başka hadiste ise şöyle buyurulur: “Bir kulun kalbinde cimrilik ve iman asla bir arada bulunmaz.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da zekâtı bir köprüye benzetir: “Yani Müslümanların birbirine yardımları, ancak zekât köprüsü üzerinden geçmekle yapılır.” Toplumun düzeni ve asayişi de bu köprüye bağlıdır. Eserdeki anlatımın özetine göre, tarihe bakılınca bütün fesatların iki cümleden doğduğu görülür. Birincisi, kendisi tok olduktan sonra başkasının açlığını umursamamaktır; ikincisi, başkasını zahmete sokarak kendi rahatını aramaktır. Bunların ilacı da bellidir: “Âlem-i insaniyeti zelzelelere ma‘rûz bırakmakla yıkılmaya yaklaştıran birinci kelimeyi sildiren, ancak zekâttır.” İkinci cümle için ise şöyle der: “Nev‘-i beşeri umûmî felâketlere sürükleyen ve bolşevikliğe sevk edip terakkıyâtı ve âsâyişi mahveden ikinci kelimeyi kökünden kesip atan, hurmet-i ribâdır.” Toplum tabakaları arasındaki bağ da zekâtla kurulur: “Bu tabakalar arasında muvâsaleyi te’mîn eden zekât ve muâvenettir.” Bu bağ koptuğunda şu olur: “Hâlbuki vücûb-u zekât ile hurmet-i ribâya mürâât etmediklerinden, tabakalar arası gittikçe gerginleşir.” Sonunda şu hükmü verir: “Hulâsa, tabaka-i insaniye arasında musâlahanın te’mîni ve münâsebetin te’sîsi, ancak ve ancak erkân-ı İslâmiyeden olan zekât ve zekâtın yavruları olan sadaka ve teberruâtın hey’et-i ictimâiyece yüksek bir düstûr ittihâz edilmesiyle olur.”",
+  "kainattanDelil": "Bir bedende kan, kalpten en uzak hücreye kadar ulaştırılır; bir organ kanı kendinde tutsa diğerleri hastalanır, sonunda bütün beden çöker. Toplum da bir beden gibidir; servetin zekât ve sadaka ile dolaşması onu sağlıklı tutar, bir yerde birikmesi ise hastalık doğurur.",
+  "hikmet": "Zekât, toplumdaki yardımlaşmanın köprüsü ve düzenin teminatıdır. Tarihteki fesatlar, başkasının açlığına aldırmamak ve başkasının zahmetiyle rahat etmek düşüncelerinden doğar. Birincisini zekât, ikincisini faizin haram kılınması ortadan kaldırır. Tabakalar arasındaki sevgi ve barış ancak zekât ve sadaka ile kurulur.",
+  "kendimize": "Kendi rahatımı düşünürken etrafımdaki ihtiyaç sahiplerini unuttuğum oluyor mu? Kazancımda faizden ve haksız kazançtan uzak durmaya özen gösteriyor muyum?",
+  "hayat": "Bugün zekâtımızın ve sadakamızın hesabını gözden geçirmek ve ihmal ettiğimiz bir ihtiyaç sahibine ulaşmak bu dersin uygulamasıdır. Faizli bir işlemden uzak durmak için mali durumumuzu kontrol etmek de gerekir.",
+  "ders": "Zekât, toplumun intizam ve asayişini temin eden köprüdür. Başkasının açlığına aldırmama düşüncesini zekât, başkasının zahmetiyle rahat etme düşüncesini ise faizin haramlığı ortadan kaldırır.",
+  "tefekkurSorusu": "Bugün kendi rahatımı bir başkasının ihtiyacının önüne koydum mu?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+   "okunus": "Allâhümme'kfinî bihalâlike an harâmike veağninî bifadlike ammen sivâk",
+   "anlam": "Allah'ım! Helalinle beni haramından müstağni kıl; lütfunla beni senden başkasına muhtaç etme.",
+   "kaynak": "Tirmizî, 3563"
+  },
+  "konular": [
+   "zekat",
+   "adalet",
+   "uhuvvet"
+  ],
+  "kavramlar": [
+   "Zekât",
+   "Riba",
+   "Muavenet",
+   "Tabaka",
+   "Musalaha"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/276",
+   "İbn Mâce, Ticâret, 58",
+   "Nesâî, Cihâd, 8",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3-4. Âyetler"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre müslümanların yardımlaşması hangi köprüden geçer?",
+    "secenekler": [
+     "Ticaret",
+     "Zekât",
+     "Siyaset",
+     "Şöhret"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre ikinci zararlı kelimeyi kökünden kesen nedir?",
+    "secenekler": [
+     "Hurmet-i riba",
+     "Zenginlik",
+     "Savaş",
+     "Tembellik"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Âyete göre Allah faizi eksiltir, sadakaları bereketlendirir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre zekât terk edilince tabakalar arası yumuşar.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_448",
+  "kategori": "ibadet",
+  "baslik": "Namaz: Hasenatın Fihristi",
+  "giris": "Namaz, beş vakit tekrarlanan bir ibadettir; fakat içinde bütün ibadetlerin özünü taşır. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin üçüncü âyetindeki namaz kılmayı ifade eden kelimeyi tefsir ederken namazın hasenata bir fihrist olduğunu söyler. Bu ders, namazın mahiyetini, Allah'ın bir daveti oluşunu ve kul ile Rabbi arasındaki yüksek münasebeti ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “muhakkak ki namaz hayasızlıktan ve fenalıktan alıkor; Allah'ı anmak en büyük şeydir!” Bir başka âyette ise şöyle denir: “Bana kulluk et; Beni anmak için namaz kıl.” Peygamber Efendimiz de şöyle buyurur: “Her işin başı İslâm (Allah'a teslimiyet) ve direği de namazdır.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da namazın bütün hayırları özetlediğini şöyle anlatır: “Evet, nasıl ki Fâtiha Kur’ân’a, insan kâinâta fihristedir.” Ardından şöyle devam eder: “Namaz da hasenâta fihristedir.” Eserdeki anlatımın özetine göre namaz, oruç, hac ve zekâtın hakikatlerini içerir; meleklerin kıyam, rükû ve secdelerini, hatta taş, ağaç ve hayvanların bunlara benzeyen hâllerini de andırır. Namaz, kul ile Allah arasında yüksek bir münasebet ve temiz bir hizmettir; her ruhu kendine çekmek onun şanındandır. Namaz bir davettir: “Namaz, Hâlik-ı Zülcelâl tarafından her yirmi dört sâat zarfında ta‘yîn edilen vakitlerde ma‘nevî huzûruna yapılan bir da‘vettir.” Bu davete uygun karşılık da şudur: “Bu da‘vetin şe’nindendir ki, her kalb, kemâl-i şevk ve iştiyâkla bu da‘vete icâbet etsin.” Namaz, kalplerde Allah'ın azametini yerleştirerek insanı ilahî adalet kanununa ve Rabbanî nizama itaate sevk eden bir vesiledir. Ezanın etkisini de unutmaz: dağınık insanları cemaate çağıran ezan-ı Muhammedî ile kalplerde ibadete bir şevk doğar.",
+  "kainattanDelil": "Bir ağacın çekirdeği, bütün ağacın özünü küçük bir hacimde taşır. Bir kitabın fihristi, onun bütün konularını birkaç sayfada gösterir. Namaz da kıyam, rükû, secde ve kıraatiyle kâinattaki bütün ibadetlerin bir özeti ve bir fihristi gibidir.",
+  "hikmet": "Namaz, bütün hasenatın fihristidir; içinde diğer ibadetlerin ve kâinattaki ibadet hâllerinin numuneleri vardır. O, kul ile Allah arasında yüksek bir münasebet ve Hâlik'ın beş vakitte yaptığı manevi bir davettir. Namaz, kalpte Allah'ın azametini yerleştirerek insanı ilahî adalet kanununa itaate sevk eder.",
+  "kendimize": "Namazı yerine getirilmesi gereken bir yük olarak mı, yoksa Rabbimin bir daveti olarak mı görüyorum? Ezanı duyduğumda kalbimde bir şevk hissediyor muyum?",
+  "hayat": "Bugün ezanı duyduğumuzda elimizdeki işi bırakıp namaza ilk vaktinde koşmak bu dersin uygulamasıdır. Namazda rükû ve secdede biraz daha uzun kalarak bu davetin huzurunu tatmaya çalışmak da gerekir.",
+  "ders": "Namaz, hasenatın fihristi, kul ile Allah arasında yüksek bir münasebet ve Hâlik'ın beş vakitte yaptığı bir davettir. Kalpte ilahî azameti yerleştirerek insanı adalet kanununa itaate sevk eder.",
+  "tefekkurSorusu": "Bugün hangi namazımda Rabbimin davetine şevkle icabet ettim?",
+  "dua": {
+   "arapca": "اللَّهُمَّ رَبَّ النَّاسِ مُذْهِبَ الْبَاسِ اشْفِ أَنْتَ الشَّافِي لاَ شَافِيَ إِلاَّ أَنْتَ شِفَاءً لاَ يُغَادِرُ سَقَمًا",
+   "okunus": "Allâhümme rabbe'n-nâsi müzhibe'l-bâsi'şfi ente'ş-şâfî lâ şâfiye illâ ente şifâen lâ yüğâdiru sekamâ",
+   "anlam": "Allah'ım! Ey insanların Rabbi! Sıkıntıyı gider, şifa ver. Şifa veren sensin; senin şifandan başka şifa yoktur. Hiçbir hastalık bırakmayan bir şifa ver.",
+   "kaynak": "Tirmizî, 973"
+  },
+  "konular": [
+   "namaz",
+   "ibadet",
+   "adalet"
+  ],
+  "kavramlar": [
+   "Fihrist",
+   "Hasenat",
+   "Davet",
+   "Münasebet",
+   "Nizam-ı Rabbani"
+  ],
+  "kaynaklar": [
+   "Ankebût, 29/45",
+   "Tâhâ, 20/14",
+   "Tirmizî, Îmân, 8; İbn Hanbel, V, 231",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre namaz neyin fihristidir?",
+    "secenekler": [
+     "Hasenatın",
+     "Tarihin",
+     "Dünyanın",
+     "Ticaretin"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre namaz kim tarafından yapılan bir davettir?",
+    "secenekler": [
+     "İnsanlar",
+     "Hâlik-ı Zülcelâl",
+     "Melekler",
+     "Âlimler"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre namaz, kul ile Allah arasında yüksek bir münasebettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre namaz, adalet-i İlahiyenin kanununa itaatle ilgisizdir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_449",
+  "kategori": "iman",
+  "baslik": "İman: Vicdanı Aydınlatan Nur",
+  "giris": "İman, yalnız bir bilgi veya kabul değil, insanın iç dünyasını baştan sona aydınlatan bir nurdur. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin üçüncü âyetindeki gaybe imanı tefsir ederken imanın tarifini yapar ve onun insana kazandırdıklarını anlatır. Bu ders, imanın kâinatla ünsiyet, musibetlere karşı güç ve ebede doğru bir yolculuk sağladığını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm müminleri şöyle tarif eder: “Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler.” Peygamber Efendimiz de imanın tadını şöyle anlatır: “Şu üç haslet kimde bulunursa o kimse imanın tadını alır” Hadisin devamında, Allah ve Resûlü'nü her şeyden çok sevmek bu hasletlerin başında sayılır.",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da imanı şöyle tarif eder: “Îmân, Resûl-ü Ekrem Aleyhissalâtü Vesselâm’ın teblîğ ettiği zarûriyât-ı dîniyeyi tafsîlen.. ve zarûriyâtın gayrısını icmâlen tasdîk etmekten hâsıl olan bir nûrdur.” Eserdeki anlatımın özetine göre, Sa'd-ı Taftazânî'nin tefsirinde iman, Allah'ın kulun iradesini kullanmasından sonra onun kalbine attığı bir nur olarak tarif edilmiştir. Bu nurun mahiyetini şöyle açıklar: “Öyle ise îmân, Şems-i Ezelî’den vicdân-ı beşere ihsân edilen bir nûr ve bir şuâ‘dır ki, vicdânın iç yüzünü tamamıyla ışıklandırır.” Bu nurun ilk meyvesi şudur: “Ve bu sâyede bütün kâinât ile bir ünsiyet, bir emniyet peydâ olur.” İkinci meyvesi manevi bir güçtür: “Ve insanın kalbinde öyle bir kuvve-i ma‘neviye husûle gelir ki, insan o kuvvet ile her musîbete, her hâdiseye karşı mukāvemet edebilir.” Üçüncüsü ise bir genişliktir: “Ve öyle bir vüs‘at ve genişlik verir ki, insan o vüs‘atle geçmiş ve gelecek zamanları yutabilir.” İman aynı zamanda ebedî saadetin bir parıltısıdır: “Ve o parıltı ile vicdânında bulunan bütün emellerinin ve isti‘dâdlarının tohumları, bir şecere-i tûbâ gibi neşv ü nemâya başlar.” Ve sonunda şöyle der: “Ve bu sâyede ebed memleketine doğru hareket eder, gider.”",
+  "kainattanDelil": "Karanlık bir odada insan, eşyalara çarpar ve korkar; ışık yanınca her şey yerli yerinde ve tanıdık görünür. Güneş doğunca tohumlar filizlenir ve ağaçlar meyve verir. İman da vicdanın güneşidir; onu aydınlatır ve içindeki kabiliyetleri yeşertir.",
+  "hikmet": "İman, Peygamber Efendimizin getirdiği dinî esasları tasdikten doğan ve Ezelî Güneş'ten vicdana ihsan edilen bir nurdur. Bu nur, insana kâinatla ünsiyet ve emniyet, her musibete karşı manevi bir güç ve geçmiş ile geleceği kucaklayan bir genişlik verir. İman, kabiliyetleri yeşertir ve insanı ebede doğru yürütür.",
+  "kendimize": "İmanım, kâinata emniyetle bakmamı ve musibetlere dayanmamı sağlayacak kadar canlı mı? İmanımı ibadet ve tefekkürle besliyor muyum?",
+  "hayat": "Bugün bir korku veya kaygı anında imanımızı hatırlayıp, onun bize verdiği emniyet ve gücü düşünmek bu dersin uygulamasıdır. İmanımızı tazelemek için kelime-i tevhidi manasını düşünerek tekrar etmek de gerekir.",
+  "ders": "İman, Ezelî Güneş'ten vicdana ihsan edilen bir nurdur. Kâinatla ünsiyet, musibetlere karşı manevi kuvvet ve zamanları kucaklayan bir genişlik verir; insanı ebede doğru yürütür.",
+  "tefekkurSorusu": "Bugün imanın bana verdiği hangi emniyeti hissettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "iman",
+   "marifet",
+   "cesaret"
+  ],
+  "kavramlar": [
+   "İman",
+   "Nur",
+   "Ünsiyet",
+   "Kuvve-i Maneviye",
+   "Vüs'at"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/3",
+   "Müslim, Îmân, 67",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre iman nedir?",
+    "secenekler": [
+     "Sadece bir bilgi",
+     "Vicdana ihsan edilen bir nur",
+     "Bir gelenek",
+     "Bir alışkanlık"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre imanın kalpte meydana getirdiği kuvvet ne sağlar?",
+    "secenekler": [
+     "Her musibete mukavemet",
+     "Dünyaya bağlanma",
+     "Gaflet",
+     "Korku"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre iman, kâinat ile bir ünsiyet ve emniyet verir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre iman, insanın kabiliyetlerini körleştirir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_450",
+  "kategori": "nefis",
+  "baslik": "Takva ve İman: Temizlemek ve Süslemek",
+  "giris": "Bir evi süslemeden önce temizlemek gerekir. Kalp de böyledir; önce kötülüklerden arındırılır, sonra güzelliklerle donatılır. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin ikinci ve üçüncü âyetleri arasındaki bağı anlatırken takva ile iman arasındaki bu ilişkiyi açıklar. Bu ders, takvanın temizleme, imanın ise süsleme oluşunu ve hasenatın kalp, beden ve mal ile yapılışını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm, Bakara suresinin başında şöyle buyurur: “Bu, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren Kitap'dır.” Ardından takva sahiplerini şöyle tarif eder: “Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin üçüncü âyetinin bir önceki âyetle münasebetini anlatırken şöyle der: “Bu cümle mü’minleri medheder, evvelki cümle de Kur’ân’ı medheder.” Eserdeki anlatımın özetine göre, takva temizlemek, iman ise süslemek manasındadır ve bunlar daima birbirini takip eder. Bu ilişkiyi şöyle ifade eder: “Onun için kalb takvâ ile seyyiâttan temizlenir temizlenmez, hemen onun ardında îmân ile tezyîn edilmiş ve süslendirilmiştir.” Kötülüklerden arınmanın üç mertebesi vardır: “Kur’ân-ı Kerîm, tahallî-i seyyiâtı üç mertebesiyle zikretmiştir.” Bu mertebeler şirki terk, günahları terk ve Allah'tan başka şeylere kalben bağlanmayı terk etmektir. Süslenme ise hasenat ile olur; hasenat da kalp, beden veya mal ile yapılır. Bunların her birinin özü şöyle belirtilir: “A‘mâl-i kalbiyenin şemsi, îmândır.” Bedenî amellerin başı ise şudur: “A‘mâl-i bedeniyenin fihristesi, namazdır.” Mali amellerin merkezi de bellidir: “A‘mâl-i mâliyenin kutbu, zekâttır.” Bu yüzden âyet, takva sahiplerini imanla, namazla ve infakla tarif eder. Demek ki takva ile başlayan arınma, iman, namaz ve zekât ile tamamlanan bir güzelleşmeye dönüşür.",
+  "kainattanDelil": "Bir bahçıvan, çiçek ekmeden önce toprağı yabani otlardan ve taşlardan temizler. Bir ressam, resim yapmadan önce tuvali hazırlar. Kâinatta güzellik, çoğu zaman bir arınmanın ardından gelir; kış toprağı temizler, bahar onu süsler.",
+  "hikmet": "Takva kalbi kötülüklerden temizler, iman ise onu süsler; bu ikisi daima birbirini takip eder. Arınmanın üç mertebesi şirki, günahları ve Allah'tan başkasına kalben bağlanmayı terk etmektir. Kalbin amellerinin güneşi iman, bedenin amellerinin fihristi namaz, mali amellerin kutbu ise zekâttır.",
+  "kendimize": "Kalbimi süslemeye çalışırken önce onu günahlardan temizlemeyi ihmal ediyor muyum? İmanımı namaz ve zekât ile tamamlıyor muyum?",
+  "hayat": "Bugün terk etmemiz gereken bir günahı belirleyip ondan uzak durmak ve yerine bir hayır işlemek bu dersin uygulamasıdır. Kalbimizi, bedenimizi ve malımızı hayırda kullanarak takvadan imana uzanan yolu yaşamaya çalışmak gerekir.",
+  "ders": "Takva kalbi seyyiattan temizler, iman onu süsler. Kalbin amellerinin güneşi iman, bedenî amellerin fihristi namaz, mali amellerin kutbu zekâttır.",
+  "tefekkurSorusu": "Bugün kalbimi hangi kötülükten temizleyip yerine hangi güzelliği koydum?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "takva",
+   "iman",
+   "ibadet"
+  ],
+  "kavramlar": [
+   "Takva",
+   "Tahliye",
+   "Tahliye-i Seyyiat",
+   "Tezyin",
+   "Hasenat"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/2-3",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 3. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre a'mal-i bedeniyenin fihristi nedir?",
+    "secenekler": [
+     "Oruç",
+     "Namaz",
+     "Hac",
+     "Zekât"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre kalp takva ile temizlendikten sonra neyle süslenir?",
+    "secenekler": [
+     "Servetle",
+     "İmanla",
+     "Şöhretle",
+     "Makamla"
+    ],
+    "dogru": 1
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre a'mal-i maliyenin kutbu zekâttır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre takva ile iman birbirinden tamamen bağımsızdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_451",
+  "kategori": "kuran",
+  "baslik": "Kur'an Bütün Asırlara Hitap Eder",
+  "giris": "Kur'an-ı Kerîm'in âyetleri hakkında müfessirlerin farklı yorumlar yapması, bazılarının aklına bir soru getirir: Hidayet kitabı olan Kur'an'da neden bu kadar farklı anlayış vardır? Bediüzzaman, İşârâtü'l-İ'câz'da bu soruya cevap verir. Bu ders, Kur'an'ın bütün asırlara ve tabakalara hitap etmesinin bir mucize oluşunu ve meşru yorum farklılıklarının hikmetini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm kendini şöyle tanıtır: “Sana her şeyi açıklayan ve Müslümanlara doğruyu gösteren bir rehber, rahmet ve müjde olarak Kuran'ı indirdik.” Bir başka âyette ise şöyle denir: “Bu, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren Kitap'dır.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da müfessirlerin farklı yorumlarıyla ilgili soruya şöyle cevap verir: “Ma‘lûmdur ki, Kur’ân-ı Azîmüşşân yalnız bir asra değil, bütün asırlara nâzil olmuştur.” Kur'an'ın muhatabı da geniştir: “Hem bir tabaka insanlara mahsûs değil, bütün tabakāt-ı beşere şumûlü vardır.” Bu genişliğin neticesi şudur: “Binâenaleyh, herkes, her tabaka, her zaman, fehmine, isti‘dâdına göre Kur’ân’ın hakāikinden hisse alabilir ve hissedardır.” Eserdeki anlatımın özetine göre, insanlar zevk, meyil ve kabiliyet bakımından birbirinden farklıdır. Bu sebeple Kur'an, bazı âyetlerde genel ifadeler kullanır: “Âmm bir şekilde bırakmıştır ki, herkes zevkine göre fehmetsin.” Âyetlerin dizilişi de buna uygundur: “Kur’ân-ı Mu‘cizü’l-Beyân, âyetlerini, cümlelerini öyle bir şekilde nazmetmiş ve vaz‘ etmiştir ki, her cihetten ihtimâl yolları bulunsun.” Ancak bu yorumların bir sınırı vardır; Arapça kaidelerine, belagat prensiplerine ve usul ilmine uygun olmalıdır. Bu şartla şöyle hüküm verir: “birbirine muhâlif olan müfessirlerin beyânâtı ve ihtimâlleri, zamanlara, tabakalara ve fehimlere göre muraddır ve câizdir diye hükmedilebilir.” Ve bunun bir mucize olduğunu belirtir: “Bu nükteden anlaşıldı ki, Kur’ân’ın i‘câz vecihlerinden biri odur ki, Kur’ân’ın nazmı öyle bir üslûbdadır, bütün asırlara, tabakalara intibâk edebilir.”",
+  "kainattanDelil": "Güneş, her bitkiye kendi kabiliyetine göre ışık ve ısı verir; aynı ışıktan gül kırmızı, papatya beyaz rengini alır. Yağmur da her toprağa düşer, fakat her toprak ondan kendi mahsulünü çıkarır. Kur'an da her asra ve her insana, kabiliyetine göre hidayet verir.",
+  "hikmet": "Kur'an bütün asırlara ve bütün insan tabakalarına indirilmiştir; herkes kendi anlayış ve kabiliyetine göre ondan pay alır. Bu sebeple âyetler çok yönlü bir üslupla dizilmiştir. Arapça, belagat ve usul kaidelerine uygun olan farklı yorumlar, zamanlara ve anlayışlara göre caiz kabul edilebilir. Bu, Kur'an'ın mucizeliğinin bir yönüdür.",
+  "kendimize": "Kur'an'dan kendi kabiliyetime göre pay almaya çalışıyor muyum? Meşru sınırlar içindeki farklı yorumlara karşı anlayışlı ve saygılı mıyım?",
+  "hayat": "Bugün bir âyeti farklı meallerden ve bir tefsirden okuyarak manasının zenginliğini fark etmek bu dersin uygulamasıdır. Âlimlerin meşru ihtilaflarına saygı göstermek ve kendi anlayışımızı tek doğru sanmamak da gerekir.",
+  "ders": "Kur'an bütün asırlara ve tabakalara hitap eder; herkes kabiliyetine göre ondan pay alır. İlmî kaidelere uygun farklı yorumlar caizdir ve bu, Kur'an'ın mucizeliğinin bir yönüdür.",
+  "tefekkurSorusu": "Bugün Kur'an'dan kendi hâlime göre hangi payı aldım?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kuran",
+   "ictihad",
+   "ilim"
+  ],
+  "kavramlar": [
+   "İ'caz",
+   "Tabakat-ı Beşer",
+   "Fehim",
+   "İstidat",
+   "Usul"
+  ],
+  "kaynaklar": [
+   "Nahl, 16/89",
+   "Bakara, 2/2",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 2. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre Kur'an kaç asra nazil olmuştur?",
+    "secenekler": [
+     "Yalnız bir asra",
+     "Bütün asırlara",
+     "İki asra",
+     "Yüz yıla"
+    ],
+    "dogru": 1
+   },
+   {
+    "soru": "Bediüzzaman'a göre müfessirlerin farklı yorumları hangi şartla caizdir?",
+    "secenekler": [
+     "Arapça, belagat ve usul kaidelerine uygun olmakla",
+     "Hiçbir şartla",
+     "Sadece çoğunluk kabul ederse",
+     "Sadece yeni olursa"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre herkes kabiliyetine göre Kur'an'ın hakikatlerinden pay alabilir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre Kur'an yalnız bir tabaka insana mahsustur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_452",
+  "kategori": "kuran",
+  "baslik": "Hidayet Ruhun Cennetidir",
+  "giris": "Hidayet, yalnız ahirette bir mükâfata vesile değil, bu dünyada da insanın kalbine bir lezzet ve huzur veren büyük bir nimettir. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin beşinci âyetini tefsir ederken hidayetin mahiyetini ve neticesini anlatır. Bu ders, hidayetin ruhun cenneti, dalaletin ise ruhun cehennemi oluşunu ve hidayette insan iradesinin payını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm müminleri anlattıktan sonra şöyle buyurur: “İşte Rab'lerinin yolunda olanlar ve saadete erişenler bunlardır.” Peygamber Efendimiz de hutbelerinde şöyle derdi: “Bir kimseye Allah hidayet verirse artık onu saptıracak yoktur; Allah'ın saptırdığına da hidayet verecek yoktur.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin beşinci âyetini tefsir ederken hidayetin neticesini şöyle anlatır: “Yani hidâyette saâdet-i dâreyn vardır.” Ardından hidayetin kendisinin bir mükâfat olduğunu söyler: “Hidâyetin netîcesi, nefs-i hidâyettir.” Bunun sebebini de şöyle açıklar: “Zîrâ hidâyet, hadd-i zâtında büyük bir ni‘mettir.” Hidayetin lezzetini ise şu sözlerle tarif eder: “Ve vicdânî bir lezzettir.” Devamında ise şöyle der: “Ve rûhun cennetidir.” Zıddı da aynı şekilde açıklanır: “Nasıl ki dalâlet, rûhun cehennemidir.” Eserdeki anlatımın özetine göre, âyetteki ifade temsilî bir manaya pencere açar: “Sanki hidâyet-i İlâhiye bir burâk olup mü’minlere gönderilmiştir.” Ve müminler onunla yükselir: “Mü’minler tarîk-i müstakîmde ona binerek arş-ı kemâlâta yürürler.” Hidayetin Allah'tan olduğunu bildiren ifadede cebir yoktur; çünkü hidayete doğru yürümek, kulun kesb ve ihtiyarı dahilindedir. Fakat şu da bir hakikattir: “Fakat sıfat-ı sâbite olan hidâyet, Allah’dandır.” Demek ki kul hidayete doğru yürür, Allah da ona hidayeti halk ve ihsan eder.",
+  "kainattanDelil": "Bir yolcu, karanlık bir gecede doğru yolu gösteren bir ışık bulunca sevinir; yolun sonuna ulaşmadan önce bile o ışık ona huzur verir. Kaybolan bir yolcu ise varacağı yerden önce, yolda da sıkıntı çeker. Hidayet ve dalalet de böyledir; sonuçları ahirette olduğu gibi, lezzet ve elemleri dünyada da hissedilir.",
+  "hikmet": "Hidayet hem dünyanın hem ahiretin saadetidir. Hidayetin neticesi bizzat hidayettir; çünkü o, büyük bir nimet, vicdani bir lezzet ve ruhun cennetidir. Dalalet ise ruhun cehennemidir. Hidayete doğru yürümek kulun iradesindedir; Allah da yürüyene hidayeti yaratır ve ihsan eder.",
+  "kendimize": "Hidayeti sadece ahirette karşılığı olan bir şey olarak mı, yoksa şimdi de tattığım bir lezzet olarak mı görüyorum? Hidayete doğru adım atmak için irademi kullanıyor muyum?",
+  "hayat": "Bugün hidayet üzere olmanın verdiği huzuru düşünerek Allah'a şükretmek ve hidayette sebat için dua etmek bu dersin uygulamasıdır. Hidayete doğru küçük de olsa bir adım atmak, mesela bir ilim meclisine katılmak da gerekir.",
+  "ders": "Hidayet büyük bir nimet, vicdani bir lezzet ve ruhun cennetidir; dalalet ise ruhun cehennemidir. Hidayete yürümek kulun iradesindedir, hidayeti yaratan ise Allah'tır.",
+  "tefekkurSorusu": "Bugün hidayetin kalbime verdiği hangi lezzeti hissettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "kuran",
+   "iman",
+   "kader"
+  ],
+  "kavramlar": [
+   "Hidayet",
+   "Dalalet",
+   "Saadet-i Dareyn",
+   "Kesb",
+   "İhtiyar"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/5",
+   "Müslim, Cum'a, 45",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 5. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre hidayet nedir?",
+    "secenekler": [
+     "Ruhun cenneti",
+     "Bir yük",
+     "Bir gelenek",
+     "Bir tesadüf"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre hidayete doğru yürümek neyin dahilindedir?",
+    "secenekler": [
+     "Kulun kesb ve ihtiyarının",
+     "Sadece tesadüfün",
+     "Sadece toplumun",
+     "Hiçbirinin"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre dalalet ruhun cehennemidir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre hidayetin Allah'tan olması kulu tamamen mecbur kılar.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_453",
+  "kategori": "ahiret",
+  "baslik": "Haşrin Kâinattaki Delilleri",
+  "giris": "Ahirete iman, Kur'an'ın en çok üzerinde durduğu iman esaslarından biridir. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin dördüncü âyetinde geçen ahirete kesin iman ifadesini tefsir ederken haşrin ispatına dair on burhanın özetine işaret eder. Bu ders, kâinattaki nizamın, tekrar eden küçük haşirlerin, insanın kabiliyetlerinin ve ilahî adaletin haşre nasıl şahitlik ettiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm müminleri şöyle tarif eder: “ahirete de yalnız onlar kesinlikle inanırlar.” Bir başka âyette ise şöyle buyurur: “Allah'ın rahmetinin belirtilerine bir bak, yeryüzünü ölümünden sonra nasıl diriltiyor? Şüphesiz ölüleri O diriltir.”",
+  "risalePerspektifi": "Bediüzzaman, İşârâtü'l-İ'câz'da haşrin delillerini özetlerken önce kâinattaki nizama bakar: “Evet, kâinât, saâdet-i ebediyeyi intâc etmese, akılları hayrette bırakan kâinâtta görünen en bâriz, en mükemmel şu nizâm, aldatıcı, zayıf bir sûretten ibâret kalır.” Bu nizamın gerçek nizam olması ahirete bağlıdır: “Öyle ise o nizâmın nizâm olması, ancak ve ancak saâdet-i ebediyeyi intâc etmekle olur.” Beşinci burhanda tekrar eden küçük kıyametlere dikkat çeker: “Evet, her nevi‘ mahlûkātta bir nevi‘ kıyâmetin ve bir çeşit haşrin tekrar ile vukū‘a gelmekte devam etmesi, büyük kıyâmetin vukūuna ve geleceğine işârettir.” Eserdeki anlatımın özetine göre, kâinat büyük bir saat gibidir; geceden sonra sabahın, kıştan sonra baharın gelmesi gibi haşrin sabahı da gelecektir. İnsanın ruhuna ekilen sayısız kabiliyet ve emel de, haşrin arkasındaki ebedî saadete işaret eder. İlahî adalet de haşri gerektirir; zalimler rahat, mazlumlar sıkıntı içinde ölürler: “Sonra ölüm gelir. İkisini de götürür.” Böyle bir durumda şöyle bir hüküm verir: “Öyle ise, adâlet-i İlâhiyenin tam ma‘nâsıyla tecellî etmesi için haşre ve mahkeme-i kübrâya lüzûm vardır ki, biri cezâsını, diğeri mükâfâtını görsün.”",
+  "kainattanDelil": "Her gece uykuya dalan insan, bir nevi ölümü tadar ve sabah uyanmakla bir nevi dirilir. Her kış ağaçlar ölü gibi durur, baharda yeniden yeşerir. Kâinatın bu tekrar eden küçük ölüm ve dirilişleri, büyük dirilişin, yani haşrin bir habercisi ve numunesidir.",
+  "hikmet": "Kâinattaki muhteşem nizam, ancak ebedî saadetle neticelenirse gerçek bir nizam olur. Her türlü varlıkta tekrar eden küçük kıyametler büyük kıyametin habercisidir. İnsanın sınırsız kabiliyetleri ebedî saadete işaret eder. Zalimle mazlumun aynı şekilde ölüp gitmesi ise ilahî adaletin tecellisi için büyük bir mahkemeyi gerekli kılar.",
+  "kendimize": "Ahirete imanım, kâinattaki delillere bakarak güçleniyor mu? Haksızlıklar karşısında ilahî adaletin mutlaka tecelli edeceğine inanıyor muyum?",
+  "hayat": "Bugün sabah uyandığımızda bunu küçük bir diriliş olarak düşünüp Allah'a hamd etmek bu dersin uygulamasıdır. Bir haksızlık gördüğümüzde de ilahî adaletin büyük mahkemede tamamen tecelli edeceğini hatırlayarak teselli bulmak gerekir.",
+  "ders": "Kâinattaki nizam, tekrar eden küçük haşirler, insanın kabiliyetleri ve ilahî adalet, haşrin ve ebedî saadetin varlığına şahittir.",
+  "tefekkurSorusu": "Bugün hangi manzara bana haşri ve ahireti hatırlattı?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "ahiret",
+   "adaletHikmet",
+   "iman"
+  ],
+  "kavramlar": [
+   "Haşir",
+   "Burhan",
+   "Saadet-i Ebediye",
+   "Mahkeme-i Kübra",
+   "Nizam"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/4",
+   "Rûm, 30/50",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 4. Âyet"
+  ],
+  "sinav": [
+   {
+    "soru": "İşârâtü'l-İ'câz'a göre kâinattaki nizamın gerçek nizam olması neye bağlıdır?",
+    "secenekler": [
+     "Saadet-i ebediyeyi netice vermesine",
+     "Tesadüfe",
+     "Sebeplere",
+     "İnsanların kabulüne"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Bediüzzaman'a göre ilahî adaletin tam tecellisi için neye lüzum vardır?",
+    "secenekler": [
+     "Haşre ve mahkeme-i kübraya",
+     "Sadece dünya mahkemelerine",
+     "Hiçbir şeye",
+     "Tesadüfe"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Bediüzzaman'a göre mahlukattaki küçük kıyametler büyük kıyametin vukuuna işarettir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Bediüzzaman'a göre insanın kabiliyetleri ebedî saadete işaret etmez.",
+    "dogru": false
+   }
+  ]
  }
 ]
