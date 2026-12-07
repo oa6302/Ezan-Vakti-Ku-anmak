@@ -61,13 +61,30 @@ class _RisaleDersleriPageState extends State<RisaleDersleriPage> {
   }
 }
 
-class _AnaIcerik extends StatelessWidget {
+class _AnaIcerik extends StatefulWidget {
   final AppLocalizations t;
   const _AnaIcerik({required this.t});
+  @override
+  State<_AnaIcerik> createState() => _AnaIcerikState();
+}
+
+class _AnaIcerikState extends State<_AnaIcerik> {
+  /// Konu aramasi: konu adi (sapka ve buyuk/kucuk harf yok sayilir).
+  final _konuAra = TextEditingController();
+
+  @override
+  void dispose() {
+    _konuAra.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
+    final t = widget.t;
     final s = HakikatServisi.instance;
+    final konular = HakikatKonusu.values
+        .where((k) => aramaEslesir(konuAdi(t, k), _konuAra.text))
+        .toList();
     final tumu = s.yayindakiler;
     final gunun = s.gununHakikati(DateTime.now());
     final tamam = s.tamamlananlar.length;
@@ -117,6 +134,31 @@ class _AnaIcerik extends StatelessWidget {
               for (final d in s.sonOkunanlar.take(3)) HakikatSatiri(ders: d),
             ],
             HkBolumBasligi(t.hkKonular),
+            TextField(
+              controller: _konuAra,
+              textInputAction: TextInputAction.search,
+              onChanged: (_) => setState(() {}),
+              decoration: InputDecoration(
+                hintText: t.hkKonuAra,
+                prefixIcon: const Icon(Icons.search_rounded),
+                suffixIcon: _konuAra.text.isEmpty
+                    ? null
+                    : IconButton(
+                        icon: const Icon(Icons.clear_rounded),
+                        onPressed: () => setState(_konuAra.clear)),
+                filled: true,
+                fillColor: Colors.white,
+                isDense: true,
+                border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(14),
+                    borderSide: const BorderSide(color: HkRenk.kenar)),
+                enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(14),
+                    borderSide: const BorderSide(color: HkRenk.kenar)),
+              ),
+            ),
+            const SizedBox(height: 10),
+            if (konular.isEmpty) HkKart(child: HkBosDurum(t.hkSonucYok)),
             LayoutBuilder(builder: (context, c) {
               // Kart genisligi en az ~165 px; yukseklik yazi olcegine gore.
               final sutun = (c.maxWidth / 165).floor().clamp(2, 5);
@@ -124,7 +166,7 @@ class _AnaIcerik extends StatelessWidget {
               return GridView.builder(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
-                itemCount: HakikatKonusu.values.length,
+                itemCount: konular.length,
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: sutun,
                   mainAxisSpacing: 10,
@@ -132,7 +174,7 @@ class _AnaIcerik extends StatelessWidget {
                   mainAxisExtent: 74 + 62 * olcek,
                 ),
                 itemBuilder: (context, i) {
-                  final k = HakikatKonusu.values[i];
+                  final k = konular[i];
                   return _KonuKarti(
                       konu: k,
                       sayi: tumu

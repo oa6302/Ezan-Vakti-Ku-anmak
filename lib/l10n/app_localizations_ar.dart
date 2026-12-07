@@ -1736,6 +1736,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hkKonular => 'موضوعات الحقائق';
 
   @override
+  String get hkKonuAra => 'ابحث في الموضوعات';
+
+  @override
   String get hkKulliyat => 'كليات رسائل النور';
 
   @override

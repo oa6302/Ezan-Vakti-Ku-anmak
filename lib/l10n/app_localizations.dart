@@ -3226,6 +3226,12 @@ abstract class AppLocalizations {
   /// **'Hakikat Konuları'**
   String get hkKonular;
 
+  /// No description provided for @hkKonuAra.
+  ///
+  /// In tr, this message translates to:
+  /// **'Konu ara'**
+  String get hkKonuAra;
+
   /// No description provided for @hkKulliyat.
   ///
   /// In tr, this message translates to:

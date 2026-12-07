@@ -1743,6 +1743,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get hkKonular => 'Hakikat Konuları';
 
   @override
+  String get hkKonuAra => 'Konu ara';
+
+  @override
   String get hkKulliyat => 'Risale-i Nur Külliyatı';
 
   @override

@@ -1748,6 +1748,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hkKonular => 'Topics';
 
   @override
+  String get hkKonuAra => 'Search topics';
+
+  @override
   String get hkKulliyat => 'Risale-i Nur Collection';
 
   @override
