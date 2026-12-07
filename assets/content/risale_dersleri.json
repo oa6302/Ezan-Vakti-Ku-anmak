@@ -38867,5 +38867,553 @@
     "dogru": false
    }
   ]
+ },
+ {
+  "id": "ders_590",
+  "kategori": "iman",
+  "baslik": "İhlâs Sûresi'ndeki Celâlî Tevhid",
+  "giris": "Kur'an'ın en kısa sûrelerinden biri olan İhlâs, tevhidin en özlü beyanıdır. Bediüzzaman, Lemeât'ta bu sûrenin şirkin bütün çeşitlerini reddettiğini ve altı cümlesinin birbirine hem netice hem delil olduğunu anlatır. Bu ders, İhlâs Sûresi'nin tevhid dersini ve küçük ile büyük her şeyin aynı Yaratıcı'yı gösterdiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “De ki: O Allah bir tektir.” “Allah her şeyden müstağni ve her şey O'na muhtaçtır.” “O doğurmamış ve doğmamıştır.” “Hiçbir şey O'na denk değildir.”",
+  "risalePerspektifi": "Bediüzzaman İhlâs Sûresi hakkında şöyle der: “Bir tevhîd-i celâlî müstetirdir, envâ‘-ı şirki reddeder.” Ardından değişen, çoğalan ve parçalanan bir varlığın ilâh olamayacağını bildirir: “Yani tagayyür, ya tenâsül, ya tecezzî eden elbet, ne hâliktır, ne kayyûmdur, ne ilâh.” Sonradan olan bir şey de kâinata sığınak olamaz: “Yani ya müddeten hâdis ise, ya maddeden tevellüd, ya bir asıldan münfasıl olsa, elbette olmaz şu kâinâta penâh.” Şirkin çeşitlerini de sayar: “Esbâbperestî, nücûmperestlik, sanemperestî, tabiatperestlik şirkin birer nev‘idir, dalâlette birer çâh.” Sûrenin cümleleri birbirine bağlıdır: “Şu altı cümle ma‘nen birbirine netice, hem birbirinin burhânı, müselseldir berâhîn, mürettebdir netâic şu sûrede karargâh.” Tevhidin kâinattaki delilini ise küçükle büyüğü yan yana koyarak gösterir: “Sivrisinek gözünü halkeyleyendir mutlakā, güneşi, hem kehkeşi halkeylemiş.” Ve: “Pirenin midesini tanzîm edendir mutlakā, manzûme-i şemsiyeyi nazmeylemiş.” Kudrete nispetle büyük ve küçük birdir: “İsterse küll, isterse cüz’, nisbet tefâvüt eylemez.” Bütün âlem de bu Yaratıcı’ya kulluk eder: “Demek âlem, erkânlarıyla birer âbid-i müsebbih, birer mutî‘-i musahhar, Hâlik-ı Lemyezel’e, Kadîr-i Lâyezâl’e.”",
+  "kainattanDelil": "Bir saatçi, kol saatinin minicik çarklarını yapabiliyorsa büyük kule saatini de yapabilir; ikisindeki ustalık aynı elin eseridir. Sivrisineğin gözündeki incelik ile güneş sistemindeki düzen de aynı ustalığı gösterir. Küçükteki sanatı gören, büyükteki sanatın sahibini de tanır.",
+  "hikmet": "İhlâs Sûresi celâlî bir tevhidi içine alır ve şirkin bütün çeşitlerini reddeder. Değişen, çoğalan veya parçalanan bir varlık ne yaratıcı ne de ilâh olabilir. Sebeplere, yıldızlara, putlara ve tabiata tapmak şirkin birer çeşididir. Sûrenin altı cümlesi birbirine hem netice hem delildir. Sivrisineğin gözünü yaratan, güneşi ve samanyolunu da yaratmıştır; çünkü kudrete göre bütün ile parça arasında fark yoktur.",
+  "kendimize": "Bir işin sonucunu sebeplere mi, yoksa sebepleri yaratana mı bağlıyorum? İhlâs Sûresi'ni okurken anlamını düşünüyor muyum?",
+  "hayat": "Bugün İhlâs Sûresi'ni anlamını düşünerek okumak ve küçük bir canlıya bakıp onu yaratanın büyük âlemleri de yarattığını hatırlamak bu dersin uygulamasıdır.",
+  "ders": "İhlâs Sûresi şirkin bütün çeşitlerini reddeder; değişen ve parçalanan bir varlık ilâh olamaz. Sivrisineğin gözünü yaratan, güneşi de yaratmıştır.",
+  "tefekkurSorusu": "Bugün hangi küçük varlıkta büyük bir sanat gördüm?",
+  "dua": {
+   "arapca": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "okunus": "Rabbenâ lâ tec'alnâ me'a l-kavmi z-zâlimîn",
+   "anlam": "Gözleri cehennemlikler tarafına çevrilince de: «Rabbimiz! Bizi zalim toplulukla beraber eyleme!» derler.",
+   "kaynak": "A'râf, 7/47"
+  },
+  "konular": [
+   "tevhid",
+   "kuran",
+   "iman"
+  ],
+  "kavramlar": [
+   "Tevhid",
+   "Şirk",
+   "Kayyum",
+   "Burhan",
+   "Tabiatperestlik"
+  ],
+  "kaynaklar": [
+   "İhlâs, 112/1-4",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre İhlâs Sûresi'nde hangi tevhid gizlidir?",
+    "secenekler": [
+     "Celâlî tevhid",
+     "Cemâlî tevhid",
+     "Felsefî tevhid",
+     "Kevnî tevhid"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre sivrisineğin gözünü yaratan başka neyi de yaratmıştır?",
+    "secenekler": [
+     "Güneşi ve samanyolunu",
+     "Yalnız sinekleri",
+     "Yalnız gözleri",
+     "Yalnız bitkileri"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre tabiata tapmak şirkin bir çeşididir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre İhlâs Sûresi'nin cümleleri birbirinden bağımsızdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_591",
+  "kategori": "kuran",
+  "baslik": "Elmas Sütunlar ve İctihad Meseleleri",
+  "giris": "Dinin bütün meseleleri aynı derecede değildir. Bediüzzaman, Lemeât'ta şeriatın büyük kısmının herkesin kabul ettiği temel hükümlerden oluştuğunu, ictihadî ve ihtilaflı meselelerin ise çok daha az olduğunu bildirir. Bu ders, dinin temel hükümleriyle ictihad meselelerini ayırt etmeyi ve kitapların Kur'an'a nasıl hizmet etmesi gerektiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Eğer bir şeyde çekişirseniz, Allah'a ve ahiret gününe inanmışsanız onun halini Allah'a ve Peygambere bırakın.” Bir başka âyette ise şöyle denir: “babanız İbrahim'in yolu olan dinde sizin için bir zorluk kılmamıştır”",
+  "risalePerspektifi": "Bediüzzaman halkın dine bağlılığının kaynağını şöyle anlatır: “Ümmetteki cumhuru, hem avâmın umûmu, burhândan ziyâde me’hazdeki kudsiyet şevk-i itâat verir, sevk eder imtisâle.” Dinin yapısını da şöyle tarif eder: “Şerîat, yüzde doksanı müsellemât-ı şer‘î, zarûriyât-ı dînî birer elmas sütundur.” Ve: “İctihâdî, hilâfî, fer‘î olan mesâil, yüzde ancak on olur.” Bu yüzden kitaplar asla Kur'an'ın önüne geçmemelidir: “Kitaplar, ictihâdlar Kur’ân’ın aynası, yâhûd dürbünü olmalı.” İnsanın hakkı arayışı da hatadan uzak değildir: “İnsandaki fıtratı mükerrem olduğundan, kasden hakkı arıyor.” Ve: “Bazen gelir eline, bâtılı hak zanneder, koynunda saklıyor.” Ve: “Hakîkati kazarken, ihtiyârı olmadan dalâl düşer başına.” İctihadın ehli ve sınırı da bellidir: “İctihâdın şartını hâiz olan her müsteid, ediyor nefsi için nass olmayanda ictihâd.” Ayrıntı meselelerinde farklılığın hikmetini şöyle açıklar: “Hâcât ve ağdiyenin tenevvüü hak olur, hak da tenevvü‘ eder.” Ve: “Beşer tekārüb etti, şer‘ etti ittihâd, vâhid oldu peygamber.”",
+  "kainattanDelil": "Bir binanın taşıyıcı sütunları sağlamsa, odaların perde ve halı renklerindeki farklılık binayı yıkmaz. Dinin namaz, oruç, zekât gibi elmas sütunları herkesçe kabul edilmiştir; ayrıntılardaki ictihad farkları ise binanın süsü gibidir. Süs için sütunu tartışmaya açmak büyük bir hatadır.",
+  "hikmet": "Halkın dine bağlılığı delilden çok kaynağın kutsiyetine dayanır. Şeriatın yüzde doksanı herkesçe kabul edilen zarurî hükümlerdir ve birer elmas sütun gibidir. İctihadî ve ihtilaflı ayrıntı meseleleri ancak yüzde ondur. Kitaplar ve ictihadlar Kur'an'ın aynası veya dürbünü olmalıdır. İnsan hakkı ararken bazen bilmeden yanlışa düşer. Şartları taşıyan âlim, nass olmayan yerde ictihad eder. İhtiyaçların farklılığı ayrıntılardaki farklılığı doğurur.",
+  "kendimize": "Dinin temel hükümleriyle ayrıntı meselelerini birbirinden ayırt edebiliyor muyum? Okuduğum kitaplar beni Kur'an'a mı yaklaştırıyor?",
+  "hayat": "Bugün bir ayrıntı meselesinde benden farklı düşünen bir kardeşime karşı, dinin elmas sütunlarında birleştiğimizi hatırlayarak hoşgörülü davranmak bu dersin uygulamasıdır.",
+  "ders": "Şeriatın yüzde doksanı herkesçe kabul edilen elmas sütunlardır; ictihadî meseleler yüzde ondur. Kitaplar ve ictihadlar Kur'an'ın aynası olmalıdır.",
+  "tefekkurSorusu": "Bugün hangi ayrıntı tartışmasını temel meselenin önüne geçirdim?",
+  "dua": {
+   "arapca": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
+   "okunus": "Rabbenâ efrığ 'aleynâ sabran veteveffenâ muslimîn",
+   "anlam": "«Senin bize kızman da sırf Rabbimizin âyetleri gelince onlara iman etmemizden dolayıdır. Ey Rabbimiz! Üzerimize sabır yağdır ve canımızı müslüman olarak al.» derler.",
+   "kaynak": "A'râf, 7/126"
+  },
+  "konular": [
+   "ictihad",
+   "sunnet",
+   "kuran"
+  ],
+  "kavramlar": [
+   "İctihad",
+   "Zaruriyat",
+   "Müsellemat",
+   "Füru",
+   "Nass"
+  ],
+  "kaynaklar": [
+   "Nisâ, 4/59",
+   "Hac, 22/78",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre şeriatın yüzde doksanı neye benzetilir?",
+    "secenekler": [
+     "Elmas sütunlara",
+     "Süs eşyasına",
+     "Perdelere",
+     "Kuma"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre kitaplar ve ictihadlar Kur'an'ın neyi olmalıdır?",
+    "secenekler": [
+     "Aynası veya dürbünü",
+     "Yerine geçeni",
+     "Perdesi",
+     "Rakibi"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre ictihadî ve ihtilaflı meseleler yüzde ancak ondur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre halkın dine bağlılığı yalnız delile dayanır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_592",
+  "kategori": "ibadet",
+  "baslik": "Zekât Köprüsü ve Ribânın Yasaklanması",
+  "giris": "Toplumda zenginle fakir arasındaki bağ koparsa kin, haset ve isyan doğar. Bediüzzaman, Lemeât'ta beşerin huzur istiyorsa zekâtı yerleştirmesi ve ribâyı kaldırması gerektiğini bildirir. Bu ders, zekâtın toplumu birbirine bağlayan bir köprü olduğunu ve faizin bu köprüyü nasıl yıktığını ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Oysa Allah alışverişi helal, faizi haram kıldı.” Bir başka âyette ise şöyle denir: “Allah faizi eksiltir, sadakaları bereketlendirir.”",
+  "risalePerspektifi": "Bediüzzaman insanlar arasındaki farklılıkların asıl hikmetini şöyle anlatır: “Havâstaki meziyet, filhakîka sebebdir tevâzu‘, mahviyete..” Ve: “Fakirlerdeki aczi, âmîlerdeki fakrı, filhakîka sebebdir ihsân ve merhamete.” Ancak durum tersine dönmüştür: “Lâkin maatteessüf müncer olmuştur şimdi zillet ve esârete.” Bunun çaresi tektir: “Birinci kelimede olan semm-i kātili hem kökünü kesecek, şâfî devâ olacak tek bir devâsı vardır.” O deva şudur: “Beşer salâh isterse, hayatını severse, zekâtı vaz‘ etmeli, ribâyı kaldırmalı.” Çünkü toplumun tabakaları arasındaki bağ kopmuştur: “Tabaka-i havâsdan tabaka-i avâma sıla-i rahim kopmuştur.” Çözüm yine aynıdır: “Beşer bunu isterse sarılmalı zekâta, ribâyı tard etmeli.” Kur'an'ın tavrı da kesindir: “Kur’ân’ın adâleti bâb-ı âlemde durup ribâya der: Yasaktır!” İhtiyaçların çoğalması da insanı fakirleştirir: “Bedâvette bir adam dört şeye muhtâç iken, medeniyet yüz şeye muhtâc, fakîr etmiştir.” Ribâ, bu ihtiyaç içindeki fakirin sırtına yeni bir yük bindirir; zekât ise zenginin malından fakire uzanan bir el olur. Böylece biri iki tabaka arasındaki bağı koparırken, diğeri o bağı yeniden kurar.",
+  "kainattanDelil": "Bir köyde zenginler mallarının zekâtını fakirlere verdiğinde, fakirler zenginlerin malına dua eder ve onu korur. Zenginler faizle fakiri ezdiğinde ise fakirin kalbinde kin büyür ve zenginin malı tehlikeye girer. Zekât iki tabaka arasında bir köprü, faiz ise o köprüyü yıkan bir sel gibidir. Zekâtın verildiği yerde zenginin malı fakirin duasıyla korunur; faizin hâkim olduğu yerde ise zenginin malı fakirin kiniyle tehdit altında kalır. Bu yüzden zekât sadece bir ibadet değil, toplumun huzurunun da temelidir.",
+  "hikmet": "Seçkinlerdeki üstünlük tevazuya, fakirlerdeki acz ve ihtiyaç ise ihsan ve merhamete sebep olmalıdır. Fakat bu durum zillete ve esarete dönüşmüştür. Bu zehrin tek devası vardır: Beşer huzur istiyorsa zekâtı yerleştirmeli, ribâyı kaldırmalıdır. Seçkinler tabakasından halk tabakasına uzanan akrabalık bağı kopmuştur. Kur'an'ın adaleti âlemin kapısında durup ribâya yasak der. Bedevî hayatta insan dört şeye muhtaçken, medeniyet onu yüz şeye muhtaç ederek fakirleştirmiştir. Bu durumda faiz fakirin yükünü artırır, zekât ise onu hafifletir ve iki tabakayı birbirine yeniden bağlar.",
+  "kendimize": "Malımın zekâtını vaktinde ve gönül hoşluğuyla veriyor muyum? Kazancımda faize bulaşan bir yön var mı?",
+  "hayat": "Bugün zekât hesabımı gözden geçirmek ve imkânım ölçüsünde bir ihtiyaç sahibine sadaka vermek bu dersin uygulamasıdır.",
+  "ders": "Beşer huzur istiyorsa zekâtı yerleştirmeli, ribâyı kaldırmalıdır. Zekât toplumun tabakaları arasında köprü, faiz ise bu köprüyü yıkan bir zehirdir.",
+  "tefekkurSorusu": "Bugün malımdan kimin hakkını gözettim?",
+  "dua": {
+   "arapca": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+   "okunus": "Rabbenâ âtinâ min ledunke rahmeten veheyyi lenâ min emrınâ raşeden",
+   "anlam": "O gençler mağaraya sığınınca şöyle dediler: «Rabbimiz! Bize katından bir rahmet ver ve bizim için şu işimizden bir kurtuluş yolu hazırla.»",
+   "kaynak": "Kehf, 18/10"
+  },
+  "konular": [
+   "zekat",
+   "iktisat",
+   "adalet"
+  ],
+  "kavramlar": [
+   "Zekât",
+   "Ribâ",
+   "Sıla-i rahim",
+   "İhsan",
+   "Havas"
+  ],
+  "kaynaklar": [
+   "Bakara, 2/275",
+   "Bakara, 2/276",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre beşer salah isterse ne yapmalıdır?",
+    "secenekler": [
+     "Zekâtı yerleştirip ribâyı kaldırmalı",
+     "Ribâyı yaygınlaştırmalı",
+     "Zekâtı kaldırmalı",
+     "Malını saklamalı"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre fakirlerdeki acz neye sebep olmalıdır?",
+    "secenekler": [
+     "İhsan ve merhamete",
+     "Kibre",
+     "Zillete",
+     "Kine"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre Kur'an'ın adaleti ribâya yasaktır der.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre seçkinlerdeki meziyet kibre sebep olmalıdır.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_593",
+  "kategori": "iman",
+  "baslik": "İslâm'dan Önce Ömer, İslâm'dan Sonra Ömer",
+  "giris": "Bir insanı gerçekten değiştirmek en zor işlerdendir; bir milletin ahlakını kısa zamanda değiştirmek ise çok daha zordur. Bediüzzaman, Lemeât'ta Peygamber Efendimizin nazarının bedevî bir topluluğu kısa zamanda nasıl nurlu insanlara çevirdiğini anlatır. Bu ders, Hz. Ömer örneğinde nübüvvetin terbiye gücünü ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kitapsız (okuma-yazma bilmeyen) kimseler arasından, kendilerine ayetlerini okuyan, onları arıtan, onlara Kitabı ve hikmeti öğreten bir Peygamber gönderen O'dur. Onlar, daha önce, şüphesiz apaçık bir sapıklık içinde idiler.”",
+  "risalePerspektifi": "Bediüzzaman küçük bir amelin bazen insanı en yükseğe çıkarabileceğini şöyle anlatır: “Öyle şerâit oluyor, tahtında az bir hareke, sâhibini çıkarıyor tâ a‘lâ-yı illiyyîn.” Aynı şekilde küçük bir hareket insanı en aşağıya da düşürebilir: “Öyle hâlât oluyor ki, küçük bir hareket, kâsibini indiriyor tâ esfel-i sâfilîn.” Bu değişimin en açık ölçüsünü de verir: “Eğer mîzân istersen, İslâm’dan evvel Ömer, İslâm’dan sonra Ömer.” Bu büyük değişimin kaynağı bellidir: “Def‘aten verdi semer, o nazar-ı Ahmedî, o himmet-i Peygamber.” Değişim yalnız bir kişide kalmamıştır: “Cezîretü’l-Arab’da, fahmolmuş fıtratları kalb etti elmaslara, birdenbire serâser.” Ve: “Barut gibi ahlâkı parlattırdı, oldular birer nûr-u münevver.” Bu değişim ne bir kanunla, ne bir orduyla, ne de uzun yılların eğitimiyle olmuştur. Kılıçla değil, Kur’an’ın nuru ve Peygamber Efendimizin güzel örnekliğiyle olmuştur. Yüzyıllardır kökleşmiş âdetleri birkaç yılda söküp atmak, ancak Allah’ın gönderdiği bir Peygamber’in işidir. Bu, nübüvvetin en açık delillerinden biridir.",
+  "kainattanDelil": "Kömür ile elmas aynı maddeden yapılmıştır; aradaki fark büyük bir basınç ve ısının etkisidir. Cahiliye devrinde kömür gibi kararmış fıtratlar, Peygamber Efendimizin terbiyesiyle elmasa dönüştü. Kız çocuklarını gömen bir toplumdan, adaletiyle dünyaya örnek olan halifeler çıktı. Bu değişim, nübüvvetin en açık delillerinden biridir. Bugün de sünneti örnek alan kişi, aynı nurdan payını alabilir.",
+  "hikmet": "Bazı şartlar altında küçük bir amel insanı en yükseğe çıkarır, küçük bir hata ise en aşağıya düşürür. Bu değişimin ölçüsü İslâm'dan önceki Ömer ile İslâm'dan sonraki Ömer'dir. Bu sonucu Peygamber Efendimizin nazarı ve himmeti bir anda vermiştir. Arap Yarımadası'nda kömürleşmiş fıtratlar elmasa dönmüş, barut gibi ahlaklar parlayıp nurlu insanlara dönüşmüştür. Bu değişim ne kanunla ne orduyla değil, Peygamber Efendimizin örnekliğiyle olmuştur.",
+  "kendimize": "Sünnet-i seniyyeyi hayatımı değiştiren bir terbiye olarak mı görüyorum? Küçük amellerin beni yükseltebileceğini veya düşürebileceğini hatırlıyor muyum?",
+  "hayat": "Bugün Peygamber Efendimizin bir sünnetini öğrenip uygulamak ve küçük bir iyiliği küçümsemeden yapmak bu dersin uygulamasıdır.",
+  "ders": "İslâm'dan önceki Ömer ile sonraki Ömer arasındaki fark, nübüvvetin terbiye gücünün ölçüsüdür. Peygamber nazarı kömürleşmiş fıtratları elmasa çevirmiştir.",
+  "tefekkurSorusu": "Bugün hangi küçük amelin büyük bir değeri olabileceğini düşündüm?",
+  "dua": {
+   "arapca": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+   "okunus": "Rabbenâ iğfir lenâ veli-ihvâninâ ellezîne sebekûnâ bil-îmâni velâ tec'al fî kulûbinâ ğıllen lillezîne âmenû rabbenâ inneke raûfun rahîm",
+   "anlam": "Onlardan sonra gelenler derler ki: «Rabbimiz, bizi ve bizden önce inanan kardeşlerimizi bağışla, kalplerimizde inananlara karşı bir kin bırakma! Rabbimiz! Sen çok şefkatli, çok merhametlisin!»",
+   "kaynak": "Haşr, 59/10"
+  },
+  "konular": [
+   "peygamber",
+   "nubuvvet",
+   "sunnet"
+  ],
+  "kavramlar": [
+   "Nazar-ı Ahmedî",
+   "Himmet",
+   "Fıtrat",
+   "Âlâ-yı illiyyin",
+   "Esfel-i safilin"
+  ],
+  "kaynaklar": [
+   "Cuma, 62/2",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre nübüvvetin terbiye gücünün ölçüsü nedir?",
+    "secenekler": [
+     "İslâm'dan önceki ve sonraki Ömer",
+     "Arabistan'ın coğrafyası",
+     "Ticaret yolları",
+     "Şiirin gücü"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre Arap Yarımadası'nda kömürleşmiş fıtratlar neye dönüştü?",
+    "secenekler": [
+     "Elmaslara",
+     "Taşlara",
+     "Küle",
+     "Toprağa"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre bazı şartlar altında küçük bir amel insanı en yükseğe çıkarır.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre bedevî ahlakın değişimi yüzyıllar boyunca yavaş yavaş olmuştur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_594",
+  "kategori": "nefis",
+  "baslik": "Cidal Yerine Teâvün, Su-i Zan Yerine Hüsn-ü Zan",
+  "giris": "Bir toplumun hayatı hangi kanunla yürüdüğüne göre ya huzur ya kavga üretir. Bediüzzaman, Lemeât'ta güzel düşünmenin hayat içinde hayat olduğunu ve Kur'an'ın hayatta çekişme yerine yardımlaşmayı esas aldığını bildirir. Bu ders, hüsn-ü zannın değerini ve Kur'an'ın toplum hayatına koyduğu esasları ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Şüphesiz müminler birbiri ile kardeştirler; öyle ise dargın olan kardeşlerinizin arasını düzeltin” Bir başka âyette ise şöyle denir: “iyilikte ve fenalıktan sakınmakta yardımlaşın, günah işlemek ve aşırı gitmekte yardımlaşmayın.”",
+  "risalePerspektifi": "Bediüzzaman güzel düşünmeyi şöyle tavsiye eder: “Güzel bil, hem güzel düşün, tâ lezîz hayatı bulmalı.” Ve: “Hayat içinde hayattır hüsn-ü zan da emeli, sû’-i zanla yeistir saâdet muharribi, hem de hayâtın kātili.” Ardından Kur'an'dan uzak bir anlayışın esaslarını sayar: “Hedef-i kasdı, fazîlet bedeline hasîs bir menfaattir.” Ve: “Hayâttaki kanunu teâvün bedeline bir düstûr-u cidâldir.” Ve: “Akvâmların beyninde râbıta-i esâsı, âharın zararına mütenebbih unsuriyet.” Kur'an'ın esasları ise bunun tam tersidir: “Hayâttaki düstûru, cidâl-kıtâl yerine düstûr-u teâvündür.” Ve: “Sûret-i hizmetinde hevâ-heves yerine hüdâ-yı hidâyettir.” Hidayetin bakışını da şöyle anlatır: Beşerî dehânın bakışını da şöyle anlatır: “Dehâ ise, evvelen nefse ve cisme bakıyor, tabiata giriyor, nefsi tarla ediyor.” Hidayet ise başka bakar: “Fakat hüdâ şuûrlu san‘atı tanır, hikmetli kudrete bakar.” Sonuç olarak: “Bu sırdandır, dehâ a‘mâ-yı asam, hüdâ semî‘-i basîr.” Bununla birlikte insaflı olmayı da öğretir: “Bunu da inkâr etmem, medeniyette vardır mehâsin-i kesîre.” Demek ki mesele bir medeniyeti bütünüyle reddetmek değil, hayatın kanununu Kur’an’ın düsturlarına göre kurmaktır.",
+  "kainattanDelil": "İki komşudan biri, ötekinin her hareketinde kötü bir niyet arar ve sonunda kendi huzurunu kaybeder. Diğeri ise komşusunun hatalarını hayra yorar ve kalbi rahat yaşar. Biri kavga kanunuyla, diğeri yardımlaşma kanunuyla yaşamaktadır. Hüsn-ü zan insana hayat içinde bir hayat kazandırır. Su-i zan ise önce sahibini yorar, sonra etrafındakilerle arasını bozar.",
+  "hikmet": "Güzel bilmek ve güzel düşünmek, hayatı lezzetli kılar. Hüsn-ü zan hayat içinde hayattır; su-i zan ise ümitsizlik getirir, saadeti yıkar ve hayatı öldürür. Kur'an'dan uzak anlayış faziletin yerine menfaati, yardımlaşmanın yerine çekişmeyi, kardeşliğin yerine ırkçılığı koyar. Kur'an'ın düsturu ise çekişme yerine yardımlaşma, heves yerine hidayettir. İnsaflı olmak da gerekir; medeniyette pek çok güzellik vardır. Dehâ nefse ve tabiata bakar, hidayet ise sanatta Sanatkârı görür; bu yüzden dehâ kör ve sağır, hidayet ise işiten ve görendir.",
+  "kendimize": "İnsanların davranışlarını önce hayra mı yoksa şerre mi yoruyorum? İlişkilerimde çekişme mi yoksa yardımlaşma mı ağır basıyor?",
+  "hayat": "Bugün hakkında kötü düşündüğüm birinin davranışını hayra yormak ve bir kardeşime küçük bir konuda yardım etmek bu dersin uygulamasıdır.",
+  "ders": "Hüsn-ü zan hayat içinde hayattır; su-i zan saadeti yıkar. Kur'an'ın düsturu çekişme yerine yardımlaşma, heves yerine hidayettir.",
+  "tefekkurSorusu": "Bugün kimin hakkında güzel düşündüm?",
+  "dua": {
+   "arapca": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+   "okunus": "Rabbi iğfir lî velivâlideyye velimen dehale beytiye muminen velilmuminîne vel-muminâti velâ tezidi z-zâlimîne illâ tebâr",
+   "anlam": "«Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.»",
+   "kaynak": "Nûh, 71/28"
+  },
+  "konular": [
+   "uhuvvet",
+   "umit",
+   "adalet"
+  ],
+  "kavramlar": [
+   "Hüsn-ü zan",
+   "Su-i zan",
+   "Teâvün",
+   "Cidal",
+   "Hüdâ"
+  ],
+  "kaynaklar": [
+   "Hucurât, 49/10",
+   "Mâide, 5/2",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre Kur'an'ın hayattaki düsturu nedir?",
+    "secenekler": [
+     "Teâvün, yani yardımlaşma",
+     "Cidal, yani çekişme",
+     "Menfaat",
+     "Irkçılık"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre hayat içinde hayat olan nedir?",
+    "secenekler": [
+     "Hüsn-ü zan",
+     "Su-i zan",
+     "Şöhret",
+     "Servet"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre su-i zan saadeti yıkar.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre medeniyette hiçbir güzellik yoktur.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_595",
+  "kategori": "ibadet",
+  "baslik": "Umumi Musibet ve İhmal Edilen Erkân",
+  "giris": "Bir toplumu saran büyük musibetlerin bir sebebi ve bir hikmeti vardır. Bediüzzaman, Lemeât'ta umumi musibetlerin çoğunluğun hatasından doğduğunu ve Müslümanların payına düşen sıkıntının İslâm'ın rükünlerindeki ihmalden geldiğini bildirir. Bu ders, Allah'ın bizden istediği ibadetlerin aslında ne kadar az ve bizim için olduğunu ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Başınıza gelen herhangi bir musibet ellerinizle işlediklerinizden ötürüdür. O, yine de çoğunu affeder.”",
+  "risalePerspektifi": "Bediüzzaman musibetin hem ceza hem mükâfat yönü olduğunu şöyle anlatır: “Musîbet olur her dem hıyânet netîcesi, mükâfâtın sebebi.” Umumi musibetin kaynağı da bellidir: “Hatâ-yı ekseriyet olur sebeb dâimâ musîbet-i âmmeye.” Herkese şâmil sebebi şöyle açıklar: “Nev‘an umûma şâmil, bir müşterek sebebi, maddiyyûnluktan gelen dalâlet fikriydi.” Müslümanların payına düşenin sebebi ise başkadır: “Hissemizin sebebi, erkân-ı İslâmîde ihmâl ve terkimizdi.” Hâlbuki Allah'ın bizden istediği pek azdır: “Beş vakit namaz için yalnız o saati bizden, yine bizim için emretti, hem istedi.” Ve: “Hem senede yalnız bir ay oruç için nefsimizden istedi.” Ve: “Kendi verdiği malından kırkından ya onundan birini zekât istedi.” Yani namaz için günün yirmi dört saatinden yalnız bir saati, oruç için yılın on iki ayından yalnız bir ayı, zekât için ise O'nun verdiği maldan yalnız kırkta veya onda birini istemiştir. Üstelik bu istenenlerin faydası yine bize döner. Namaz ruhu temizler, oruç nefsi terbiye eder, zekât malı bereketlendirir. Bu kadar az bir şeyi ihmal etmenin cezası olarak gelen musibet, aynı zamanda bir uyarı ve bir dönüş fırsatıdır; sabredip ders alanlar için mükâfatın da sebebi olur.",
+  "kainattanDelil": "Bir babanın çocuğuna verdiği harçlığın küçük bir kısmını, çocuğun kendi geleceği için biriktirmesini istediğini düşünelim. Çocuk bunu da yapmazsa, sıkıntıya düştüğünde kimseyi suçlayamaz. Allah'ın namaz, oruç ve zekât için bizden istediği de verdiğinin küçük bir kısmıdır ve yine bizim içindir. Bu kadar az bir şeyi ihmal etmenin sıkıntısını çekmek, insanı dönüşe çağıran bir uyarıdır.",
+  "hikmet": "Musibet bir hıyanetin neticesi, aynı zamanda mükâfatın sebebi olur. Umumi musibetlere çoğunluğun hatası sebep olur. Herkese şâmil olan sebep maddecilikten gelen dalalet fikridir. Müslümanların payına düşenin sebebi ise İslâm'ın rükünlerini ihmal etmektir. Allah beş vakit namaz için günde bir saati, oruç için yılda bir ayı, zekât için de kendi verdiği maldan kırkta veya onda birini istemiştir.",
+  "kendimize": "Günümün yirmi dört saatinden namaza ayırdığım bir saati çok mu görüyorum? Başıma gelen sıkıntılarda kendi ihmallerimi de düşünüyor muyum?",
+  "hayat": "Bugün beş vakit namazı vaktinde kılmaya özen göstermek ve ibadetlerimde ihmal ettiğim bir rüknü düzeltmeye niyet etmek bu dersin uygulamasıdır.",
+  "ders": "Umumi musibetlere çoğunluğun hatası sebep olur. Allah'ın bizden istediği ibadetler pek az ve yine bizim içindir.",
+  "tefekkurSorusu": "Bugün hangi ibadeti hakkını vererek yaptım?",
+  "dua": {
+   "arapca": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "okunus": "Innâ lillehi ve-innâ ileyhi râci'ûn",
+   "anlam": "Onlar başlarına bir musibet geldiği zaman: «Biz Allah'a aidiz ve sonunda O'na döneceğiz.» derler.",
+   "kaynak": "Bakara, 2/156"
+  },
+  "konular": [
+   "musibet",
+   "namaz",
+   "oruc"
+  ],
+  "kavramlar": [
+   "Musibet-i amme",
+   "Erkân",
+   "İhmal",
+   "Maddiyyunluk",
+   "Hıyanet"
+  ],
+  "kaynaklar": [
+   "Şûrâ, 42/30",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre umumi musibetlere ne sebep olur?",
+    "secenekler": [
+     "Çoğunluğun hatası",
+     "Tek bir kişinin hatası",
+     "Tesadüf",
+     "Tabiat"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre Allah oruç için bizden ne kadar zaman istemiştir?",
+    "secenekler": [
+     "Senede bir ay",
+     "Senede bir gün",
+     "Her gün",
+     "Ömürde bir kere"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre musibet hem hıyanetin neticesi hem mükâfatın sebebi olur.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre Allah namaz için günün yarısını istemiştir.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_596",
+  "kategori": "kuran",
+  "baslik": "Bir Masumun Hayatı ve Kur'an'ın Adaleti",
+  "giris": "Çoğunluğun rahatı için bir masumun feda edilmesi bazı siyasetlerde olağan sayılır. Bediüzzaman, Lemeât'ta Kur'an'ın adaletinin tek bir masumun kanını bile heder görmediğini bildirir. Bu ders, Kur'an'ın masumun hakkını nasıl koruduğunu ve korku ile vehim yüzünden gerçek bir faydanın feda edilmemesi gerektiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Kim bir kimseyi bir kimseye veya yeryüzünde bozgunculuğa karşılık olmadan öldürürse, bütün insanları öldürmüş gibi olur.”",
+  "risalePerspektifi": "Bediüzzaman beşerî siyasetin anlayışını şöyle tarif eder: “Siyâset-i medenî, ekserin rahatına fedâ eder ekalli.” Hatta durum daha da kötüdür: “Belki ekall-i zâlim kendine kurban eder, ekserîn-i avâmı.” Kur'an'ın adaleti ise bambaşkadır: “Adâlet-i Kur’ânî, tek ma‘sûmun hayatı, kanı heder göremez, onu fedâ edemez, değil ekseriyete, hatta nev‘in umûmu.” Toplum hayatında adaletin şartını da şöyle koyar: “İctimâî hey’ette düstûrları istersen, müsâvâtsız adâlet, önce adâlet değil.” Korkunun insana zarar verdiğini de hatırlatır: “Havf ve zaafın beyhûde, hem senin aleyhinde te’sîrât-ı hârici teşcî‘ eder, celb eder.” Ve: “Muhakkak bir maslahat, mazarrat-ı mevhûme için fedâ edilmez.” Yani kesin bir fayda, vehmedilen bir zarar yüzünden terk edilmemelidir. Kur’an’ın bakışında fert ile topluluk arasında hak bakımından fark yoktur. Bir masumun hakkı, bin kişinin rahatı için çiğnenemez. Çünkü hak küçük ve büyük diye ayrılmaz; Allah’ın verdiği hayat hakkı, bir kişide de bin kişide de aynı değerdedir. Bu esas, ferdin hakkını toplumun keyfine terk eden bütün anlayışları reddeder.",
+  "kainattanDelil": "Bir gemide yüz yolcu varken, biri yükü hafifletmek için masum bir yolcunun denize atılmasını teklif eder. Çoğunluğun rahatı için masumu feda eden anlayış bunu kabul edebilir. Kur'an'ın adaleti ise o tek masumun hayatını bütün insanlığın hayatı kadar değerli görür ve buna asla izin vermez. Çünkü hayat hakkı Allah’ın verdiği bir emanettir; onu almaya kalabalığın oyu yetmez.",
+  "hikmet": "Beşerî siyaset çoğunluğun rahatı için azınlığı feda eder; hatta bazen zalim bir azınlık kendisi için halkın çoğunluğunu kurban eder. Kur'an'ın adaleti ise tek bir masumun hayatını ve kanını heder göremez; onu çoğunluk için değil, bütün insanlık için bile feda edemez. Eşitlik olmadan adalet, adalet değildir. Boş korku ve zaaf dışarıdan gelecek zararları cesaretlendirir. Kesin bir fayda, vehmedilen bir zarar için feda edilmez.",
+  "kendimize": "Bir işte kalabalığın rahatı için bir kişinin hakkını çiğnemeye razı oluyor muyum? Vehimli korkular yüzünden yapmam gereken bir hayrı terk ediyor muyum?",
+  "hayat": "Bugün çevremde hakkı gözetilmeyen tek bir kişinin hakkını savunmak veya korkuya kapılıp ertelediğim bir hayrı yapmak bu dersin uygulamasıdır.",
+  "ders": "Kur'an'ın adaleti tek bir masumun hayatını bütün insanlık için bile feda etmez. Kesin bir fayda, vehmedilen bir zarar için terk edilmez.",
+  "tefekkurSorusu": "Bugün kimin hakkını gözettim?",
+  "dua": {
+   "arapca": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا هُوَ وَٱلْمَلَـٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "okunus": "Şehide'llâhu ennehu lâ ilâhe illâ huve vel-melâiketu ve-ulû l-'ılmi kâimen bil-kıstı lâ ilâhe illâ huve l-'azîzu l-hakîm",
+   "anlam": "Allah şehadet eyledi şu gerçeğe ki, başka ilâh yok, ancak O vardır. Bütün melekler ve ilim uluları da dosdoğru olarak buna şahittir ki, başka ilâh yok, ancak O aziz, O hakîm vardır.",
+   "kaynak": "Âl-i İmrân, 3/18"
+  },
+  "konular": [
+   "adaletHikmet",
+   "adalet",
+   "siyaset"
+  ],
+  "kavramlar": [
+   "Adalet-i Kur'ânî",
+   "Masum",
+   "Müsavat",
+   "Maslahat",
+   "Mazarrat-ı mevhume"
+  ],
+  "kaynaklar": [
+   "Mâide, 5/32",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre Kur'an'ın adaleti tek bir masumun hayatını ne için feda eder?",
+    "secenekler": [
+     "Hiçbir şey için, bütün insanlık için bile",
+     "Çoğunluğun rahatı için",
+     "Devlet için",
+     "Zenginler için"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre kesin bir maslahat ne için feda edilmez?",
+    "secenekler": [
+     "Vehmedilen bir zarar için",
+     "Hiçbir şey için",
+     "Bir menfaat için",
+     "Bir dost için"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre eşitlik olmadan adalet, adalet değildir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre korku ve zaaf dışarıdan gelecek zararları engeller.",
+    "dogru": false
+   }
+  ]
+ },
+ {
+  "id": "ders_597",
+  "kategori": "nefis",
+  "baslik": "İnat, İnhisar ve Mezheplerin Hakkı",
+  "giris": "İnsan bazen kendi doğrusunu tek doğru sanır ve başkasının yolunu tamamen yanlış görür. Bediüzzaman, Lemeât'ta inadın insanın gözünü nasıl kör ettiğini ve tek doğru benimkidir anlayışının nefis sevgisinden doğduğunu anlatır. Bu ders, her Müslümanın kendi yoluna hak deyip başkasına ilişmemesi gerektiğini ele alır.",
+  "aciklama": "Kur'an-ı Kerîm şöyle buyurur: “Toptan Allah'ın ipine sarılın, ayrılmayın.” Bir başka âyette ise şöyle denir: “çekişmeyin, yoksa korkar başarısızlığa düşersiniz ve kuvvetiniz gider.”",
+  "risalePerspektifi": "Bediüzzaman yanlış bir çarenin yeni bir derde dönüşebileceğini şöyle anlatır: “Bir derdin dermânı başka derde derd olur, panzehiri zehir olur.” İnadın gözü nasıl kör ettiğini de şöyle tarif eder: “İnâdın işi budur: Şeytan yardım ederse birisine, melek der, rahmeti de okutur.” Ve: “Muhâlif tarafında eğer meleği görse, libâsını değişmiş, onu şeytan zanneder, adâvet, la‘net eder.” Doğru tavrı ise şöyle gösterir: “Her müslim kendi meslek, mezhebine demeli: İşte bu haktır, başkasına ilişmem.” Yanlış tavır şudur: “Ya yalnız benimkidir güzeli, başkaları yanlıştır, hem çirkindir.” Bu anlayışın kaynağı da bellidir: “Zihniyet-i inhisâr hubb-u nefisten geliyor, sonra maraz oluyor.” Farklılığın hikmetini de açıklar: “İsti‘dâd, terbiyeler tekessürü hak olur, hak da tekessür eder.” Ve: “Mesâil-i fer‘îde hakîkat sâbit değil, izâfî ve mürekkeb.” Mezheplerin sınırını da mizaçların eğilimi belirler: “Mezhebin hudûdu ta‘yînini bırakır temâyül-ü mizâca.” İnsanlar yakınlaşıp tek bir terbiye yettiğinde ise farklılık azalır: “Terbiye-i vâhide kâfî geldiği zaman, ittihâd eder mezhebler.”",
+  "kainattanDelil": "Farklı hastalıkları olan hastalara aynı ilacı veren bir doktor, birine şifa verirken ötekini zehirleyebilir. Ayrıntı meselelerinde farklı mezheplerin bulunması da insanların farklı ihtiyaçlarına göre verilmiş ilaçlar gibidir. Kendi ilacını doğru bilip başkasınınkini zehir saymak, inhisar hastalığıdır. Hasta kendi ilacından memnun olabilir, ama komşusunun ilacına zehir deme hakkı yoktur.",
+  "hikmet": "Bir derdin ilacı başka bir dert için zehir olabilir. İnat, insanın kendi tarafındaki şeytanı melek, karşı taraftaki meleği şeytan görmesine yol açar. Her Müslüman kendi yolu için bu haktır demeli, ama başkasına ilişmemelidir. Yalnız benimki güzel, başkalarınınki yanlış ve çirkin demek ise nefis sevgisinden doğan bir hastalıktır. İstidat ve terbiyelerin çokluğu hakkın da çoğalmasına sebep olur. Ayrıntı meselelerinde hakikat izafîdir.",
+  "kendimize": "Kendi meşrebimi savunurken başkalarınınkini küçümsüyor muyum? Bir kardeşime inat yüzünden haksızlık ettiğim oldu mu?",
+  "hayat": "Bugün benden farklı bir meşrep veya mezhepteki bir kardeşimin güzel bir yönünü görüp takdir etmek bu dersin uygulamasıdır.",
+  "ders": "Her Müslüman kendi yoluna hak demeli ama başkasına ilişmemelidir. Tek doğru benimkidir zihniyeti nefis sevgisinden doğan bir hastalıktır.",
+  "tefekkurSorusu": "Bugün hangi farklılığa hoşgörüyle baktım?",
+  "dua": {
+   "arapca": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+   "okunus": "Allâhümme'ğfir lî verhamnî vehdinî ve‘âfinî verzuknî",
+   "anlam": "Allah'ım! Beni bağışla, bana merhamet et, bana hidayet ver, bana afiyet ver ve beni rızıklandır.",
+   "kaynak": "Müslim, 2697"
+  },
+  "konular": [
+   "uhuvvet",
+   "ihlas",
+   "ictihad"
+  ],
+  "kavramlar": [
+   "İnat",
+   "İnhisar",
+   "Hubb-u nefis",
+   "Meslek",
+   "Mesail-i fer'iye"
+  ],
+  "kaynaklar": [
+   "Âl-i İmrân, 3/103",
+   "Enfâl, 8/46",
+   "Bediüzzaman Said Nursî, Sözler, Otuz Üçüncü Söz, Lemeât"
+  ],
+  "sinav": [
+   {
+    "soru": "Lemeât'a göre inhisar zihniyeti nereden gelir?",
+    "secenekler": [
+     "Nefis sevgisinden",
+     "İlimden",
+     "İhlastan",
+     "Tevazudan"
+    ],
+    "dogru": 0
+   },
+   {
+    "soru": "Lemeât'a göre her Müslüman kendi mesleği için ne demelidir?",
+    "secenekler": [
+     "Bu haktır, başkasına ilişmem",
+     "Yalnız benimki doğrudur",
+     "Hepsi yanlıştır",
+     "Hiçbiri önemli değildir"
+    ],
+    "dogru": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "ifade": "Lemeât'a göre inat, karşı taraftaki meleği şeytan zannettirir.",
+    "dogru": true
+   },
+   {
+    "ifade": "Lemeât'a göre ayrıntı meselelerinde hakikat sabittir ve tektir.",
+    "dogru": false
+   }
+  ]
  }
 ]
