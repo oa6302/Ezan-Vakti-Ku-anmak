@@ -48,8 +48,16 @@ jobs:
             exit 0
           fi
           npm install --global vercel@latest
-          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
-            vercel deploy --prod --yes --token="$VERCEL_TOKEN"
-          else
-            vercel deploy --yes --token="$VERCEL_TOKEN"
+          # Token bosluk/satir sonu ile yapistirildiysa temizle.
+          VERCEL_TOKEN="$(printf '%s' "$VERCEL_TOKEN" | tr -d '[:space:]')"
+          if ! vercel whoami --token="$VERCEL_TOKEN" > whoami.log 2>&1; then
+            echo "::error title=Vercel token::$(tail -n 3 whoami.log | tr '\n' ' ')"
+            exit 1
           fi
+          HEDEF=""
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then HEDEF="--prod"; fi
+          if ! vercel deploy $HEDEF --yes --token="$VERCEL_TOKEN" > deploy.log 2>&1; then
+            echo "::error title=Vercel deploy::$(grep -iE 'error|denied|not found|scope|token' deploy.log | tail -n 3 | tr '\n' ' ')"
+            exit 1
+          fi
+          grep -E 'Production|Preview|Aliased' deploy.log || true
