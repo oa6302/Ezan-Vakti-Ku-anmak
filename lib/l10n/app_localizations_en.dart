@@ -2547,4 +2547,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vmHadis => 'Hadith';
+
+  @override
+  String get indirmeBicimi => 'Download format';
+
+  @override
+  String get indirmeReels => 'Reels';
+
+  @override
+  String get indirmeHikaye => 'Story';
+
+  @override
+  String get indirmeKare => 'Square (1:1)';
+
+  @override
+  String get vmIndir => 'Download';
 }

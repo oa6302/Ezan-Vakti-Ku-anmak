@@ -1306,5 +1306,10 @@
   "vmTefekkur": "TEFEKKÜR",
   "vmAra": "Vecizelerde ara",
   "vmAyet": "Âyet",
-  "vmHadis": "Hadis"
+  "vmHadis": "Hadis",
+  "indirmeBicimi": "İndirme biçimi",
+  "indirmeReels": "Reels",
+  "indirmeHikaye": "Hikaye",
+  "indirmeKare": "Kare (1:1)",
+  "vmIndir": "İndir"
 }

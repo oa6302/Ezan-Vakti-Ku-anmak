@@ -771,5 +771,10 @@
   "vmTefekkur": "REFLECTION",
   "vmAra": "Search aphorisms",
   "vmAyet": "Verse",
-  "vmHadis": "Hadith"
+  "vmHadis": "Hadith",
+  "indirmeBicimi": "Download format",
+  "indirmeReels": "Reels",
+  "indirmeHikaye": "Story",
+  "indirmeKare": "Square (1:1)",
+  "vmIndir": "Download"
 }

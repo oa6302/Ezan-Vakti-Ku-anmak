@@ -4731,6 +4731,36 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Hadis'**
   String get vmHadis;
+
+  /// No description provided for @indirmeBicimi.
+  ///
+  /// In tr, this message translates to:
+  /// **'İndirme biçimi'**
+  String get indirmeBicimi;
+
+  /// No description provided for @indirmeReels.
+  ///
+  /// In tr, this message translates to:
+  /// **'Reels'**
+  String get indirmeReels;
+
+  /// No description provided for @indirmeHikaye.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hikaye'**
+  String get indirmeHikaye;
+
+  /// No description provided for @indirmeKare.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kare (1:1)'**
+  String get indirmeKare;
+
+  /// No description provided for @vmIndir.
+  ///
+  /// In tr, this message translates to:
+  /// **'İndir'**
+  String get vmIndir;
 }
 
 class _AppLocalizationsDelegate

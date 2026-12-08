@@ -2525,4 +2525,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get vmHadis => 'الحديث';
+
+  @override
+  String get indirmeBicimi => 'صيغة التنزيل';
+
+  @override
+  String get indirmeReels => 'ريلز';
+
+  @override
+  String get indirmeHikaye => 'قصة';
+
+  @override
+  String get indirmeKare => 'مربع (1:1)';
+
+  @override
+  String get vmIndir => 'تنزيل';
 }

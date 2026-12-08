@@ -771,5 +771,10 @@
   "vmTefekkur": "تفكّر",
   "vmAra": "ابحث في الحِكَم",
   "vmAyet": "الآية",
-  "vmHadis": "الحديث"
+  "vmHadis": "الحديث",
+  "indirmeBicimi": "صيغة التنزيل",
+  "indirmeReels": "ريلز",
+  "indirmeHikaye": "قصة",
+  "indirmeKare": "مربع (1:1)",
+  "vmIndir": "تنزيل"
 }

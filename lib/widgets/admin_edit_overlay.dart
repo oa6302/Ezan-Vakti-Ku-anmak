@@ -4,11 +4,11 @@ import 'dart:ui' as ui;
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:gal/gal.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:nur_pusulasi/app/admin_session.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/features/admin/content_editor_page.dart';
+import 'package:nur_pusulasi/widgets/indirme_formati.dart';
 
 const _red = Color(0xFFB71C1C);
 const _gold = Color(0xFFC8102E);
@@ -286,9 +286,9 @@ class CardOverlayActions extends StatelessWidget {
         _snack(context, AppLocalizations.of(context).uiKartGoruntusuAlinamadi);
         return;
       }
-      final name = 'nur_pusulasi_${DateTime.now().millisecondsSinceEpoch}';
-      await Gal.putImageBytes(bytes, name: name);
-      if (!context.mounted) return;
+      // Bicim sorulur (Reels, Hikaye, 1:1); kart tuvale ortalanir.
+      final sayi = await bicimliGaleriyeKaydet(context, () async => [bytes]);
+      if (!context.mounted || sayi < 0) return;
       _snack(context, AppLocalizations.of(context).uiGaleriyeKaydedildi);
     } catch (e) {
       if (!context.mounted) return;

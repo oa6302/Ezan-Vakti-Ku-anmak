@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:gal/gal.dart';
 import 'package:nur_pusulasi/data/islami_kissalar.dart';
+import 'package:nur_pusulasi/widgets/indirme_formati.dart';
 import 'package:screenshot/screenshot.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -36,6 +37,12 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
 
   Future<void> _islem({required bool paylas}) async {
     if (_yukleniyor) return;
+    // Indirmede once bicim sorulur (Reels, Hikaye, 1:1).
+    IndirmeFormati? format;
+    if (!paylas && !kIsWeb) {
+      format = await indirmeFormatiSor(context);
+      if (format == null || !mounted) return;
+    }
     setState(() => _yukleniyor = true);
 
     try {
@@ -79,9 +86,10 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
         final ad = _dosyaAdi(widget.kissa.baslik);
         for (var i = 0; i < gorseller.length; i++) {
           await Gal.putImageBytes(
-            gorseller[i],
+            await formataYerlestir(gorseller[i], format!,
+                zemin: const Color(0xFFF8F6F0)),
             album: 'Nur Pusulası',
-            name: '${ad}_sayfa_${i + 1}',
+            name: '${ad}_${format.name}_sayfa_${i + 1}',
           );
         }
 

@@ -1,5 +1,5 @@
-// Vecize makale kartlari: her vecizenin kartlari var; sayfa sirasi vecize + kartlar
-// + kapanis. EKRAN=true ile build/ekran/vecize_kart_*.png goruntuleri yazilir.
+// Vecize makale kartlari: her vecizenin kartlari var; sira vecize + kartlar +
+// kapanis, asagi dogru kaydirilir. EKRAN=true ile build/ekran/vecize_kart_*.png goruntuleri yazilir.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -120,7 +120,14 @@ void main() {
       await tester.pump(const Duration(milliseconds: 200));
     }
     final toplam = m.kartlar.length + 2;
-    expect(find.text('1/$toplam'), findsOneWidget);
+    // Kartlar asagi dogru kaydirilir; tum kartlar tek sayfada kurulur.
+    for (var s = 1; s <= toplam; s++) {
+      expect(find.text('$s/$toplam'), findsOneWidget);
+    }
+    // Her makale kartinda baslik, ayet ve slogan seridi var.
+    for (final k in m.kartlar) {
+      expect(find.text(trBuyuk(k.baslik)), findsOneWidget);
+    }
     expect(find.byKey(const ValueKey('vecize_kart_latin')), findsOneWidget);
 
     Future<void> cek(int n) async {
@@ -137,13 +144,18 @@ void main() {
     }
 
     await cek(1);
-    for (var s = 2; s <= toplam; s++) {
+    for (var s = 2; s <= 3; s++) {
       await tester.drag(
-          find.byKey(const ValueKey('vecize_kartlari')), const Offset(-500, 0));
+          find.byKey(const ValueKey('vecize_kartlari')), const Offset(0, -700));
       await tester.pumpAndSettle();
-      expect(find.text('$s/$toplam'), findsOneWidget);
-      if (s == 2 || s == toplam) await cek(s);
+      await cek(s);
     }
+    await tester.scrollUntilVisible(
+        find.byKey(const ValueKey('vecize_kart_paylas')), 400,
+        scrollable: find.descendant(
+            of: find.byKey(const ValueKey('vecize_kartlari')),
+            matching: find.byType(Scrollable)));
+    await cek(toplam);
     expect(find.byKey(const ValueKey('vecize_kart_paylas')), findsOneWidget);
     expect(find.byKey(const ValueKey('vecize_kart_diger')), findsOneWidget);
     expect(tester.takeException(), isNull);
