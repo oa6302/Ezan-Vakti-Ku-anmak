@@ -1,6 +1,12 @@
 import 'dart:convert';
 
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:nur_pusulasi/data/vecize_makale.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/app/vecize_site_servisi.dart';
 
@@ -75,5 +81,40 @@ void main() {
     expect(cs.getPool(ContentType.vecize).length, once + 1);
     expect(yeni.extra?['site'], isTrue);
     expect(yeni.kaynak, 'BEDÎÜZZAMAN SAİD NURSÎ');
+  });
+
+  test('senkron: yeni vecize makale kartlariyla gelir, makale bir kez iner',
+      () async {
+    SharedPreferences.setMockInitialValues({});
+    final ornek = (jsonDecode(File('test/veri/vecize_makale_ornekleri.json')
+            .readAsStringSync()) as List)
+        .first as Map<String, dynamic>;
+    var makaleIstegi = 0;
+    final belge = _belge('yeni1', 'Senkron deneme vecizesi', 7)
+      ..['document']['fields']['updatedAt'] = {'integerValue': '9'};
+    VecizeSiteServisi.instance.istemci = () => MockClient((r) async {
+          if (r.method == 'POST') {
+            return http.Response.bytes(utf8.encode(jsonEncode([belge])), 200);
+          }
+          makaleIstegi++;
+          return http.Response.bytes(
+              utf8.encode(jsonEncode({
+                'fields': {
+                  'content': {'stringValue': ornek['html']}
+                }
+              })),
+              200);
+        });
+    await VecizeSiteServisi.instance.senkronla();
+    final m =
+        await VecizeMakaleServisi.instance.makale('Senkron deneme vecizesi');
+    expect(m?.kartlar, isNotEmpty);
+    expect(
+        ContentService.instance
+            .getPool(ContentType.vecize)
+            .any((i) => i.icerik == 'Senkron deneme vecizesi'),
+        isTrue);
+    await VecizeSiteServisi.instance.senkronla();
+    expect(makaleIstegi, 1);
   });
 }

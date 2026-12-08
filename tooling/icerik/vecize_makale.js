@@ -3,6 +3,7 @@
 //  - "REELS KART" bicimi: rozet, baslik, iman/gaflet kutusu, ayet, ⚡ slogan birebir alinir.
 //  - Diger makaleler: her baslik (h1-h4) bir kart; paragraf/madde kutu, alinti/ayet kutusu.
 // Ikon: kartin emojisi veya lucide ikonundan; yoksa vecizenin kategorisinden.
+// Dart karsiligi: lib/data/vecize_makale_ayikla.dart (birebir ayni kalmali).
 
 const ENT = { '&nbsp;': ' ', '&amp;': '&', '&quot;': '"', '&#39;': "'", '&lt;': '<', '&gt;': '>', '&rsquo;': '’', '&lsquo;': '‘', '&ldquo;': '“', '&rdquo;': '”', '&hellip;': '…', '&ndash;': '–', '&mdash;': '—' };
 const metin = (h) => (h || '')
@@ -28,7 +29,11 @@ const LUCIDE = {
   clock: 'zaman', hourglass: 'zaman', flame: 'ates', mountain: 'dag', 'help-circle': 'soru',
   frown: 'firtina', anchor: 'pusula', key: 'anahtar', crown: 'saray', feather: 'baris',
 };
-const KATEGORI_IKON = { 'İman': 'isik', 'İnsan': 'insan', 'Kâinat': 'kainat', 'Tarih': 'zaman', 'Bilim ve Akıl': 'akil' };
+const KATEGORI_IKON = {
+  'İman': 'isik', 'İnsan': 'insan', 'Kâinat': 'kainat', 'Tarih': 'zaman', 'Bilim ve Akıl': 'akil',
+  'İman Esasları': 'isik', 'Allah’ı Tanımak': 'gunes', 'İbadet ve Kulluk': 'cami',
+  'Ahlak ve Nefis': 'kalp', 'Hayat ve Toplum': 'insan', 'İlim ve Hizmet': 'kitap',
+};
 const ikonBul = (ham) => {
   for (const [r, k] of EMOJI) if (r.test(ham)) return k;
   const l = (ham.match(/lucide-([a-z-]+)/) || [])[1];

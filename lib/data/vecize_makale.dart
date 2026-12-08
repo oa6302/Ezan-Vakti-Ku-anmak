@@ -84,6 +84,11 @@ class VecizeMakaleServisi {
 
   Map<String, VecizeMakalesi>? _hepsi;
 
+  /// Siteden canli gelen vecizelerin kartlari (varlikta henuz yok).
+  final Map<String, VecizeMakalesi> _canli = {};
+
+  void canliEkle(String latin, VecizeMakalesi m) => _canli[latin] = m;
+
   Future<Map<String, VecizeMakalesi>> yukle() async {
     if (_hepsi != null) return _hepsi!;
     try {
@@ -98,7 +103,8 @@ class VecizeMakaleServisi {
     return _hepsi!;
   }
 
-  Future<VecizeMakalesi?> makale(String latin) async => (await yukle())[latin];
+  Future<VecizeMakalesi?> makale(String latin) async =>
+      (await yukle())[latin] ?? _canli[latin];
 }
 
 /// Kart ikon anahtari -> ikon (vecize_makale.js ile ayni anahtarlar)

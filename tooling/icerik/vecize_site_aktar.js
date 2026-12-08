@@ -37,6 +37,8 @@ const KAT = [
 ];
 const kategori = (a) => (KAT.find(([k]) => (a.categories || []).includes(k)) || [, 'Vecize'])[1];
 
+module.exports = { temiz, eserBolum, kategori };
+if (require.main === module) {
 const tum = JSON.parse(fs.readFileSync(girdi, 'utf8'))
   .filter((a) => a.status === 'published' && (a.prompt || '').trim())
   .sort((x, y) => Number(x.createdAt || 0) - Number(y.createdAt || 0));
@@ -79,3 +81,4 @@ fs.writeFileSync(makaleYolu, JSON.stringify(makaleler) + '\n');
 const kartSay = Object.values(makaleler).reduce((t, m) => t + m.kartlar.length, 0);
 console.log('makale', Object.keys(makaleler).length, 'kart', kartSay,
   'kartsiz', Object.values(makaleler).filter((m) => !m.kartlar.length).length);
+}
