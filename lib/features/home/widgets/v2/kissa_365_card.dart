@@ -44,6 +44,15 @@ class _Kissa365CardState extends State<Kissa365Card> {
     if (kissa == null) return const SizedBox.shrink();
     // Kartta kissanin baslangici; devami detay sayfasinda
     final ozet = kissa.baslangic.isNotEmpty ? kissa.baslangic : kissa.hisse;
+    final dersler =
+        kissa.dersler.map((d) => d.trim()).where((d) => d.isNotEmpty).toList();
+    final kissadanHisseMetni = dersler.isNotEmpty
+        ? dersler
+            .asMap()
+            .entries
+            .map((e) => '${e.key + 1}. ${e.value}')
+            .join('\n')
+        : kissa.hisse;
 
     return Container(
       decoration: NurKartStili.kutu(),
@@ -174,7 +183,7 @@ class _Kissa365CardState extends State<Kissa365Card> {
                               ),
                               const SizedBox(height: 6),
                               Text(
-                                kissa.hisse,
+                                kissadanHisseMetni,
                                 style: const TextStyle(
                                   color: Color(0xFF142747),
                                   fontSize: 13,
@@ -203,7 +212,7 @@ class _Kissa365CardState extends State<Kissa365Card> {
                 layout: CardActionLayout.modernBottom,
                 isDark: false,
                 repaintKey: _repaintKey,
-                shareText: '${kissa.baslik}\n\n${kissa.hisse}',
+                shareText: '${kissa.baslik}\n\n$kissadanHisseMetni',
               ),
             ),
           ),
