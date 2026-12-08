@@ -142,6 +142,12 @@ void main() {
         .map((d) =>
             ContentService.instance.getDailyPoolItem(ContentType.ayet, d)!.id)
         .toSet();
-    expect(gunluk.length, 365);
+    // Kart kisa ayetlerden secilir; yil icinde kisa ayetlerin hepsi gelir.
+    final kisa = ContentService.instance
+        .getPool(ContentType.ayet)
+        .where((a) => ContentService.kartaSigar(ContentType.ayet, a))
+        .length;
+    expect(gunluk.length, kisa);
+    expect(kisa, greaterThan(100));
   });
 }
