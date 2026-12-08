@@ -1,0 +1,184 @@
+{
+ "ahlak": {
+  "durum": "Başarı çoğu zaman yalnız kazanç ve şöhretle ölçülüyor; dürüstlük, vefa ve edep ise 'saflık' sayılabiliyor. Ekran arkasındaki isimsizlik, yüz yüze söylenmeyecek sözlerin kolayca yazılmasına yol açıyor.",
+  "cozumler": [
+   "Güzel ahlakı Peygamber Efendimizin (sav) hayatından örneklerle öğrenmek ve her hafta bir hasleti hedef edinmek.",
+   "İnternette de yüz yüze olduğu gibi konuşmak; yazmadan önce 'Bunu karşısında söyler miydim?' diye sormak.",
+   "Kötü huyu birden değil, küçük ve kararlı adımlarla terk etmeye çalışmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Güzel ahlak", "Kalpleri kazanır; insan gittiği yere huzur götürür."], "olumsuz": ["Kötü ahlak", "Kazandığını bile kaybettirir; çevresini yorar."]},
+   {"olumlu": ["Ahlakı yaşayan", "Görülmediği yerde de aynıdır; sözü ile özü birdir."], "olumsuz": ["Ahlakı konuşan", "Öğüt verir ama yaşamaz; sözü tesirsiz kalır."]},
+   {"olumlu": ["Edep", "İnsanı süsler; büyüğe hürmet, küçüğe şefkat getirir."], "olumsuz": ["Edepsizlik", "Bilgiyi bile değersizleştirir, saygıyı yok eder."]}
+  ]
+ },
+ "irkcilik": {
+  "durum": "Farklı köken ve dillerden insanlar aynı şehirlerde yaşıyor; ama önyargılar, genellemeler ve aşağılayıcı sözler toplumda yaralar açabiliyor. Kavmiyet duygusu kardeşliğin önüne geçtiğinde ümmet bağı zayıflıyor.",
+  "cozumler": [
+   "Üstünlüğü soyda değil takvada görmek; insanları ırkına göre değil ahlakına göre tanımak.",
+   "Herhangi bir topluluk hakkında genelleme yapan şakalardan ve sözlerden uzak durmak.",
+   "Farklı kökenden kardeşlerle tanışmayı, birlikte iş ve hizmet yapmayı teşvik etmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Müspet milliyet", "Kendi milletini sever, hizmet eder; kimseyi düşman görmez."], "olumsuz": ["Menfi milliyet", "Başkasını aşağılayarak kendini yüceltir; düşmanlık üretir."]},
+   {"olumlu": ["İslam kardeşliği", "Farklılıkları tanışma vesilesi görür, birleştirir."], "olumsuz": ["Kavmiyetçilik", "Farkları ayrılık sebebi yapar, böler."]},
+   {"olumlu": ["Takvayı ölçü alan", "Değeri imanda ve ahlakta arar; adil davranır."], "olumsuz": ["Soyla övünen", "Elinde olmayanla övünür, kibre düşer."]}
+  ]
+ },
+ "sehadet": {
+  "durum": "Kâinat her an Yaratıcısına şahitlik ediyor; fakat gürültülü hayat bu sessiz şahitliği duymamızı zorlaştırıyor. İman ve hakikat uğruna fedakârlık kavramı da çoğu zaman unutuluyor ya da yanlış anlaşılıyor.",
+  "cozumler": [
+   "Kelime-i şehadeti manasını düşünerek tekrar etmek ve imanı tazelemek.",
+   "Hakkı savunmayı, zulme karşı adaletle ve hikmetle durmayı bir vazife bilmek.",
+   "Şehitleri dua ile anmak; onların fedakârlığını sorumluluk bilinciyle hatırlamak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Hakka şahitlik eden", "Doğruyu söyler; menfaat için sükût etmez."], "olumsuz": ["Hakkı gizleyen", "Bildiğini saklar; zulme ortak olur."]},
+   {"olumlu": ["Kâinatın şehadetini duyan", "Her varlıkta bir delil görür, imanı güçlenir."], "olumsuz": ["Kulağı tıkalı", "Delillerin ortasında şüphe içinde yaşar."]},
+   {"olumlu": ["Fedakâr", "Kalıcı değerler için geçici olanı feda edebilir."], "olumsuz": ["Rahatına düşkün", "Küçük bir zahmet için büyük hakikati terk eder."]}
+  ]
+ },
+ "lisan": {
+  "durum": "Hiç bu kadar çok konuşup yazmamıştık: yorumlar, mesajlar, sesli notlar... Gıybet, alay ve yalan haber bir tıkla binlerce kişiye ulaşıyor; dilin günahları ekranla çoğalıyor.",
+  "cozumler": [
+   "Söylemeden ve paylaşmadan önce 'Doğru mu, gerekli mi, faydalı mı?' sorularını sormak.",
+   "Gıybet edilen bir mecliste konuyu değiştirmek ya da gıybet edileni savunmak.",
+   "Dili zikir, güzel söz ve teşekkürle meşgul etmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Güzel söz", "Gönül yapar, kırgınlığı onarır; sadaka gibidir."], "olumsuz": ["Kırıcı söz", "Kılıçtan derin yara açar; yıllarca unutulmaz."]},
+   {"olumlu": ["Dilini tutan", "Pişman olacağı sözü söylemez; güvenilir olur."], "olumsuz": ["Her aklına geleni söyleyen", "Gıybete, yalana ve kavgaya kapı açar."]},
+   {"olumlu": ["Haberi doğrulayan", "Duyduğunu araştırır; iftiraya alet olmaz."], "olumsuz": ["Duyduğunu yayan", "Yalanın taşıyıcısı olur; masumları incitir."]}
+  ]
+ },
+ "cesaret": {
+  "durum": "Gelecek kaygısı, işsizlik korkusu ve dışlanma endişesi insanları hakkı söylemekten alıkoyabiliyor. Öte yandan cesaret bazen öfke ve kabalıkla karıştırılıyor.",
+  "cozumler": [
+   "Korkuyu Allah'a tevekkülle dengelemek; rızkı ve ömrü verenin O olduğunu hatırlamak.",
+   "Hakkı söylerken hikmeti ve nezaketi elden bırakmamak.",
+   "Küçük doğruları savunarak büyük sınavlara hazırlanmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İmandan gelen cesaret", "Allah'tan başkasından korkmaz; sakin ve kararlıdır."], "olumsuz": ["Korkaklık", "Herkesten korkar; hakkı söyleyemez."]},
+   {"olumlu": ["Hikmetli cesaret", "Doğruyu yerinde ve güzel üslupla söyler."], "olumsuz": ["Tehevvür", "Öfkeyi cesaret sanır; zarar verir."]},
+   {"olumlu": ["Hatasını kabul etme cesareti", "Yanlışında ısrar etmez, düzeltir."], "olumsuz": ["İnatçılık", "Gururundan yanlışı savunmaya devam eder."]}
+  ]
+ },
+ "niyet": {
+  "durum": "Hayat koşuşturmacası içinde işler çoğu zaman niyetsiz, sadece alışkanlıkla yapılıyor. Oysa aynı iş, niyete göre ya ibadet olur ya da boşa giden bir yorgunluk.",
+  "cozumler": [
+   "Sabah işe çıkarken niyeti 'helal kazanç ve ailemin rızkı için' diye yenilemek.",
+   "Yemek, uyku, spor gibi âdetleri de güzel bir niyetle ibadete çevirmek.",
+   "Bir işin ortasında niyetin bozulduğunu fark edince durup düzeltmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Güzel niyet", "Âdeti ibadete çevirir; az ameli bile kıymetlendirir."], "olumsuz": ["Niyetsiz amel", "Büyük emekleri bile sevapsız bırakabilir."]},
+   {"olumlu": ["Halis niyet", "Sonuç ne olursa olsun mükâfatı kazanır."], "olumsuz": ["Bozuk niyet", "Güzel görünen işi bile değersizleştirir."]},
+   {"olumlu": ["Niyetini yenileyen", "Yorulduğunda bile şevkini korur."], "olumsuz": ["Niyeti unutan", "İşin yükünü taşır ama manasını kaybeder."]}
+  ]
+ },
+ "umit": {
+  "durum": "Kötü haber akışı, ekonomik zorluklar ve bireysel yalnızlık birçok insanı karamsarlığa ve depresyona itiyor. 'Hiçbir şey düzelmez' düşüncesi, hem bireyi hem toplumu felç ediyor.",
+  "cozumler": [
+   "Allah'ın rahmetinden ümit kesmemeyi imanın bir gereği bilmek.",
+   "Kötü haberleri sınırlayıp güzel örnekleri ve hizmetleri görmeye çalışmak.",
+   "Ümidi eylemle beslemek: Küçük de olsa somut bir iyilik yapmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Ümitli mümin", "Karanlıkta bile bir kapı arar; çalışmaya devam eder."], "olumsuz": ["Ümitsiz", "Kapıların hepsini kapalı sanır; elini çeker."]},
+   {"olumlu": ["Havf ve reca dengesi", "Hem korkar hem ümit eder; amelde istikamet bulur."], "olumsuz": ["Dengesizlik", "Ya rahmete aldanıp gevşer ya da azaptan korkup çöker."]},
+   {"olumlu": ["Geleceğe iman nazarıyla bakan", "Ebedî bir saadet bekler; zorluk ona geçicidir."], "olumsuz": ["Geleceği karanlık gören", "Her zorluğu son sanır, yıkılır."]}
+  ]
+ },
+ "ictihad": {
+  "durum": "Her konuda 'fetva' veren sosyal medya hesapları ve ehliyetsiz yorumlar, dinî meselelerde kafa karışıklığı oluşturuyor. Kimi her şeyi kendi aklına göre yorumluyor, kimi de hiçbir yeni meseleyi düşünmeye yanaşmıyor.",
+  "cozumler": [
+   "Dinî hükümleri ehil âlimlerden ve güvenilir kaynaklardan öğrenmek.",
+   "Zarurîyat-ı diniyeyi (namaz, oruç gibi kesin hükümleri) tartışmaya açmamak.",
+   "Yeni meselelerde acele hüküm vermeyip ilim ehlinin ortak görüşünü beklemek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Ehil müçtehid", "İlim, takva ve usulle hüküm çıkarır."], "olumsuz": ["Ehliyetsiz yorumcu", "Hevesine göre hüküm uydurur, insanları yanıltır."]},
+   {"olumlu": ["Usule bağlı düşünce", "Selefin birikimine dayanır, sağlam kalır."], "olumsuz": ["Keyfî yorum", "Zamanın modasına göre dini değiştirmeye kalkar."]},
+   {"olumlu": ["Takvaya dayanan", "Ruhsatı değil azimeti gözetir."], "olumsuz": ["Kolaycılık", "Her işte en kolay görüşü arar, dini hafife alır."]}
+  ]
+ },
+ "zat": {
+  "durum": "Allah'ı tanıma meselesi ya 'bilinemez' denilerek terk ediliyor ya da insanî benzetmelerle sınırlandırılıyor. Her iki tavır da kalbi, Rabbini doğru tanımaktan ve O'na yaklaşmaktan alıkoyuyor.",
+  "cozumler": [
+   "Allah'ın zatını düşünmek yerine eserlerini ve isimlerini tefekkür etmek.",
+   "Allah'ı hiçbir yaratılmışa benzetmemek; 'O'nun benzeri hiçbir şey yoktur' hakikatini korumak.",
+   "Esmâ-i Hüsnâ'yı öğrenip her ismin kâinattaki tecellisini aramak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Eserinden tanıyan", "Sanattan Sanatkârı bilir; marifeti artar."], "olumsuz": ["Zatını hayal eden", "Akıl ve hayali aşan şeyi sınırlamaya kalkar, şaşırır."]},
+   {"olumlu": ["Tenzih eden", "Allah'ı her noksandan yüce bilir."], "olumsuz": ["Teşbih eden", "Yaratanı yaratılmışa benzetir, hataya düşer."]},
+   {"olumlu": ["Kurbiyet hisseden", "Allah'ın kendisine şah damarından yakın olduğunu bilir."], "olumsuz": ["Uzaklık sanan", "Rabbini uzak bilir; kalbi soğuk kalır."]}
+  ]
+ },
+ "siyaset": {
+  "durum": "Siyasî tartışmalar aileleri, arkadaşlıkları ve cemaatleri bölebiliyor. Kimi zaman din, siyasî kavgaların aracı yapılıyor; bu da hem dine hem kardeşliğe zarar veriyor.",
+  "cozumler": [
+   "Dini, siyasî tarafgirliğe alet etmemek; iman hizmetini her şeyin üstünde tutmak.",
+   "Farklı görüşteki mümin kardeşine karşı muhabbeti ve hakkı gözetmek.",
+   "Siyasî konularda konuşurken gıybetten, hakaretten ve tekfirden uzak durmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Dini her şeyin üstünde tutan", "Herkese hitap eder, kimseyi dışlamaz."], "olumsuz": ["Dini siyasete alet eden", "Dini bir tarafa mal eder, diğerlerini uzaklaştırır."]},
+   {"olumlu": ["Hakkı gözeten", "Kendi tarafının hatasını da görür, adil konuşur."], "olumsuz": ["Tarafgir", "Kendi tarafındaki şeytana melek, karşıdaki meleğe şeytan der."]},
+   {"olumlu": ["Kardeşliği koruyan", "Fikir ayrılığını düşmanlığa çevirmez."], "olumsuz": ["Kavga eden", "Siyasî farklılık yüzünden yakınlarına küser."]}
+  ]
+ },
+ "nubuvvet": {
+  "durum": "Peygamberlik, bazıları için tarihte kalmış bir olgu gibi görülüyor; Sünnetin rehberliği ise 'eski' sayılabiliyor. Oysa insanlık, hayatı nasıl yaşayacağını gösteren canlı bir örneğe her zamankinden çok muhtaç.",
+  "cozumler": [
+   "Peygamber Efendimizin (sav) hayatını (siyer) düzenli okumak ve anlamaya çalışmak.",
+   "Hayatın bir alanında bir sünneti seçip yaşamaya başlamak.",
+   "Peygamberlerin getirdiği mesajın, insanın en derin sorularına cevap olduğunu düşünmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Peygamberi rehber edinen", "Hayatın her alanında yol bulur; şaşırmaz."], "olumsuz": ["Rehbersiz yürüyen", "Kendi hevesini rehber yapar, yolunu kaybeder."]},
+   {"olumlu": ["Vahye dayanan bilgi", "Gaybı ve ahireti doğru haber verir."], "olumsuz": ["Yalnız akla dayanan", "Akıl sınırına gelince karanlıkta kalır."]},
+   {"olumlu": ["Sünneti seven", "Her sünnette bir nur ve edep bulur."], "olumsuz": ["Sünneti hafife alan", "Bu nurdan ve bereketten mahrum kalır."]}
+  ]
+ },
+ "zekat": {
+  "durum": "Gelir farkının açıldığı bir dünyada bir kesim israf içinde, bir kesim ise temel ihtiyaçlarını karşılayamıyor. Zekâtın ihmal edilmesi, zengin ile fakir arasındaki köprüyü zayıflatıp kıskançlık ve kini artırıyor.",
+  "cozumler": [
+   "Zekât hesabını her yıl düzenli yapıp hak sahiplerine zamanında ulaştırmak.",
+   "Zekâtın yanında sadaka ve infakı da hayatın parçası yapmak.",
+   "Yardımı, alanın onurunu kırmadan ve gösterişe kaçmadan vermek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Zekât veren", "Malını temizler, bereketlendirir; toplumda sevgi köprüsü kurar."], "olumsuz": ["Zekâtı terk eden", "Malı kendisine yük olur; fakirin kinini kazanır."]},
+   {"olumlu": ["Gizli veren", "Sağ elinin verdiğini sol eli bilmez; ihlas kazanır."], "olumsuz": ["Başa kakan", "Verdiğini minnetle zehirler, sevabını yakar."]},
+   {"olumlu": ["Malı emanet bilen", "Gerçek Sahibinin istediği yere harcar."], "olumsuz": ["Malı kendinden bilen", "Cimrileşir; malın kölesi olur."]}
+  ]
+ },
+ "oruc": {
+  "durum": "Sürekli tüketime alışmış bedenler ve nefisler, bir lokmadan bile vazgeçmekte zorlanıyor. Oruç bazen sadece bir diyet ya da gelenek olarak görülüyor; manevî ve sosyal hikmetleri gözden kaçıyor.",
+  "cozumler": [
+   "Orucu yalnız midenin değil, dilin, gözün ve kulağın da orucu olarak tutmak.",
+   "Ramazan dışında da pazartesi-perşembe gibi sünnet oruçları denemek.",
+   "Oruçlu iken açlık çekenleri düşünüp onlar için somut bir yardımda bulunmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Şuurla tutulan oruç", "Nefsi terbiye eder, şükrü ve merhameti artırır."], "olumsuz": ["Sadece aç kalmak", "Dil gıybette, göz harama bakarken orucun ruhu kaybolur."]},
+   {"olumlu": ["Oruç tutan", "Nimetin kıymetini anlar; Rabbine yakınlaşır."], "olumsuz": ["Orucu terk eden", "Nefsi başıboş kalır; şükür ve sabır eğitimi kaybolur."]},
+   {"olumlu": ["İftarını paylaşan", "Sofrasını genişletir, sevabı katlar."], "olumsuz": ["İftarı israfa çeviren", "Gündüz kazandığını akşam savurur."]}
+  ]
+ },
+ "vesvese": {
+  "durum": "Kaygı bozuklukları ve takıntılı düşünceler yaygınlaşıyor; bazı mümin kardeşler de ibadette ve imanda vesveseye düşüp kendini suçlu hissediyor. Vesvesenin ne olduğu bilinmeyince insan, gereksiz bir korkunun esiri oluyor.",
+  "cozumler": [
+   "Vesveseyi önemsememek ve onunla tartışmamak; ondan rahatsız olmanın imana delil olduğunu bilmek.",
+   "Eûzü besmele ile Allah'a sığınıp işine devam etmek.",
+   "Takıntı ağırlaşırsa bir uzmandan destek almayı da bir tedbir olarak görmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Vesveseyi tanıyan", "Hayali fikirden, fikri tasdikten ayırır; huzurunu korur."], "olumsuz": ["Vesveseyi kendinden sanan", "Her kötü hayalde imanını kaybettiğini zanneder."]},
+   {"olumlu": ["Aldırmayan", "Vesvese beslenmez, söner gider."], "olumsuz": ["Vesveseyle uğraşan", "Ona dikkat ettikçe büyütür."]},
+   {"olumlu": ["Kolaylığı seçen", "Dinin kolaylık olduğunu bilir, ruhsattan istifade eder."], "olumsuz": ["Takvayı vesvesede arayan", "Abdesti, namazı tekrar tekrar bozar, ibadetten soğur."]}
+  ]
+ }
+}

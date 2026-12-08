@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/app/favorites_service.dart';
 import 'package:nur_pusulasi/features/profile/saved_items_page.dart';
@@ -73,18 +74,8 @@ class FavoritesMiniCard extends StatelessWidget {
                       children: [
                         Row(
                           children: [
-                            Text('Favorilerim',
+                            Text(AppLocalizations.of(context).uiFavorilerim,
                                 style: TextStyle(
-                                    shadows: const [
-                                      Shadow(
-                                          color: Color(0x99000000),
-                                          blurRadius: 9,
-                                          offset: Offset(0, 4)),
-                                      Shadow(
-                                          color: Color(0x55000000),
-                                          blurRadius: 3,
-                                          offset: Offset(0, 2)),
-                                    ],
                                     color: _navy,
                                     fontSize: 15,
                                     fontWeight: FontWeight.w900)),
@@ -98,16 +89,6 @@ class FavoritesMiniCard extends StatelessWidget {
                               ),
                               child: Text('$count',
                                   style: TextStyle(
-                                      shadows: const [
-                                        Shadow(
-                                            color: Color(0x99000000),
-                                            blurRadius: 9,
-                                            offset: Offset(0, 4)),
-                                        Shadow(
-                                            color: Color(0x55000000),
-                                            blurRadius: 3,
-                                            offset: Offset(0, 2)),
-                                      ],
                                       color: Colors.white,
                                       fontSize: 11,
                                       fontWeight: FontWeight.w900)),
@@ -122,16 +103,8 @@ class FavoritesMiniCard extends StatelessWidget {
                                 return Padding(
                                   padding: EdgeInsets.symmetric(horizontal: 4),
                                   child: Text('•',
-                                      style: TextStyle(shadows: const [
-                                        Shadow(
-                                            color: Color(0x99000000),
-                                            blurRadius: 9,
-                                            offset: Offset(0, 4)),
-                                        Shadow(
-                                            color: Color(0x55000000),
-                                            blurRadius: 3,
-                                            offset: Offset(0, 2)),
-                                      ], color: _navy, fontSize: 10)),
+                                      style: TextStyle(
+                                          color: _navy, fontSize: 10)),
                                 );
                               }
                               return const SizedBox.shrink();
@@ -141,16 +114,6 @@ class FavoritesMiniCard extends StatelessWidget {
                                   child: Text(
                                     '${e.key.label} (${e.value})',
                                     style: TextStyle(
-                                        shadows: const [
-                                          Shadow(
-                                              color: Color(0x99000000),
-                                              blurRadius: 9,
-                                              offset: Offset(0, 4)),
-                                          Shadow(
-                                              color: Color(0x55000000),
-                                              blurRadius: 3,
-                                              offset: Offset(0, 2)),
-                                        ],
                                         color: _navy,
                                         fontSize: 11,
                                         fontWeight: FontWeight.w600),

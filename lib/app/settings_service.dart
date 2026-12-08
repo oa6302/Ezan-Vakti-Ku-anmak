@@ -9,9 +9,10 @@ class SettingsService {
   static Future<void> loadAll() async {
     final prefs = await SharedPreferences.getInstance();
     final code = prefs.getString(_keyLocale) ?? 'tr';
-    final font = prefs.getString(_keyFontStyle) ?? 'matbu';
+    // Uygulama acilinca ve widget'larda her zaman Matbu hat kullanilir.
+    await prefs.setString(_keyFontStyle, 'matbu');
     AppSettings.instance.locale.value = Locale(code);
-    AppSettings.instance.fontStyle.value = font;
+    AppSettings.instance.fontStyle.value = 'matbu';
   }
 
   static Future<void> saveLocale(String code) async {

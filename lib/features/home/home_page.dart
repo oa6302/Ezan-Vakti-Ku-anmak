@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollCacheExtent;
+import 'package:nur_pusulasi/app/widget_hedef_servisi.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/header_v2.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/countdown_card.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/prayer_row.dart';
@@ -29,6 +31,9 @@ import 'package:nur_pusulasi/features/kissa/pages/kissa_kutuphanesi_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
+
+  /// Widget dokunusunda kaydirilacak bolumun anahtari.
+  static Key _bolum(String ad) => WidgetHedefServisi.instance.anahtar(ad);
 
   void _openQuick(BuildContext context, String label) {
     Widget? page;
@@ -98,6 +103,8 @@ class HomePage extends StatelessWidget {
           Expanded(
             child: ListView(
               padding: const EdgeInsets.only(top: 14, bottom: 100),
+              // Widget hedefi icin tum kartlar onceden kurulur (kaydirma).
+              scrollCacheExtent: const ScrollCacheExtent.pixels(10000),
               children: [
                 AdminModeBanner(),
                 SizedBox(height: 8),
@@ -105,19 +112,20 @@ class HomePage extends StatelessWidget {
                 SizedBox(height: 6),
 
                 // 1) NAMAZ BÖLÜMÜ
-                NextPrayerCountdown(),
+                KeyedSubtree(
+                    key: _bolum('vakit'), child: NextPrayerCountdown()),
                 SizedBox(height: 14),
                 PrayerRowV2(),
                 SizedBox(height: 14),
 
-                // 2) HIZLI ER���M
+                // 2) HIZLI ERİŞİM
                 QuickGridV2(
                   onTap: (label) => _openQuick(context, label),
                 ),
                 const SizedBox(height: 14),
 
                 // 2) GÜNLÜK İÇERİK
-                DailyVerseCard(),
+                KeyedSubtree(key: _bolum('ayet'), child: DailyVerseCard()),
                 SizedBox(height: 14),
 
                 // 4) İÇERİK ÇİFTİ
@@ -125,17 +133,17 @@ class HomePage extends StatelessWidget {
                 SizedBox(height: 14),
 
                 // 5) RİSALE
-                RisaleCard(),
+                KeyedSubtree(key: _bolum('risale'), child: RisaleCard()),
                 SizedBox(height: 14),
 
                 // 6) VECİZE
-                VecizeCard(),
+                KeyedSubtree(key: _bolum('vecize'), child: VecizeCard()),
                 SizedBox(height: 14),
 
                 // 7) DUA
-                DuaCard(),
+                KeyedSubtree(key: _bolum('dua'), child: DuaCard()),
                 const SizedBox(height: 14),
-                const Kissa365Card(),
+                KeyedSubtree(key: _bolum('kissa'), child: const Kissa365Card()),
                 SizedBox(height: 14),
               ],
             ),

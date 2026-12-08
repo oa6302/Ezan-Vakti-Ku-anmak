@@ -1,0 +1,518 @@
+[
+ {
+  "id": "ders_454",
+  "konular": [
+   "irkcilik",
+   "uhuvvet",
+   "kuran"
+  ],
+  "kat": "kuran",
+  "b": "Kavmiyet Bağından Din Kardeşliğine",
+  "g": "Cahiliye döneminde insanlar, kabile ve soy bağları etrafında toplanıyor, birbirine karşı bu bağlarla düşmanlık ediyordu. Kur'an-ı Kerîm geldiğinde bu bağların yerine iman ve kardeşlik bağını kurdu. Bediüzzaman, İşârâtü'l-İ'câz'da bu büyük değişimi anlatır ve ibadetin müminler arasında nasıl bir kardeşlik doğurduğunu açıklar. Bu ders, ırkçılığın yerine kardeşliği koyan Kur'anî inkılabı ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle buyurur: “Ey insanlar! Doğrusu Biz sizleri bir erkekle bir dişiden yarattık. Sizi milletler ve kabileler haline koyduk ki birbirinizi kolayca tanıyasınız. Şüphesiz, Allah katında en değerliniz, O'na karşı gelmekten en çok sakınanızdır.” Peygamber Efendimiz de şöyle buyurur: “Müslüman, Müslüman'ın kardeşidir. Ona zulmetmez, onu yardımsız bırakmaz ve onu hor görmez.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin altıncı âyetini tefsir ederken Kur'an'ın tecellisiyle eski toplulukların silinip yerine yenilerinin kurulduğunu anlatır. Cahiliye dönemindeki hâli de şöyle tarif eder: “O zamanda bütün nev‘ler millî râbıtalar üzerine teşekkül ettiği gibi, ictimâî hakîkatler de taassub-u kavmî üzerine binâ edilmişti.” Eserdeki anlatıma göre Kur'an bu bağları kesmiş, yerine dinî bağlar üzerine yeni bir toplum kurmuştur. Eserdeki anlatımın özetine göre, aynı eserde Bakara suresinin yirmi birinci âyetinin tefsirinde de ibadetin bu kardeşliği pekiştirdiği anlatılır. İbadet sayesinde mümin, bütün Müslümanlarla sabit bir münasebet kurar: “Ve kavî bir irtibât ve bağlılık elde eder.” Bu bağın neticesi de şudur: “Bunlar ise, sarsılmaz bir uhuvvete, hakîkî bir muhabbete sebeb olur.” Toplumun yükselişi de buna bağlıdır: “Zâten hey’et-i ictimâiyenin kemâline ve terakkîsine mukaddeme ve en birinci basamaklar, uhuvvet ile muhabbettir.” Demek ki Kur'an, kavmî taassubu yıkıp yerine iman kardeşliğini kurmuş; ibadet de bu kardeşliği sürekli tazelemiştir.",
+  "k": "Bir bahçede farklı renklerde çiçekler bulunur; her biri ayrı bir güzellik taşır ama hepsi aynı topraktan beslenir, aynı güneşle büyür ve aynı Bahçıvan'ın eseridir. Renklerin farklılığı bahçeyi zenginleştirir, birbirine üstünlük sebebi olmaz. İnsanlar da farklı kavimlerden olsalar da aynı Yaratıcının kullarıdır.",
+  "h": "Cahiliye düzeni, kavmî bağlar ve taassup üzerine kurulmuştu. Kur'an bu bağları kesip yerine dinî bağları, yani iman kardeşliğini koymuştur. İbadet, müminler arasında sarsılmaz bir kardeşlik ve gerçek bir sevgi doğurur. Toplumun kemale ermesinin ilk basamakları kardeşlik ve sevgidir.",
+  "ke": "İnsanlara bakarken onları soylarına ve kavimlerine göre mi, yoksa imanlarına ve takvalarına göre mi değerlendiriyorum? Cemaatle kıldığım namazlarda kardeşlerimle bağımı hissediyor muyum?",
+  "hy": "Bugün farklı bir memleketten veya kavimden olan bir Müslüman kardeşimize selam vermek, hâlini sormak ve ona yardım etmek bu dersin uygulamasıdır. Cemaatle bir namaz kılarak ibadetin kurduğu kardeşlik bağını yaşamak da gerekir.",
+  "d": "Kur'an, kavmî bağlar ve taassup üzerine kurulan cahiliye düzenini yıkıp yerine dinî bağı, yani iman kardeşliğini kurmuştur. İbadet bu kardeşliği sarsılmaz bir uhuvvet ve muhabbete dönüştürür.",
+  "t": "Bugün hangi Müslüman kardeşime soy farkı gözetmeden yardım ettim?",
+  "du": "k058",
+  "kv": [
+   "Rabıta",
+   "Taassub-u Kavmî",
+   "Uhuvvet",
+   "Muhabbet",
+   "Cahiliye"
+  ],
+  "ky": [
+   "Hucurât, 49/13",
+   "Müslim, Birr ve sıla, 32",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 6. ve 21. Âyetler"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre cahiliye döneminde içtimai hakikatler neyin üzerine bina edilmişti?",
+    [
+     "Taassub-u kavmî",
+     "İman",
+     "İlim",
+     "Adalet"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'a göre toplumun kemaline ve terakkisine ilk basamaklar nelerdir?",
+    [
+     "Servet ve güç",
+     "Uhuvvet ve muhabbet",
+     "Siyaset ve şöhret",
+     "Kavim ve soy"
+    ],
+    1
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre Kur'an'ın tecellisiyle kavmî rabıtalar yerine dinî rabıtalar kuruldu.",
+    true
+   ],
+   [
+    "Âyete göre Allah katında en değerli olan, soyu en yüksek olandır.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_455",
+  "konular": [
+   "sidk",
+   "lisan",
+   "ahlak"
+  ],
+  "kat": "nefis",
+  "b": "Ya Sükût Ya Sıdk",
+  "g": "Yalan, küçük görünen bir söz olsa da ahlakı temelinden sarsan bir hastalıktır. Doğruluk ise imanın en belirgin vasıflarından biridir. Bediüzzaman, İşârâtü'l-İ'câz'da münafıkların yalanını anlatan âyeti tefsir ederken yalanın zararlarını ve doğruluğun değerini sayar. Bu ders, yalanın her türlü fesadın, doğruluğun ise her türlü kemalin anahtarı oluşunu ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle emreder: “Ey inananlar! Allah'tan sakının ve doğrularla beraber olun.” Peygamber Efendimiz de şöyle buyurur: “Doğruluk, iyiliğe, iyilik de cennete götürür.” Bir başka hadiste ise şöyle uyarır: “İman ile küfür, doğruluk ile yalancılık, hıyanet ile emanet bir şahsın kalbinde birlikte bulunamaz.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin onuncu âyetini tefsir ederken yalanın mahiyetini şöyle açıklar: “Zîrâ kizb, küfrün esasıdır.” Ardından şunu ekler: “Kizb, nifâkın birinci alâmetidir.” Yalanın Allah'ın kudretine karşı bir iftira olduğunu da belirtir: “Kizb, kudret-i İlâhiyeye bir iftirâdır.” Ahlak üzerindeki etkisi de büyüktür: “Ahlâk-ı âliyeyi tahrîb eden, kizbdir.” Toplumlara verdiği zarar da şöyle anlatılır: “Âlem-i beşerin ahvâlini fesâda veren, kizbdir.” Eserdeki anlatımın özetine göre, bazı insanlar maslahat bahanesiyle yalanı mazur görmek ister. Bediüzzaman, böyle bir ölçüsüz maslahatın hükümlere dayanak olamayacağını söyler ve şu sonuca varır: “Hulâsa, yol ikidir.” Bu iki yoldan biri şudur: “Ya sükût etmektir.” Diğeri ise doğruluktur: “Çünki İslâmiyet’in esası, sıdktır.” Doğruluğun değerini şöyle sayar: “Îmânın hâssası, sıdktır.” Doğruluk, toplumun da temelidir: “Âlem-i İslâm’ın nizâmı, sıdktır.” Ve en yüksek misali de verir: “Muhammed-i Hâşimî ( Aleyhissalâtü Vesselâm’ı ) merâtib-i beşeriyenin en yükseğine çıkaran, sıdktır.” Demek ki her söylenen söz doğru olmalıdır; ancak her doğruyu her yerde söylemek gerekmez.",
+  "k": "Saf bir su kaynağına bir damla zehir karışsa, bütün su içilmez olur. Bir binanın temelindeki küçük bir çatlak, zamanla bütün yapıyı yıkabilir. Yalan da kalbin ve toplumun temeline düşen bir zehir ve bir çatlaktır.",
+  "h": "Yalan, küfrün esası ve nifakın ilk alametidir; yüksek ahlakı yıkar ve insanlığın hâlini bozar. Maslahat bahanesi yalanı meşru kılmaz. Yol ikidir: ya susmak ya doğruyu söylemek. Doğruluk, İslam'ın esası, imanın hassası ve Peygamber Efendimizi insanlığın en yüksek mertebesine çıkaran vasıftır.",
+  "ke": "Küçük de olsa yalanları, mazeret veya şaka bahanesiyle kendime caiz görüyor muyum? Doğruyu söyleyemeyeceğim yerde susmayı tercih edebiliyor muyum?",
+  "hy": "Bugün hiçbir şekilde yalan söylememeye, şaka ve mübalağa yoluyla bile doğruluktan sapmamaya özen göstermek bu dersin uygulamasıdır. Doğruyu söylemenin zarar vereceği bir yerde ise yalana değil, susmaya başvurmak gerekir.",
+  "d": "Yalan küfrün esası, nifakın ilk alameti ve ahlakı yıkan bir zehirdir. Yol ikidir: ya sükût ya sıdk. Sıdk, İslam'ın esası ve imanın hassasıdır.",
+  "t": "Bugün doğru söylemekle susmak arasında hangi doğru tercihi yaptım?",
+  "du": "k022",
+  "kv": [
+   "Kizb",
+   "Sıdk",
+   "Nifak",
+   "Maslahat",
+   "Sükût"
+  ],
+  "ky": [
+   "Tevbe, 9/119",
+   "Buhârî, Edeb, 69; Müslim, Birr ve sıla, 103",
+   "İbn Hanbel, II, 349",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 10-11. Âyetler"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre nifakın birinci alameti nedir?",
+    [
+     "Kizb",
+     "Cimrilik",
+     "Tembellik",
+     "Öfke"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'a göre yalan yerine iki yol hangileridir?",
+    [
+     "Sükût veya sıdk",
+     "Mübalağa veya şaka",
+     "Kaçmak veya saklamak",
+     "Bahane veya maslahat"
+    ],
+    0
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre İslamiyet'in esası sıdktır.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre ölçüsüz bir maslahat yalanı caiz kılar.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_456",
+  "konular": [
+   "ahlak",
+   "iman",
+   "adalet"
+  ],
+  "kat": "nefis",
+  "b": "Nifak: İçteki Düşman ve Siyah Gözlük",
+  "g": "Bir toplumun en tehlikeli düşmanı, dışarıdan saldıran değil, içeride saklanan ve dost görünen düşmandır. Kur'an-ı Kerîm, Bakara suresinin başında münafıkları uzun uzun anlatır. Bediüzzaman, İşârâtü'l-İ'câz'da bunun hikmetini açıklar ve nifakın insanın bakışını nasıl karartığını gösterir. Bu ders, nifakın topluma ve kişinin kendi kalbine verdiği zararları ele alır.",
+  "a": "Kur'an-ı Kerîm münafıklar hakkında şöyle buyurur: “Bunlar Allah'ı ve inananları aldatmaya çalışırlar, oysa sadece kendilerini aldatırlar da farkında değildirler.” Bir başka âyette ise şöyle denir: “Kendilerine: \"Yeryüzünde bozgunculuk yapmayın\" dendiği zaman, \"Bizler sadece ıslah edicileriz\" derler.” Peygamber Efendimiz de şöyle buyurur: “Allah sizin ne dış görünüşünüze ne de mallarınıza bakar.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin sekizinci âyetini tefsir ederken düşmanın türlerini şöyle anlatır: “Düşman meçhûl olduğu zaman, daha zararlı olur.” İç düşmanın tehlikesi de büyüktür: “Dâhilî olursa, zararı daha azîm olur.” Bunun sebebi şudur: “Çünki dâhilî düşman, kuvveti dağıtır, cesâreti azaltır.” Nifakın İslam'a verdiği zarar şöyle belirtilir: “Âlem-i İslâm’ı zelzeleye ma‘rûz bırakan, nifâktır.” Eserdeki anlatımın özetine göre, münafıkların hilesi sonunda kendilerine döner: “Demek onların âlem-i İslâm’a vurdukları balta, dönüp kendi başlarını parçalamıştır.” Ve şu sonuca varır: “Çünki aldanan, cemâat-i müslimîn değildir. Ancak aldanan aldatandır.” Bozukluğun kaynağı ise kalptir: “Ve yine anlaşılır ki, fesâd kalbdedir.” Nifakın kişinin bakışına etkisini de şöyle bir misalle anlatır: “Evet, siyah bir gözlüğü takan adam, her şeyi siyah ve çirkin görür.” Kalp de böyledir; nifakla perdelenirse bütün eşya çirkin görünür ve kâinata karşı bir kin doğar. Toplum da bundan etkilenir: “Hem de küçük bir dişlinin kırılmasıyla büyük bir makine müteessir olduğu gibi, bir şahsın nifâkıyla hey’et-i beşeriyenin intizâmı müteessir olur.” Bunun sebebi de bellidir: “Zîrâ adâlet, intizâm ve İslâmiyet ve itâatle olur.”",
+  "k": "Bir meyvenin içindeki kurt, dışarıdan görünmez; fakat meyveyi içten içe çürütür. Büyük bir makinede kırılan tek bir dişli, bütün makinenin işleyişini bozar. Gizli ve içten gelen zararlar, açık olanlardan daha tehlikelidir.",
+  "h": "İçteki ve gizli düşman, dıştaki düşmandan daha zararlıdır; çünkü gücü dağıtır ve cesareti azaltır. Nifakın hilesi sonunda sahibine döner; asıl aldanan, aldatandır. Fesat kalpte başlar. Nifak, insanın gözüne siyah bir gözlük takar ve ona her şeyi çirkin gösterir; tek bir kişinin nifakı bile toplumun düzenini bozar.",
+  "ke": "Dilimle söylediğim ile kalbimde taşıdığım arasında bir uyumsuzluk var mı? Etrafıma karamsar ve kinci bir gözle bakmama sebep olan bir kalp hastalığım olabilir mi?",
+  "hy": "Bugün sözümüzle kalbimizi bir tutmaya, kimsenin yüzüne başka arkasından başka konuşmamaya özen göstermek bu dersin uygulamasıdır. Bakışımızı karartan bir kini fark edip ondan Allah'a sığınmak da gerekir.",
+  "d": "Gizli ve içteki düşman daha zararlıdır; nifak İslam âlemini sarsar. Aldatan aslında kendini aldatır. Nifak, insanın gözüne siyah bir gözlük takar ve tek bir kişinin nifakı bile toplumun düzenini bozar.",
+  "t": "Bugün dilimle kalbim arasında bir uyumsuzluk yaşadım mı?",
+  "du": "k036",
+  "kv": [
+   "Nifak",
+   "Dahilî Düşman",
+   "Fesat",
+   "Basiret",
+   "İntizam"
+  ],
+  "ky": [
+   "Bakara, 2/9",
+   "Bakara, 2/11",
+   "Müslim, Birr ve sıla, 34",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 8-11. Âyetler"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre dahilî düşman ne yapar?",
+    [
+     "Kuvveti dağıtır, cesareti azaltır",
+     "Asabiyeti şiddetlendirir",
+     "Birliği artırır",
+     "Hiçbir zarar vermez"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'ın siyah gözlük misali neyi anlatır?",
+    [
+     "Nifakla perdelenen kalbin her şeyi çirkin görmesini",
+     "Güneşten korunmayı",
+     "Göz hastalığını",
+     "Modayı"
+    ],
+    0
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre asıl aldanan, aldatandır.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre bir şahsın nifakı toplumun intizamını etkilemez.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_457",
+  "konular": [
+   "marifet",
+   "iman",
+   "zikir"
+  ],
+  "kat": "iman",
+  "b": "Kalp: Latife-i Rabbaniye",
+  "g": "Kalp denilince akla önce göğsümüzdeki et parçası gelir. Fakat Kur'an'ın bahsettiği kalp, bundan çok daha derin bir manevi varlıktır. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin yedinci âyetini tefsir ederken kalbin mahiyetini ve imanla ilişkisini anlatır. Bu ders, kalbin bir latife-i Rabbaniye oluşunu ve onun nasıl bir dayanak ve yardım noktası aradığını ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle buyurur: “Dikkat edin, kalbler ancak Allah'ı anmakla huzura kavuşur.” Bir başka âyette ise şöyle denir: “Doğrusu bunda, kalbi olana veya hazır bulunup kulak verene ders vardır.” Peygamber Efendimiz de şöyle buyurur: “O sadece sizin kalplerinize ve davranışlarımza bakar.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da kalbin âyette göz ve kulaktan önce zikredilmesinin hikmetini şöyle açıklar: “Kalb, îmânın mahalli olduğu gibi, en evvel Sâni‘i arayan ve isteyen ve Sâni‘in vücûdunu delâil ile i‘lân eden kalb ile vicdandır.” Eserdeki anlatımın özetine göre, kalp hayatın ihtiyaçlarını düşünürken büyük bir acizlik hisseder ve hemen bir dayanak noktası arar. Emellerini gerçekleştirmek için de bir yardım noktası arar: “Bu noktalar ise, îmân ile elde edilebilir.” Bu yüzden kalbin önceliği vardır: “Demek kalbin sem‘ ve basara hakk-ı takaddümü vardır.” Ardından kalbin ne olduğunu açıklar: “Kalbden maksad, sanevberî bir et parçası değildir.” Kalbin hakikati şöyledir: “Ancak bir latîfe-i Rabbâniyedir ki, mazhar-ı hissiyâtı vicdân, ma‘kes-i efkârı dimağdır.” Bu manevi kalbin insana hizmeti, maddi kalbin bedene hizmetine benzer: “Binâenaleyh o latîfe-i Rabbâniyeyi tazammun eden o et parçasına kalb ta‘bîrinden şöyle bir letâfet çıkıyor ki, o latîfe-i Rabbâniyenin insanın ma‘neviyâtına yaptığı hizmet, cism-i sanevberînin cesede yaptığı hizmet gibidir.” Demek ki maddi kalp bedene nasıl hayat veriyorsa, manevi kalp de insanın manevi hayatını iman ile canlandırır.",
+  "k": "Bedendeki kalp, durmadan çalışarak kanı en uzak hücreye ulaştırır; o durursa beden ölür. Bir şehrin enerji santrali de bütün evlere ışık dağıtır; santral bozulursa şehir karanlıkta kalır. Manevi kalp de insanın iç dünyasının santrali gibidir; imanla çalışırsa bütün manevi hayat aydınlanır.",
+  "h": "Kalp, imanın mahallidir ve Yaratıcıyı ilk arayan, isteyen ve O'nun varlığını ilan eden odur. İnsan aczini hissedince bir dayanak, emellerini düşününce bir yardım noktası arar; bu iki nokta ancak imanla bulunur. Kalp, bir et parçası değil, hislerin vicdanda, düşüncelerin dimağda yansıdığı bir latife-i Rabbaniyedir.",
+  "ke": "Kalbimin dayanak ve yardım noktası olarak kimi veya neyi görüyorum? Kalbimi Allah'ı anarak mı, yoksa gafletle mi besliyorum?",
+  "hy": "Bugün bir acizlik anımızda hemen Allah'a dayanıp O'ndan yardım istemek bu dersin uygulamasıdır. Gün içinde birkaç dakika zikir ve tefekkürle kalbimizi beslemek de gerekir.",
+  "d": "Kalp, imanın mahalli ve Sâni'i ilk arayan latife-i Rabbaniyedir. İnsan, aczinde bir dayanak, emellerinde bir yardım noktası arar ve bunları ancak imanla bulur.",
+  "t": "Bugün kalbim hangi anda Allah'a dayanarak huzur buldu?",
+  "du": "k036",
+  "kv": [
+   "Latife-i Rabbaniye",
+   "Vicdan",
+   "Nokta-i İstinad",
+   "Nokta-i İstimdad",
+   "Dimağ"
+  ],
+  "ky": [
+   "Ra'd, 13/28",
+   "Kâf, 50/37",
+   "Müslim, Birr ve sıla, 34",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 7. Âyet"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre kalpten maksat nedir?",
+    [
+     "Sadece bir et parçası",
+     "Bir latife-i Rabbaniye",
+     "Bir düşünce",
+     "Bir duygu"
+    ],
+    1
+   ],
+   [
+    "Bediüzzaman'a göre kalbin aradığı dayanak ve yardım noktaları neyle elde edilir?",
+    [
+     "Servetle",
+     "İmanla",
+     "Şöhretle",
+     "Siyasetle"
+    ],
+    1
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre Sâni'i ilk arayan kalp ve vicdandır.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre kalbin göz ve kulağa takaddüm hakkı yoktur.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_458",
+  "konular": [
+   "tevhid",
+   "ilimKudret",
+   "zat"
+  ],
+  "kat": "iman",
+  "b": "Allah Mahlukata Kıyas Edilmez",
+  "g": "İnsan, bilmediği bir şeyi anlamaya çalışırken onu önce kendine, sonra tanıdığı şeylere benzetir. Bu yöntem birçok konuda işe yarar; fakat Allah'ı anlamaya gelince büyük yanılgılara sebep olur. Bediüzzaman, İşârâtü'l-İ'câz'da Vâcibü'l-Vücûd olan Allah'ı mümkin varlıklara kıyas etmenin doğurduğu hataları anlatır. Bu ders, Allah'ın sıfatlarının hiçbir şeyle ölçülemeyeceğini ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle buyurur: “O'nun benzeri hiçbir şey yoktur. O, işitendir, görendir.” İhlas suresinde ise şöyle denir: “Hiçbir şey O'na denk değildir.” Bu âyetler, Allah'ı hiçbir yaratılmışa benzetmenin mümkün olmadığını bildirir.",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da insanın kıyas alışkanlığını şöyle anlatır: “İnsan, bir şeyin ahvâlini muhâkeme ettiği zaman, o şeyin râbıtalarını, esbâbını, esaslarını evvelâ kendi nefsinde, sonra ebnâ-yı cinsinde, sonra etraftaki mümkinâtta taharrî eder.” Eserdeki anlatımın özetine göre, insan Allah'ı düşünürken de vehmiyle insanî ölçüleri kullanmaya başlar. Oysa bu yanlıştır: “Hâlbuki Cenâb-ı Hakk’a, bu gibi mikyâslar ile bakılamaz.” Bunun sebebi şudur: “Zîrâ sıfâtı inhisâr altında değildir.” Allah'ın sıfatlarının kuşatıcılığını şöyle anlatır: “Cenâb-ı Hakk’ın kudret, ilim, irâdesi, şemsin ziyâsı gibi bütün mevcûdâta âmm ve şâmil olup, hiç bir şeyle muvâzene edilemez.” Büyük ve küçük her şey O'nun sıfatlarının tecellisidir: “Cenâb-ı Hakk, şems ve kameri halkettiği gibi, sineğin gözünü de o halk etmiştir.” Bu yanlış kıyasın sonuçları da şöyle sıralanır: “Evet, vâcibi mümküne kıyâs etmekten, pek garîb ve gülünç şeyler çıkar.” Tabiatçılar tesiri sebeplere, bazı fırkalar fiillerin yaratılışını kula, Mecusiler ise şerri ikinci bir yaratıcıya vermiştir. Bunların kökü de şudur: “Demek akılları vehimlerine esîr olanlar, bu gibi gülünç şeyleri doğururlar.” Demek ki Allah, büyük işleri yaptığı gibi küçük işleri de yapar; O'nun azameti küçük şeylere tenezzül etmesine engel değildir.",
+  "k": "Güneş, ışığını hem okyanusa hem bir su damlasına aynı anda gönderir; büyük olanı aydınlatması küçüğü ihmal etmesine sebep olmaz. Bir mikroskop altında görülen hücrenin düzeni, bir galaksinin düzeninden geri değildir. Kâinat, büyükte ve küçükte aynı ustalığın izlerini taşır.",
+  "h": "İnsan, bilmediği şeyi kendisine ve etrafındaki varlıklara kıyas ederek anlamaya çalışır. Fakat Allah'ı yaratılmışlara kıyas etmek büyük yanılgılara yol açar; çünkü O'nun sıfatları sınırlı değildir. Allah'ın kudreti, ilmi ve iradesi güneşin ışığı gibi her şeyi kuşatır; güneşi yaratan, sineğin gözünü de yaratmıştır.",
+  "ke": "Allah'ı düşünürken farkında olmadan O'nu insanî ölçülerle sınırladığım oluyor mu? Küçük işlerimde de Allah'ın kudretini görebiliyor muyum?",
+  "hy": "Bugün küçük bir varlığın, mesela bir yaprağın veya bir böceğin yaratılışını inceleyip onda Allah'ın ilim ve kudretinin büyüklüğünü düşünmek bu dersin uygulamasıdır. Allah'ı tarif ederken O'nu yaratılmışlara benzetmekten sakınmak da gerekir.",
+  "d": "Vâcibi mümküne kıyas etmek yanlıştır; Allah'ın sıfatları sınırlı değildir. O'nun kudret, ilim ve iradesi her şeyi kuşatır; güneşi yaratan sineğin gözünü de yaratmıştır.",
+  "t": "Bugün hangi küçük varlıkta Allah'ın büyük kudretini gördüm?",
+  "du": "k083",
+  "kv": [
+   "Vâcib",
+   "Mümkin",
+   "Kıyas",
+   "Vehim",
+   "İnhisar"
+  ],
+  "ky": [
+   "Şûrâ, 42/11",
+   "İhlâs, 112/4",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 7. Âyet"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre Allah'a insanî mikyaslarla neden bakılamaz?",
+    [
+     "Sıfatları inhisar altında olmadığı için",
+     "Çok uzakta olduğu için",
+     "Bilinmediği için",
+     "Hiçbir sebebi yoktur"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'a göre vâcibi mümküne kıyas etmekten ne çıkar?",
+    [
+     "Doğru sonuçlar",
+     "Garip ve gülünç şeyler",
+     "İlmî keşifler",
+     "Hiçbir şey"
+    ],
+    1
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre Allah güneşi yarattığı gibi sineğin gözünü de yaratmıştır.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre Allah'ın sıfatları bir şeyle muvazene edilebilir.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_459",
+  "konular": [
+   "kader",
+   "adaletHikmet",
+   "celal"
+  ],
+  "kat": "iman",
+  "b": "Mülk ve Melekût: Çirkinin Yaratılışı Güzeldir",
+  "g": "Dünyada çirkin ve kötü görünen şeyler de vardır. Peki bunların yaratılışı da çirkin midir? Bediüzzaman, İşârâtü'l-İ'câz'da her şeyin iki yönü olduğunu ve görünüşte çirkin olan şeylerin yaratılışının güzel olduğunu anlatır. Bu ders, mülk ve melekût yönlerini, şerrin yaratılışındaki hikmeti ve var olmanın yokluktan daha hayırlı oluşunu ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle buyurur: “Yarattığı her şeyi güzel yaratan, insanı başlangıçta çamurdan yaratan” Bir başka âyette ise şöyle denir: “O, yaptığından sorumlu değildir, onlar ise sorumlu tutulacaklardır.” Ayrıca şöyle buyrulur: “Sana ne iyilik gelirse Allah'tandır, sana ne kötülük dokunursa kendindendir.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da her şeyin iki yönünü şöyle anlatır: “Her şeyin biri mülk, diğeri melekût.. yani biri dış, diğeri iç olmak üzere iki ciheti vardır.” Dış yüz bazen güzel, bazen çirkin görünür: “Mülk ciheti, bazı şeylerde güzeldir.” Bu durum, aynanın arka yüzüne benzer. İç yüz ise farklıdır: “Melekût ciheti ise, her şeyde güzeldir ve şeffaftır.” Bundan şu sonuç çıkar: “Öyle ise çirkin görünen şeyin yaratılışı, çirkin değildir, güzeldir.” Çirkinliklerin de bir görevi vardır: “Ve aynı zamanda o gibi çirkinlerin yaratılışı, mehâsini ikmâl içindir.” Ve şu hükmü verir: “Öyle ise çirkinin de bir nevi‘ güzelliği vardır.” Eserdeki anlatımın özetine göre, bazı hakikatler ancak şerrin varlığıyla ortaya çıkar; şerden sakındırmak için de korkutmak gerekir. Bu yüzden ahiretteki azabın varlığı da hikmettir. Ebedî azabın var olmaktan daha kötü olup olmadığı sorusuna şöyle cevap verir: “Vücûdun - velev cehennemde olsun - ademden daha hayırlı olduğu vicdânî bir hükümdür.” Bunun sebebi de şudur: “Zîrâ adem, şerr-i mahz olduğu gibi, bütün musîbet ve ma‘siyetlerin de merciidir.” Ve şöyle devam eder: “Vücûd ise - velev cehennem de olsa - hayr-ı mahzdır.”",
+  "k": "Bir resimde gölgeler olmasa ışık ve renkler fark edilmez; karanlık tonlar, aydınlık tonların güzelliğini ortaya çıkarır. Acı bir ilaç, hastanın şifasına sebep olur. Kâinatta görünüşte çirkin olan pek çok şey, daha büyük bir güzelliğin tamamlayıcısıdır.",
+  "h": "Her şeyin bir dış, bir de iç yüzü vardır. Dış yüz bazen çirkin görünse de iç yüz her zaman güzeldir. Çirkin görünen şeylerin yaratılışı çirkin değil, güzeldir; çünkü güzellikleri tamamlar. Var olmak, cehennemde bile olsa, yokluktan hayırlıdır; çünkü yokluk saf şer, varlık ise saf hayırdır.",
+  "ke": "Hayatımdaki hoşuma gitmeyen olaylara sadece dış yüzleriyle mi bakıyorum? Kötü görünen şeylerdeki hikmeti aramaya çalışıyor muyum?",
+  "hy": "Bugün karşılaştığımız hoş olmayan bir durumu, onun iç yüzündeki hikmeti düşünerek değerlendirmek bu dersin uygulamasıdır. Şerri yaratanın da hikmet sahibi olduğunu hatırlayarak itirazdan sakınmak gerekir.",
+  "d": "Her şeyin mülk ve melekût iki yüzü vardır; melekût yüzü daima güzeldir. Çirkin görünen şeyin yaratılışı güzeldir ve güzellikleri tamamlar. Vücut hayr-ı mahz, yokluk ise şerr-i mahzdır.",
+  "t": "Bugün çirkin görünen hangi olayın arkasındaki güzelliği aradım?",
+  "du": "k006",
+  "kv": [
+   "Mülk",
+   "Melekût",
+   "Hayr-ı Mahz",
+   "Şerr-i Mahz",
+   "Mehasin"
+  ],
+  "ky": [
+   "Secde, 32/7",
+   "Enbiyâ, 21/23",
+   "Nisâ, 4/79",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 7. Âyet"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre her şeyin melekût ciheti nasıldır?",
+    [
+     "Bazen çirkindir",
+     "Her şeyde güzel ve şeffaftır",
+     "Görünmezdir",
+     "Yoktur"
+    ],
+    1
+   ],
+   [
+    "Bediüzzaman'a göre çirkinlerin yaratılışı ne içindir?",
+    [
+     "Mehasini ikmal için",
+     "Hiçbir şey için",
+     "Sadece ceza için",
+     "Tesadüf eseri"
+    ],
+    0
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre adem şerr-i mahzdır.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre çirkin görünen şeyin yaratılışı da çirkindir.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_460",
+  "konular": [
+   "ibadet",
+   "iman",
+   "takva"
+  ],
+  "kat": "ibadet",
+  "b": "İbadet İmanı Meleke Hâline Getirir",
+  "g": "İman kalpte bir nurdur; fakat bu nurun güçlenmesi ve hayata yansıması için ibadetle beslenmesi gerekir. Bediüzzaman, İşârâtü'l-İ'câz'da Bakara suresinin yirmi birinci âyetini tefsir ederken ibadetin insana kazandırdıklarını sayar. Bu ders, ibadetin imanı nasıl güçlendirdiğini, insanı kâinatın kanunlarıyla uyumlu kıldığını ve onun kabiliyetlerini nasıl geliştirdiğini ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle emreder: “Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk ediniz ki, O'na karşı gelmekten korunmuş olabilesiniz.” Bir başka âyette ise insanın yaratılış gayesi şöyle bildirilir: “Cinleri ve insanları ancak Bana kulluk etmeleri için yaratmışımdır.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da ibadetin imanla ilişkisini şöyle açıklar: “Akāidî ve îmânî hükümleri kavî ve sâbit kılmakla meleke hâline getiren, ancak ibâdettir.” İbadetle beslenmeyen iman hükümlerinin eserleri ve tesirleri zayıf kalır. Eserdeki anlatımın özetine göre insan, kâinattaki kanunların bir merkezi gibidir: “İnsan, santral gibi, bütün hilkatin nizâmlarına ve fıtratın kanunlarına ve kâinâttaki nevâmîs-i İlâhiyenin şuâ‘larına bir merkezdir.” Bu kanunlara uyum da ibadetle olur: “Bu da ancak evâmir ve nevâhîden ibâret olan ibâdetle olur.” İbadetin insana kazandırdıkları da şöyle sayılır: “İşte böyle bir insanın o yüksek ruhunu inbisât ettiren, ibâdettir.” Kabiliyetleri geliştiren de odur: “İsti‘dâdlarını inkişâf ettiren, ibâdettir.” Nefsin kuvvetlerini dengeleyen de odur: “Şeheviye ve gadabiye kuvvetlerini had altına alan, ibâdettir.” Fikirleri genişletip düzene sokan da ibadettir: “Fikirlerini tevsî‘ ve intizâm altına alan, ibâdettir.” İnsandaki tabiat paslarını gideren de odur. İnsanı mukadder kemaline ulaştıran ve kul ile Mabud arasındaki en latif nispeti kuran da yine ibadettir.",
+  "k": "Bir tohum, içinde ağaç olma kabiliyetini taşır; fakat suyla, güneşle ve toprakla beslenmezse bu kabiliyet ortaya çıkmaz. Bir kas, kullanılmadıkça zayıflar; düzenli çalıştırılınca güçlenir. İman da ibadetle beslenince kökleşir ve meyve verir.",
+  "h": "İbadet, iman esaslarını güçlendirip kalpte kalıcı bir meleke hâline getirir; ibadetle beslenmeyen imanın etkisi zayıf kalır. İnsan, kâinattaki ilahî kanunların bir merkezi gibidir ve bu kanunlara ibadetle uyum sağlar. İbadet; ruhu genişletir, kabiliyetleri geliştirir, şehvet ve öfkeyi dengeler ve insanı kemale ulaştırır.",
+  "ke": "İmanımı yalnız bilgi olarak mı taşıyorum, yoksa ibadetle besleyip hayatıma yansıtıyor muyum? İbadetlerim nefsimi terbiye ediyor mu?",
+  "hy": "Bugün aksattığımız bir ibadeti tekrar düzenli hâle getirmeye niyet etmek bu dersin uygulamasıdır. Namazlarımızı imanımızı tazeleyen bir vesile olarak, acele etmeden ve huzurla kılmak da gerekir.",
+  "d": "İbadet, iman esaslarını güçlendirip meleke hâline getirir. Ruhu genişletir, kabiliyetleri geliştirir, şehvet ve öfkeyi dengeler, insanı kemale ulaştırır. Kul ile Mabud arasındaki en yüksek nispet ibadettir.",
+  "t": "Bugün hangi ibadetim imanımı güçlendirdi?",
+  "du": "h001",
+  "kv": [
+   "İbadet",
+   "Meleke",
+   "İstidat",
+   "İnbisat",
+   "Nispet"
+  ],
+  "ky": [
+   "Bakara, 2/21",
+   "Zâriyât, 51/56",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre iman hükümlerini meleke hâline getiren nedir?",
+    [
+     "İbadet",
+     "Sadece okumak",
+     "Tartışmak",
+     "Seyahat"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'a göre şeheviye ve gadabiye kuvvetlerini had altına alan nedir?",
+    [
+     "Servet",
+     "İbadet",
+     "Şöhret",
+     "Uyku"
+    ],
+    1
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre kul ile Mabud arasındaki en yüksek nispet ibadettir.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre ibadetle beslenmeyen iman hükümlerinin tesiri kuvvetli olur.",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "ders_461",
+  "konular": [
+   "ibadet",
+   "ihlas",
+   "takva"
+  ],
+  "kat": "ibadet",
+  "b": "Herkese Göre İbadet Emri",
+  "g": "Kur'an-ı Kerîm, Bakara suresinin başında insanları müminler, kâfirler ve münafıklar olarak üç kısma ayırır, ardından hepsine birden ibadeti emreder. Aynı emir, herkese aynı şekilde mi hitap eder? Bediüzzaman, İşârâtü'l-İ'câz'da bu emrin her gruba ayrı bir mana taşıdığını anlatır. Bu ders, ibadet emrinin muhataba göre aldığı farklı manaları ve yaratılışın gayesinin takva oluşunu ele alır.",
+  "a": "Kur'an-ı Kerîm şöyle emreder: “Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk ediniz ki, O'na karşı gelmekten korunmuş olabilesiniz.” Peygamber Efendimiz de şöyle buyurur: “Cennetin anahtarı namaz, namazın anahtarı ise abdesttir.”",
+  "r": "Bediüzzaman, İşârâtü'l-İ'câz'da âyetin öncesiyle bağını şöyle anlatır: “Vaktâ ki Kur’ân-ı Kerîm, birincisi müttakî mü’minler, ikincisi inâdlı kâfirler, üçüncüsü iki yüzlü münâfıklar olmak üzere insanları üç kısma ayırdı.” Eserdeki anlatımın özetine göre, her grubun sıfatı ve akıbeti anlatıldıktan sonra hepsine ibadet emredilmiştir; bu sıra, mühendisin krokisinden sonra binanın yapılması gibidir. Emrin her gruba manası farklıdır. Kâmil müminler için bu emir, ibadete devam ve sebat etmek manasındadır. Diğerleri için de şöyle der: “Orta derecedeki mü’minlere nazaran, ibâdetin artırılmasına emirdir.” İnkâr edenlere ise şöyle hitap eder: “Kâfirlere göre, ibâdetin şartı olan îmân ve tevhîd ile ibâdetin yapılmasına emirdir.” Münafıklar için de ayrı bir mana vardır: “Münâfıklara nazaran, ihlâsa emirdir.” Bediüzzaman'a göre insan ibadete kabiliyetli yaratılmıştır ve yaratılışının gayesi, ibadetin kemali olan takvadır. Ve âyetin sonundaki şirk yasağıyla şu hükme varır: “Hulâsa, bütün ni‘metler ondandır. Öyle ise bütün şükürler ve ibâdetler de, ancak onadır.”",
+  "k": "Bir öğretmen sınıfına aynı ödevi verir; fakat çalışkan öğrenci için bu, başarısını sürdürme, orta seviyedeki öğrenci için gelişme, geride kalan öğrenci için ise yeniden başlama anlamına gelir. Güneş de her bitkiye aynı ışığı verir; her biri ondan ihtiyacına göre faydalanır.",
+  "h": "Kur'an'daki ibadet emri herkese hitap eder, fakat muhataba göre farklı bir mana taşır: kâmil mümine devam ve sebat, orta derecedeki mümine artırma, kâfire iman ve tevhid ile başlama, münafığa ise ihlas emreder. İnsan ibadete kabiliyetli yaratılmıştır ve yaratılışının gayesi, ibadetin kemali olan takvadır.",
+  "ke": "İbadet emri bana hangi mertebeden hitap ediyor: devam etmeye mi, artırmaya mı, yoksa ihlasa mı? İbadetlerimde sebat ediyor muyum?",
+  "hy": "Bugün kendi ibadet hâlimizi dürüstçe değerlendirip bize düşen adımı atmak bu dersin uygulamasıdır: düzenli olanlar için sebat, aksatanlar için artırma, riyaya kayanlar için ihlas. Bütün nimetlerin Allah'tan olduğunu hatırlayarak şükrü ibadete dönüştürmek de gerekir.",
+  "d": "İbadet emri kâmil mümine devam, orta mümine artırma, kâfire iman ile başlama, münafığa ihlas emreder. İnsanın yaratılış gayesi, ibadetin kemali olan takvadır.",
+  "t": "Bugün ibadet emri bana hangi mertebeden hitap etti?",
+  "du": "h001",
+  "kv": [
+   "Kâmil Mümin",
+   "Sebat",
+   "İhlas",
+   "Takva",
+   "İstidat"
+  ],
+  "ky": [
+   "Bakara, 2/21",
+   "Tirmizî, Tahâret, 1; İbn Hanbel, III, 341",
+   "Bediüzzaman Said Nursî, İşârâtü'l-İ'câz, Bakara Sûresi, 21. Âyet"
+  ],
+  "s": [
+   [
+    "İşârâtü'l-İ'câz'a göre ibadet emri münafıklara neyi emreder?",
+    [
+     "İhlası",
+     "Sadece namazı",
+     "Zenginliği",
+     "Hicreti"
+    ],
+    0
+   ],
+   [
+    "Bediüzzaman'a göre ibadetin kemali nedir?",
+    [
+     "Takva",
+     "Şöhret",
+     "Servet",
+     "Makam"
+    ],
+    0
+   ]
+  ],
+  "dy": [
+   [
+    "Bediüzzaman'a göre kâmil müminler için ibadet emri devam ve sebat emridir.",
+    true
+   ],
+   [
+    "Bediüzzaman'a göre Kur'an ibadet emrini yalnız müminlere yöneltmiştir.",
+    false
+   ]
+  ]
+ }
+]

@@ -1,0 +1,171 @@
+{
+ "sunnet": {
+  "durum": "Sünnet ya bir şekil meselesine indirgeniyor ya da 'o zamana aitti' denilerek önemsenmiyor. Gündelik hayatın küçük edepleri kayboldukça hayat da bereketini ve dengesini kaybediyor.",
+  "cozumler": [
+   "Yemek, uyku, selamlaşma gibi gündelik bir sünneti seçip devamlı yapmak.",
+   "Sünnetin hikmetlerini öğrenerek ona sevgiyle bağlanmak.",
+   "Sünneti yaşarken başkalarını kınamamak; güzel örnek olmakla yetinmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Sünneti yaşayan", "Âdetleri ibadete dönüşür; hayatına nur ve edep girer."], "olumsuz": ["Sünneti terk eden", "Bu nurdan ve kolay sevaplardan mahrum kalır."]},
+   {"olumlu": ["Ruhunu yakalayan", "Sünnetin merhamet, tevazu ve dengesini yaşar."], "olumsuz": ["Şekilde kalan", "Görüntüye takılır, ahlakı ihmal eder."]},
+   {"olumlu": ["Sünnete sevgiyle uyan", "Ittibayı Resulullah'a muhabbetin ifadesi bilir."], "olumsuz": ["Bid'ate meyleden", "Dine olmayanı katar, aslından uzaklaşır."]}
+  ]
+ },
+ "adaletHikmet": {
+  "durum": "Kâinattaki ölçü ve dengeyi bozan israf, çevre kirliliği ve haksızlıklar artıyor. İnsan, her şeyin bir ölçüyle yaratıldığını unutunca hem doğaya hem kendine zarar veriyor.",
+  "cozumler": [
+   "Kâinattaki ölçüyü örnek alıp kendi hayatında da dengeyi gözetmek.",
+   "Çevreyi, suyu ve canlıları emanet bilip korumak.",
+   "Olaylarda hemen hüküm vermeyip hikmetini aramak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Ölçüyü koruyan", "Mizana uyar; ne ifrata ne tefrite düşer."], "olumsuz": ["Ölçüyü bozan", "İsrafla, zulümle dengeyi yıkar; zararı herkese döner."]},
+   {"olumlu": ["Hikmet arayan", "Her şeyde bir maksat görür; abesiyet aramaz."], "olumsuz": ["Abes gören", "Kâinatı anlamsız sanır; hayatı da anlamsızlaşır."]},
+   {"olumlu": ["Emanete riayet eden", "Doğayı korur, sonraki nesillere bırakır."], "olumsuz": ["Tüketip geçen", "Emaneti hor kullanır, sorumluluğu unutur."]}
+  ]
+ },
+ "anneBaba": {
+  "durum": "Yoğun şehir hayatı ve nesiller arası farklar, yaşlı anne babaları yalnız bırakabiliyor. Gençler ise anne babalarını bazen 'çağın gerisinde' görüp sabırsızlık gösterebiliyor.",
+  "cozumler": [
+   "Anne babayı düzenli aramak, ziyaret etmek ve ihtiyaçlarını sormadan gidermeye çalışmak.",
+   "Onlara karşı 'öf' bile dememeyi; sesini yükseltmemeyi bir kural edinmek.",
+   "Vefat etmişlerse onlar için dua etmek, sadaka vermek ve dostlarını ziyaret etmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Hayırlı evlat", "Anne babasına şefkatle hizmet eder; duasını alır, bereket bulur."], "olumsuz": ["Âsi evlat", "Onları kırar; hem dünyada hem ahirette kaybeder."]},
+   {"olumlu": ["Sabırlı", "Yaşlılıklarında çocukluğundaki şefkatlerini hatırlayıp sabreder."], "olumsuz": ["Sabırsız", "Tekrarlanan sorulardan bıkar, kalp kırar."]},
+   {"olumlu": ["Vefalı", "Vefattan sonra da dua ve iyilikle bağını sürdürür."], "olumsuz": ["Vefasız", "Onları unutur; kendi çocuklarından da vefa göremeyebilir."]}
+  ]
+ },
+ "tefekkur": {
+  "durum": "Dikkat süresinin kısaldığı, kısa videoların hâkim olduğu bir dönemde insanlar durup düşünmeye vakit bulamıyor. Bakılıyor ama görülmüyor; gökyüzü, çiçek ve insan bedeni sıradanlaşıyor.",
+  "cozumler": [
+   "Günde birkaç dakikayı ekransız tefekküre ayırmak: gökyüzüne, bir ağaca, kendi bedenine bakmak.",
+   "Okunan bir ayet ya da dersten bir cümleyi gün boyu düşünmek.",
+   "Tefekkür ettiklerini bir deftere yazmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Tefekkür eden", "Sıradan görünen her şeyde bir mucize ve mesaj okur."], "olumsuz": ["Gaflette yaşayan", "Mucizelerin ortasında sıkılır, anlam bulamaz."]},
+   {"olumlu": ["Derin bakan", "Ünsiyet perdesini yırtar; hayranlık duyar."], "olumsuz": ["Alışkanlıkla bakan", "Her şeyi bildiğini sanır, öğrenemez."]},
+   {"olumlu": ["Tefekkürü amele bağlayan", "Düşüncesi şükre ve ibadete dönüşür."], "olumsuz": ["Hayalde kalan", "Düşünür ama hayatına bir şey katmaz."]}
+  ]
+ },
+ "uhuvvet": {
+  "durum": "Fikir ayrılıkları, kırgınlıklar ve sosyal medyadaki tartışmalar, müminler arasındaki kardeşlik bağını zayıflatıyor. Ortak noktalar yerine farklar konuşuldukça küslükler uzuyor.",
+  "cozumler": [
+   "Kırgın olduğun bir kardeşinle ilk adımı atıp barışmak.",
+   "Kardeşinin kusurunu yaymak yerine örtmek ve gıyabında ona dua etmek.",
+   "Ortak noktaları (Rabbimiz bir, Peygamberimiz bir, kıblemiz bir) öne çıkarmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Uhuvvet", "Kardeşlerini sever; birlik kuvvet ve rahmet getirir."], "olumsuz": ["Tefrika", "Küslük ve ayrılık zayıflık ve zillete yol açar."]},
+   {"olumlu": ["Hakkı hakkında konuşan", "Görüşünü söyler ama kardeşini kırmaz."], "olumsuz": ["Hakkı tek kendinde gören", "'Yalnız benim yolum doğru' der, diğerlerini dışlar."]},
+   {"olumlu": ["Affeden", "Kırgınlığı uzatmaz; kardeşini kazanır."], "olumsuz": ["Kin tutan", "Yıllarca küs kalır; kalbi ağırlaşır."]}
+  ]
+ },
+ "cennetCehennem": {
+  "durum": "Ahiret konuları ya hiç konuşulmuyor ya da sadece korkutma aracı olarak kullanılıyor. Cennet ümidi ile Cehennem korkusu arasındaki denge kurulamayınca iman ya gevşiyor ya da ürkütücü hâle geliyor.",
+  "cozumler": [
+   "Cennetin nimetlerini ve Allah'ın rızasını düşünerek ibadete şevk katmak.",
+   "Cehennemi, kötülüğe karşı bir uyarı ve adaletin gereği olarak anlamak.",
+   "Çocuklara ahireti önce rahmet ve sevgi diliyle anlatmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Cenneti isteyen", "Şevkle amel eder; dünya zorluklarına katlanır."], "olumsuz": ["Ahiretten habersiz", "Dünyada ne yaptığının önemsiz olduğunu sanır."]},
+   {"olumlu": ["Cehennemden sakınan", "Günahtan uzak durur; adalete güvenir."], "olumsuz": ["Cehennemi hafife alan", "Günahta cesur, tevbede tembel olur."]},
+   {"olumlu": ["Ümit ile korku arasında", "Rahmete güvenir, azaptan sakınır; dengede yürür."], "olumsuz": ["Uç noktalarda", "Ya korkudan ümitsizliğe, ya ümitten gevşekliğe düşer."]}
+  ]
+ },
+ "rahmet": {
+  "durum": "Sertlik, öfke ve acımasız eleştiri dili yaygınlaşıyor; merhamet zayıflık sanılabiliyor. Yaşlılar, yetimler, hayvanlar ve muhtaçlar çoğu zaman görünmez kalıyor.",
+  "cozumler": [
+   "Her gün bir canlıya (insan, hayvan, bitki) şefkatle davranmayı bilinçli olarak hedeflemek.",
+   "Eleştirmeden önce karşındakinin hâlini anlamaya çalışmak.",
+   "Allah'ın rahmetini düşünüp ondan ümit kesmemek, başkalarına da rahmetle bakmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Merhametli", "Merhamet edene Rahman da merhamet eder; kalpleri kazanır."], "olumsuz": ["Katı kalpli", "Merhamet etmeyene merhamet edilmez; yalnızlaşır."]},
+   {"olumlu": ["Rahmeti gören", "Her nimette bir ikram ve şefkat okur."], "olumsuz": ["Rahmeti görmeyen", "Nimetleri hak etmiş sanır, şükretmez."]},
+   {"olumlu": ["Adaletle merhameti birleştiren", "Hakkı korurken şefkati unutmaz."], "olumsuz": ["Yanlış merhamet", "Zalime acıyıp mazlumu unutur."]}
+  ]
+ },
+ "musibet": {
+  "durum": "Kayıplar, iflaslar, deprem ve hastalık gibi musibetler insanı derinden sarsıyor. Musibetin bir imtihan ve bir hikmet taşıdığı unutulunca, acı bir de isyan ve ümitsizlikle katlanıyor.",
+  "cozumler": [
+   "Musibet anında 'İnnâ lillâh ve innâ ileyhi râciûn' diyerek teslimiyet göstermek.",
+   "Musibetin günahlara kefaret ve derece vesilesi olduğunu düşünmek.",
+   "Musibetzedelere maddî ve manevî destek olup yalnız bırakmamak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Sabreden", "Musibeti bir hazineye çevirir; acısı hafifler."], "olumsuz": ["Feryat eden", "Musibeti ikiye katlar; kazancı da kaybeder."]},
+   {"olumlu": ["Geçmişe ve geleceğe takılmayan", "Sadece bugünün yükünü taşır; sabrı yeter."], "olumsuz": ["Geçmiş ve gelecek elemini ekleyen", "Sabır kuvvetini dağıtır, yıkılır."]},
+   {"olumlu": ["Musibette nimeti gören", "Daha büyüğünden korunduğu için şükreder."], "olumsuz": ["Yalnız kaybı gören", "Elindeki nimetleri unutur."]}
+  ]
+ },
+ "ene": {
+  "durum": "Kendini merkeze koyan bir kültürde 'ben' giderek büyüyor: Her şey benim başarım, benim hakkım, benim fikrim. Ene büyüdükçe kibir, kırgınlık ve yalnızlık da artıyor.",
+  "cozumler": [
+   "Başarıyı kendine değil, Allah'ın ihsanına ve emeği geçenlere vermek.",
+   "'Ben' yerine 'biz' demeyi ve dinlemeyi öğrenmek.",
+   "Eneyi bir ölçü birimi olarak görmek: Kendi küçük sıfatlarıyla Allah'ın sonsuz sıfatlarını anlamak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Harfî mana (başkasını gösteren ene)", "Kendini bir ayna bilir; kemalâtı Rabbine verir."], "olumsuz": ["İsmî mana (kendini gösteren ene)", "Kendini müstakil malik sanır; firavunlaşır."]},
+   {"olumlu": ["Mütevazı", "Kendini bilir, haddini aşmaz; sevilir."], "olumsuz": ["Mağrur", "Kendini büyük görür; insanlar ondan uzaklaşır."]},
+   {"olumlu": ["Aczini bilen", "Aczi onu Rabbine yöneltir; kuvvet bulur."], "olumsuz": ["Aczini unutan", "Kendine güvenir, ilk darbede çöker."]}
+  ]
+ },
+ "aile": {
+  "durum": "Aynı evde yaşayan aile fertleri bile ekranlar yüzünden birbirinden uzaklaşabiliyor. Boşanmalar, iletişimsizlik ve nesiller arası kopukluk, toplumun temeli olan aileyi zorluyor.",
+  "cozumler": [
+   "Günde en az bir öğün yemeği telefonsuz ve ailece yemek.",
+   "Eşler arasında teşekkürü, nezaketi ve affı günlük bir alışkanlık yapmak.",
+   "Çocuklarla birlikte namaz, dua ve kısa sohbet vakitleri oluşturmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Sadakat ve muhabbet", "Aile bir cennet köşesine döner; çocuklar güvende büyür."], "olumsuz": ["İhmal ve geçimsizlik", "Ev bir zindan olur; en çok çocuklar yara alır."]},
+   {"olumlu": ["Hürmet ve şefkat", "Büyüğe saygı, küçüğe sevgi aileyi bir arada tutar."], "olumsuz": ["Saygısızlık", "Kırıcı sözler bağları koparır."]},
+   {"olumlu": ["Ebedî arkadaşlık", "Eşini sadece dünyalık değil, ahiret yoldaşı görür."], "olumsuz": ["Geçici beraberlik", "Gençlik ve güzellik geçince sevgisi de biter."]}
+  ]
+ },
+ "genclik": {
+  "durum": "Gençler; kimlik arayışı, gelecek kaygısı, ekran bağımlılığı ve kötü alışkanlıkların cazibesiyle baş başa. Gençlik enerjisi doğru yöne kanalize edilmezse, en kıymetli yıllar boşa akıp gidiyor.",
+  "cozumler": [
+   "Gençliği geçici bir sermaye bilip ilim, ibadet ve hizmette değerlendirmek.",
+   "İyi arkadaşlar edinmek ve güzel örneklerle (sahabe gençleri gibi) tanışmak.",
+   "Meşru eğlence ve sporu, harama kaçmadan hayatın dengeli bir parçası yapmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Gençliğini iffetle geçiren", "Arş'ın gölgesine aday olur; yaşlılığında pişmanlık duymaz."], "olumsuz": ["Gençliği heva ile geçiren", "Kısa zevklere uzun pişmanlıklar öder."]},
+   {"olumlu": ["Hedefi olan genç", "Enerjisini ilme ve hizmete akıtır."], "olumsuz": ["Hedefsiz genç", "Zamanını ekranda ve boşlukta tüketir."]},
+   {"olumlu": ["İyi arkadaş seçen", "Arkadaşıyla yükselir."], "olumsuz": ["Kötü çevreye kapılan", "Farkında olmadan onlara benzer."]}
+  ]
+ },
+ "adalet": {
+  "durum": "Haksızlıklar, kayırmacılık ve kul hakkı ihlalleri hem büyük hem küçük ölçekte yaşanıyor. Adaleti başkasından beklerken, kendi küçük dairemizdeki (aile, iş, komşuluk) adaleti ihmal edebiliyoruz.",
+  "cozumler": [
+   "Kendi aleyhine de olsa doğru şahitlik yapmak ve hakkı teslim etmek.",
+   "Çocuklar, çalışanlar ve öğrenciler arasında ayrım yapmamak.",
+   "Kul hakkı konusunda titiz olmak; borcu, emaneti ve sözü zamanında ödemek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Adil", "Sevdiğine de sevmediğine de hakkı gözetir; güven verir."], "olumsuz": ["Zalim", "Hevasına göre hüküm verir; toplumu yaralar."]},
+   {"olumlu": ["Mahz adalet", "Bir masumun hakkı, toplum için bile feda edilmez."], "olumsuz": ["İzafî adalet", "Çoğunluk için azınlığın hakkını çiğnemeyi meşru görür."]},
+   {"olumlu": ["Kul hakkına riayet eden", "Ahiret hesabına hafif gider."], "olumsuz": ["Kul hakkını hafife alan", "Küçük hakların büyük hesabıyla karşılaşır."]}
+  ]
+ },
+ "marifet": {
+  "durum": "Bilgi çok ama Allah'ı tanıma (marifetullah) bilgisi ihmal ediliyor. İnsan her şeyi bilip kendini Yaratanı tanımadığında, hayatın en temel sorusu cevapsız kalıyor.",
+  "cozumler": [
+   "Her ilmi, Allah'ı daha iyi tanımanın bir basamağı olarak görmek.",
+   "Kendi nefsini ve aczini tanıyarak Rabbini tanımaya yönelmek.",
+   "Marifetin meyvesi olan muhabbeti ve ibadeti hayatta canlı tutmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Arif", "Bildikçe sever, sevdikçe ibadet eder; kalbi nurlanır."], "olumsuz": ["Gafil", "Çok şey bilir ama Rabbini tanımaz; ilmi onu karanlığa iter."]},
+   {"olumlu": ["Kendini tanıyan", "Aczini ve fakrını bilir; Rabbini tanır."], "olumsuz": ["Kendini unutan", "Kendini müstağni sanır, Rabbini de unutur."]},
+   {"olumlu": ["Marifeti amele çeviren", "Tanıdığı Rabbe muhabbetle kulluk eder."], "olumsuz": ["Bilgide kalan", "Marifeti kuru bir bilgiye indirger."]}
+  ]
+ }
+}

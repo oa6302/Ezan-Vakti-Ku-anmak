@@ -1,20 +1,52 @@
 package com.example.nur_pusulasi
 
 import android.content.Context
+import android.content.Intent
+import android.os.Bundle
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import org.json.JSONObject
 
 class MainActivity : FlutterActivity() {
+    companion object {
+        const val EK_HEDEF = "widget_hedef"
+    }
+
+    private var kanal: MethodChannel? = null
+
+    /// Soguk acilista widget'tan gelen hedef; Flutter hazir olunca alinir.
+    private var bekleyenHedef: String? = null
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        bekleyenHedef = intent?.getStringExtra(EK_HEDEF)
+        intent?.removeExtra(EK_HEDEF)
+        super.onCreate(savedInstanceState)
+    }
+
+    /// Uygulama acikken widget'a dokunulursa hedef dogrudan Flutter'a iletilir.
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        val hedef = intent.getStringExtra(EK_HEDEF) ?: return
+        intent.removeExtra(EK_HEDEF)
+        val k = kanal
+        if (k == null) bekleyenHedef = hedef else k.invokeMethod("hedef", hedef)
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
 
-        MethodChannel(
+        kanal = MethodChannel(
             flutterEngine.dartExecutor.binaryMessenger,
             "nur_pusulasi/widgets"
-        ).setMethodCallHandler { call, result ->
+        )
+        kanal?.setMethodCallHandler { call, result ->
             when (call.method) {
+                "hedefAl" -> {
+                    result.success(bekleyenHedef)
+                    bekleyenHedef = null
+                }
+
                 "sync" -> {
                     try {
                         val args = call.arguments as? Map<*, *> ?: emptyMap<Any, Any>()
@@ -34,9 +66,7 @@ class MainActivity : FlutterActivity() {
                         prefs.edit()
                             .putString("city", args["city"]?.toString() ?: "İstanbul")
                             .putString("prayer_times_json", timesJson.toString())
-                            .putString("verse_arabic", args["verseArabic"]?.toString() ?: "")
-                            .putString("verse_meal", args["verseMeal"]?.toString() ?: "")
-                            .putString("verse_source", args["verseSource"]?.toString() ?: "")
+                            .putString("gunluk_json", args["gunluk"]?.toString() ?: "{}")
                             .apply()
 
                         NurWidgetRefresh.all(this)

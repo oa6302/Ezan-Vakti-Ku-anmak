@@ -92,3 +92,6 @@ Android ve iOS'ta konuşma tanıma için platform izin açıklamalarını ve ger
 
 ## Dinî içerik ve telif
 Ayet metinleri, mealler, hadisler, tefsirler, Osmanlıca metinler, ses kayıtları ve görseller için kaynak doğruluğunu ve dağıtım/ticari kullanım izinlerini kontrol edin. Kaynağı doğrulanmayan sözleri belirli kişilere atfetmeyin.
+
+## Web yayini (Vercel)
+`.github/workflows/web_vercel.yml` her push'ta Flutter web surumunu derleyip Vercel'e gonderir: `main` -> production (https://ezan-vakti-kusanmak.vercel.app), diger dallar -> onizleme. GitHub'da `VERCEL_TOKEN` sirri gerekir. Vercel'in kendi Git yayinlari `vercel.json` ile kapalidir (Flutter'i derleyemedigi icin bos surum uretiyordu).

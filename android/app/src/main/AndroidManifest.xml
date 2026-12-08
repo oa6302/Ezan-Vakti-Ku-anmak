@@ -72,6 +72,54 @@
         </receiver>
 
         <receiver
+            android:name=".DailyDuaWidgetProvider"
+            android:label="Günün Duası"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_daily_dua_info" />
+        </receiver>
+
+        <receiver
+            android:name=".DailyVecizeWidgetProvider"
+            android:label="Günün Vecizesi"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_daily_vecize_info" />
+        </receiver>
+
+        <receiver
+            android:name=".DailyKissaWidgetProvider"
+            android:label="Günün Kıssası"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_daily_kissa_info" />
+        </receiver>
+
+        <receiver
+            android:name=".DailyRisaleWidgetProvider"
+            android:label="Risale-i Nur"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_daily_risale_info" />
+        </receiver>
+
+        <receiver
             android:name=".DhikrWidgetProvider"
             android:label="Zikir Sayacı"
             android:exported="true">

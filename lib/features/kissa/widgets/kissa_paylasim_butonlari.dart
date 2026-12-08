@@ -1,9 +1,11 @@
 import 'dart:typed_data';
+import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:gal/gal.dart';
 import 'package:nur_pusulasi/data/islami_kissalar.dart';
+import 'package:nur_pusulasi/widgets/indirme_formati.dart';
 import 'package:screenshot/screenshot.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -35,6 +37,12 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
 
   Future<void> _islem({required bool paylas}) async {
     if (_yukleniyor) return;
+    // Indirmede once bicim sorulur (Reels, Hikaye, 1:1).
+    IndirmeFormati? format;
+    if (!paylas && !kIsWeb) {
+      format = await indirmeFormatiSor(context);
+      if (format == null || !mounted) return;
+    }
     setState(() => _yukleniyor = true);
 
     try {
@@ -78,9 +86,10 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
         final ad = _dosyaAdi(widget.kissa.baslik);
         for (var i = 0; i < gorseller.length; i++) {
           await Gal.putImageBytes(
-            gorseller[i],
+            await formataYerlestir(gorseller[i], format!,
+                zemin: const Color(0xFFF8F6F0)),
             album: 'Nur Pusulası',
-            name: '${ad}_sayfa_${i + 1}',
+            name: '${ad}_${format.name}_sayfa_${i + 1}',
           );
         }
 
@@ -109,7 +118,7 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
       mainAxisSize: MainAxisSize.min,
       children: [
         IconButton(
-          tooltip: 'Kıssayı görsel olarak paylaş',
+          tooltip: AppLocalizations.of(context).uiKissayiGorselOlarakPaylas,
           onPressed: _yukleniyor ? null : () => _islem(paylas: true),
           icon: _yukleniyor
               ? const SizedBox(
@@ -120,7 +129,7 @@ class _KissaPaylasimButonlariState extends State<KissaPaylasimButonlari> {
               : Icon(Icons.share_rounded, color: renk),
         ),
         IconButton(
-          tooltip: 'Görselleri galeriye kaydet',
+          tooltip: AppLocalizations.of(context).uiGorselleriGaleriyeKaydet,
           onPressed: _yukleniyor ? null : () => _islem(paylas: false),
           icon: Icon(Icons.download_rounded, color: renk),
         ),
@@ -167,19 +176,18 @@ class _KissaGorselUretici {
     }
 
     if (tefekkurOdakli) {
-      ekle('Hakikatin penceresi', kissa.hakikat);
-      ekle('Fıtratımıza bakan yönü', kissa.fitrat);
-      ekle('İmanî ders', kissa.iman);
-      ekle('Bugünkü hayatımıza yansıması', kissa.hayat);
+      ekle('🔍 Hikmetin penceresi', kissa.hakikat);
+      ekle('💡 Bu kıssadan ne öğreniyoruz?', kissa.fitrat);
+      ekle('🌍 Bugünün hayatındaki karşılığı', kissa.hayat);
+      ekle('🪞 Kendini sorgula', kissa.sorgula);
       if (parcalar.isEmpty) ekle('Kıssadan hisse', kissa.hisse);
     } else {
-      ekle('Kıssanın özeti', kissa.ozet);
-      ekle('Hikâyenin akışı', kissa.metin);
-      ekle('Hakikat', kissa.hakikat);
-      ekle('Fıtrat', kissa.fitrat);
-      ekle('İman', kissa.iman);
-      ekle('Hayata yansıması', kissa.hayat);
-      ekle('Kıssadan hisse', kissa.hisse);
+      ekle('✨ Giriş', kissa.giris);
+      ekle('📖 Kıssanın anlatımı', kissa.metin);
+      ekle('🔍 Hikmetin penceresi', kissa.hakikat);
+      ekle('💡 Dersler', kissa.fitrat);
+      ekle('🌍 Bugünün hayatında', kissa.hayat);
+      ekle('⭐ Önemli mesaj', kissa.hisse);
     }
 
     if (parcalar.isEmpty) {

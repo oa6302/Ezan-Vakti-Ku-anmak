@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
+import 'meal_duzelt.dart';
 
 class QuranApiService {
   static const _base = 'https://api.quran.com/api/v4';
@@ -82,7 +83,7 @@ class QuranApiService {
         verses.add(ApiVerse(
           verseKey: '${arList[i]['verse_key']}',
           arabic: '${arList[i]['text_uthmani']}',
-          turkish: '${trList[i]['text']}',
+          turkish: mealDuzelt('${trList[i]['text']}'),
           verseNumber: i + 1,
         ));
       }
@@ -157,7 +158,7 @@ class ApiVerse {
   factory ApiVerse.fromJson(Map<String, dynamic> j) => ApiVerse(
         verseKey: '${j['verse_key'] ?? ''}',
         arabic: '${j['arabic'] ?? ''}',
-        turkish: '${j['turkish'] ?? ''}',
+        turkish: mealDuzelt('${j['turkish'] ?? ''}'),
         verseNumber: j['verse_number'] ?? 0,
       );
 

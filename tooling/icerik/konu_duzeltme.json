@@ -1,0 +1,580 @@
+{
+ "ders_001": [
+  "tefekkur",
+  "tevhid",
+  "besmele"
+ ],
+ "ders_006": [
+  "marifet",
+  "esma"
+ ],
+ "ders_012": [
+  "iman",
+  "ahiret"
+ ],
+ "ders_014": [
+  "zat",
+  "marifet",
+  "esma"
+ ],
+ "ders_020": [
+  "ibadet",
+  "dua"
+ ],
+ "ders_023": [
+  "ahlak",
+  "niyet"
+ ],
+ "ders_026": [
+  "ahiret",
+  "dunya"
+ ],
+ "ders_027": [
+  "ene",
+  "ahlak"
+ ],
+ "ders_033": [
+  "ihlas",
+  "olum"
+ ],
+ "ders_059": [
+  "ene",
+  "marifet"
+ ],
+ "ders_060": [
+  "iman",
+  "tevhid"
+ ],
+ "ders_065": [
+  "iman",
+  "dunya"
+ ],
+ "ders_067": [
+  "ihlas",
+  "uhuvvet"
+ ],
+ "ders_070": [
+  "esma",
+  "celal"
+ ],
+ "ders_084": [
+  "uhuvvet",
+  "haset"
+ ],
+ "ders_085": [
+  "adalet",
+  "iktisat",
+  "tefekkur"
+ ],
+ "ders_088": [
+  "tefekkur",
+  "rahmet"
+ ],
+ "ders_090": [
+  "ene",
+  "vesvese"
+ ],
+ "ders_096": [
+  "esma",
+  "ibadet",
+  "dua"
+ ],
+ "ders_097": [
+  "dua",
+  "tevhid"
+ ],
+ "ders_102": [
+  "ilim"
+ ],
+ "ders_108": [
+  "ilim",
+  "ibadet"
+ ],
+ "ders_111": [
+  "rahmet",
+  "tefekkur"
+ ],
+ "ders_114": [
+  "iman",
+  "marifet"
+ ],
+ "ders_116": [
+  "irkcilik",
+  "uhuvvet",
+  "iman"
+ ],
+ "ders_123": [
+  "rahmet",
+  "uhuvvet",
+  "tefekkur"
+ ],
+ "ders_128": [
+  "uhuvvet",
+  "anneBaba"
+ ],
+ "ders_131": [
+  "olum",
+  "kader"
+ ],
+ "ders_132": [
+  "kuran",
+  "esma"
+ ],
+ "ders_135": [
+  "ahiret",
+  "rahmet"
+ ],
+ "ders_139": [
+  "tevhid",
+  "celal"
+ ],
+ "ders_148": [
+  "namaz",
+  "kader"
+ ],
+ "ders_158": [
+  "ahlak",
+  "ene"
+ ],
+ "ders_166": [
+  "esma",
+  "celal"
+ ],
+ "ders_171": [
+  "tefekkur",
+  "adaletHikmet",
+  "tevhid"
+ ],
+ "ders_175": [
+  "ihlas",
+  "iman"
+ ],
+ "ders_176": [
+  "ahiret",
+  "tefekkur"
+ ],
+ "ders_185": [
+  "iman",
+  "tefekkur"
+ ],
+ "ders_186": [
+  "dunya",
+  "ene"
+ ],
+ "ders_192": [
+  "uhuvvet",
+  "ihlas"
+ ],
+ "ders_194": [
+  "dunya",
+  "ahiret"
+ ],
+ "ders_197": [
+  "olum",
+  "ahiret"
+ ],
+ "ders_198": [
+  "iman",
+  "nubuvvet"
+ ],
+ "ders_199": [
+  "iman",
+  "sidk"
+ ],
+ "ders_200": [
+  "ahiret"
+ ],
+ "ders_201": [
+  "tefekkur",
+  "iman"
+ ],
+ "ders_204": [
+  "celal",
+  "marifet",
+  "tefekkur"
+ ],
+ "ders_205": [
+  "nubuvvet",
+  "peygamber",
+  "sidk"
+ ],
+ "ders_207": [
+  "kuran",
+  "tefekkur"
+ ],
+ "ders_208": [
+  "takva",
+  "dunya",
+  "niyet"
+ ],
+ "ders_209": [
+  "ibadet",
+  "ihlas"
+ ],
+ "ders_210": [
+  "ilimKudret",
+  "esma"
+ ],
+ "ders_212": [
+  "aile",
+  "cennetCehennem"
+ ],
+ "ders_213": [
+  "rahmet",
+  "anneBaba",
+  "sukur"
+ ],
+ "ders_214": [
+  "iman",
+  "ilim",
+  "cesaret"
+ ],
+ "ders_219": [
+  "tefekkur",
+  "adaletHikmet"
+ ],
+ "ders_222": [
+  "tevhid",
+  "ilimKudret"
+ ],
+ "ders_223": [
+  "tefekkur",
+  "esma",
+  "celal"
+ ],
+ "ders_224": [
+  "rahmet",
+  "dunya"
+ ],
+ "ders_225": [
+  "tefekkur",
+  "rahmet"
+ ],
+ "ders_227": [
+  "anneBaba",
+  "dua"
+ ],
+ "ders_228": [
+  "adalet",
+  "ahiret"
+ ],
+ "ders_229": [
+  "iman",
+  "ene"
+ ],
+ "ders_230": [
+  "tefekkur",
+  "tevhid",
+  "adaletHikmet"
+ ],
+ "ders_231": [
+  "ahiret"
+ ],
+ "ders_234": [
+  "tefekkur",
+  "adaletHikmet",
+  "rahmet"
+ ],
+ "ders_236": [
+  "tevhid",
+  "tefekkur"
+ ],
+ "ders_238": [
+  "tefekkur",
+  "esma",
+  "sukur"
+ ],
+ "ders_239": [
+  "tevhid",
+  "ilimKudret"
+ ],
+ "ders_243": [
+  "dunya",
+  "ibadet"
+ ],
+ "ders_244": [
+  "tefekkur",
+  "ilimKudret"
+ ],
+ "ders_246": [
+  "tefekkur",
+  "esma"
+ ],
+ "ders_247": [
+  "iman",
+  "ahiret",
+  "dunya"
+ ],
+ "ders_250": [
+  "kuran",
+  "dunya"
+ ],
+ "ders_253": [
+  "kuran",
+  "ilim"
+ ],
+ "ders_254": [
+  "tefekkur",
+  "ene"
+ ],
+ "ders_255": [
+  "ahiret",
+  "rahmet"
+ ],
+ "ders_256": [
+  "iman"
+ ],
+ "ders_260": [
+  "kader",
+  "tefekkur"
+ ],
+ "ders_262": [
+  "dunya",
+  "olum"
+ ],
+ "ders_263": [
+  "ahiret",
+  "olum"
+ ],
+ "ders_265": [
+  "kuran"
+ ],
+ "ders_267": [
+  "dunya",
+  "marifet"
+ ],
+ "ders_268": [
+  "iman",
+  "ahiret"
+ ],
+ "ders_269": [
+  "tevhid",
+  "tefekkur"
+ ],
+ "ders_270": [
+  "tevhid",
+  "tefekkur"
+ ],
+ "ders_271": [
+  "ahiret",
+  "olum"
+ ],
+ "ders_276": [
+  "iman",
+  "esma"
+ ],
+ "ders_277": [
+  "olum",
+  "ahiret"
+ ],
+ "ders_281": [
+  "dua"
+ ],
+ "ders_283": [
+  "iman",
+  "ibadet",
+  "marifet"
+ ],
+ "ders_284": [
+  "tevhid",
+  "ibadet",
+  "celal"
+ ],
+ "ders_285": [
+  "kuran",
+  "lisan"
+ ],
+ "ders_286": [
+  "ahiret",
+  "dua"
+ ],
+ "ders_288": [
+  "marifet",
+  "celal"
+ ],
+ "ders_289": [
+  "genclik",
+  "olum"
+ ],
+ "ders_290": [
+  "zikir"
+ ],
+ "ders_291": [
+  "cennetCehennem",
+  "adalet"
+ ],
+ "ders_293": [
+  "ahiret",
+  "dunya"
+ ],
+ "ders_295": [
+  "dunya",
+  "olum"
+ ],
+ "ders_296": [
+  "mubarekGunler",
+  "peygamber"
+ ],
+ "ders_297": [
+  "mubarekGunler",
+  "peygamber"
+ ],
+ "ders_299": [
+  "iman",
+  "ibadet",
+  "tefekkur"
+ ],
+ "ders_300": [
+  "adalet",
+  "ahiret"
+ ],
+ "ders_301": [
+  "rahmet",
+  "dua"
+ ],
+ "ders_303": [
+  "oruc",
+  "mubarekGunler"
+ ],
+ "ders_307": [
+  "ictihad",
+  "takva"
+ ],
+ "ders_309": [
+  "tefekkur",
+  "esma"
+ ],
+ "ders_314": [
+  "tefekkur",
+  "ene"
+ ],
+ "ders_315": [
+  "tefekkur",
+  "lisan"
+ ],
+ "ders_319": [
+  "tefekkur",
+  "ilimKudret"
+ ],
+ "ders_322": [
+  "tevhid",
+  "tefekkur"
+ ],
+ "ders_323": [
+  "marifet",
+  "ibadet"
+ ],
+ "ders_324": [
+  "hizmet",
+  "uhuvvet"
+ ],
+ "ders_325": [
+  "cennetCehennem",
+  "esma"
+ ],
+ "ders_326": [
+  "marifet",
+  "tevhid"
+ ],
+ "ders_327": [
+  "dunya",
+  "kader"
+ ],
+ "ders_328": [
+  "kuran",
+  "iman"
+ ],
+ "ders_329": [
+  "esma",
+  "tevhid"
+ ],
+ "ders_330": [
+  "genclik",
+  "aile"
+ ],
+ "ders_331": [
+  "dunya",
+  "iman"
+ ],
+ "ders_333": [
+  "iman",
+  "celal"
+ ],
+ "ders_334": [
+  "dua",
+  "musibet"
+ ],
+ "ders_335": [
+  "esma",
+  "ene"
+ ],
+ "ders_337": [
+  "iman",
+  "ahlak"
+ ],
+ "ders_338": [
+  "dunya",
+  "zikir",
+  "olum"
+ ],
+ "ders_340": [
+  "ene",
+  "takva"
+ ],
+ "ders_341": [
+  "esma",
+  "tefekkur"
+ ],
+ "ders_342": [
+  "adalet",
+  "uhuvvet"
+ ],
+ "ders_343": [
+  "olum",
+  "ahiret"
+ ],
+ "ders_344": [
+  "kader",
+  "rahmet"
+ ],
+ "ders_351": [
+  "kader",
+  "ahlak"
+ ],
+ "ders_352": [
+  "marifet",
+  "rahmet"
+ ],
+ "ders_355": [
+  "genclik",
+  "ahlak"
+ ],
+ "ders_356": [
+  "tefekkur",
+  "esma"
+ ],
+ "ders_357": [
+  "tevhid",
+  "tefekkur"
+ ],
+ "ders_358": [
+  "hizmet"
+ ],
+ "ders_359": [
+  "iman",
+  "ahlak"
+ ],
+ "ders_360": [
+  "dua"
+ ],
+ "ders_361": [
+  "hizmet",
+  "ihlas",
+  "kader"
+ ],
+ "ders_364": [
+  "oruc",
+  "mubarekGunler",
+  "uhuvvet"
+ ]
+}

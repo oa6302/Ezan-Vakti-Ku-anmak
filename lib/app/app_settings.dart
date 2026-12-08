@@ -8,7 +8,7 @@ class AppSettings {
   /// Aktif locale (tr / en / ar)
   final ValueNotifier<Locale> locale = ValueNotifier(const Locale('tr'));
 
-  /// Aktif Arapca font stili (rika / matbu)
+  /// Aktif Arapca font stili; uygulama ve widget'lar her zaman Matbu.
   final ValueNotifier<String> fontStyle = ValueNotifier('matbu');
 
   /// Arapca seciliyse RTL aktif

@@ -1,6 +1,8 @@
+import 'dart:async';
 import 'package:flutter/foundation.dart'
     show kIsWeb, defaultTargetPlatform, TargetPlatform;
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/app/vecize_site_servisi.dart';
 import 'package:nur_pusulasi/features/qibla/qibla_page.dart';
 import 'features/growth/growth_page.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -10,7 +12,16 @@ import 'app/settings_service.dart';
 import 'app/app_settings.dart';
 import 'app/state/app_state.dart';
 import 'app/widget_sync_service.dart';
+import 'app/widget_hedef_servisi.dart';
+import 'features/combo/pages/combo_page.dart';
 import 'app/content_service.dart';
+import 'app/gunluk_plan.dart';
+import 'app/hakikat_servisi.dart';
+import 'data/hakikat.dart';
+import 'data/icerik_hazinesi.dart';
+import 'data/islami_kissalar.dart';
+import 'features/hazine/dua_hazinesi_page.dart';
+import 'features/hazine/risale_dersleri_page.dart';
 import 'app/favorites_service.dart';
 import 'app/admin_session.dart';
 import 'package:provider/provider.dart';
@@ -44,6 +55,15 @@ void main() async {
   await _guvenli('ayarlar', appState.load);
   // Icerik servisini yukle (kissa, dua, vecize havuzlari)
   await _guvenli('icerik', ContentService.instance.load);
+  await _guvenli('gunluk plan', GunlukPlanServisi.instance.yukle);
+  // Sitede yeni eklenen vecizeler (arka planda; acilisi bekletmez)
+  unawaited(VecizeSiteServisi.instance.senkronla());
+  await _guvenli('kissalar', kissalariYukle);
+  await _guvenli('icerik hazinesi', icerikHazinesiniYukle);
+  await _guvenli('hakikat', () async {
+    await hakikatVerisiniYukle();
+    await HakikatServisi.instance.yukle();
+  });
   await _guvenli('favoriler', FavoritesService.instance.load);
   await _guvenli('admin', AdminSession.instance.load);
 
@@ -127,18 +147,55 @@ class MainShell extends StatefulWidget {
 
 class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   String _lastLocationKey = '';
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addObserver(this);
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      _refreshNotifications();
+  Timer? _widgetEsitleme;
+
+  /// Icerik veya plan degisince widget'lar da yenilenir (ard arda
+  /// degisiklikler tek eslemede toplanir).
+  void _icerikDegisti() {
+    if (!_mobil) return;
+    _widgetEsitleme?.cancel();
+    _widgetEsitleme = Timer(const Duration(seconds: 2), () {
+      if (mounted) WidgetSyncService.sync(context.read<AppState>());
     });
   }
 
   @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    ContentService.instance.addListener(_icerikDegisti);
+    GunlukPlanServisi.instance.addListener(_icerikDegisti);
+    WidgetHedefServisi.instance.hedef.addListener(_widgetHedefi);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      _refreshNotifications();
+      WidgetHedefServisi.instance.baslat();
+    });
+  }
+
+  /// Ana ekran widget'ina dokunulunca ilgili bolum acilir: zikir sayfasi ya
+  /// da ana sayfadaki ilgili kart.
+  void _widgetHedefi() {
+    final servis = WidgetHedefServisi.instance;
+    final hedef = servis.hedef.value;
+    if (hedef == null || !mounted) return;
+    servis.hedef.value = null;
+    final nav = Navigator.of(context);
+    nav.popUntil((r) => r.isFirst);
+    if (hedef == 'zikir') {
+      nav.push(MaterialPageRoute<void>(builder: (_) => const ComboPage()));
+      return;
+    }
+    context.read<AppState>().setLastTab(2);
+    WidgetsBinding.instance.addPostFrameCallback((_) => servis.kaydir(hedef));
+  }
+
+  @override
   void dispose() {
+    _widgetEsitleme?.cancel();
+    WidgetHedefServisi.instance.hedef.removeListener(_widgetHedefi);
+    ContentService.instance.removeListener(_icerikDegisti);
+    GunlukPlanServisi.instance.removeListener(_icerikDegisti);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -305,6 +362,24 @@ class _SettingsHub extends StatelessWidget {
                   context,
                   MaterialPageRoute<void>(
                       builder: (_) => const AssistantPage()))),
+          _tile(
+              context,
+              Icons.front_hand_rounded,
+              t.duaHazinesiTitle,
+              t.duaHazinesiDesc,
+              () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                      builder: (_) => const DuaHazinesiPage()))),
+          _tile(
+              context,
+              Icons.light_mode_rounded,
+              t.risaleHakikatleriTitle,
+              t.risaleHakikatleriDesc,
+              () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                      builder: (_) => const RisaleDersleriPage()))),
           _tile(
               context,
               Icons.admin_panel_settings_rounded,

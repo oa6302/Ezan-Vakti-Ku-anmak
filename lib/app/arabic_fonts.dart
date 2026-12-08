@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'app_settings.dart';
 
 /// Arapca ve Osmanlica metinler icin font aileleri.
 /// Rika: el yazisi hatti (Osmanlica belgeler, el yazmalari)
@@ -9,6 +10,13 @@ class ArabicFonts {
   static const rika = 'Rika';
   static const matbu = 'Matbu';
 
+  /// Rika'da olmayan isaretler (or. ayet sonu) Matbu'dan cizilir.
+  static const yedek = <String>[matbu];
+
+  /// Tum Arapca/Osmanlica metinlerin ortak yazi tipi; her zaman Matbu.
+  static String aktif() =>
+      AppSettings.instance.fontStyle.value == 'matbu' ? matbu : rika;
+
   /// Rika hatti ile Arapca metin
   static TextStyle rikaStyle({
     double fontSize = 20,
@@ -18,6 +26,7 @@ class ArabicFonts {
   }) =>
       TextStyle(
         fontFamily: rika,
+        fontFamilyFallback: yedek,
         fontSize: fontSize,
         color: color,
         fontWeight: fontWeight,

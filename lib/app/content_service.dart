@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:nur_pusulasi/app/gunluk_plan.dart';
+import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/data/dua_havuzu.dart';
 import 'package:nur_pusulasi/data/vecize_havuzu.dart';
 import 'package:nur_pusulasi/data/dua_havuzu_2.dart';
@@ -258,9 +261,19 @@ class ContentService extends ChangeNotifier {
   Future<void> load() async {
     if (_loaded) return;
     _buildDefaults();
+    await _gunlukHavuzlariYukle();
     await _overlayFromPrefs();
     _loaded = true;
     notifyListeners();
+  }
+
+  /// Yenile: varliklar ve kalici admin kayitlari bastan okunur.
+  Future<void> yenidenYukle() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.reload();
+    _pools.clear();
+    _loaded = false;
+    await load();
   }
 
   /// Hardcoded havuzlardan default ContentItem listeleri olustur
@@ -334,7 +347,8 @@ class ContentService extends ChangeNotifier {
 
     _pools[ContentType.vecize] = vecizeHavuzu
         .map((v) => ContentItem(
-            id: 'vecize_${v.hashCode}',
+            // Sabit kimlik: nesne hashCode'u her acilista degisir, favoriler kaybolurdu
+            id: 'vecize_${_kararliHash(v.latin)}',
             type: ContentType.vecize,
             baslik: v.kategori,
             icerik: v.latin,
@@ -512,13 +526,162 @@ class ContentService extends ChangeNotifier {
               type: ContentType.hadis,
               baslik: h.baslik,
               icerik: h.metin,
-              arapca: h.arapca,
+              arapca: null, // hadislerde yalniz meal gosterilir
               altIcerik: h.kaynakRef,
               kaynak: h.kitap,
               kategori: h.kategori,
               durum: ContentStatus.yayinlandi,
             ))
         .toList();
+  }
+
+  /// 365 gunluk, kaynaktan dogrulanmis ayet ve hadis listeleri (gun sirasiyla).
+  /// Dosya okunamazsa eski havuz yedek olarak kalir.
+  Future<void> _gunlukHavuzlariYukle() async {
+    Future<List<Map<String, dynamic>>> oku(String p) async =>
+        (jsonDecode(await rootBundle.loadString(p)) as List)
+            .map((e) => Map<String, dynamic>.from(e as Map))
+            .toList();
+    try {
+      final ayetler = await oku('assets/content/gunluk_ayetler.json');
+      if (ayetler.isNotEmpty) {
+        // Kitap bazi ayetleri farkli gunlerde tekrar verir; tekrarlar gunle ayrilir
+        final gorulen = <String>{};
+        _pools[ContentType.ayet] = ayetler
+            .map((a) => ContentItem(
+                  id: gorulen.add('${a['anahtar']}')
+                      ? 'ayet_${a['anahtar']}'
+                      : 'ayet_${a['anahtar']}_g${a['gun']}',
+                  type: ContentType.ayet,
+                  baslik: a['kaynak'] as String,
+                  icerik: a['arapca'] as String,
+                  altIcerik: a['meal'] as String,
+                  arapca: a['arapca'] as String,
+                  // Etiket: meshur adi varsa o + "Sure Suresi, N. Ayet"
+                  kaynak: [a['ad'], a['etiket'] ?? a['kaynak']]
+                      .whereType<String>()
+                      .where((s) => s.trim().isNotEmpty)
+                      .join(' · '),
+                  kategori: a['tema'] as String,
+                  dogrulandi: true,
+                  durum: ContentStatus.yayinlandi,
+                  kaynakTuru: KaynakTuru.kuran,
+                ))
+            .toList();
+      }
+    } catch (e) {
+      debugPrint('gunluk_ayetler: $e');
+    }
+    try {
+      final hadisler = await oku('assets/content/gunluk_hadisler.json');
+      if (hadisler.isNotEmpty) {
+        _pools[ContentType.hadis] = hadisler
+            .map((h) => ContentItem(
+                  id: 'hadis_${_kararliHash(h['numara'] as String)}',
+                  type: ContentType.hadis,
+                  baslik: h['tema'] as String,
+                  icerik: h['metin'] as String,
+                  arapca: null, // hadislerde yalniz meal gosterilir
+                  altIcerik: h['numara'] as String,
+                  kaynak: h['kaynak'] as String,
+                  kategori: h['tema'] as String,
+                  dogrulandi: true,
+                  durum: ContentStatus.yayinlandi,
+                ))
+            .toList();
+      }
+    } catch (e) {
+      debugPrint('gunluk_hadisler: $e');
+    }
+    try {
+      // Gunun duasi Dua Hazinesi'nin tum kayitlarindan secilir; kimlik
+      // hazinedeki favori kimligiyle ayni (dua_hz_<id>), boylece favori ve
+      // ezber hazine ile ortak calisir. Eski dua_havuzu*.dart kayitlari
+      // yalniz varlik dosyasi okunamazsa yedek olarak kalir.
+      final dualar = await oku(duaHazinesiVarligi);
+      if (dualar.isNotEmpty) {
+        _pools[ContentType.dua] = [
+          for (final k in dualar.map(DuaKaydi.fromJson))
+            ContentItem(
+              id: 'dua_hz_${k.id}',
+              type: ContentType.dua,
+              baslik: k.baslik,
+              icerik: k.okunus,
+              altIcerik: k.anlam,
+              arapca: k.arapca,
+              kaynak: k.kaynak,
+              kategori: k.koleksiyon.ad,
+              dogrulandi: true,
+              durum: ContentStatus.yayinlandi,
+              extra: {
+                'hazineId': k.id,
+                if (k.sihhat.isNotEmpty) 'sihhat': k.sihhat,
+                if (k.aciklama.isNotEmpty) 'aciklama': k.aciklama,
+              },
+            ),
+        ];
+      }
+    } catch (e) {
+      debugPrint('dua_hazinesi: $e');
+    }
+    try {
+      // Osmanlica ve Latince ayni kaynak cumlesinden (kelime kelime); eski
+      // sadelestirilmis vecizeler vecize_havuzu.dart'ta korunur.
+      final vecizeler = await oku('assets/content/gunluk_vecizeler.json');
+      if (vecizeler.isNotEmpty) {
+        _pools[ContentType.vecize] = vecizeler
+            .map((v) => vecizeKaydi(Map<String, dynamic>.from(v as Map)))
+            .toList();
+      }
+    } catch (e) {
+      debugPrint('gunluk_vecizeler: $e');
+    }
+    try {
+      // Asil eserlerden aynen pasajlar once; mevcut risale kayitlari korunur
+      final pasajlar = await oku('assets/content/gunluk_risale.json');
+      if (pasajlar.isNotEmpty) {
+        _pools[ContentType.risale] = [
+          ...pasajlar.map((r) => ContentItem(
+                id: 'risale_${_kararliHash(r['latin'] as String)}',
+                type: ContentType.risale,
+                baslik: r['baslik'] as String,
+                icerik: r['latin'] as String,
+                arapca: r['osmanlica'] as String?,
+                kaynak: r['eser'] as String,
+                kategori: r['bolum'] as String,
+                dogrulandi: true,
+                kaynakTuru: KaynakTuru.risale,
+                durum: ContentStatus.yayinlandi,
+                extra: {'sayfa': r['sayfa']},
+              )),
+          ...?_pools[ContentType.risale],
+        ];
+      }
+    } catch (e) {
+      debugPrint('gunluk_risale: $e');
+    }
+    try {
+      // 365 kissa: ana sayfa karti islamiKissalar'i kullanir; burada yalniz
+      // yonetim panelinde listelenmeleri icin havuza alinir.
+      final kissalar = await oku('assets/content/kissalar_365.json');
+      if (kissalar.isNotEmpty) {
+        _pools[ContentType.kissa] = kissalar
+            .map((k) => ContentItem(
+                  id: k['id'] as String,
+                  type: ContentType.kissa,
+                  baslik: k['baslik'] as String,
+                  icerik: (k['anlatim'] as String?) ?? '',
+                  altIcerik: k['hikmet'] as String?,
+                  kaynak: (k['kaynaklar'] as List?)?.join('; '),
+                  kategori: k['kategori'] as String?,
+                  dogrulandi: true,
+                  durum: ContentStatus.yayinlandi,
+                ))
+            .toList();
+      }
+    } catch (e) {
+      debugPrint('kissalar_365: $e');
+    }
   }
 
   /// SharedPreferences'taki override'lari yukle
@@ -558,6 +721,75 @@ class ContentService extends ChangeNotifier {
     }
   }
 
+  /// gunluk_vecizeler.json bicimindeki kayittan vecize (site senkronu da kullanir).
+  static ContentItem vecizeKaydi(Map<String, dynamic> v) {
+    final eser = v['eser'] as String? ?? '';
+    final kategori = v['kategori'] as String? ?? 'Vecize';
+    return ContentItem(
+      id: 'vecize_${_kararliHash(v['latin'] as String)}',
+      type: ContentType.vecize,
+      baslik: kategori,
+      icerik: v['latin'] as String,
+      altIcerik: v['osmanlica'] as String? ?? '',
+      // Eser adi bilinmiyorsa yalniz imza
+      kaynak: eser.isEmpty
+          ? 'BEDÎÜZZAMAN SAİD NURSÎ'
+          : 'BEDÎÜZZAMAN SAİD NURSÎ · ${eser.toUpperCase()}',
+      kategori: kategori,
+      dogrulandi: true,
+      kaynakTuru: KaynakTuru.risale,
+      durum: ContentStatus.yayinlandi,
+      extra: {
+        'eser': eser,
+        'bolum': v['bolum'] ?? '',
+        'konuBaslik': v['baslik'] ?? '',
+        // Hakikat konulari (HakikatKonusu.name)
+        'konular': v['hakikatKonulari'] ?? const [],
+        // Sitede eklenme ani (ms); o gun gunun vecizesi olur.
+        if (v['eklenme'] is num) 'eklenme': (v['eklenme'] as num).toInt(),
+        // Canli site senkronuyla gelen (varlikta henuz yok)
+        if (v['site'] == true) 'site': true,
+      },
+    );
+  }
+
+  /// Siteden gelen vecizeleri havuza ekler (ayni Latin metin varsa atlar).
+  /// Donus: eklenen sayi.
+  int siteVecizeleriniEkle(Iterable<Map<String, dynamic>> kayitlar) {
+    final havuz = List<ContentItem>.from(_pools[ContentType.vecize] ?? []);
+    final idler = havuz.map((e) => e.id).toSet();
+    var eklenen = 0;
+    for (final v in kayitlar) {
+      final k = vecizeKaydi({...v, 'site': true});
+      if (idler.add(k.id)) {
+        havuz.add(k);
+        eklenen++;
+      }
+    }
+    if (eklenen > 0) {
+      _pools[ContentType.vecize] = havuz;
+      notifyListeners();
+    }
+    return eklenen;
+  }
+
+  /// Sitede [date] gunu eklenen en yeni vecize (yoksa null).
+  static ContentItem? gunEklenenVecize(
+      Iterable<ContentItem> havuz, DateTime date) {
+    ContentItem? sec;
+    var enYeni = 0;
+    for (final i in havuz) {
+      final ms = i.extra?['eklenme'];
+      if (ms is! int || ms <= enYeni) continue;
+      final t = DateTime.fromMillisecondsSinceEpoch(ms);
+      if (t.year == date.year && t.month == date.month && t.day == date.day) {
+        sec = i;
+        enYeni = ms;
+      }
+    }
+    return sec;
+  }
+
   /// Belirli tip icin gunluk icerik
   ContentItem? getForDay(ContentType type, int dayOfYear) {
     final pool = _pools[type];
@@ -576,7 +808,18 @@ class ContentService extends ChangeNotifier {
   }
 
   /// Belirli bir içerik havuzundan tarihe göre dolu kayıt seçer.
-  ContentItem? getDailyPoolItem(ContentType type, DateTime date) {
+  ContentItem? getDailyPoolItem(ContentType type, DateTime date) =>
+      GunlukPlanServisi.instance.yayindaki(type, date) ??
+      otomatikGunlukKayit(type, date);
+
+  /// Admin plani olmadan arsiv sirasinin o gune verdigi kayit.
+  bool planliMi(ContentType type, DateTime date) =>
+      GunlukPlanServisi.instance.yayindaki(type, date) != null;
+
+  /// Plan degisince kartlar yeniden cizilir.
+  void planDegisti() => notifyListeners();
+
+  ContentItem? otomatikGunlukKayit(ContentType type, DateTime date) {
     final pool = _pools[type];
     if (pool == null || pool.isEmpty) return null;
     final doluKayitlar = pool
@@ -586,9 +829,39 @@ class ContentService extends ChangeNotifier {
             (item.arapca?.trim().isNotEmpty ?? false))
         .toList();
     if (doluKayitlar.isEmpty) return null;
+    if (type == ContentType.vecize) {
+      final yeni = gunEklenenVecize(doluKayitlar, date);
+      if (yeni != null) return yeni;
+    }
+    // Ayet, hadis ve dua kartlari kisa kayitlardan secilir (kullanici dostu).
+    final kisa = doluKayitlar.where((i) => kartaSigar(type, i)).toList();
+    final liste = kisa.length >= 30 ? kisa : doluKayitlar;
     final gun = date.difference(DateTime(date.year, 1, 1)).inDays;
-    return doluKayitlar[gun % doluKayitlar.length];
+    return liste[gun % liste.length];
   }
+
+  /// Ana sayfa kartlarindaki metin siniri (karakter): meal/anlam, Arapca, okunus.
+  static const kartSiniri = <ContentType, int>{
+    ContentType.ayet: 180,
+    ContentType.hadis: 160,
+    ContentType.dua: 180,
+  };
+
+  /// [metinler]in her biri tur siniri icinde mi (sinirsiz turde hep true).
+  static bool kisaMi(ContentType type, Iterable<String?> metinler) {
+    final sinir = kartSiniri[type];
+    if (sinir == null) return true;
+    return metinler.every((m) => (m ?? '').trim().length <= sinir);
+  }
+
+  /// Kayit ana sayfa kartina sigar mi: ayette meal + Arapca, hadiste metin,
+  /// duada okunus + anlam + Arapca kisa olmali.
+  static bool kartaSigar(ContentType type, ContentItem i) => switch (type) {
+        ContentType.ayet => kisaMi(type, [i.altIcerik, i.arapca]),
+        ContentType.hadis => kisaMi(type, [i.icerik]),
+        ContentType.dua => kisaMi(type, [i.icerik, i.altIcerik, i.arapca]),
+        _ => true,
+      };
 
   List<ContentItem> getPool(ContentType type) =>
       List.unmodifiable(_pools[type] ?? []);
@@ -833,4 +1106,14 @@ class ContentService extends ChangeNotifier {
         baslik: type.label,
         icerik: 'Icerik yakinda eklenecek.',
       );
+}
+
+/// FNV-1a: platformdan ve calistirmadan bagimsiz, metinden turetilen kimlik.
+String _kararliHash(String s) {
+  var h = 0x811c9dc5;
+  for (final c in s.codeUnits) {
+    h ^= c;
+    h = (h * 0x01000193) & 0xFFFFFFFF;
+  }
+  return h.toRadixString(16);
 }

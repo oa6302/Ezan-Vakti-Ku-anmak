@@ -1,0 +1,184 @@
+{
+ "iman": {
+  "durum": "Günümüz insanı bilgiye hiç olmadığı kadar kolay ulaşıyor; ama ekranlardan akan şüpheler, alaycı yorumlar ve hız kültürü, imanı düşünülmüş bir kanaat olmaktan çıkarıp alışkanlığa çeviriyor. Pek çok genç inanıyor ama neden inandığını anlatamıyor; bu da küçük bir şüphede sarsılmasına yol açıyor.",
+  "cozumler": [
+   "İmanı taklitten tahkike taşımak için her gün kısa da olsa bir iman dersi okumak ve üzerine düşünmek.",
+   "Şüpheyi bastırmak yerine ehil bir kaynaktan cevabını aramak; soruyu iman düşmanı değil, öğrenme kapısı görmek.",
+   "Kâinata, kendi bedenine ve nimetlere bakarken 'Bunu kim yaptı?' sorusunu alışkanlık hâline getirmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İman nazarı", "Kâinatı bir Sanatkârın mektubu olarak okur; her şey anlamlı, her hâdise hikmetlidir."], "olumsuz": ["Küfür nazarı", "Varlığı başıboş tesadüflere bırakır; her şey anlamsız, gelecek karanlık görünür."]},
+   {"olumlu": ["İmanı yaşayan", "Musibette teselli, nimette şükür bulur; kalbi bir dayanak noktasına yaslanır."], "olumsuz": ["İmanı ihmal eden", "Küçük bir sarsıntıda dayanaksız kalır; korku ve endişe ruhunu yorar."]},
+   {"olumlu": ["Tahkikî iman", "Delille beslenir; şüphe rüzgârında kök salmış ağaç gibi sağlam kalır."], "olumsuz": ["Taklidî iman", "Duyduğuyla yetinir; ilk itirazda yaprak gibi savrulabilir."]}
+  ]
+ },
+ "tevhid": {
+  "durum": "Modern hayat insanı sebeplere bağlıyor: rızkı yalnız işverende, şifayı yalnız ilaçta, güvenliği yalnız birikimde görüyoruz. Sebeplerin arkasındaki tek Elin unutulması, insanı binlerce kapıya muhtaç ve hepsinden korkar hâle getiriyor.",
+  "cozumler": [
+   "Bir nimete ulaşınca vesileye teşekkür edip asıl şükrü Allah'a yöneltmek.",
+   "Sebeplere riayet etmeyi ihmal etmeden, sonucu yalnız Allah'tan beklemeyi bilinçli bir alışkanlık yapmak.",
+   "Gün içinde 'Lâ ilâhe illallah' zikrini manasını düşünerek tekrarlamak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Tevhid ehli", "Bir kapıya yönelir; her şeyi O'ndan bilir, kimseye boyun eğmez."], "olumsuz": ["Şirke kayan", "Binlerce kapıya muhtaç olur; her sebepten ayrı ayrı korkar."]},
+   {"olumlu": ["Sebebi perde bilen", "Çalışır, tedbir alır; sonucu Allah'a bırakıp huzurla bekler."], "olumsuz": ["Sebebi yaratıcı sanan", "Sebep elden gidince ümidini kaybeder, yıkılır."]},
+   {"olumlu": ["Birliği gören göz", "Kâinattaki düzende tek bir imza okur; kalbi dağılmaz."], "olumsuz": ["Kesrette boğulan göz", "Parçalara takılır; bütünü ve Sahibini göremez."]}
+  ]
+ },
+ "ibadet": {
+  "durum": "Yoğun iş temposu, ekran bağımlılığı ve 'vaktim yok' bahanesi, ibadeti hayatın kenarına itiyor. İbadet ya hiç yapılmıyor ya da ruhsuz bir alışkanlığa dönüşüyor; oysa insan, ibadetin verdiği huzura her zamankinden çok muhtaç.",
+  "cozumler": [
+   "Günün planını ibadet vakitlerine göre kurmak; namazı işlerin arasına değil, işleri namazın arasına yerleştirmek.",
+   "İbadeti bir yük değil, ruhun gıdası ve Rabbe yapılan bir ziyaret olarak görmek.",
+   "Az da olsa devamlı yapılan bir nafile ibadet (bir sayfa Kur'an, birkaç tesbih) edinmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İbadet eden", "Günü beş vakit Rabbiyle buluşmalarla bölünür; ruhu nefes alır."], "olumsuz": ["İbadeti terk eden", "Gün dünya işleriyle dolar; ruh susuz kalır, huzursuzluk artar."]},
+   {"olumlu": ["Şuurla yapılan ibadet", "Kulluk şerefini hissettirir, kalbi yumuşatır."], "olumsuz": ["Alışkanlıkla yapılan ibadet", "Şekilde kalır; kalbe ulaşmadan biter."]},
+   {"olumlu": ["Emre uyan kul", "İbadeti hikmeti için değil, Allah emrettiği için yapar."], "olumsuz": ["Faydaya bağlayan", "Dünyevî bir fayda görmeyince ibadeti bırakmaya kalkar."]}
+  ]
+ },
+ "namaz": {
+  "durum": "Bildirimler, mesajlar ve bitmeyen işler arasında namaz çoğu zaman erteleniyor ya da aceleyle kılınıyor. Bir kısmı namazı hiç tanımadan büyüyor; huşu ise telefonun titreşimiyle kolayca dağılıyor.",
+  "cozumler": [
+   "Ezan vaktinde telefonu bir kenara bırakıp 'önce namaz' kuralını hayatın sabiti yapmak.",
+   "Namazda okunan sûre ve duaların manasını öğrenerek namazı anlamaya çalışmak.",
+   "Ailece ya da cemaatle kılmayı teşvik ederek namazı yalnız bir görev değil, ortak bir huzur anı yapmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Namaz kılan", "Günün yorgunluğunda beş kez Rabbine sığınır, yükünü hafifletir."], "olumsuz": ["Namazı terk eden", "Yükünü tek başına taşır; ruhu dinlenme fırsatını kaybeder."]},
+   {"olumlu": ["Huşu ile kılan", "Kalbi namazla huzur bulur; namaz onu kötülükten alıkoyar."], "olumsuz": ["Gaflet içinde kılan", "Bedeni namazdadır, aklı başka yerde; namazın meyvesini toplayamaz."]},
+   {"olumlu": ["Vaktinde kılan", "Günü düzene girer; işlerinde bereket görür."], "olumsuz": ["Erteleyen", "Namazı son dakikaya sıkıştırır; çoğu zaman kaçırır, pişmanlık duyar."]}
+  ]
+ },
+ "dua": {
+  "durum": "Her şeyi kendi gücüyle çözebileceğine inanan modern insan, duayı ancak çaresiz kalınca hatırlıyor. Dua bir 'son çare' sanılıyor; oysa o, kulluğun özü ve insanın aczini itiraf ettiği en güzel andır.",
+  "cozumler": [
+   "Duayı yalnız sıkıntıda değil, her işin başında ve sonunda bir alışkanlık hâline getirmek.",
+   "Dua ettikten sonra sonucu Allah'ın hikmetine bırakıp acele etmemek.",
+   "Kur'an ve sünnetteki duaları manasıyla ezberleyip kendi diliyle de içten dua etmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Dua eden", "Aczini bilir, Rabbine yönelir; kalbi ümitle dolar."], "olumsuz": ["Duadan müstağni olan", "Kendi gücüne güvenir; gücü bitince çaresizliğe düşer."]},
+   {"olumlu": ["İhlasla dua eden", "Duayı ibadet bilir; cevabı en hayırlı şekilde gelir diye bekler."], "olumsuz": ["Şartlı dua eden", "İstediği hemen olmayınca küser, duayı bırakır."]},
+   {"olumlu": ["Başkası için dua eden", "Gıyabında kardeşine dua eder; hem onu hem kendini kazandırır."], "olumsuz": ["Yalnız kendini düşünen", "Duasını bile bencilliğe hapseder."]}
+  ]
+ },
+ "zikir": {
+  "durum": "Zihinler sürekli bir bildirim ve haber akışıyla meşgul; kalp bir an bile sessiz kalmıyor. Bu gürültü içinde Allah'ı anmak unutuluyor ve insan, kalbinin asıl huzur kaynağından uzaklaşıyor.",
+  "cozumler": [
+   "Namazdan sonraki tesbihatı terk etmemek ve gün içinde kısa zikir anları belirlemek.",
+   "Yolda, beklerken, iş arasında dilinde bir zikir bulundurmak.",
+   "Kâinattaki varlıkları da Allah'ı tesbih eden birer zâkir olarak görmeye çalışmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Allah'ı anan kalp", "Mutmain olur; dünyanın gürültüsü onu dağıtamaz."], "olumsuz": ["Gafil kalp", "Her sese savrulur; huzuru dışarıda arar, bulamaz."]},
+   {"olumlu": ["Manasıyla zikreden", "Her kelimede Rabbini hatırlar, kalbi canlanır."], "olumsuz": ["Dilde kalan zikir", "Kelimeler akar ama kalbe değmeden geçer."]},
+   {"olumlu": ["Zikri hayata yayan", "İşini de zikir şuuruyla yapar; ömrü ibadete döner."], "olumsuz": ["Zikri bir ana hapseden", "Tesbihten kalkınca gaflete döner."]}
+  ]
+ },
+ "istigfar": {
+  "durum": "Hata yapmayı kabullenmek modern insana zor geliyor; kusur ya inkâr ediliyor ya da bahanelerle örtülüyor. Bir kısmı ise günahın ağırlığı altında ümitsizliğe düşüyor. İki yol da insanı tevbenin açık kapısından uzaklaştırıyor.",
+  "cozumler": [
+   "Her gün yatmadan önce kısa bir muhasebe yapıp hatalar için istiğfar etmek.",
+   "Günahı küçük görmemek ama Allah'ın rahmetinden de asla ümit kesmemek.",
+   "Kul hakkı varsa helalleşmeyi tevbenin bir parçası saymak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Tevbe eden", "Hatasını kabul eder, döner; kalbi temizlenir, yeniden başlar."], "olumsuz": ["Israr eden", "Hatayı savunur; kalbindeki leke büyür, katılaşır."]},
+   {"olumlu": ["Ümitle istiğfar eden", "Rahmetin genişliğine güvenir, ayağa kalkar."], "olumsuz": ["Ümitsizliğe düşen", "Affedilmeyeceğini sanır; günaha daha çok dalar."]},
+   {"olumlu": ["Muhasebe yapan", "Kusurunu erkenden görür, büyümeden düzeltir."], "olumsuz": ["Kendini temize çıkaran", "Kusurunu hiç görmez; aynı hatayı tekrarlar."]}
+  ]
+ },
+ "sukur": {
+  "durum": "Sosyal medya, başkalarının en parlak anlarını önümüze sererek elimizdekini küçük gösteriyor. Sahip olduklarımızı sayacağımıza olmayanları sayıyoruz; şükür yerini şikâyete, kanaat yerini kıyaslamaya bırakıyor.",
+  "cozumler": [
+   "Her akşam o gün verilen en az üç nimeti düşünüp hamd etmek.",
+   "Kendinden yukarıdakine değil, aşağıdakine bakarak nimetin kıymetini görmek.",
+   "Nimeti yerinde ve israfsız kullanmayı fiilî şükür bilmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Şükreden", "Az ile mutlu olur; nimet artar, kalbi genişler."], "olumsuz": ["Nankör", "Çok ile de doymaz; elindekinin tadını alamaz."]},
+   {"olumlu": ["Nimeti Verenden bilen", "Her lokmada bir ikram görür, minnet duyar."], "olumsuz": ["Nimeti kendinden bilen", "Kibirlenir; nimet elinden gidince isyan eder."]},
+   {"olumlu": ["Fiilî şükür", "Nimeti yerinde kullanır, paylaşır."], "olumsuz": ["İsraf ve cimrilik", "Nimeti ya saçar ya da kimseye vermez."]}
+  ]
+ },
+ "ihlas": {
+  "durum": "Beğeni, takipçi ve görünürlük kültürü, iyiliği bile bir gösteriye dönüştürebiliyor. Yapılan hayrın fotoğrafı hayrın kendisinden daha önemli hâle gelebiliyor; bu da amellerin ruhu olan ihlası zedeliyor.",
+  "cozumler": [
+   "Her işe başlarken 'Bunu kimin için yapıyorum?' diye niyeti yenilemek.",
+   "Bazı iyilikleri kimseye söylemeden, sadece Allah bilsin diye yapmak.",
+   "Övülünce şımarmamak, eleştirilince küsmemek; hizmeti sahiplenmemek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İhlaslı amel", "Az da olsa bereketlidir; Allah katında büyür."], "olumsuz": ["Riyalı amel", "Çok da olsa içi boştur; övgüyle tükenir."]},
+   {"olumlu": ["Rıza-yı İlâhî arayan", "Görülmese de çalışır; sonuçtan değil vazifeden sorumludur."], "olumsuz": ["Takdir bekleyen", "Fark edilmeyince hevesini kaybeder."]},
+   {"olumlu": ["Kardeşini öne geçiren", "Hayırda kimin önde olduğuna bakmaz, sevinir."], "olumsuz": ["Rekabete düşen", "Hizmeti bile kıskançlık meydanına çevirir."]}
+  ]
+ },
+ "takva": {
+  "durum": "Helal ile haram arasındaki çizgi, 'herkes yapıyor' ve 'bir şey olmaz' sözleriyle bulanıklaşıyor. Gelirin, eğlencenin ve sözün kaynağı sorgulanmadan tüketiliyor; takva eski zamanlara ait bir kavram sanılıyor.",
+  "cozumler": [
+   "Kazancın, yediğin lokmanın ve tükettiğin içeriğin helal olmasına dikkat etmek.",
+   "Şüpheli şeylerden uzak durmayı nefse bir koruma kalkanı olarak görmek.",
+   "Günahları terk etmeyi, nafile amellerden önce gelen asıl takva saymak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Takva sahibi", "Allah'ın görüyor olduğunu hatırlar; yalnızken de ölçüsünü korur."], "olumsuz": ["Takvasız", "Görülmeyince sınırları çiğner; vicdanı sustukça susar."]},
+   {"olumlu": ["Haramdan kaçınan", "Az amelle büyük kazanç sağlar; kalbi berrak kalır."], "olumsuz": ["Haramı hafife alan", "Çok amele rağmen kalbi kararır."]},
+   {"olumlu": ["Şüpheliden sakınan", "Dinini ve şerefini korur."], "olumsuz": ["Sınırda dolaşan", "Bir gün harama düşmekten kurtulamaz."]}
+  ]
+ },
+ "kader": {
+  "durum": "Kader ya hiç düşünülmüyor ya da yanlış anlaşılıyor: Kimi her şeyi kendi elinde sanıp başarısızlıkta yıkılıyor, kimi 'kaderimde varmış' diyerek tembelliğe ve sorumsuzluğa sığınıyor.",
+  "cozumler": [
+   "Çalışmayı insanın vazifesi, sonucu Allah'ın takdiri bilmek.",
+   "Geçmiş musibetlerde kadere bakıp teslim olmak; geleceğe ve günahlara karşı ise iradeyi kullanmak.",
+   "Başarıda kibre, başarısızlıkta ümitsizliğe düşmemek için kaderin hikmetini düşünmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Kadere iman eden", "Musibette sabreder, nimette gurura kapılmaz; içi rahattır."], "olumsuz": ["Kaderi inkâr eden", "Her şeyi kendine yükler; ya kibirlenir ya da çöker."]},
+   {"olumlu": ["Tedbir alıp tevekkül eden", "Elinden geleni yapar, sonra Allah'a güvenir."], "olumsuz": ["Kaderi bahane eden", "Çalışmayı bırakır; sorumluluğu kadere yıkar."]},
+   {"olumlu": ["Geçmişe kader nazarıyla bakan", "Olanla barışır, ders çıkarır."], "olumsuz": ["Geçmişle kavga eden", "'Keşke'lerle ömrünü tüketir."]}
+  ]
+ },
+ "ahiret": {
+  "durum": "Dünya hayatı o kadar yoğun ve renkli sunuluyor ki ahiret düşüncesi gündemden düşüyor. Hesap verme şuurunun zayıflaması hem bireysel ahlakı hem de toplumdaki adalet duygusunu aşındırıyor.",
+  "cozumler": [
+   "Her günü, ahirete gönderilen bir sayfa olarak görüp amelleri buna göre seçmek.",
+   "Kabir ve ahiret üzerine düşündüren ayetleri ve dersleri düzenli okumak.",
+   "Fani lezzetleri, bâki olanlara engel olmayacak ölçüde kullanmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Ahirete inanan", "Ölümü bir kapı bilir; dünyayı bir tarla gibi değerlendirir."], "olumsuz": ["Ahireti unutan", "Ölümü yokluk sanır; dünya ona dar ve korkutucu gelir."]},
+   {"olumlu": ["Hesap şuuru olan", "Gizlide de doğru davranır; kul hakkından sakınır."], "olumsuz": ["Hesabı umursamayan", "Görülmediği yerde ölçüsünü kaybeder."]},
+   {"olumlu": ["Ebediyete hazırlanan", "Kalıcı olana yatırım yapar."], "olumsuz": ["Ânı yaşayan", "Geçici zevklere ömrünü harcar, eli boş kalır."]}
+  ]
+ },
+ "olum": {
+  "durum": "Ölüm konuşulmaması gereken bir konu gibi saklanıyor; hastaneler ve şehir hayatı onu gözden uzak tutuyor. Hazırlıksız yakalanan insan ise ya büyük bir korkuya ya da derin bir anlamsızlığa düşüyor.",
+  "cozumler": [
+   "Ölümü sık hatırlamayı, hayatı anlamlı yaşamanın bir yolu olarak görmek.",
+   "Kul hakkı, borç ve kırgınlıkları ertelemeden çözmek.",
+   "Kabir ziyareti ve vefat edenler için dua ile ölümü tanıdık bir gerçek hâline getirmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İman nazarıyla ölüm", "Bir terhis, bir vuslat ve daha güzel bir âleme geçiştir."], "olumsuz": ["İmansız nazarla ölüm", "Ebedî bir yokluk ve ayrılık olarak dehşet verir."]},
+   {"olumlu": ["Ölüme hazırlanan", "Her gün helalleşir, tevbe eder; içi rahattır."], "olumsuz": ["Ölümü unutan", "Hazırlıksız yakalanır; telafisi olmayan pişmanlık duyar."]},
+   {"olumlu": ["Ölümü hatırlayan", "Dünyaya hırsla sarılmaz, kanaatkâr olur."], "olumsuz": ["Ebedî kalacak gibi yaşayan", "Hırsla biriktirir, geride bırakır."]}
+  ]
+ },
+ "dunya": {
+  "durum": "Tüketim kültürü mutluluğu sahip olmaya bağlıyor; reklamlar her gün yeni bir eksiklik duygusu üretiyor. Dünya bir misafirhane değil, ebedî bir mesken gibi yaşanıyor; kalp, kaybetme korkusuyla huzursuzlanıyor.",
+  "cozumler": [
+   "Dünyayı ahiretin tarlası olarak görüp elindekini hayır için kullanmak.",
+   "Dünyayı elde tutmak ama kalbe sokmamak; ona hizmet ettirip ona kul olmamak.",
+   "Alışveriş ve harcamalarda 'ihtiyacım mı, isteğim mi?' sorusunu sormak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Dünyayı misafirhane bilen", "Hafif yaşar; ayrılıktan korkmaz."], "olumsuz": ["Dünyayı ebedî yurt sanan", "Ağır yükler biriktirir; her kayıpta sarsılır."]},
+   {"olumlu": ["Dünyanın ahirete bakan yüzü", "Esmanın aynası ve ahiretin tarlasıdır; sevilir ve değerlendirilir."], "olumsuz": ["Dünyanın nefse bakan yüzü", "Gaflet ve heveslerin meydanıdır; insanı aldatır."]},
+   {"olumlu": ["Kanaatkâr", "Az ile zengin olur, şükreder."], "olumsuz": ["Hırslı", "Çok ile de fakirdir, doymaz."]}
+  ]
+ }
+}
