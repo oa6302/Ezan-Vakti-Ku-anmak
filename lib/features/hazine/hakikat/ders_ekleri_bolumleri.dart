@@ -32,7 +32,8 @@ class AyetHadisBolumu extends StatelessWidget {
     Widget alinti(String ikon, KaynakliMetin m, Key key) => Padding(
           key: key,
           padding: const EdgeInsets.only(top: 6),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('$ikon “${m.metin}”',
                 style: const TextStyle(
                     fontSize: 15.5, height: 1.6, fontStyle: FontStyle.italic)),
@@ -95,14 +96,14 @@ class MuvazeneBolumu extends StatelessWidget {
             borderRadius: BorderRadius.circular(12),
             border: Border(left: BorderSide(color: renk, width: 3)),
           ),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
               Icon(ikon, size: 16, color: renk),
               const SizedBox(width: 6),
               Expanded(
                 child: Text(baslik,
-                    style: TextStyle(
-                        fontWeight: FontWeight.w800, color: renk)),
+                    style: TextStyle(fontWeight: FontWeight.w800, color: renk)),
               ),
             ]),
             const SizedBox(height: 4),
@@ -146,7 +147,8 @@ class HayattanOrnekBolumu extends StatelessWidget {
       renk: hazineKirmizi,
       cocuk: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text(ornek.baslik,
-            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5)),
+            style:
+                const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5)),
         const SizedBox(height: 6),
         Text(ornek.ozet, style: const TextStyle(height: 1.55)),
         Align(

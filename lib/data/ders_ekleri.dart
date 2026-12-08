@@ -14,8 +14,8 @@ class KaynakliMetin {
   final String kaynak;
   const KaynakliMetin(this.metin, this.kaynak);
 
-  factory KaynakliMetin.fromJson(Map<String, dynamic> j) => KaynakliMetin(
-      j['metin'] as String? ?? '', j['kaynak'] as String? ?? '');
+  factory KaynakliMetin.fromJson(Map<String, dynamic> j) =>
+      KaynakliMetin(j['metin'] as String? ?? '', j['kaynak'] as String? ?? '');
 }
 
 class OrnekKissa {
@@ -80,9 +80,7 @@ class KonuEki {
   final List<String> cozumler;
   final List<Muvazene> muvazeneler;
   const KonuEki(
-      {required this.durum,
-      required this.cozumler,
-      required this.muvazeneler});
+      {required this.durum, required this.cozumler, required this.muvazeneler});
 
   factory KonuEki.fromJson(Map<String, dynamic> j) => KonuEki(
         durum: j['durum'] as String? ?? '',
@@ -100,9 +98,8 @@ final Map<String, KonuEki> konuEkleri = {};
 /// Yerel varliklardan okur; tekrar cagrilinca yeniden okumaz.
 Future<void> dersEkleriniYukle({bool zorla = false}) async {
   if (dersEkleri.isNotEmpty && !zorla) return;
-  Future<Map<String, dynamic>> oku(String p) async =>
-      Map<String, dynamic>.from(
-          jsonDecode(await rootBundle.loadString(p)) as Map);
+  Future<Map<String, dynamic>> oku(String p) async => Map<String, dynamic>.from(
+      jsonDecode(await rootBundle.loadString(p)) as Map);
   final d = await oku(dersEkleriVarligi);
   final k = await oku(konuEkleriVarligi);
   dersEkleri
