@@ -14,3 +14,6 @@
 
 ## Ders ekleri
 `node tooling/icerik/ders_ekleri.js` → `assets/content/ders_ekleri.json` (ders başına âyet, hadis, örnek kıssa) ve `assets/content/hakikat_konu_ekleri.json` (`konu_ekleri/parti_*.json` birleşimi; 55 konu zorunlu).
+
+## Vecize senkronu
+`node tooling/icerik/vecize_senkron.js`: risaletennur sitesinden yayımlanmış vecizeleri çeker → `vecize_site_aktar.js` → `makale5/makale5_derle.js` → `vecize_bolum_ekle.js` → `konu_ata.js` (yalnız vecize konuları; ders dosyaları korunur). GitHub Actions her gün çalıştırır.

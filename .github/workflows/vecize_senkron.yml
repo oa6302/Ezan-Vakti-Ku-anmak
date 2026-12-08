@@ -1,0 +1,44 @@
+# Gunun Vecizesi: risaletennur sitesindeki yayimlanmis vecizeleri her gun ceker,
+# degisiklik varsa varliklari (gunluk_vecizeler, vecize_makaleleri) gunceller,
+# commit'ler ve web yayinini tetikler. Uygulama ayrica acilista siteden canli ceker.
+# Zamanlanmis calisma yalniz varsayilan dalda (main) olur; elle de baslatilabilir.
+name: Vecize senkronu
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # her gun 06:00 (TSI)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vecize-senkron
+  cancel-in-progress: false
+
+jobs:
+  senkron:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Siteden cek ve varliklari uret
+        run: node tooling/icerik/vecize_senkron.js
+      - name: Degisiklik varsa commit ve yayin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- assets/content; then
+            echo "Yeni vecize yok."
+            exit 0
+          fi
+          git config user.name "vecize-senkron[bot]"
+          git config user.email "vecize-senkron@users.noreply.github.com"
+          git add assets/content
+          git commit -m "icerik(vecize): risaletennur sitesinden senkron"
+          git push
+          # GITHUB_TOKEN ile push diger is akislarini tetiklemez; web yayinini elle baslat.
+          gh workflow run web_vercel.yml --ref "${GITHUB_REF_NAME}"

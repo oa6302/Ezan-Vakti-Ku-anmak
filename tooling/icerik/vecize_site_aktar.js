@@ -28,12 +28,18 @@ function eserBolum(kaynak) {
   return { eser: '', bolum: '' };
 }
 
-const KAT = [['İMAN', 'İman'], ['İNSAN', 'İnsan'], ['KÂİNAT', 'Kâinat'], ['TARİH', 'Tarih'], ['BİLİM & AKIL', 'Bilim ve Akıl']];
+// Sitedeki kategoriler (ilk eslesen); eski adlar geriye uyum icin.
+const KAT = [
+  ['İMAN ESASLARI', 'İman Esasları'], ['ALLAH’I TANIMAK', 'Allah’ı Tanımak'],
+  ['İBADET VE KULLUK', 'İbadet ve Kulluk'], ['AHLAK VE NEFİS', 'Ahlak ve Nefis'],
+  ['HAYAT VE TOPLUM', 'Hayat ve Toplum'], ['İLİM VE HİZMET', 'İlim ve Hizmet'],
+  ['İMAN', 'İman'], ['İNSAN', 'İnsan'], ['KÂİNAT', 'Kâinat'], ['TARİH', 'Tarih'], ['BİLİM & AKIL', 'Bilim ve Akıl'],
+];
 const kategori = (a) => (KAT.find(([k]) => (a.categories || []).includes(k)) || [, 'Vecize'])[1];
 
 const tum = JSON.parse(fs.readFileSync(girdi, 'utf8'))
   .filter((a) => a.status === 'published' && (a.prompt || '').trim())
-  .sort((x, y) => String(x.createdAt).localeCompare(String(y.createdAt)));
+  .sort((x, y) => Number(x.createdAt || 0) - Number(y.createdAt || 0));
 
 const gor = new Set();
 const liste = [];
@@ -55,6 +61,8 @@ for (const a of tum) {
     kaynak: eser ? `Bedîüzzaman Said Nursî, ${eser}` : 'Bedîüzzaman Said Nursî',
     metinKaynagi: 'risaletennur (kullanıcının sitesi) · Vecize Kartları',
     siteId: a.id,
+    // Sitede eklenme ani (ms); uygulama o gun bunu gunun vecizesi yapar.
+    ...(typeof a.createdAt === 'number' ? { eklenme: a.createdAt } : {}),
   });
 }
 fs.writeFileSync(cikti, JSON.stringify(liste, null, 1) + '\n');

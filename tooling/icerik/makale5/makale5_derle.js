@@ -63,8 +63,13 @@ let adet = 0;
 const dosyalar = fs.readdirSync(__dirname).filter((d) => /^parti_\d+\.json$/.test(d)).sort();
 for (const d of dosyalar) {
   for (const m of JSON.parse(fs.readFileSync(path.join(__dirname, d), 'utf8'))) {
-    const anahtar = anahtarlar[m.i];
-    if (!anahtar || !anahtar.startsWith(m.p)) throw new Error(`${d}: ${m.i} eslesmiyor`);
+    // Sira kayarsa (sitede yeni/silinen vecize) vecize basindan bulunur.
+    let anahtar = anahtarlar[m.i];
+    if (!anahtar || !anahtar.startsWith(m.p)) anahtar = anahtarlar.find((a) => a.startsWith(m.p));
+    if (!anahtar) {
+      console.warn(`${d}: ${m.i} vecizesi artik yok, atlandi`);
+      continue;
+    }
     if (m.k.length !== 5) throw new Error(`${d}: ${m.i} 5 kart degil`);
     const ikon = makaleler[anahtar].ikon || 'kitap';
     makaleler[anahtar] = { ikon, kartlar: m.k.map((k, j) => kart(ikon, k, `${d} ${m.i}/${j + 1}`)) };

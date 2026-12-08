@@ -2,6 +2,7 @@ import 'dart:async';
 import 'package:flutter/foundation.dart'
     show kIsWeb, defaultTargetPlatform, TargetPlatform;
 import 'package:flutter/material.dart';
+import 'package:nur_pusulasi/app/vecize_site_servisi.dart';
 import 'package:nur_pusulasi/features/qibla/qibla_page.dart';
 import 'features/growth/growth_page.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -55,6 +56,8 @@ void main() async {
   // Icerik servisini yukle (kissa, dua, vecize havuzlari)
   await _guvenli('icerik', ContentService.instance.load);
   await _guvenli('gunluk plan', GunlukPlanServisi.instance.yukle);
+  // Sitede yeni eklenen vecizeler (arka planda; acilisi bekletmez)
+  unawaited(VecizeSiteServisi.instance.senkronla());
   await _guvenli('kissalar', kissalariYukle);
   await _guvenli('icerik hazinesi', icerikHazinesiniYukle);
   await _guvenli('hakikat', () async {

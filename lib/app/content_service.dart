@@ -630,28 +630,7 @@ class ContentService extends ChangeNotifier {
       final vecizeler = await oku('assets/content/gunluk_vecizeler.json');
       if (vecizeler.isNotEmpty) {
         _pools[ContentType.vecize] = vecizeler
-            .map((v) => ContentItem(
-                  id: 'vecize_${_kararliHash(v['latin'] as String)}',
-                  type: ContentType.vecize,
-                  baslik: v['kategori'] as String,
-                  icerik: v['latin'] as String,
-                  altIcerik: v['osmanlica'] as String,
-                  // Eser adi bilinmiyorsa yalniz imza
-                  kaynak: (v['eser'] as String? ?? '').isEmpty
-                      ? 'BEDÎÜZZAMAN SAİD NURSÎ'
-                      : 'BEDÎÜZZAMAN SAİD NURSÎ · ${(v['eser'] as String).toUpperCase()}',
-                  kategori: v['kategori'] as String,
-                  dogrulandi: true,
-                  kaynakTuru: KaynakTuru.risale,
-                  durum: ContentStatus.yayinlandi,
-                  extra: {
-                    'eser': v['eser'],
-                    'bolum': v['bolum'],
-                    'konuBaslik': v['baslik'],
-                    // Hakikat konulari (HakikatKonusu.name)
-                    'konular': v['hakikatKonulari'] ?? const [],
-                  },
-                ))
+            .map((v) => vecizeKaydi(Map<String, dynamic>.from(v as Map)))
             .toList();
       }
     } catch (e) {
@@ -742,6 +721,75 @@ class ContentService extends ChangeNotifier {
     }
   }
 
+  /// gunluk_vecizeler.json bicimindeki kayittan vecize (site senkronu da kullanir).
+  static ContentItem vecizeKaydi(Map<String, dynamic> v) {
+    final eser = v['eser'] as String? ?? '';
+    final kategori = v['kategori'] as String? ?? 'Vecize';
+    return ContentItem(
+      id: 'vecize_${_kararliHash(v['latin'] as String)}',
+      type: ContentType.vecize,
+      baslik: kategori,
+      icerik: v['latin'] as String,
+      altIcerik: v['osmanlica'] as String? ?? '',
+      // Eser adi bilinmiyorsa yalniz imza
+      kaynak: eser.isEmpty
+          ? 'BEDÎÜZZAMAN SAİD NURSÎ'
+          : 'BEDÎÜZZAMAN SAİD NURSÎ · ${eser.toUpperCase()}',
+      kategori: kategori,
+      dogrulandi: true,
+      kaynakTuru: KaynakTuru.risale,
+      durum: ContentStatus.yayinlandi,
+      extra: {
+        'eser': eser,
+        'bolum': v['bolum'] ?? '',
+        'konuBaslik': v['baslik'] ?? '',
+        // Hakikat konulari (HakikatKonusu.name)
+        'konular': v['hakikatKonulari'] ?? const [],
+        // Sitede eklenme ani (ms); o gun gunun vecizesi olur.
+        if (v['eklenme'] is num) 'eklenme': (v['eklenme'] as num).toInt(),
+        // Canli site senkronuyla gelen (varlikta henuz yok)
+        if (v['site'] == true) 'site': true,
+      },
+    );
+  }
+
+  /// Siteden gelen vecizeleri havuza ekler (ayni Latin metin varsa atlar).
+  /// Donus: eklenen sayi.
+  int siteVecizeleriniEkle(Iterable<Map<String, dynamic>> kayitlar) {
+    final havuz = List<ContentItem>.from(_pools[ContentType.vecize] ?? []);
+    final idler = havuz.map((e) => e.id).toSet();
+    var eklenen = 0;
+    for (final v in kayitlar) {
+      final k = vecizeKaydi({...v, 'site': true});
+      if (idler.add(k.id)) {
+        havuz.add(k);
+        eklenen++;
+      }
+    }
+    if (eklenen > 0) {
+      _pools[ContentType.vecize] = havuz;
+      notifyListeners();
+    }
+    return eklenen;
+  }
+
+  /// Sitede [date] gunu eklenen en yeni vecize (yoksa null).
+  static ContentItem? gunEklenenVecize(
+      Iterable<ContentItem> havuz, DateTime date) {
+    ContentItem? sec;
+    var enYeni = 0;
+    for (final i in havuz) {
+      final ms = i.extra?['eklenme'];
+      if (ms is! int || ms <= enYeni) continue;
+      final t = DateTime.fromMillisecondsSinceEpoch(ms);
+      if (t.year == date.year && t.month == date.month && t.day == date.day) {
+        sec = i;
+        enYeni = ms;
+      }
+    }
+    return sec;
+  }
+
   /// Belirli tip icin gunluk icerik
   ContentItem? getForDay(ContentType type, int dayOfYear) {
     final pool = _pools[type];
@@ -781,6 +829,10 @@ class ContentService extends ChangeNotifier {
             (item.arapca?.trim().isNotEmpty ?? false))
         .toList();
     if (doluKayitlar.isEmpty) return null;
+    if (type == ContentType.vecize) {
+      final yeni = gunEklenenVecize(doluKayitlar, date);
+      if (yeni != null) return yeni;
+    }
     // Ayet, hadis ve dua kartlari kisa kayitlardan secilir (kullanici dostu).
     final kisa = doluKayitlar.where((i) => kartaSigar(type, i)).toList();
     final liste = kisa.length >= 30 ? kisa : doluKayitlar;
