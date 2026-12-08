@@ -1,0 +1,184 @@
+{
+ "haset": {
+  "durum": "Başkalarının hayatından seçilmiş parlak kareler, sosyal medyada sürekli önümüze geliyor. Kıyaslama kültürü, başkasının nimetinden rahatsız olmayı ve kendi nimetini küçümsemeyi kolaylaştırıyor.",
+  "cozumler": [
+   "Kıskandığın kişiye gizlice dua ederek kalbindeki hasedi tedavi etmek.",
+   "Nimetlerin taksimini Allah'ın hikmetine bırakıp kendi nimetlerini saymak.",
+   "Sosyal medyada seni kıyaslamaya iten içerikleri sınırlamak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Gıpta", "Kardeşindeki iyiliği kendisi için de ister; onun nimetinin gitmesini istemez."], "olumsuz": ["Haset", "Başkasının nimetinin yok olmasını ister; önce kendi kalbini yakar."]},
+   {"olumlu": ["Kardeşinin sevincine sevinen", "Kalbi geniş, hayatı huzurludur."], "olumsuz": ["Başkasının başarısıyla üzülen", "Hiç bitmeyen bir azap içinde yaşar."]},
+   {"olumlu": ["Ahiret malında yarışan", "Hayırda yarışır; haset yerine şevk duyar."], "olumsuz": ["Dünya malında yarışan", "Paylaşılamayan şeyler için kin besler."]}
+  ]
+ },
+ "hastalik": {
+  "durum": "Kronik hastalıklar, uzun tedaviler ve sağlık kaygısı pek çok insanın gündeminde. Hastalık genellikle sadece bir felaket olarak görülüyor; içindeki manevî kazanç ve hikmet gözden kaçıyor.",
+  "cozumler": [
+   "Tedaviye başvurmayı sünnet bilip şifayı Allah'tan beklemek.",
+   "Hastalığı günahlara kefaret ve sabır imtihanı olarak görmek.",
+   "Hasta ziyaretini ihmal etmemek; hastanın moralini ve duasını önemsemek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Sabırla karşılayan", "Hastalığı kefaret ve derece vesilesi yapar."], "olumsuz": ["İsyan eden", "Acıya bir de manevî yük ekler; şikâyetle yorulur."]},
+   {"olumlu": ["Tedbir alıp tevekkül eden", "Doktora gider, ilacını alır, şifayı Allah'tan bilir."], "olumsuz": ["Tedaviyi ihmal eden", "Tevekkülü tembellikle karıştırır."]},
+   {"olumlu": ["Sağlığın kıymetini bilen", "Sıhhatini ibadet ve hizmette kullanır."], "olumsuz": ["Sağlığı israf eden", "Kaybedince kıymetini anlar."]}
+  ]
+ },
+ "mubarekGunler": {
+  "durum": "Mübarek gün ve geceler çoğu zaman sadece bir mesaj ya da paylaşım konusu oluyor. Bu kıymetli vakitler, yoğun hayatın içinde sıradan bir gün gibi geçip gidiyor.",
+  "cozumler": [
+   "Mübarek gecelerde kısa da olsa ayrı bir ibadet, dua ve tevbe planı yapmak.",
+   "Bu vakitlerde akrabayı ziyaret etmek, küsleri barıştırmak, ikramda bulunmak.",
+   "Kandilleri ve bayramları çocuklara anlamlarıyla anlatıp sevdirmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Kıymetli vakti değerlendiren", "Bir gecede yılların kazancını elde edebilir."], "olumsuz": ["Gaflette geçiren", "Fırsatı fark etmeden kaçırır."]},
+   {"olumlu": ["Manayı yaşayan", "İbadet, dua ve barışma ile günü ihya eder."], "olumsuz": ["Şekilde kalan", "Sadece tebrik mesajı gönderir, gün biter."]},
+   {"olumlu": ["Bayramı paylaşan", "Sevinci yetim ve yalnızlarla bölüşür."], "olumsuz": ["Bayramı tatile indirgeyen", "Bayramın kardeşlik ruhunu kaybeder."]}
+  ]
+ },
+ "peygamber": {
+  "durum": "Gençler kendine örnek alacak model ararken çoğu zaman ünlülere ve sanal fenomenlere yöneliyor. Peygamber Efendimizin (sav) hayatı tanınmayınca, en güzel örnek gözden uzak kalıyor.",
+  "cozumler": [
+   "Her gün siyerden kısa bir bölüm okumak ya da dinlemek.",
+   "Salavat-ı şerifeyi dilde ve kalpte canlı tutmak.",
+   "Efendimizin (sav) aile, komşu ve çocuklarla ilişkisini kendi hayatımıza örnek almak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Resulullah'ı örnek alan", "Ahlakın en güzelini model edinir; dengeli yaşar."], "olumsuz": ["Fenomenleri model alan", "Geçici modaların peşinde savrulur."]},
+   {"olumlu": ["Sevgisini ittiba ile gösteren", "Sünneti yaşar; sevgisi sözde kalmaz."], "olumsuz": ["Sözde seven", "Sevgisini dilde bırakır, hayata taşımaz."]},
+   {"olumlu": ["Salavat getiren", "Rahmete ve şefaate vesile arar."], "olumsuz": ["Adı anılınca sessiz kalan", "Büyük bir bereketten mahrum kalır."]}
+  ]
+ },
+ "esma": {
+  "durum": "Allah'ın isimleri çoğu zaman sadece ezberlenen bir liste olarak kalıyor. Kâinattaki her güzelliğin bir ismin tecellisi olduğu fark edilmeyince, marifet kapısı kapalı kalıyor.",
+  "cozumler": [
+   "Her hafta bir ismi seçip hayatta ve kâinatta tecellisini araştırmak.",
+   "Dua ederken ihtiyaca uygun isimlerle Allah'a yönelmek (Şâfî, Rezzâk, Rahîm gibi).",
+   "İsimlerin ahlakıyla ahlaklanmaya çalışmak; Rahîm'den merhameti, Settâr'dan örtmeyi öğrenmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Esmayı okuyan göz", "Bir çiçekte Cemîl, bir lokmada Rezzâk ismini görür."], "olumsuz": ["Kör göz", "Aynı manzaraya bakar ama bir şey görmez."]},
+   {"olumlu": ["İsimlerle dua eden", "Duasına yakınlık ve şuur katar."], "olumsuz": ["Ezberde bırakan", "Kelimeleri bilir ama kalbe indiremez."]},
+   {"olumlu": ["İsimlerle ahlaklanan", "Merhamet, cömertlik ve affı kendi hayatına taşır."], "olumsuz": ["Bilip yaşamayan", "Bilgiyi kendinde bir değişikliğe çeviremez."]}
+  ]
+ },
+ "iktisat": {
+  "durum": "Kredi kartı borçları, taksitli alışverişler ve marka tutkusu, ailelerin bütçesini zorluyor. İhtiyaçla istek arasındaki sınır kayboldukça hem israf hem de borç sıkıntısı artıyor.",
+  "cozumler": [
+   "Aylık bütçe yapıp gelirden önce zekât ve sadaka, sonra ihtiyaçlar için pay ayırmak.",
+   "Alışverişte 'ihtiyaç mı, istek mi?' diye sorup lüks harcamaları ertelemek.",
+   "Yemekte, suda, enerjide israftan kaçınmayı şükrün bir parçası saymak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İktisatlı", "Ölçülü harcar; kimseye muhtaç olmaz, bereket görür."], "olumsuz": ["Müsrif", "Saçar savurur; sonunda borç ve sıkıntıya düşer."]},
+   {"olumlu": ["Kanaatkâr", "Az ile yetinir; izzetini korur."], "olumsuz": ["Hırslı", "Hep fazlasını ister; hiçbir zaman doymaz."]},
+   {"olumlu": ["Cömert ama ölçülü", "Elini ne tamamen sıkar ne tamamen açar."], "olumsuz": ["Cimri", "Biriktirir ama ne kendine ne başkasına faydası olur."]}
+  ]
+ },
+ "celal": {
+  "durum": "Afetler, zorluklar ve sarsıcı olaylar karşısında insanlar çoğu zaman ya isyana ya da çaresizliğe düşüyor. Allah'ın Celâl isimlerinin de rahmetle iç içe olduğunu görmek zorlaşıyor.",
+  "cozumler": [
+   "Celâlî tecellilerin ardındaki hikmeti ve rahmeti düşünmeye çalışmak.",
+   "Korku hissini isyana değil, tevbe ve tedbire dönüştürmek.",
+   "Zor günlerde Cemâl isimlerini de hatırlayıp dengeyi korumak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Celâlde hikmet gören", "Sarsıntıdan ders çıkarır, Rabbine yönelir."], "olumsuz": ["Celâlde zulüm gören", "İtiraz eder; kalbi kararır."]},
+   {"olumlu": ["Heybet ve muhabbet dengesi", "Hem korkar hem sever; edebini korur."], "olumsuz": ["Tek yönlü bakış", "Ya sadece korkar, ya da hiç korkmaz."]},
+   {"olumlu": ["Kudrete teslim olan", "Aczini bilir, sığınır ve huzur bulur."], "olumsuz": ["Kibre kapılan", "Kudretin karşısında kendini bir şey sanır."]}
+  ]
+ },
+ "kuran": {
+  "durum": "Kur'an evlerde baş köşede duruyor ama çoğu zaman açılmıyor; okunduğunda da manası düşünülmüyor. Hayatın sorularına cevap ararken, cevabın asıl kaynağı rafta bekliyor.",
+  "cozumler": [
+   "Her gün az da olsa Kur'an okumak ve okunan yerin mealine bakmak.",
+   "Bir ayeti seçip gün boyu üzerinde düşünmek, hayatına uygulamaya çalışmak.",
+   "Kur'an'ı güzel okumayı öğrenmek ve çocuklara sevdirmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Kur'an'la yaşayan", "Hayatına onun nurunu taşır; her meselede rehber bulur."], "olumsuz": ["Kur'an'ı rafta bırakan", "En büyük rehberden habersiz yaşar."]},
+   {"olumlu": ["Tefekkürle okuyan", "Ayetler kalbine işler, ahlakı değişir."], "olumsuz": ["Sadece lafzı okuyan", "Sevap kazanır ama manadan mahrum kalır."]},
+   {"olumlu": ["Kur'an'ı merkeze koyan", "Her fikri onun ölçüsüyle tartar."], "olumsuz": ["Kur'an'ı kendi fikrine uyduran", "Ayeti hevasına alet eder."]}
+  ]
+ },
+ "besmele": {
+  "durum": "İşlere aceleyle, düşünmeden başlıyoruz; besmele bazen sadece alışkanlıkla söylenen bir kelime oluyor. Oysa besmele, her işi Allah adına yapmanın ve O'nun yardımını istemenin anahtarı.",
+  "cozumler": [
+   "Yemeğe, işe, yola çıkmaya ve derse besmeleyle başlamayı bilinçli bir alışkanlık yapmak.",
+   "Besmele çekerken 'Bu işi Allah adına ve O'nun izniyle yapıyorum' manasını düşünmek.",
+   "Çocuklara besmeleyi manasıyla öğretmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Besmeleyle başlayan", "İşine bereket ve güç katar; Allah namına hareket eder."], "olumsuz": ["Besmelesiz başlayan", "Kendi küçük gücüne dayanır, bereketten mahrum kalır."]},
+   {"olumlu": ["Manasını düşünen", "Her işe şuurla başlar; gaflet kalkar."], "olumsuz": ["Alışkanlıkla söyleyen", "Kelime dilde kalır, kalbe ulaşmaz."]},
+   {"olumlu": ["Allah namına hareket eden", "Kimseye minnet etmez, kimseden korkmaz."], "olumsuz": ["Kendi namına hareket eden", "Ağır yükleri tek başına taşımaya çalışır."]}
+  ]
+ },
+ "risaleNur": {
+  "durum": "İman hakikatlerine yönelik şüpheler artarken, bu şüphelere akla ve kalbe hitap eden cevaplar arayan çok insan var. Ancak okuma alışkanlığının azalması, derin eserlerle buluşmayı zorlaştırıyor.",
+  "cozumler": [
+   "Her gün kısa da olsa düzenli bir okuma vakti belirlemek.",
+   "Okunanı bir arkadaşla müzakere ederek ve kendi hayatına uygulayarak derinleştirmek.",
+   "Anlaşılmayan kelimeleri lügatten bakıp sabırla öğrenmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Tahkikle okuyan", "Delilleri anlayarak imanını sağlamlaştırır."], "olumsuz": ["Göz gezdiren", "Kelimelerden geçer ama manayı yakalayamaz."]},
+   {"olumlu": ["Okuduğunu yaşayan", "Okuduğu ders ahlakına ve hizmetine yansır."], "olumsuz": ["Bilgiyi biriktiren", "Okur ama değişmez; ilim yük olur."]},
+   {"olumlu": ["Ders halkasına katılan", "Müzakere ile anlayışı genişler."], "olumsuz": ["Yalnız kalan", "Zor yerlerde takılır, şevkini kaybeder."]}
+  ]
+ },
+ "hizmet": {
+  "durum": "Bireysel başarı ve kariyer kaygısı, başkasına faydalı olmayı ikinci plana itiyor. Hizmet edenler ise bazen tükenmişliğe, bazen de makam ve takdir beklentisine düşebiliyor.",
+  "cozumler": [
+   "Haftada en az bir saati karşılıksız bir iyiliğe veya iman hizmetine ayırmak.",
+   "Hizmeti sahiplenmeden, sonucu Allah'a bırakarak yapmak.",
+   "Ekip içinde kardeşini öne çıkarmayı ve onun başarısına sevinmeyi öğrenmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["İhlasla hizmet eden", "Yorulsa da tükenmez; sonucu Allah'tan bekler."], "olumsuz": ["Takdir için hizmet eden", "Görülmeyince küser, bırakır."]},
+   {"olumlu": ["İnsanlara faydalı olan", "Hayırlı insan olmanın şerefine erer."], "olumsuz": ["Yalnız kendine yaşayan", "Ömrü kendi dar dairesinde tükenir."]},
+   {"olumlu": ["Vazifesini bilen", "Neticeye değil, vazifeye bakar."], "olumsuz": ["Neticeye takılan", "Hemen sonuç görmeyince ümidini yitirir."]}
+  ]
+ },
+ "ilimKudret": {
+  "durum": "Bilim ve teknoloji, kâinattaki düzeni her gün biraz daha gözler önüne seriyor; fakat bu düzen çoğu zaman 'kendiliğinden' oluşmuş gibi anlatılıyor. Sebepler anlatılıyor, Müsebbib unutuluyor.",
+  "cozumler": [
+   "Bilimsel bir bilgiyi öğrendiğinde arkasındaki ilim ve kudreti düşünmek.",
+   "Doğayı anlatan belgeselleri ve dersleri tefekkür nazarıyla izlemek.",
+   "Çocuklara bilimi, Allah'ın sanatını okumanın bir yolu olarak sevdirmek."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Düzende ilim gören", "Her hücrede sonsuz bir ilim ve kudretin izini okur."], "olumsuz": ["Tesadüf diyen", "Muhteşem düzeni anlamsız rastlantılara verir."]},
+   {"olumlu": ["Bilimi imana basamak yapan", "Bildikçe hayranlığı ve imanı artar."], "olumsuz": ["Bilimi imana engel sanan", "Bildikçe kibirlenir, Sanatkârı unutur."]},
+   {"olumlu": ["Kudrete teslim olan", "Kendi aczini görür, huzur bulur."], "olumsuz": ["Kudreti tabiata veren", "Sağır ve kör sebeplere ilahlık verir."]}
+  ]
+ },
+ "ilim": {
+  "durum": "Bilgi her yerde ama ilim azalıyor: Hızlı tüketilen kısa içerikler, derin düşünmeyi ve sabırlı öğrenmeyi zayıflatıyor. Ezber bilgi çok, hikmet ve amel az.",
+  "cozumler": [
+   "Günde belli bir vakti dikkatle ve dikkat dağıtıcılardan uzak okumaya ayırmak.",
+   "Öğrendiğini amele dökmek ve başkalarına öğretmek.",
+   "İlmi ehlinden, sağlam kaynaklardan ve bir usul içinde almak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Faydalı ilim", "İnsanı Allah'a yaklaştırır, tevazu getirir."], "olumsuz": ["Faydasız ilim", "Kibir ve tartışmadan başka bir şey kazandırmaz."]},
+   {"olumlu": ["İlmiyle amel eden", "Bildiği ona yol gösterir, hayatına nur olur."], "olumsuz": ["Bilip yaşamayan", "İlmi kendisi aleyhine bir delil olur."]},
+   {"olumlu": ["Derin öğrenen", "Sabırla okur, düşünür, anlar."], "olumsuz": ["Yüzeyde kalan", "Başlıkları bilir, özü kaçırır."]}
+  ]
+ },
+ "sidk": {
+  "durum": "Küçük yalanlar 'beyaz yalan' adıyla masumlaştırılıyor; reklamda, iş hayatında ve sosyal medyada abartı ve sahte görüntü normal sayılıyor. Güven azaldıkça hem aile hem toplum zayıflıyor.",
+  "cozumler": [
+   "Şaka ile de olsa yalan söylememeyi bir prensip edinmek.",
+   "Sosyal medyada hayatını olduğundan farklı göstermemek.",
+   "Doğruyu söylemenin zararlı göründüğü anlarda bile sıdkı tercih edip neticeyi Allah'a bırakmak."
+  ],
+  "muvazeneler": [
+   {"olumlu": ["Sadık", "Sözüne güvenilir; doğruluk onu iyiliğe ve Cennete götürür."], "olumsuz": ["Yalancı", "Güveni kaybeder; yalan onu kötülüğe sürükler."]},
+   {"olumlu": ["Söylediği her şey doğru olan", "Her doğruyu söylemek zorunda değildir ama hiç yalan söylemez."], "olumsuz": ["Menfaat için yalan söyleyen", "Küçük bir kazanç için büyük bir değeri satar."]},
+   {"olumlu": ["İçi dışı bir olan", "Sade ve huzurlu yaşar."], "olumsuz": ["İki yüzlü", "Maskeleri taşımaktan yorulur."]}
+  ]
+ }
+}

@@ -2014,6 +2014,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hkKaynaklar => 'المصادر';
 
   @override
+  String get hkAyetHadis => 'في ضوء الآية والحديث';
+
+  @override
+  String get hkGunumuz => 'إنسان اليوم: الحال والحلول';
+
+  @override
+  String get hkCozumYollari => 'طرق الحل';
+
+  @override
+  String get hkMuvazene => 'موازنة: طريقان';
+
+  @override
+  String get hkHayattanOrnek => 'مثال من حياة النبي ﷺ والصحابة';
+
+  @override
+  String get hkKissayiOku => 'اقرأ القصة';
+
+  @override
   String get hkIlgiliEserler => 'مؤلفات ذات صلة';
 
   @override

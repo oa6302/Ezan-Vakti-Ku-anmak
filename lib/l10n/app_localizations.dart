@@ -3766,6 +3766,42 @@ abstract class AppLocalizations {
   /// **'Kaynaklar'**
   String get hkKaynaklar;
 
+  /// No description provided for @hkAyetHadis.
+  ///
+  /// In tr, this message translates to:
+  /// **'Âyet ve Hadis Işığında'**
+  String get hkAyetHadis;
+
+  /// No description provided for @hkGunumuz.
+  ///
+  /// In tr, this message translates to:
+  /// **'Günümüz İnsanı: Durum ve Çözüm'**
+  String get hkGunumuz;
+
+  /// No description provided for @hkCozumYollari.
+  ///
+  /// In tr, this message translates to:
+  /// **'Çözüm yolları'**
+  String get hkCozumYollari;
+
+  /// No description provided for @hkMuvazene.
+  ///
+  /// In tr, this message translates to:
+  /// **'Müvazene: İki Yolun Karşılaştırması'**
+  String get hkMuvazene;
+
+  /// No description provided for @hkHayattanOrnek.
+  ///
+  /// In tr, this message translates to:
+  /// **'Peygamberimiz ve Sahabeden Örnek'**
+  String get hkHayattanOrnek;
+
+  /// No description provided for @hkKissayiOku.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kıssayı oku'**
+  String get hkKissayiOku;
+
   /// No description provided for @hkIlgiliEserler.
   ///
   /// In tr, this message translates to:

@@ -2,10 +2,12 @@
 // ilerleme) ve hakikat detay sayfasi (standartlar/RISALE_STANDARDI.md).
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/app/hakikat_servisi.dart';
+import 'package:nur_pusulasi/data/ders_ekleri.dart';
 import 'package:nur_pusulasi/data/hakikat.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 
+import 'hakikat/ders_ekleri_bolumleri.dart';
 import 'hakikat/egitim.dart';
 import 'hakikat/hakikat_ortak.dart';
 import 'hakikat/hakikat_sayfalari.dart';
@@ -517,6 +519,8 @@ class _RisaleDersPageState extends State<RisaleDersPage> {
     ].take(4).toList();
     final eserler =
         risaleKulliyati.where((e) => e.dersiKapsar(d)).toList(growable: false);
+    final ek = dersEkleri[d.id];
+    final konuEki = dersinKonuEki(d);
     final tamam = _s.tamamlandiMi(d.id);
     final puan = _s.testPuani(d.id);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -557,6 +561,7 @@ class _RisaleDersPageState extends State<RisaleDersPage> {
               style: const TextStyle(fontSize: 12, color: Colors.black54)),
         ]),
       ),
+      if (ek != null) AyetHadisBolumu(ek),
       HazineBolum(
           baslik: '🌌 ${t.hkKainattan}',
           metin: d.kainattanDelil,
@@ -565,6 +570,11 @@ class _RisaleDersPageState extends State<RisaleDersPage> {
           baslik: '🌱 ${t.hkGunlukHayat}',
           metin: d.hayat,
           renk: const Color(0xFF2E7D32)),
+      if (konuEki != null) ...[
+        GunumuzBolumu(konuEki),
+        MuvazeneBolumu(konuEki),
+      ],
+      if (ek?.ornek != null) HayattanOrnekBolumu(ek!.ornek!),
       HazineBolum(
           baslik: '💡 ${t.hkHikmet}', metin: d.hikmet, renk: HkRenk.altin),
       HazineBolum(baslik: '🪞 ${t.hkSorgula}', metin: d.kendimize),

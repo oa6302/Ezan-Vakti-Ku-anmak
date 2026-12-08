@@ -11,3 +11,6 @@
 - `ayet_kutuphane.js`: Gunun Ayeti Arapca + meal kutuphane kaynagindan (api.quran.com Uthmani + ceviri 77), tanri -> ilah; etiket: ayet adi + sure + ayet no.
 - `makale5/`: vecize makaleleri 5 kartlık biçim. `meal_hazirla.js` (Diyanet meali -> meal_diyanet.json), `parti_*.json` (yazılan kartlar), `makale5_derle.js` (âyet/hadis doğrulayıp vecize_makaleleri.json'a yazar).
 - `ders365/`: Risale dersleri 366-730. `parti_*.json` (yazilan dersler), `ders_derle.js <havuz_ham.json> parti_*.json` (govde 2800-3200, birebir ve tekrarsiz Risale alintisi, ayet Diyanet mealinde aynen, konu anahtarlari) -> `risale_dersleri.json` + `risale_alinti_havuzu.json`.
+
+## Ders ekleri
+`node tooling/icerik/ders_ekleri.js` → `assets/content/ders_ekleri.json` (ders başına âyet, hadis, örnek kıssa) ve `assets/content/hakikat_konu_ekleri.json` (`konu_ekleri/parti_*.json` birleşimi; 55 konu zorunlu).

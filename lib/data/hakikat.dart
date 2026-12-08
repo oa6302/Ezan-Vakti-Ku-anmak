@@ -5,6 +5,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:nur_pusulasi/data/ders_ekleri.dart';
 
 import 'icerik_hazinesi.dart';
 
@@ -256,6 +257,7 @@ final List<RisaleMetni> risaleMetinleri = [];
 /// Yerel varliklardan okur (internet gerekmez). Tekrar cagrilinca yeniden okumaz.
 Future<void> hakikatVerisiniYukle({bool zorla = false}) async {
   if (risaleKulliyati.isNotEmpty && !zorla) return;
+  await dersEkleriniYukle(zorla: zorla);
   Future<List> oku(String p) async =>
       jsonDecode(await rootBundle.loadString(p)) as List;
   Map<String, dynamic> m(e) => Map<String, dynamic>.from(e as Map);

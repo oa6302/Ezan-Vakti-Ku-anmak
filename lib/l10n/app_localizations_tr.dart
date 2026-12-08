@@ -2023,6 +2023,24 @@ class AppLocalizationsTr extends AppLocalizations {
   String get hkKaynaklar => 'Kaynaklar';
 
   @override
+  String get hkAyetHadis => 'Âyet ve Hadis Işığında';
+
+  @override
+  String get hkGunumuz => 'Günümüz İnsanı: Durum ve Çözüm';
+
+  @override
+  String get hkCozumYollari => 'Çözüm yolları';
+
+  @override
+  String get hkMuvazene => 'Müvazene: İki Yolun Karşılaştırması';
+
+  @override
+  String get hkHayattanOrnek => 'Peygamberimiz ve Sahabeden Örnek';
+
+  @override
+  String get hkKissayiOku => 'Kıssayı oku';
+
+  @override
   String get hkIlgiliEserler => 'İlgili eserler';
 
   @override

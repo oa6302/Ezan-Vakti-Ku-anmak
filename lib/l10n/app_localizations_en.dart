@@ -2031,6 +2031,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hkKaynaklar => 'Sources';
 
   @override
+  String get hkAyetHadis => 'In the Light of Verse and Hadith';
+
+  @override
+  String get hkGunumuz => 'People Today: Situation and Solutions';
+
+  @override
+  String get hkCozumYollari => 'Ways forward';
+
+  @override
+  String get hkMuvazene => 'Comparison: Two Paths';
+
+  @override
+  String get hkHayattanOrnek => 'Example from the Prophet and the Companions';
+
+  @override
+  String get hkKissayiOku => 'Read the story';
+
+  @override
   String get hkIlgiliEserler => 'Related works';
 
   @override

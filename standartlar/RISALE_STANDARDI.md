@@ -74,3 +74,9 @@ Birebir alıntı yalnızca eserle karşılaştırılmışsa ve tırnakla. Özet 
 - 2026-11-28: ders_349-356 (gençliğe şükür, bir dakikada günler, sabırsız düşer, kâinatın mayası muhabbet, insan hazine aynası, ihlas ve tesanüd, beslenme ve izzet-i nefs, ecram-ı semaviye); toplam 356.
 - 2026-11-28: ders_357-365 (tabiat perdesi, hakka hizmet define, insaniyet iman ile, lisan-ı ihtiyaç duası, vazife ve netice, ahirette hakaik galebe, iman yasakçı, Ramazan ordu, Allah vaadinden dönmez); toplam 365.
 - 2026-12-07: ders_366-730 eklendi (toplam 730). Kaynak: tooling/icerik/ders365/parti_*.json, derleyici ders_derle.js (govde 2800-3200, birebir alinti + tekrarsiz alinti kontrolu, ayet Diyanet mealinde aynen, yeni konu anahtarlari). Son partiler: Lem'alar 11, 13, 19, 21, 23, 25, 28. Hapis/savunma, Lahika, Ecnebi Feylesof ve sert ifadeli cumleler kullanilmadi.
+
+## Ders ekleri (tooling/icerik/ders_ekleri.js)
+- **Âyet ve hadis:** yalnız doğrulanmış `gunluk_ayetler.json` / `gunluk_hadisler.json` havuzundan, dersin konusuna göre seçilir; uydurma alıntı yok.
+- **Hayattan örnek:** `kissalar_365.json` içindeki efendimiz, sahabe, peygamberler kıssalarından; eşleşme yoksa gösterilmez.
+- **Günümüz insanı ve müvazene:** konu başına (`konu_ekleri/*.json`): `durum`, 3 `cozumler`, 3 `muvazeneler` ({olumlu:[başlık, metin], olumsuz:[başlık, metin]}). Özgün metin; tırnaklı alıntı içermez; siyasette tarafsız.
+- Değişiklikten sonra `node tooling/icerik/ders_ekleri.js`; test: `test/ders_ekleri_test.dart`.
