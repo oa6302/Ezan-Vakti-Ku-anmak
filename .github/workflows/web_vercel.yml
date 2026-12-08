@@ -1,0 +1,55 @@
+# Flutter web surumunu derleyip Vercel'e yayinlar.
+# main -> production (ezan-vakti-kusanmak.vercel.app), diger dallar -> onizleme.
+# Gerekli sir: VERCEL_TOKEN (GitHub > Settings > Secrets and variables > Actions).
+name: Web (Vercel)
+
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+concurrency:
+  group: web-vercel-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  VERCEL_ORG_ID: team_fwoE3dxLpAr0cqTwO8OldAHv
+  VERCEL_PROJECT_ID: prj_HB2wY2tdeK2pKuUtrxgTQyZA3YcT
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.6
+          channel: stable
+          cache: true
+
+      - name: Bagimliliklar
+        run: flutter pub get
+
+      - name: Web derlemesi
+        run: flutter build web --release
+
+      - name: Vercel ayari (SPA yonlendirmesi)
+        run: echo '{"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}' > build/web/vercel.json
+
+      - name: Vercel'e yayinla
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        working-directory: build/web
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo "::warning::VERCEL_TOKEN sirri yok; yayin atlandi."
+            exit 0
+          fi
+          npm install --global vercel@latest
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+            vercel deploy --prod --yes --token="$VERCEL_TOKEN"
+          else
+            vercel deploy --yes --token="$VERCEL_TOKEN"
+          fi
