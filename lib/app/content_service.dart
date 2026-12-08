@@ -781,9 +781,35 @@ class ContentService extends ChangeNotifier {
             (item.arapca?.trim().isNotEmpty ?? false))
         .toList();
     if (doluKayitlar.isEmpty) return null;
+    // Ayet, hadis ve dua kartlari kisa kayitlardan secilir (kullanici dostu).
+    final kisa = doluKayitlar.where((i) => kartaSigar(type, i)).toList();
+    final liste = kisa.length >= 30 ? kisa : doluKayitlar;
     final gun = date.difference(DateTime(date.year, 1, 1)).inDays;
-    return doluKayitlar[gun % doluKayitlar.length];
+    return liste[gun % liste.length];
   }
+
+  /// Ana sayfa kartlarindaki metin siniri (karakter): meal/anlam, Arapca, okunus.
+  static const kartSiniri = <ContentType, int>{
+    ContentType.ayet: 180,
+    ContentType.hadis: 160,
+    ContentType.dua: 180,
+  };
+
+  /// [metinler]in her biri tur siniri icinde mi (sinirsiz turde hep true).
+  static bool kisaMi(ContentType type, Iterable<String?> metinler) {
+    final sinir = kartSiniri[type];
+    if (sinir == null) return true;
+    return metinler.every((m) => (m ?? '').trim().length <= sinir);
+  }
+
+  /// Kayit ana sayfa kartina sigar mi: ayette meal + Arapca, hadiste metin,
+  /// duada okunus + anlam + Arapca kisa olmali.
+  static bool kartaSigar(ContentType type, ContentItem i) => switch (type) {
+        ContentType.ayet => kisaMi(type, [i.altIcerik, i.arapca]),
+        ContentType.hadis => kisaMi(type, [i.icerik]),
+        ContentType.dua => kisaMi(type, [i.icerik, i.altIcerik, i.arapca]),
+        _ => true,
+      };
 
   List<ContentItem> getPool(ContentType type) =>
       List.unmodifiable(_pools[type] ?? []);

@@ -24,8 +24,10 @@ class WidgetSyncService {
     final kayit = cs.getDailyRecordForDate(now);
     final ek = kayit?.extra ?? const {};
     final gunlukAyet = ek['ayet']?.toString() ?? kayit?.icerik ?? '';
-    final gunluk =
-        gunlukAyet.trim().isNotEmpty && !cs.planliMi(ContentType.ayet, now);
+    final gunluk = gunlukAyet.trim().isNotEmpty &&
+        !cs.planliMi(ContentType.ayet, now) &&
+        ContentService.kisaMi(
+            ContentType.ayet, [gunlukAyet, ek['ayetArapca']?.toString()]);
     if (gunluk) {
       return (
         arapca: ek['ayetArapca']?.toString() ?? '',
@@ -83,7 +85,9 @@ class WidgetSyncService {
     }
 
     final gunlukDua = !cs.planliMi(ContentType.dua, gun) &&
-        ['duaArapca', 'duaAnlam', 'duaOkunus'].any((k) => al(k).isNotEmpty);
+        ['duaArapca', 'duaAnlam', 'duaOkunus'].any((k) => al(k).isNotEmpty) &&
+        ContentService.kisaMi(ContentType.dua,
+            [al('duaArapca'), al('duaAnlam'), al('duaOkunus')]);
     final dua = gunlukDua ? kayit : cs.getDailyPoolItem(ContentType.dua, gun);
     if (dua != null) {
       final g = DuaGorunum.icerikten(dua);

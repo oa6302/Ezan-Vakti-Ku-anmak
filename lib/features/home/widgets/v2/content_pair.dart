@@ -24,8 +24,10 @@ class ContentPair extends StatelessWidget {
           final extra = daily?.extra ?? {};
           final dailyHadis =
               extra['hadis']?.toString() ?? daily?.altIcerik ?? '';
+          // Gunluk kayit uzunsa kisa hadislerden secilen havuz kaydi gosterilir.
           final hasDailyHadis = dailyHadis.trim().isNotEmpty &&
-              !ContentService.instance.planliMi(ContentType.hadis, now);
+              !ContentService.instance.planliMi(ContentType.hadis, now) &&
+              ContentService.kisaMi(ContentType.hadis, [dailyHadis]);
           final poolHadis =
               ContentService.instance.getDailyPoolItem(ContentType.hadis, now);
 
@@ -188,93 +190,88 @@ class HadisKarti extends StatelessWidget {
                       ),
                       const SizedBox(width: 30),
                     ]),
-                    const SizedBox(height: 14),
-                    if (item.baslik.trim().isNotEmpty) ...[
-                      Text(item.baslik,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                              color: _lacivert,
-                              fontSize: 17,
-                              fontWeight: FontWeight.w900,
-                              height: 1.3)),
-                      const SizedBox(height: 4),
-                    ],
-                    Text(t.uiPeygamberimizinSAV,
-                        style: const TextStyle(
-                            color: _kirmizi,
-                            fontSize: 9,
-                            fontWeight: FontWeight.w800,
-                            letterSpacing: 0.8)),
-                    const SizedBox(height: 12),
+                    // On planda hadis metni; konu ve dugmeler geri planda.
+                    const SizedBox(height: 18),
                     if (arapca.isNotEmpty) ...[
                       _ArapcaKutu(arapca, satir: 3),
-                      const SizedBox(height: 12),
+                      const SizedBox(height: 14),
                     ],
-                    Container(
-                      width: double.infinity,
-                      padding:
-                          const EdgeInsetsDirectional.fromSTEB(12, 4, 4, 4),
-                      decoration: const BoxDecoration(
-                        border: BorderDirectional(
-                            start: BorderSide(color: _kirmizi, width: 3)),
-                      ),
-                      child: Text(
-                        item.icerik,
-                        maxLines: 6,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                            color: Color(0xFF26364D),
-                            fontSize: 14,
-                            height: 1.6,
-                            fontWeight: FontWeight.w500),
-                      ),
+                    Text(
+                      '“${item.icerik.trim()}”',
+                      key: const ValueKey('hadis_karti_metin'),
+                      maxLines: 8,
+                      overflow: TextOverflow.ellipsis,
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                          color: _lacivert,
+                          fontSize: 18,
+                          height: 1.6,
+                          fontWeight: FontWeight.w700),
+                    ),
+                    const SizedBox(height: 12),
+                    Center(
+                      child: Text(t.uiPeygamberimizinSAV,
+                          style: const TextStyle(
+                              color: _kirmizi,
+                              fontSize: 9,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: 0.8)),
                     ),
                     if (_kaynak.isNotEmpty) ...[
-                      const SizedBox(height: 12),
-                      _KaynakSatiri(_kaynak),
+                      const SizedBox(height: 3),
+                      Center(
+                        child: Text(_kaynak,
+                            textAlign: TextAlign.center,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                                color: _kirmizi,
+                                fontSize: 11,
+                                fontWeight: FontWeight.w700)),
+                      ),
                     ],
-                    const SizedBox(height: 14),
-                    Row(children: [
-                      Expanded(
-                        child: FilledButton.icon(
-                          key: const ValueKey('hadis_karti_devami'),
-                          style: FilledButton.styleFrom(
-                              backgroundColor: _lacivert,
-                              foregroundColor: Colors.white,
-                              padding:
-                                  const EdgeInsets.symmetric(vertical: 10)),
-                          onPressed: () => _devami(context),
-                          icon: const Icon(Icons.menu_book_rounded, size: 17),
-                          label: Text(t.hkDevaminiOku,
-                              overflow: TextOverflow.ellipsis),
-                        ),
+                    if (item.baslik.trim().isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      Center(
+                        child: Text(item.baslik,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                                color: _gri,
+                                fontSize: 11,
+                                fontWeight: FontWeight.w600)),
                       ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: OutlinedButton.icon(
-                          key: const ValueKey('hadis_karti_kopyala'),
-                          style: OutlinedButton.styleFrom(
-                              foregroundColor: _kirmizi,
-                              side: const BorderSide(color: _kirmizi),
-                              padding:
-                                  const EdgeInsets.symmetric(vertical: 10)),
-                          onPressed: () => _kopyala(context),
-                          icon: const Icon(Icons.copy_rounded, size: 17),
-                          label: Text(t.dkKopyala,
-                              overflow: TextOverflow.ellipsis),
-                        ),
-                      ),
-                    ]),
-                    const SizedBox(height: 12),
-                    Row(children: [
-                      const Spacer(),
-                      const Icon(Icons.access_time_rounded,
-                          color: _gri, size: 12),
-                      const SizedBox(width: 4),
-                      Text(t.hkOkumaSuresi(okumaDakikasi(item.icerik)),
-                          style: const TextStyle(color: _gri, fontSize: 10)),
-                    ]),
+                    ],
+                    const SizedBox(height: 10),
+                    Wrap(
+                        alignment: WrapAlignment.center,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          _SoluDugme(
+                            key: const ValueKey('hadis_karti_devami'),
+                            ikon: Icons.menu_book_rounded,
+                            metin: t.hkDevaminiOku,
+                            onTap: () => _devami(context),
+                          ),
+                          _SoluDugme(
+                            key: const ValueKey('hadis_karti_kopyala'),
+                            ikon: Icons.copy_rounded,
+                            metin: t.dkKopyala,
+                            onTap: () => _kopyala(context),
+                          ),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 6),
+                            child:
+                                Row(mainAxisSize: MainAxisSize.min, children: [
+                              const Icon(Icons.access_time_rounded,
+                                  color: _gri, size: 12),
+                              const SizedBox(width: 3),
+                              Text(t.hkOkumaSuresi(okumaDakikasi(item.icerik)),
+                                  style: const TextStyle(
+                                      color: _gri, fontSize: 10)),
+                            ]),
+                          ),
+                        ]),
                   ],
                 ),
               ),
@@ -284,6 +281,32 @@ class HadisKarti extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Geri planda kalan kucuk gri dugme (hadis metnini golgelemesin).
+class _SoluDugme extends StatelessWidget {
+  final IconData ikon;
+  final String metin;
+  final VoidCallback onTap;
+  const _SoluDugme(
+      {super.key,
+      required this.ikon,
+      required this.metin,
+      required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => TextButton.icon(
+        style: TextButton.styleFrom(
+            foregroundColor: _gri,
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+            minimumSize: const Size(0, 32),
+            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            textStyle:
+                const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600)),
+        onPressed: onTap,
+        icon: Icon(ikon, size: 14),
+        label: Text(metin, overflow: TextOverflow.ellipsis),
+      );
 }
 
 class _Etiket extends StatelessWidget {

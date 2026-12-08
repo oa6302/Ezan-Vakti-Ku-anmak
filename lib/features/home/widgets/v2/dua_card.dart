@@ -29,7 +29,13 @@ class DuaCard extends StatelessWidget {
                 (dailyExtra['duaAnlam']?.toString().trim().isNotEmpty ??
                     false) ||
                 (dailyExtra['duaOkunus']?.toString().trim().isNotEmpty ??
-                    false));
+                    false)) &&
+            // Gunluk kayit uzunsa kisa dualardan secilen havuz kaydi gosterilir.
+            ContentService.kisaMi(ContentType.dua, [
+              dailyExtra['duaArapca']?.toString(),
+              dailyExtra['duaAnlam']?.toString(),
+              dailyExtra['duaOkunus']?.toString(),
+            ]);
         final poolDua =
             ContentService.instance.getDailyPoolItem(ContentType.dua, now);
         final dua = hasDailyDua ? daily : poolDua;

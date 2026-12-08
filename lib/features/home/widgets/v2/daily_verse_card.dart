@@ -21,8 +21,13 @@ class DailyVerseCard extends StatelessWidget {
           final dailyAyet = dailyRecord?.extra?['ayet']?.toString() ??
               dailyRecord?.icerik ??
               '';
+          // Gunluk kayit uzunsa kisa ayetlerden secilen havuz kaydi gosterilir.
           final hasDailyVerse = dailyAyet.trim().isNotEmpty &&
-              !ContentService.instance.planliMi(ContentType.ayet, now);
+              !ContentService.instance.planliMi(ContentType.ayet, now) &&
+              ContentService.kisaMi(ContentType.ayet, [
+                dailyAyet,
+                dailyRecord?.extra?['ayetArapca']?.toString(),
+              ]);
           final poolItem =
               ContentService.instance.getDailyPoolItem(ContentType.ayet, now);
           final item = hasDailyVerse ? dailyRecord : poolItem;

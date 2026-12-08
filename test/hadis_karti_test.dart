@@ -48,12 +48,19 @@ void main() {
     await tester.pump();
   }
 
-  testWidgets('Kart: baslik, kaynak ve kisaltilmis metin', (tester) async {
+  testWidgets('Kart: hadis on planda, kaynak ve konu, soluk dugmeler',
+      (tester) async {
     await kur(tester);
     expect(find.text('Niyet'), findsOneWidget);
     expect(find.text('Buhari, Bed-ul-vahy, Buhari 1'), findsOneWidget);
-    final metin = tester.widget<Text>(find.text(uzun));
-    expect(metin.maxLines, 6);
+    final metin =
+        tester.widget<Text>(find.byKey(const ValueKey('hadis_karti_metin')));
+    expect(metin.data, '“$uzun”');
+    expect(metin.maxLines, 8);
+    expect(metin.style!.fontSize, greaterThanOrEqualTo(18));
+    // Dugmeler dolu/cerceveli degil, kucuk metin dugmesi
+    expect(find.byType(FilledButton), findsNothing);
+    expect(find.byType(OutlinedButton), findsNothing);
     expect(tester.takeException(), isNull);
   });
 
