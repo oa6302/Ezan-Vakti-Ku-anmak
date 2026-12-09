@@ -184,6 +184,20 @@ class AsistanBeyni {
     return kelimeler.any((w) => w.startsWith(kok));
   }
 
+  /// Konu aramasi icin: sorgunun her kelimesi (en az 3 harf) konunun bir
+  /// sozluk kokuyle eslesir mi ("sab" -> sabir -> Musibet).
+  static bool sozlukEslesir(HakikatKonusu konu, String sorgu) {
+    final k = _kelimeler(AssistantEngine.normalize(sorgu))
+        .where((w) => w.length >= 3)
+        .toList();
+    if (k.isEmpty) return false;
+    final kokler = (sozluk[konu] ?? '').split(' ').where((x) => x.isNotEmpty);
+    return k.every((w) => kokler.any((kok) {
+          final s = kok.replaceAll('=', '').replaceAll('_', ' ');
+          return s.startsWith(w) || (!kok.startsWith('=') && w.startsWith(s));
+        }));
+  }
+
   /// Sorudaki konular, guclu olandan zayifa (en fazla 2).
   static List<HakikatKonusu> konulariBul(String soru,
       {String Function(HakikatKonusu)? ad}) {

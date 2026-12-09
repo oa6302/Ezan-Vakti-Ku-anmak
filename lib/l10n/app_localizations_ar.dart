@@ -1800,6 +1800,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hkKonuAra => 'ابحث في الموضوعات';
 
   @override
+  String hkDeginenDersler(int n) {
+    return 'دروس تتناول هذا الموضوع أيضًا ($n)';
+  }
+
+  @override
   String get hkKulliyat => 'كليات رسائل النور';
 
   @override
