@@ -442,13 +442,74 @@ class AppLocalizationsAr extends AppLocalizations {
   String get uiKaynakliRehber => 'دليل موثّق';
 
   @override
-  String get uiSorunuIceriklerArasindaAra => 'ابحث عن سؤالك في المحتوى.';
+  String get uiSorunuIceriklerArasindaAra =>
+      'اكتب سؤالك؛ سأحدد الموضوع وأجمع لك جوابًا من الآيات والأحاديث والرسائل.';
 
   @override
   String get uiOrnSabirSukurAbdest => 'مثلاً: الصبر، الشكر، الوضوء...';
 
   @override
   String get uiOrnekSorular => 'أسئلة نموذجية';
+
+  @override
+  String get asKonu => 'الموضوع';
+
+  @override
+  String get asRisaleden => 'من رسائل النور';
+
+  @override
+  String get asVecize => 'حكمة';
+
+  @override
+  String get asDua => 'دعاء';
+
+  @override
+  String get asIlgiliDersler => 'دروس الرسائل ذات الصلة';
+
+  @override
+  String get asDigerIcerikler => 'محتوى آخر ذو صلة';
+
+  @override
+  String get asKonuSayfasi => 'كل محتوى هذا الموضوع';
+
+  @override
+  String get asCevapNotu =>
+      'جُمع هذا الجواب من محتوى التطبيق الموثق؛ وليس فتوى. استشر عالمًا في حالتك الخاصة.';
+
+  @override
+  String get asHassas =>
+      'إن كانت تراودك فكرة إيذاء نفسك فلست وحدك. اتصل فورًا برقم الطوارئ أو تحدث إلى شخص تثق به أو إلى مختص.';
+
+  @override
+  String get asAnlamadim =>
+      'لم أستطع تحديد موضوع سؤالك. يمكنك تجربة أحد هذه المواضيع:';
+
+  @override
+  String get asSayfaKible => 'افتح القبلة';
+
+  @override
+  String get asSayfaTesbih => 'افتح المسبحة';
+
+  @override
+  String get asSayfaNamazOgren => 'تعلّم الصلاة';
+
+  @override
+  String get asSayfaKandil => 'الليالي والأيام المباركة';
+
+  @override
+  String get asSayfaHicri => 'التقويم الهجري';
+
+  @override
+  String get asSayfaKuran => 'القرآن الكريم';
+
+  @override
+  String get asSayfaDualar => 'كنز الأدعية';
+
+  @override
+  String get asSayfaKissalar => 'القصص';
+
+  @override
+  String get asSayfaRisale => 'دروس الرسائل';
 
   @override
   String get uiFarkliKelimelerleDeneVeya =>

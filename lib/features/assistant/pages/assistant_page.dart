@@ -2,7 +2,26 @@ import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import 'package:nur_pusulasi/app/shadows.dart';
 import 'package:nur_pusulasi/data/hybrid_content_repository.dart';
+import 'package:nur_pusulasi/app/content_service.dart'
+    show ContentService, ContentType;
+import 'package:nur_pusulasi/app/hakikat_servisi.dart';
+import 'package:nur_pusulasi/data/hakikat.dart';
+import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
+import 'package:nur_pusulasi/data/islami_kissalar.dart';
+import 'package:nur_pusulasi/features/combo/pages/combo_page.dart';
+import 'package:nur_pusulasi/features/hazine/dua_hazinesi_page.dart';
+import 'package:nur_pusulasi/features/hazine/hakikat/hakikat_ortak.dart';
+import 'package:nur_pusulasi/features/hazine/hakikat/hakikat_sayfalari.dart';
+import 'package:nur_pusulasi/features/hazine/risale_dersleri_page.dart';
+import 'package:nur_pusulasi/features/hijri/pages/hijri_page.dart';
+import 'package:nur_pusulasi/features/kandil/pages/kandil_page.dart';
+import 'package:nur_pusulasi/features/kissa/pages/kissa_kutuphanesi_page.dart';
+import 'package:nur_pusulasi/features/learn/pages/learn_page.dart';
+import 'package:nur_pusulasi/features/qibla/qibla_page.dart';
+import 'package:nur_pusulasi/features/quran/pages/quran_page.dart';
+import '../data/asistan_beyni.dart';
 import '../data/assistant_engine.dart';
+import '../widgets/asistan_cevap_karti.dart';
 
 const _navy = Color(0xFF0A1F44);
 const _navyDeep = Color(0xFF05132B);
@@ -19,18 +38,27 @@ class _AssistantPageState extends State<AssistantPage> {
   final _ctrl = TextEditingController();
   final _repo = HybridContentRepository();
   List<AssistantMatch> _results = [];
-  String? _hazir;
+  AsistanCevabi? _cevap;
   String _query = '';
   bool _loading = false;
   bool _searched = false;
 
   static const _oneri = [
     'sabır nedir?',
-    'namazda ne okunur?',
-    'şükür hakkında ayet',
-    'abdest nasıl alınır?',
+    'kıskançlıktan nasıl kurtulurum?',
+    'ölüm korkusu',
+    'şükür hakkında hadis',
+    'annemle babamla ilişkim',
     'tevekkül anlamı',
+    'abdest nasıl alınır?',
   ];
+
+  /// Cevap ilk istekte hazirlanacak veriler (ders ekleri, Risale metinleri).
+  static Future<void> _veriHazirla() async {
+    if (islamiKissalar.isEmpty) await kissalariYukle();
+    await hakikatVerisiniYukle();
+    await HakikatServisi.instance.yukle();
+  }
 
   @override
   void dispose() {
@@ -44,13 +72,24 @@ class _AssistantPageState extends State<AssistantPage> {
       _loading = true;
       _query = q;
       _searched = true;
-      _hazir = AssistantEngine.hazirCevap(q);
     });
+    final t = AppLocalizations.of(context);
+    try {
+      await _veriHazirla();
+    } catch (e) {
+      debugPrint('asistan verisi: $e');
+    }
     final all = await _repo.all();
     final found = AssistantEngine.search(q, all);
+    final dersler = HakikatServisi.instance.yayindakiler;
+    final cevap = AsistanBeyni.cevapla(q,
+        dersler: dersler.isEmpty ? risaleDersleri : dersler,
+        vecizeler: ContentService.instance.getPool(ContentType.vecize),
+        ad: (k) => konuAdi(t, k));
     if (!mounted) return;
     setState(() {
       _results = found;
+      _cevap = cevap;
       _loading = false;
     });
   }
@@ -207,75 +246,141 @@ class _AssistantPageState extends State<AssistantPage> {
   }
 
   Widget _resultsView() {
+    final t = AppLocalizations.of(context);
+    final c = _cevap;
+    final konuVar = c?.konuVar ?? false;
     return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (_hazir != null) ...[
+        if (c?.hassas ?? false) ...[
           Container(
+            key: const Key('asistan_hassas'),
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              color: _green.withValues(alpha: 0.08),
+              color: const Color(0xFFC62828).withValues(alpha: 0.08),
               borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: _green.withValues(alpha: 0.3)),
+              border: Border.all(
+                  color: const Color(0xFFC62828).withValues(alpha: 0.4)),
             ),
-            child: Row(
-              children: [
-                const Icon(Icons.tips_and_updates_rounded,
-                    color: _green, size: 18),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Text(_hazir!,
-                      style: const TextStyle(
-                          color: _navy, fontSize: 12, height: 1.5)),
-                ),
-              ],
-            ),
+            child: Row(children: [
+              const Icon(Icons.favorite_rounded, color: Color(0xFFC62828)),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(t.asHassas,
+                    style: const TextStyle(
+                        color: _navy,
+                        fontWeight: FontWeight.w700,
+                        height: 1.5)),
+              ),
+            ]),
           ),
           const SizedBox(height: 14),
         ],
-        if (_results.isEmpty)
-          Container(
-            padding: const EdgeInsets.all(20),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(16),
-              boxShadow: AppShadows.medium(),
-            ),
-            child: Column(
-              children: [
-                const Icon(Icons.search_off_rounded,
-                    color: Colors.black26, size: 40),
-                const SizedBox(height: 10),
-                Text(
-                    AppLocalizations.of(context).uiFIcinSonucBulunamadi(_query),
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(
-                        color: _navy,
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700)),
-                const SizedBox(height: 6),
-                Text(
-                  AppLocalizations.of(context).uiFarkliKelimelerleDeneVeya,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(color: Colors.black54, fontSize: 11),
-                ),
-              ],
-            ),
-          )
-        else ...[
+        if (c != null && c.sayfalar.isNotEmpty) ...[
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            for (final p in c.sayfalar)
+              ActionChip(
+                avatar: const Icon(Icons.open_in_new_rounded,
+                    size: 16, color: _green),
+                label: Text(_sayfaAdi(t, p)),
+                onPressed: () => Navigator.push(context,
+                    MaterialPageRoute<void>(builder: (_) => _sayfa(p))),
+              ),
+          ]),
+          const SizedBox(height: 14),
+        ],
+        if (konuVar) AsistanCevapKarti(c!),
+        if (!konuVar && _results.isEmpty && (c?.sayfalar.isEmpty ?? true))
+          _bulunamadi(t),
+        if (_results.isNotEmpty) ...[
+          const SizedBox(height: 18),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 4),
             child: Text(
-                AppLocalizations.of(context).uiFSonucBulundu(_results.length),
+                konuVar
+                    ? t.asDigerIcerikler
+                    : t.uiFSonucBulundu(_results.length),
                 style: const TextStyle(
                     color: _navy, fontSize: 13, fontWeight: FontWeight.w900)),
           ),
           const SizedBox(height: 10),
-          ..._results.map((r) => _resultCard(r)),
+          ..._results.take(konuVar ? 3 : 5).map((r) => _resultCard(r)),
         ],
       ],
     );
   }
+
+  Widget _bulunamadi(AppLocalizations t) {
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: AppShadows.medium(),
+      ),
+      child: Column(
+        children: [
+          const Icon(Icons.search_off_rounded, color: Colors.black26, size: 40),
+          const SizedBox(height: 10),
+          Text(t.uiFIcinSonucBulunamadi(_query),
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                  color: _navy, fontSize: 13, fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Text(t.asAnlamadim,
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: Colors.black54, fontSize: 12)),
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            alignment: WrapAlignment.center,
+            children: [
+              for (final k in const [
+                HakikatKonusu.iman,
+                HakikatKonusu.musibet,
+                HakikatKonusu.sukur,
+                HakikatKonusu.kader,
+                HakikatKonusu.namaz,
+                HakikatKonusu.olum,
+              ])
+                ActionChip(
+                  label: Text(konuAdi(t, k)),
+                  onPressed: () => Navigator.push(
+                      context,
+                      MaterialPageRoute<void>(
+                          builder: (_) => HakikatKonuPage(konu: k))),
+                ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  static String _sayfaAdi(AppLocalizations t, AsistanSayfasi p) => switch (p) {
+        AsistanSayfasi.kible => t.asSayfaKible,
+        AsistanSayfasi.tesbih => t.asSayfaTesbih,
+        AsistanSayfasi.namazOgren => t.asSayfaNamazOgren,
+        AsistanSayfasi.kandil => t.asSayfaKandil,
+        AsistanSayfasi.hicri => t.asSayfaHicri,
+        AsistanSayfasi.kuran => t.asSayfaKuran,
+        AsistanSayfasi.dualar => t.asSayfaDualar,
+        AsistanSayfasi.kissalar => t.asSayfaKissalar,
+        AsistanSayfasi.risale => t.asSayfaRisale,
+      };
+
+  static Widget _sayfa(AsistanSayfasi p) => switch (p) {
+        AsistanSayfasi.kible => const QiblaPage(),
+        AsistanSayfasi.tesbih => const ComboPage(),
+        AsistanSayfasi.namazOgren => const LearnPage(),
+        AsistanSayfasi.kandil => const KandilPage(),
+        AsistanSayfasi.hicri => const HijriPage(),
+        AsistanSayfasi.kuran => const QuranPage(),
+        AsistanSayfasi.dualar => const DuaHazinesiPage(),
+        AsistanSayfasi.kissalar => const KissaKutuphanesiPage(),
+        AsistanSayfasi.risale => const RisaleDersleriPage(),
+      };
 
   Widget _resultCard(AssistantMatch r) {
     final item = r.item;

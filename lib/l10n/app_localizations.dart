@@ -949,7 +949,7 @@ abstract class AppLocalizations {
   /// No description provided for @uiSorunuIceriklerArasindaAra.
   ///
   /// In tr, this message translates to:
-  /// **'Sorunu içerikler arasında ara.'**
+  /// **'Sorunu yaz; konuyu anlayıp âyet, hadis ve Risale\'den cevap derleyeyim.'**
   String get uiSorunuIceriklerArasindaAra;
 
   /// No description provided for @uiOrnSabirSukurAbdest.
@@ -963,6 +963,120 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Örnek Sorular'**
   String get uiOrnekSorular;
+
+  /// No description provided for @asKonu.
+  ///
+  /// In tr, this message translates to:
+  /// **'Konu'**
+  String get asKonu;
+
+  /// No description provided for @asRisaleden.
+  ///
+  /// In tr, this message translates to:
+  /// **'Risale-i Nur\'dan'**
+  String get asRisaleden;
+
+  /// No description provided for @asVecize.
+  ///
+  /// In tr, this message translates to:
+  /// **'Vecize'**
+  String get asVecize;
+
+  /// No description provided for @asDua.
+  ///
+  /// In tr, this message translates to:
+  /// **'Dua'**
+  String get asDua;
+
+  /// No description provided for @asIlgiliDersler.
+  ///
+  /// In tr, this message translates to:
+  /// **'İlgili Risale dersleri'**
+  String get asIlgiliDersler;
+
+  /// No description provided for @asDigerIcerikler.
+  ///
+  /// In tr, this message translates to:
+  /// **'Diğer ilgili içerikler'**
+  String get asDigerIcerikler;
+
+  /// No description provided for @asKonuSayfasi.
+  ///
+  /// In tr, this message translates to:
+  /// **'Konunun tüm içerikleri'**
+  String get asKonuSayfasi;
+
+  /// No description provided for @asCevapNotu.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu cevap uygulamadaki kaynaklı içeriklerden derlendi; fetva yerine geçmez. Özel durumun için bir din görevlisine danış.'**
+  String get asCevapNotu;
+
+  /// No description provided for @asHassas.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kendine zarar verme düşüncen varsa yalnız değilsin. Lütfen hemen 112\'yi ara ya da güvendiğin biriyle, bir uzmanla konuş.'**
+  String get asHassas;
+
+  /// No description provided for @asAnlamadim.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sorunun konusunu çıkaramadım. Şu konulardan birini deneyebilirsin:'**
+  String get asAnlamadim;
+
+  /// No description provided for @asSayfaKible.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kıble\'yi aç'**
+  String get asSayfaKible;
+
+  /// No description provided for @asSayfaTesbih.
+  ///
+  /// In tr, this message translates to:
+  /// **'Tesbihi aç'**
+  String get asSayfaTesbih;
+
+  /// No description provided for @asSayfaNamazOgren.
+  ///
+  /// In tr, this message translates to:
+  /// **'Namaz Öğren'**
+  String get asSayfaNamazOgren;
+
+  /// No description provided for @asSayfaKandil.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kandil ve özel günler'**
+  String get asSayfaKandil;
+
+  /// No description provided for @asSayfaHicri.
+  ///
+  /// In tr, this message translates to:
+  /// **'Hicri takvim'**
+  String get asSayfaHicri;
+
+  /// No description provided for @asSayfaKuran.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kur\'an-ı Kerim'**
+  String get asSayfaKuran;
+
+  /// No description provided for @asSayfaDualar.
+  ///
+  /// In tr, this message translates to:
+  /// **'Dua hazinesi'**
+  String get asSayfaDualar;
+
+  /// No description provided for @asSayfaKissalar.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kıssalar'**
+  String get asSayfaKissalar;
+
+  /// No description provided for @asSayfaRisale.
+  ///
+  /// In tr, this message translates to:
+  /// **'Risale dersleri'**
+  String get asSayfaRisale;
 
   /// No description provided for @uiFarkliKelimelerleDeneVeya.
   ///

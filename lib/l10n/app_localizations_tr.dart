@@ -443,13 +443,74 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiKaynakliRehber => 'Kaynaklı Rehber';
 
   @override
-  String get uiSorunuIceriklerArasindaAra => 'Sorunu içerikler arasında ara.';
+  String get uiSorunuIceriklerArasindaAra =>
+      'Sorunu yaz; konuyu anlayıp âyet, hadis ve Risale\'den cevap derleyeyim.';
 
   @override
   String get uiOrnSabirSukurAbdest => 'Örn. sabır, şükür, abdest...';
 
   @override
   String get uiOrnekSorular => 'Örnek Sorular';
+
+  @override
+  String get asKonu => 'Konu';
+
+  @override
+  String get asRisaleden => 'Risale-i Nur\'dan';
+
+  @override
+  String get asVecize => 'Vecize';
+
+  @override
+  String get asDua => 'Dua';
+
+  @override
+  String get asIlgiliDersler => 'İlgili Risale dersleri';
+
+  @override
+  String get asDigerIcerikler => 'Diğer ilgili içerikler';
+
+  @override
+  String get asKonuSayfasi => 'Konunun tüm içerikleri';
+
+  @override
+  String get asCevapNotu =>
+      'Bu cevap uygulamadaki kaynaklı içeriklerden derlendi; fetva yerine geçmez. Özel durumun için bir din görevlisine danış.';
+
+  @override
+  String get asHassas =>
+      'Kendine zarar verme düşüncen varsa yalnız değilsin. Lütfen hemen 112\'yi ara ya da güvendiğin biriyle, bir uzmanla konuş.';
+
+  @override
+  String get asAnlamadim =>
+      'Sorunun konusunu çıkaramadım. Şu konulardan birini deneyebilirsin:';
+
+  @override
+  String get asSayfaKible => 'Kıble\'yi aç';
+
+  @override
+  String get asSayfaTesbih => 'Tesbihi aç';
+
+  @override
+  String get asSayfaNamazOgren => 'Namaz Öğren';
+
+  @override
+  String get asSayfaKandil => 'Kandil ve özel günler';
+
+  @override
+  String get asSayfaHicri => 'Hicri takvim';
+
+  @override
+  String get asSayfaKuran => 'Kur\'an-ı Kerim';
+
+  @override
+  String get asSayfaDualar => 'Dua hazinesi';
+
+  @override
+  String get asSayfaKissalar => 'Kıssalar';
+
+  @override
+  String get asSayfaRisale => 'Risale dersleri';
 
   @override
   String get uiFarkliKelimelerleDeneVeya =>

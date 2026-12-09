@@ -96,22 +96,4 @@ class AssistantEngine {
     results.sort((a, b) => b.score.compareTo(a.score));
     return results.take(5).toList();
   }
-
-  static const Map<String, String> _hazir = {
-    'namaz':
-        'Namaz hakkında detaylı bilgiye "Namaz Öğren" bölümünden ulaşabilirsin.',
-    'abdest':
-        'Abdest alınışı "Namaz Öğren → Abdest" bölümünde adım adım anlatılmıştır.',
-    'kuran': 'Kur\'an okumak için "Kütüphane → Kısa Sureler" bölümünü kullan.',
-    'vakit': 'Namaz vakitleri ana sayfadaki vakit çizelgesinde gösterilir.',
-    'Kıble': 'Kıble yönü için ana sayfa → Hızlı Erişim → Kıble.',
-  };
-
-  static String? hazirCevap(String query) {
-    final q = normalize(query);
-    for (final e in _hazir.entries) {
-      if (q.contains(e.key)) return e.value;
-    }
-    return null;
-  }
 }
