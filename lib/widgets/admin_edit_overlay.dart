@@ -9,6 +9,7 @@ import 'package:nur_pusulasi/app/admin_session.dart';
 import 'package:nur_pusulasi/app/content_service.dart';
 import 'package:nur_pusulasi/features/admin/content_editor_page.dart';
 import 'package:nur_pusulasi/widgets/indirme_formati.dart';
+import 'package:nur_pusulasi/widgets/kart_bicimle.dart';
 
 const _red = Color(0xFFB71C1C);
 const _gold = Color(0xFFC8102E);
@@ -280,15 +281,18 @@ class CardOverlayActions extends StatelessWidget {
       return _share(context);
     }
     try {
-      final bytes = await _capture();
+      // Bicim sorulur (Reels, Hikaye, 1:1); kart o bicime gore yeniden dizilir.
+      final format = await indirmeFormatiSor(context);
+      if (format == null || !context.mounted) return;
+      final png = await _bicimliCiz(format);
       if (!context.mounted) return;
-      if (bytes == null) {
+      if (png == null) {
         _snack(context, AppLocalizations.of(context).uiKartGoruntusuAlinamadi);
         return;
       }
-      // Bicim sorulur (Reels, Hikaye, 1:1); kart tuvale ortalanir.
-      final sayi = await bicimliGaleriyeKaydet(context, () async => [bytes]);
-      if (!context.mounted || sayi < 0) return;
+      if (!await galeriIzni()) return;
+      await bicimliPngKaydet(png, format);
+      if (!context.mounted) return;
       _snack(context, AppLocalizations.of(context).uiGaleriyeKaydedildi);
     } catch (e) {
       if (!context.mounted) return;
@@ -318,6 +322,23 @@ class CardOverlayActions extends StatelessWidget {
       if (!context.mounted) return;
       _snack(context, 'Paylaşım hatası: $e');
     }
+  }
+
+  /// Kart, bicime gore yeniden dizilerek cizilir; olmazsa ekrandaki goruntu
+  /// tuvale sigdirilir.
+  Future<Uint8List?> _bicimliCiz(IndirmeFormati format) async {
+    final ctx = repaintKey?.currentContext;
+    final w = ctx?.widget;
+    if (ctx != null && w is RepaintBoundary && w.child != null) {
+      try {
+        final png = await kartiBicimeGoreCiz(ctx, w.child!, format);
+        if (png != null) return png;
+      } catch (e) {
+        debugPrint('bicimli cizim: $e');
+      }
+    }
+    final bytes = await _capture();
+    return bytes == null ? null : formataYerlestir(bytes, format);
   }
 
   Future<Uint8List?> _capture() async {
