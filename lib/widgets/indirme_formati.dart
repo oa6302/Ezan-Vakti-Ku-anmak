@@ -85,6 +85,17 @@ Future<Uint8List> formataYerlestir(Uint8List kart, IndirmeFormati format,
   return veri!.buffer.asUint8List();
 }
 
+/// Galeri izni (yoksa ister).
+Future<bool> galeriIzni() async =>
+    await Gal.hasAccess() || await Gal.requestAccess();
+
+/// Hazir bicimli PNG'yi galeriye kaydeder.
+Future<void> bicimliPngKaydet(Uint8List png, IndirmeFormati format,
+        {int sira = 0}) =>
+    Gal.putImageBytes(png,
+        name: 'nur_pusulasi_${format.name}_'
+            '${DateTime.now().millisecondsSinceEpoch}_$sira');
+
 /// Bicim sorar, kartlari o bicimde galeriye kaydeder. Kaydedilen sayi (iptalde -1).
 Future<int> bicimliGaleriyeKaydet(
     BuildContext context, Future<List<Uint8List>> Function() kartlar,
