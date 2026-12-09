@@ -22,19 +22,15 @@ import 'package:nur_pusulasi/features/assistant/pages/assistant_page.dart';
 import 'package:nur_pusulasi/features/combo/pages/combo_page.dart';
 import 'package:nur_pusulasi/features/family/pages/family_page.dart';
 import 'package:nur_pusulasi/features/growth/daily_goals_page.dart';
-import 'package:nur_pusulasi/features/growth/gratitude_journal_page.dart';
 import 'package:nur_pusulasi/features/growth/growth_page.dart';
 import 'package:nur_pusulasi/features/growth/reading_plan_page.dart';
 import 'package:nur_pusulasi/features/growth/weekly_progress_page.dart';
 import 'package:nur_pusulasi/features/hifz/pages/hifz_page.dart';
 import 'package:nur_pusulasi/features/hijri/pages/hijri_page.dart';
 import 'package:nur_pusulasi/features/home/home_page.dart';
-import 'package:nur_pusulasi/features/journey/pages/journey_page.dart';
 import 'package:nur_pusulasi/features/kandil/pages/kandil_page.dart';
-import 'package:nur_pusulasi/features/khushu/pages/khushu_page.dart';
 import 'package:nur_pusulasi/features/kissa/pages/kissa_kutuphanesi_page.dart';
 import 'package:nur_pusulasi/features/learn/pages/learn_page.dart';
-import 'package:nur_pusulasi/features/mood/pages/mood_page.dart';
 import 'package:nur_pusulasi/features/notifications/notification_settings_page.dart';
 import 'package:nur_pusulasi/features/profile/saved_items_page.dart';
 import 'package:nur_pusulasi/features/qibla/qibla_page.dart';
@@ -50,7 +46,6 @@ final sayfalar = <String, Widget Function()>{
   'Kible': () => const QiblaPage(),
   'Takip (Growth)': () => const GrowthPage(),
   'Gunluk Hedefler': () => const DailyGoalsPage(),
-  'Sukur Defteri': () => const GratitudeJournalPage(),
   'Okuma Plani': () => const ReadingPlanPage(),
   'Haftalik Ilerleme': () => const WeeklyProgressPage(),
   'Kutuphane (Kuran)': () => const QuranPage(),
@@ -66,9 +61,6 @@ final sayfalar = <String, Widget Function()>{
       latin: vecizeDetaylari.keys.first,
       detay: vecizeDetaylari.values.first),
   'Namaz Ogren': () => const LearnPage(),
-  'Husu': () => const KhushuPage(),
-  'Ruh Hali': () => const MoodPage(),
-  'Manevi Yolculuk': () => const JourneyPage(),
   'Hifz': () => const HifzPage(),
   'Hicri Takvim': () => const HijriPage(),
   'Kandiller': () => const KandilPage(),

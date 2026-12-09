@@ -32,10 +32,6 @@ import 'features/quran/pages/quran_page.dart';
 import 'features/notifications/data/notification_service.dart';
 import 'features/notifications/notification_settings_page.dart';
 import 'features/settings/language_settings_page.dart';
-import 'features/journey/pages/journey_page.dart';
-import 'features/mood/pages/mood_page.dart';
-import 'features/khushu/pages/khushu_page.dart';
-import 'features/growth/gratitude_journal_page.dart';
 import 'features/assistant/pages/assistant_page.dart';
 import 'features/admin/admin_gate_page.dart';
 
@@ -298,43 +294,11 @@ class _SettingsHub extends StatelessWidget {
         children: [
           _tile(
               context,
-              Icons.favorite_rounded,
-              t.khushuTitle,
-              t.khushuDesc,
-              () => Navigator.push(context,
-                  MaterialPageRoute<void>(builder: (_) => const KhushuPage()))),
-          _tile(
-              context,
               Icons.menu_book_rounded,
               t.learnPrayer,
               t.learnStepByStep,
               () => Navigator.push(context,
                   MaterialPageRoute<void>(builder: (_) => const LearnPage()))),
-          _tile(
-              context,
-              Icons.self_improvement_rounded,
-              t.moodTitle,
-              t.moodDesc,
-              () => Navigator.push(context,
-                  MaterialPageRoute<void>(builder: (_) => const MoodPage()))),
-          _tile(
-              context,
-              Icons.auto_awesome_rounded,
-              t.journeyTitle,
-              t.journeyDesc,
-              () => Navigator.push(
-                  context,
-                  MaterialPageRoute<void>(
-                      builder: (_) => const JourneyPage()))),
-          _tile(
-              context,
-              Icons.volunteer_activism_rounded,
-              t.gratitudeJournal,
-              t.gratitudeJournalDesc,
-              () => Navigator.push(
-                  context,
-                  MaterialPageRoute<void>(
-                      builder: (_) => const GratitudeJournalPage()))),
           _tile(
               context,
               Icons.language_rounded,

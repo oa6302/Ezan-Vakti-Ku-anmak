@@ -12,15 +12,11 @@ import 'package:nur_pusulasi/features/home/widgets/v2/dua_card.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/kissa_365_card.dart';
 import 'package:nur_pusulasi/features/qibla/qibla_page.dart';
 import 'package:nur_pusulasi/features/learn/pages/learn_page.dart';
-import 'package:nur_pusulasi/features/journey/pages/journey_page.dart';
-import 'package:nur_pusulasi/features/mood/pages/mood_page.dart';
 import 'package:nur_pusulasi/features/combo/pages/combo_page.dart';
-import 'package:nur_pusulasi/features/khushu/pages/khushu_page.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/risale_card.dart';
 import 'package:nur_pusulasi/widgets/admin_mode_banner.dart';
 import 'package:nur_pusulasi/features/home/widgets/v2/vecize_card.dart';
 import 'package:nur_pusulasi/features/growth/growth_page.dart';
-import 'package:nur_pusulasi/features/growth/gratitude_journal_page.dart';
 import 'package:nur_pusulasi/features/assistant/pages/assistant_page.dart';
 import 'package:nur_pusulasi/features/family/pages/family_page.dart';
 import 'package:nur_pusulasi/features/kandil/pages/kandil_page.dart';
@@ -50,20 +46,8 @@ class HomePage extends StatelessWidget {
       case 'Namaz Ogre': // ⚠️ Türkçe karakter kontrolü için aşağıdaki nota bak
         page = const LearnPage();
         break;
-      case 'Manevi Yolculuk':
-        page = const JourneyPage();
-        break;
-      case 'Ruh Halin':
-        page = const MoodPage();
-        break;
-      case 'Huşu Takibi':
-        page = const KhushuPage();
-        break;
       case 'Kıssalar':
         page = const KissaKutuphanesiPage();
-        break;
-      case 'Şükür':
-        page = const GratitudeJournalPage();
         break;
       case 'Akıllı Asistan':
         page = const AssistantPage();
