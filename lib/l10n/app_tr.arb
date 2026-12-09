@@ -959,6 +959,8 @@
   "hkBugun": "Bugün",
   "hkKonular": "Hakikat Konuları",
   "hkKonuAra": "Konu ara",
+  "hkDeginenDersler": "Bu konuya da değinen dersler ({n})",
+  "@hkDeginenDersler": {"placeholders": {"n": {"type": "int"}}},
   "hkKulliyat": "Risale-i Nur Külliyatı",
   "hkKulliyatAlt": "Eserler, risaleler ve doğrulanmış metinler",
   "hkAra": "Ara",

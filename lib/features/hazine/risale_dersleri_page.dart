@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:nur_pusulasi/app/hakikat_servisi.dart';
 import 'package:nur_pusulasi/data/ders_ekleri.dart';
+import 'package:nur_pusulasi/features/assistant/data/asistan_beyni.dart';
 import 'package:nur_pusulasi/data/hakikat.dart';
 import 'package:nur_pusulasi/data/icerik_hazinesi.dart';
 import 'package:nur_pusulasi/l10n/app_localizations.dart';
@@ -84,9 +85,17 @@ class _AnaIcerikState extends State<_AnaIcerik> {
   Widget build(BuildContext context) {
     final t = widget.t;
     final s = HakikatServisi.instance;
-    final konular = HakikatKonusu.values
-        .where((k) => aramaEslesir(konuAdi(t, k), _konuAra.text))
+    // Once adinda gecenler, sonra gunluk dil karsiligi (sabir -> Musibet)
+    final q = _konuAra.text;
+    final adinda = HakikatKonusu.values
+        .where((k) => aramaEslesir(konuAdi(t, k), q))
         .toList();
+    final konular = [
+      ...adinda,
+      if (q.trim().isNotEmpty)
+        ...HakikatKonusu.values.where(
+            (k) => !adinda.contains(k) && AsistanBeyni.sozlukEslesir(k, q)),
+    ];
     final tumu = s.yayindakiler;
     final gunun = s.gununHakikati(DateTime.now());
     final tamam = s.tamamlananlar.length;
@@ -179,8 +188,9 @@ class _AnaIcerikState extends State<_AnaIcerik> {
                   final k = konular[i];
                   return _KonuKarti(
                       konu: k,
+                      // Asil konusu bu olan dersler (yan konu sayilmaz)
                       sayi: tumu
-                          .where((d) => d.hakikatKonulari.contains(k))
+                          .where((d) => d.hakikatKonulari.first == k)
                           .length,
                       t: t);
                 },

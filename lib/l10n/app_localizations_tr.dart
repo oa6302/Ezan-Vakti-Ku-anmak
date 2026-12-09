@@ -1807,6 +1807,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get hkKonuAra => 'Konu ara';
 
   @override
+  String hkDeginenDersler(int n) {
+    return 'Bu konuya da değinen dersler ($n)';
+  }
+
+  @override
   String get hkKulliyat => 'Risale-i Nur Külliyatı';
 
   @override

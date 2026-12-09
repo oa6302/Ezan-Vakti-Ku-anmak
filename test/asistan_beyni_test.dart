@@ -58,6 +58,17 @@ void main() {
         contains(AsistanSayfasi.namazOgren));
   });
 
+  test('konu aramasi gunluk dili anlar', () {
+    bool e(HakikatKonusu k, String q) => AsistanBeyni.sozlukEslesir(k, q);
+    expect(e(HakikatKonusu.musibet, 'sabır'), isTrue);
+    expect(e(HakikatKonusu.musibet, 'sab'), isTrue);
+    expect(e(HakikatKonusu.haset, 'kıskançlık'), isTrue);
+    expect(e(HakikatKonusu.namaz, 'sabır'), isFalse);
+    expect(e(HakikatKonusu.musibet, 'sa'), isFalse);
+    // Her kelime ayni konuda eslesmeli
+    expect(e(HakikatKonusu.musibet, 'sabır namaz'), isFalse);
+  });
+
   test('hassas ifade', () {
     expect(AsistanBeyni.hassas('artık yaşamak istemiyorum'), isTrue);
     expect(AsistanBeyni.hassas('sabır nedir'), isFalse);

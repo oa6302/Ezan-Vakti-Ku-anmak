@@ -35,8 +35,14 @@ class HakikatKonuPage extends StatelessWidget {
     return ListenableBuilder(
       listenable: HakikatServisi.instance,
       builder: (context, _) {
-        final liste = HakikatServisi.instance.yayindakiler
-            .where((d) => d.hakikatKonulari.contains(konu))
+        final tumu = HakikatServisi.instance.yayindakiler;
+        // Asil konusu bu olanlar; konuya yalnizca deginenler ayri baslikta
+        final liste =
+            tumu.where((d) => d.hakikatKonulari.first == konu).toList();
+        final deginen = tumu
+            .where((d) =>
+                d.hakikatKonulari.first != konu &&
+                d.hakikatKonulari.contains(konu))
             .toList();
         final metinler = konuMetinleri(konu, sinir: liste.isEmpty ? 12 : 4);
         final vecizeler = konuVecizeleri(konu);
@@ -55,6 +61,10 @@ class HakikatKonuPage extends StatelessWidget {
             HkKart(child: HkBosDurum(t.hkKonuBos))
           else
             for (final d in liste) HakikatSatiri(ders: d),
+          if (deginen.isNotEmpty) ...[
+            HkBolumBasligi(t.hkDeginenDersler(deginen.length)),
+            for (final d in deginen) HakikatSatiri(ders: d),
+          ],
           if (vecizeler.isNotEmpty) ...[
             HkBolumBasligi(t.vmVecizeler),
             for (final v in vecizeler.take(6)) _VecizeSatiri(vecize: v),

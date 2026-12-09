@@ -1811,6 +1811,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hkKonuAra => 'Search topics';
 
   @override
+  String hkDeginenDersler(int n) {
+    return 'Lessons that also touch on this topic ($n)';
+  }
+
+  @override
   String get hkKulliyat => 'Risale-i Nur Collection';
 
   @override

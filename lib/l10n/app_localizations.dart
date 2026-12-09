@@ -3346,6 +3346,12 @@ abstract class AppLocalizations {
   /// **'Konu ara'**
   String get hkKonuAra;
 
+  /// No description provided for @hkDeginenDersler.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu konuya da değinen dersler ({n})'**
+  String hkDeginenDersler(int n);
+
   /// No description provided for @hkKulliyat.
   ///
   /// In tr, this message translates to:

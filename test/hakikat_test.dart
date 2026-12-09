@@ -299,6 +299,27 @@ void main() {
       expect(find.text('İhlası Kazandıran Ölümü Düşünmek'), findsOneWidget);
     });
 
+    testWidgets('Konu sayfasi: asil dersler once, deginenler ayri baslikta',
+        (t) async {
+      await t.binding.setSurfaceSize(const Size(420, 9000));
+      const k = HakikatKonusu.namaz;
+      final asil = _dersler.firstWhere((d) => d.hakikatKonulari.first == k);
+      final deginen = _dersler.firstWhere(
+          (d) => d.hakikatKonulari.first != k && d.hakikatKonulari.contains(k));
+      final n = _dersler
+          .where((d) =>
+              d.hakikatKonulari.first != k && d.hakikatKonulari.contains(k))
+          .length;
+      await t.pumpWidget(_uygulama(const HakikatKonuPage(konu: k)));
+      await t.pumpAndSettle();
+      final baslik = find.text('Bu konuya da değinen dersler ($n)');
+      expect(baslik, findsOneWidget);
+      double y(Finder f) => t.getTopLeft(f.first).dy;
+      expect(y(find.text(asil.baslik)), lessThan(y(baslik)));
+      expect(y(baslik), lessThan(y(find.text(deginen.baslik))));
+      await t.binding.setSurfaceSize(null);
+    });
+
     testWidgets('Bos konu yerine dogrulanmis metin gosterir', (t) async {
       for (final d in _dersler
           .where((d) => d.hakikatKonulari.contains(HakikatKonusu.nubuvvet))) {
