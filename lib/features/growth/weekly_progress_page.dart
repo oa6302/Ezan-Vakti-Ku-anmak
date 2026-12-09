@@ -16,7 +16,6 @@ class _WeeklyProgressPageState extends State<WeeklyProgressPage> {
   bool _isLoading = true;
   int _completedGoals = 0;
   int _totalGoals = 0;
-  int _gratitudeCount = 0;
   int _readPages = 0;
 
   @override
@@ -34,13 +33,6 @@ class _WeeklyProgressPageState extends State<WeeklyProgressPage> {
       final List decoded = jsonDecode(goalsStr);
       _totalGoals = decoded.length;
       _completedGoals = decoded.where((g) => g['isCompleted'] == true).length;
-    }
-
-    // 2. Şükür Notlarını Oku
-    final gratitudeStr = prefs.getString('gratitude_entries');
-    if (gratitudeStr != null) {
-      final List decoded = jsonDecode(gratitudeStr);
-      _gratitudeCount = decoded.length;
     }
 
     // 3. Okunan Sayfa Sayısını Oku
@@ -126,15 +118,6 @@ class _WeeklyProgressPageState extends State<WeeklyProgressPage> {
                     '$_completedGoals / $_totalGoals',
                     Icons.track_changes_rounded,
                     kAnaTurkuaz,
-                  ),
-                ),
-                const SizedBox(width: 16),
-                Expanded(
-                  child: _buildStatCard(
-                    'Şükür Notu',
-                    '$_gratitudeCount',
-                    Icons.edit_note_rounded,
-                    kBasariYesili,
                   ),
                 ),
               ],

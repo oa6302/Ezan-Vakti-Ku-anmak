@@ -3,7 +3,6 @@ import 'package:nur_pusulasi/l10n/app_localizations.dart';
 import '../../app/theme.dart';
 import '../../app/shadows.dart';
 import 'daily_goals_page.dart';
-import 'gratitude_journal_page.dart';
 import 'reading_plan_page.dart';
 import 'weekly_progress_page.dart';
 
@@ -34,18 +33,6 @@ class GrowthPage extends StatelessWidget {
               color: kAnaTurkuaz,
               onTap: () => Navigator.push(context,
                   MaterialPageRoute(builder: (_) => const DailyGoalsPage())),
-            ),
-            const SizedBox(height: 16),
-            _buildMenuCard(
-              context,
-              title: AppLocalizations.of(context).gratitudeJournal,
-              subtitle: AppLocalizations.of(context).uiBirNimetIcinSukret,
-              icon: Icons.edit_note_rounded,
-              color: kBasariYesili,
-              onTap: () => Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                      builder: (_) => const GratitudeJournalPage())),
             ),
             const SizedBox(height: 16),
             _buildMenuCard(
