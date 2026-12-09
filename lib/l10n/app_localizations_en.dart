@@ -444,13 +444,73 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiSorunuIceriklerArasindaAra =>
-      'Search your question among the contents.';
+      'Write your question; I\'ll find the topic and compile an answer from verses, hadith and the Risale.';
 
   @override
   String get uiOrnSabirSukurAbdest => 'E.g. patience, gratitude, ablution...';
 
   @override
   String get uiOrnekSorular => 'Sample Questions';
+
+  @override
+  String get asKonu => 'Topic';
+
+  @override
+  String get asRisaleden => 'From the Risale-i Nur';
+
+  @override
+  String get asVecize => 'Aphorism';
+
+  @override
+  String get asDua => 'Prayer';
+
+  @override
+  String get asIlgiliDersler => 'Related Risale lessons';
+
+  @override
+  String get asDigerIcerikler => 'Other related content';
+
+  @override
+  String get asKonuSayfasi => 'All content on this topic';
+
+  @override
+  String get asCevapNotu =>
+      'This answer is compiled from the app\'s sourced content; it is not a fatwa. Consult a religious official for your specific situation.';
+
+  @override
+  String get asHassas =>
+      'If you are thinking of harming yourself, you are not alone. Please call your local emergency number now or talk to someone you trust or a professional.';
+
+  @override
+  String get asAnlamadim =>
+      'I couldn\'t identify the topic of your question. You can try one of these topics:';
+
+  @override
+  String get asSayfaKible => 'Open Qibla';
+
+  @override
+  String get asSayfaTesbih => 'Open dhikr counter';
+
+  @override
+  String get asSayfaNamazOgren => 'Learn Prayer';
+
+  @override
+  String get asSayfaKandil => 'Holy nights and days';
+
+  @override
+  String get asSayfaHicri => 'Hijri calendar';
+
+  @override
+  String get asSayfaKuran => 'The Holy Quran';
+
+  @override
+  String get asSayfaDualar => 'Prayer treasury';
+
+  @override
+  String get asSayfaKissalar => 'Stories';
+
+  @override
+  String get asSayfaRisale => 'Risale lessons';
 
   @override
   String get uiFarkliKelimelerleDeneVeya =>
