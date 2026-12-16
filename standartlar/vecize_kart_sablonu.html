@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1736">
+<title>Bir Vecize Bir Hakikat | [Konu adı]</title>
+<!--
+BİR VECİZE BİR HAKİKAT: KART ŞABLONU (risaletennur sitesi ve Ezan uygulamasıyla uyumlu)
+1) Yalnızca [köşeli parantez] içindeki metinleri değiştirin; parantezleri silin.
+2) class adlarına dokunmayın: card, number, ozet, section blue/red/source, temsil, soru, footer.
+   Site ve uygulama kartları bu adlardan tanır; ad değişirse tasarım düşer.
+3) Sıra sabittir. Kaynak her alıntının sonunda parantez içinde yazılır: (Beyyine, 98/5).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--navy:#0B1736;--navy2:#1A3263;--red:#B91C1C;--gold:#E3BE78;--gold-ink:#80530F;--ink:#16203A;
+--serif:Gelasio,Georgia,"Times New Roman",serif;--sans:"Source Sans 3",system-ui,-apple-system,Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#E4EAF3;color:var(--ink);font:400 17px/1.45 var(--sans);padding:32px 20px}
+.cards{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:24px;counter-reset:kart}
+.card,.kapak{background:#fff;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(11,23,54,.08),0 16px 36px -14px rgba(11,23,54,.28);scroll-margin-top:16px}
+.card{counter-increment:kart}
+.card>div:first-child{padding:24px 22px 22px;flex:1;display:flex;flex-direction:column;gap:17px}
+.top{display:flex;align-items:center;gap:12px;position:relative;min-height:42px;padding-left:54px}
+.top::before,.top::after{content:"";position:absolute;left:7px;top:7px;width:28px;height:28px;background:var(--navy);border-radius:3px}
+.top::after{transform:rotate(45deg)}
+.number{font-weight:600;color:var(--navy2);line-height:1.25}
+.number::before{content:counter(kart);position:absolute;z-index:1;left:0;top:0;width:42px;height:42px;display:grid;place-items:center;color:var(--gold);font:700 18px/1 var(--serif)}
+h2{font:700 27px/1.17 var(--serif);color:var(--red);letter-spacing:-.012em;text-wrap:balance}
+.ozet{font-size:18px;line-height:1.48;margin-top:-7px;text-wrap:pretty}
+.temsil{font:700 19px/1.3 var(--serif);color:var(--navy);margin-bottom:-8px}
+.section{border-radius:14px;padding:15px 17px;font-size:16.5px}
+.section ul{list-style:none;display:grid;gap:9px}
+.section p+p{margin-top:7px}
+.section-title{font:700 17px/1.3 var(--sans)}
+.blue{background:#EEF3FA}.blue li strong{font:700 18px/1.3 var(--serif);color:var(--navy)}
+.red{background:#FDF0F0}.red .section-title{color:var(--red)}
+.iki{display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden}
+.iki .section{border-radius:0;padding:14px 14px 16px;font-size:16px;line-height:1.4}
+.iki .section-title{font-size:15.5px;line-height:1.25}
+.iki .blue{background:var(--navy);color:#fff}.iki .blue strong,.iki .blue .section-title{color:var(--gold)}
+.iki .red{background:#F6DEDE}.iki .red .section-title{color:#8F1414}
+.iki.uzun{grid-template-columns:1fr}
+.source{padding:0}
+.source p{border-left:3px solid #C79A4B;padding-left:15px;font:500 18px/1.42 var(--serif);color:var(--navy);text-wrap:pretty}
+.source p strong{font:600 14.5px/1.35 var(--sans);color:var(--gold-ink)}
+.source p strong:last-child{display:block;margin-top:5px}
+.source hr{border:0;height:14px}
+.soru{border-top:1px solid #D5DEEB;padding-top:14px;margin-top:auto;line-height:1.42}.soru strong{color:var(--red)}
+.footer{background:var(--navy);color:#fff;font:700 18.5px/1.35 var(--serif);padding:19px 22px 21px;text-align:center;text-wrap:balance}
+.kapak{background:var(--navy);color:#fff;position:relative;padding:24px 22px;justify-content:space-between;gap:22px}
+.kapak svg{position:absolute;right:-96px;top:-96px;width:300px;height:300px;fill:none;stroke:var(--gold);opacity:.42}
+.ad{font-weight:600;color:var(--gold);max-width:150px;line-height:1.25}
+.kapak h1{font:700 32px/1.2 var(--serif);letter-spacing:-.014em;margin-top:92px;text-wrap:balance}
+.kaynak{font-size:15.5px;color:#C9D4EA;margin-top:13px}
+.sade{background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;font-size:17.5px}.sade b{color:var(--red)}
+.not{font-size:14.5px;color:#B9C6DF}
+@media(max-width:600px){body{padding:12px 10px}.cards{gap:16px}.card>div:first-child{padding:22px 18px 20px}.card,.kapak{border-radius:22px}}
+@media print{body{background:#fff;padding:0}.card,.kapak{box-shadow:none;border:1px solid #D5DEEB;break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="cards">
+<header class="kapak"><svg viewBox="0 0 300 300" aria-hidden="true"><rect x="51.0" y="51.0" width="198.0" height="198.0"/><rect x="51.0" y="51.0" width="198.0" height="198.0" transform="rotate(45 150 150)"/><rect x="70.8" y="70.8" width="158.4" height="158.4"/><rect x="70.8" y="70.8" width="158.4" height="158.4" transform="rotate(45 150 150)"/><rect x="94.8" y="94.8" width="110.3" height="110.3"/><rect x="94.8" y="94.8" width="110.3" height="110.3" transform="rotate(45 150 150)"/><rect x="118.9" y="118.9" width="62.2" height="62.2"/><rect x="118.9" y="118.9" width="62.2" height="62.2" transform="rotate(45 150 150)"/></svg>
+<p class="ad">Bir Vecize Bir Hakikat</p>
+<div><h1>“[Vecizenin kısa ve vurucu cümlesi]”</h1>
+<p class="kaynak">[Müellif, eser, bölüm]</p></div>
+<p class="sade"><b>Bugünün diliyle:</b> [Vecizenin herkesin anlayacağı iki cümlelik açıklaması.]</p>
+<p class="not">Âyet ve hadisler meâlen, kısmen alınmıştır.</p>
+</header>
+
+<!-- KART 1 -->
+<div class="card">
+<div>
+<div class="top"><span class="number">[1. kartın konusu]</span></div>
+<h2>[En fazla 8 kelimelik ana hüküm]</h2>
+<p class="ozet">[Hükmü açıklayan iki kısa cümle. En önemli ifade <strong>kalın</strong> yazılır.]</p>
+<div class="section blue">
+<ul>
+<li><strong>[Kavram 1]:</strong> [Tek cümlelik, sade tanım.]</li>
+<li><strong>[Kavram 2]:</strong> [Tek cümlelik, sade tanım.]</li>
+</ul>
+</div>
+<p class="temsil">[Aynı şeye iki bakış]</p>
+<div class="iki">
+<div class="section blue">
+<p class="section-title">[Doğru bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+<div class="section red">
+<p class="section-title">[Eksik bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+</div>
+<div class="section red">
+<p class="section-title">[Yanlış anlaşılmaması gereken nokta]</p>
+<p>[Ölçüyü koyan iki kısa cümle.]</p>
+</div>
+<div class="section source">
+<p>🕌 <strong>Âyet:</strong> <span class="verse">“[Âyet meâli]”</span> <strong>([Sûre adı, sûre/âyet])</strong></p>
+<hr>
+<p>🌙 <strong>Hadis:</strong> “[Hadis meâli]” <strong>([Kaynak, kitap adı ve hadis no])</strong></p>
+</div>
+<p class="soru"><strong>Kendine sor:</strong> [Okuyanın bugün kendine soracağı tek soru]</p>
+</div>
+<div class="footer">⚡ [En fazla 8 kelimelik slogan]</div>
+</div>
+
+<!-- KART 2 -->
+<div class="card">
+<div>
+<div class="top"><span class="number">[2. kartın konusu]</span></div>
+<h2>[En fazla 8 kelimelik ana hüküm]</h2>
+<p class="ozet">[Hükmü açıklayan iki kısa cümle. En önemli ifade <strong>kalın</strong> yazılır.]</p>
+<div class="section blue">
+<ul>
+<li><strong>[Kavram 1]:</strong> [Tek cümlelik, sade tanım.]</li>
+<li><strong>[Kavram 2]:</strong> [Tek cümlelik, sade tanım.]</li>
+</ul>
+</div>
+<p class="temsil">[Aynı şeye iki bakış]</p>
+<div class="iki">
+<div class="section blue">
+<p class="section-title">[Doğru bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+<div class="section red">
+<p class="section-title">[Eksik bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+</div>
+<div class="section red">
+<p class="section-title">[Yanlış anlaşılmaması gereken nokta]</p>
+<p>[Ölçüyü koyan iki kısa cümle.]</p>
+</div>
+<div class="section source">
+<p>🕌 <strong>Âyet:</strong> <span class="verse">“[Âyet meâli]”</span> <strong>([Sûre adı, sûre/âyet])</strong></p>
+<hr>
+<p>🌙 <strong>Hadis:</strong> “[Hadis meâli]” <strong>([Kaynak, kitap adı ve hadis no])</strong></p>
+</div>
+<p class="soru"><strong>Kendine sor:</strong> [Okuyanın bugün kendine soracağı tek soru]</p>
+</div>
+<div class="footer">⚡ [En fazla 8 kelimelik slogan]</div>
+</div>
+
+<!-- KART 3 -->
+<div class="card">
+<div>
+<div class="top"><span class="number">[3. kartın konusu]</span></div>
+<h2>[En fazla 8 kelimelik ana hüküm]</h2>
+<p class="ozet">[Hükmü açıklayan iki kısa cümle. En önemli ifade <strong>kalın</strong> yazılır.]</p>
+<div class="section blue">
+<ul>
+<li><strong>[Kavram 1]:</strong> [Tek cümlelik, sade tanım.]</li>
+<li><strong>[Kavram 2]:</strong> [Tek cümlelik, sade tanım.]</li>
+</ul>
+</div>
+<p class="temsil">[Aynı şeye iki bakış]</p>
+<div class="iki">
+<div class="section blue">
+<p class="section-title">[Doğru bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+<div class="section red">
+<p class="section-title">[Eksik bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+</div>
+<div class="section red">
+<p class="section-title">[Yanlış anlaşılmaması gereken nokta]</p>
+<p>[Ölçüyü koyan iki kısa cümle.]</p>
+</div>
+<div class="section source">
+<p>🕌 <strong>Âyet:</strong> <span class="verse">“[Âyet meâli]”</span> <strong>([Sûre adı, sûre/âyet])</strong></p>
+<hr>
+<p>🌙 <strong>Hadis:</strong> “[Hadis meâli]” <strong>([Kaynak, kitap adı ve hadis no])</strong></p>
+</div>
+<p class="soru"><strong>Kendine sor:</strong> [Okuyanın bugün kendine soracağı tek soru]</p>
+</div>
+<div class="footer">⚡ [En fazla 8 kelimelik slogan]</div>
+</div>
+
+<!-- KART 4 -->
+<div class="card">
+<div>
+<div class="top"><span class="number">[4. kartın konusu]</span></div>
+<h2>[En fazla 8 kelimelik ana hüküm]</h2>
+<p class="ozet">[Hükmü açıklayan iki kısa cümle. En önemli ifade <strong>kalın</strong> yazılır.]</p>
+<div class="section blue">
+<ul>
+<li><strong>[Kavram 1]:</strong> [Tek cümlelik, sade tanım.]</li>
+<li><strong>[Kavram 2]:</strong> [Tek cümlelik, sade tanım.]</li>
+</ul>
+</div>
+<p class="temsil">[Aynı şeye iki bakış]</p>
+<div class="iki">
+<div class="section blue">
+<p class="section-title">[Doğru bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+<div class="section red">
+<p class="section-title">[Eksik bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+</div>
+<div class="section red">
+<p class="section-title">[Yanlış anlaşılmaması gereken nokta]</p>
+<p>[Ölçüyü koyan iki kısa cümle.]</p>
+</div>
+<div class="section source">
+<p>🕌 <strong>Âyet:</strong> <span class="verse">“[Âyet meâli]”</span> <strong>([Sûre adı, sûre/âyet])</strong></p>
+<hr>
+<p>🌙 <strong>Hadis:</strong> “[Hadis meâli]” <strong>([Kaynak, kitap adı ve hadis no])</strong></p>
+</div>
+<p class="soru"><strong>Kendine sor:</strong> [Okuyanın bugün kendine soracağı tek soru]</p>
+</div>
+<div class="footer">⚡ [En fazla 8 kelimelik slogan]</div>
+</div>
+
+<!-- KART 5 -->
+<div class="card">
+<div>
+<div class="top"><span class="number">[5. kartın konusu]</span></div>
+<h2>[En fazla 8 kelimelik ana hüküm]</h2>
+<p class="ozet">[Hükmü açıklayan iki kısa cümle. En önemli ifade <strong>kalın</strong> yazılır.]</p>
+<div class="section blue">
+<ul>
+<li><strong>[Kavram 1]:</strong> [Tek cümlelik, sade tanım.]</li>
+<li><strong>[Kavram 2]:</strong> [Tek cümlelik, sade tanım.]</li>
+</ul>
+</div>
+<p class="temsil">[Aynı şeye iki bakış]</p>
+<div class="iki">
+<div class="section blue">
+<p class="section-title">[Doğru bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+<div class="section red">
+<p class="section-title">[Eksik bakış]</p>
+<p>[Ne görür, ne yapar?]</p>
+<p><strong>[Sonuç]</strong></p>
+</div>
+</div>
+<div class="section red">
+<p class="section-title">[Yanlış anlaşılmaması gereken nokta]</p>
+<p>[Ölçüyü koyan iki kısa cümle.]</p>
+</div>
+<div class="section source">
+<p>🕌 <strong>Âyet:</strong> <span class="verse">“[Âyet meâli]”</span> <strong>([Sûre adı, sûre/âyet])</strong></p>
+<hr>
+<p>🌙 <strong>Hadis:</strong> “[Hadis meâli]” <strong>([Kaynak, kitap adı ve hadis no])</strong></p>
+</div>
+<p class="soru"><strong>Kendine sor:</strong> [Okuyanın bugün kendine soracağı tek soru]</p>
+</div>
+<div class="footer">⚡ [En fazla 8 kelimelik slogan]</div>
+</div>
+
+</div>
+</body>
+</html>

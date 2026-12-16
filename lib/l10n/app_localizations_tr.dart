@@ -2624,6 +2624,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get vmHadis => 'Hadis';
 
   @override
+  String get vmKendineSor => 'Kendine sor:';
+
+  @override
   String get indirmeBicimi => 'İndirme biçimi';
 
   @override

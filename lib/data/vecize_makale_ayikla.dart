@@ -413,47 +413,155 @@ List<Map<String, dynamic>> _genel(String html, String varsayilanBaslik) {
       .toList();
 }
 
-final _kartSinifi = _r(r'<div class="card">', i: true);
+final _kartSinifi = _r(r'<(?:div|article) class="card"[^>]*>', i: true);
+final _hadisKaynagi = _r(
+    r'Buh[âa]r[îi]|M[üu]slim|Tirmiz[îi]|D[âa]v[ûu]d|Nes[âa][îi]|M[âa]ce|Ahmed|M[üu]sned|Muvatta|hadis',
+    i: true);
+
+/// Paragraf, madde ve cift br sinirlari satir olarak korunur; metin aynen kalir.
+List<String> _satirli(String h) => h
+    .replaceAll(_r(r'\s+'), ' ')
+    .replaceAll(_r(r'<li[^>]*>', i: true), '\n• ')
+    .replaceAll(
+        _r(r'<br\s*\/?>\s*<br\s*\/?>|<\/(?:p|li|ul|ol|h3)>|<hr[^>]*>', i: true),
+        '\n')
+    .split('\n')
+    .map(_metin)
+    .where((x) => x.isNotEmpty && x != '•')
+    .toList();
+
+/// Kutu basligi: .section-title / h3 ya da kutunun en basindaki strong.
+Map<String, dynamic> _kutuAyikla(String tur, String ham) {
+  final b = _r(
+          r'<(p|h3)(?: class="section-title")?[^>]*>([\s\S]*?)<\/\1>',
+          i: true)
+      .firstMatch(ham);
+  var baslik = '';
+  var govde = ham;
+  if (b != null &&
+      (_r(r'^<h3', i: true).hasMatch(b[0]!) ||
+          b[0]!.contains('section-title'))) {
+    baslik = _metin(b[2]);
+    govde = ham.replaceRange(b.start, b.end, '');
+  } else {
+    final g = _r(r'^([\s\S]*?)<strong[^>]*>([\s\S]*?)<\/strong>', i: true)
+        .firstMatch(ham);
+    if (g != null &&
+        !_r(r'<li', i: true).hasMatch(g[1]!) &&
+        _emojisiz(_metin(g[1])).isEmpty) {
+      baslik = _metin(g[2]);
+      govde = ham.substring(g.end);
+    }
+  }
+  return {
+    'tur': tur,
+    'baslik': _emojisiz(baslik).replaceFirst(_r(r':$'), ''),
+    'metin': _satirli(govde).join('\n').replaceFirst(_r(r'^[:\s]+'), ''),
+  };
+}
+
+/// Kaynak kutulari: her alinti kendi kaynagiyla {tur: ayet|hadis|soz, metin, kaynak}.
+List<Map<String, dynamic>> _kaynakAyikla(String p) {
+  final c = <Map<String, dynamic>>[];
+  final kutuRe = _r(
+      r'<(div|section) class="(section source|section gold|hadith)"[^>]*>([\s\S]*?)<\/\1>',
+      i: true);
+  for (final m in kutuRe.allMatches(p)) {
+    var hazir = ''; // "Kaynak: ..." satiri
+    var satirlar = _satirli(m[3]!
+            .replaceAll(_r(r'<h3[^>]*>[\s\S]*?<\/h3>', i: true), ''))
+        .map(_emojisiz)
+        .where((x) => x.isNotEmpty)
+        .toList();
+    if (satirlar.any((x) => x.contains('Kaynak:'))) {
+      final t = satirlar.join(' ');
+      final i = t.indexOf('Kaynak:');
+      hazir = t.substring(i + 7).trim().replaceFirst(_r(r'\.$'), '');
+      satirlar = [t.substring(0, i).trim()];
+    }
+    for (final x in satirlar) {
+      final t = x.replaceFirst(
+          _r(r'^(?:[ÂA]yet|Hadis)[^:“"]{0,20}(?::\s*|(?=[“"]))'), '');
+      final r = _r(r'\(([^()]+)\)\s*\.?$').firstMatch(t);
+      final alinti = (r != null ? t.substring(0, r.start) : t)
+          .trim()
+          .replaceFirstMapped(
+              _r(r'^[“"]([^“”"]*)[”"]\.?$'), (a) => a[1]!);
+      final kaynak = r != null ? r[1]!.trim() : hazir;
+      if (alinti.isEmpty) {
+        if (kaynak.isNotEmpty &&
+            c.isNotEmpty &&
+            (c.last['kaynak'] as String).isEmpty) {
+          c.last['kaynak'] = kaynak;
+        }
+        continue;
+      }
+      // "Âyet ve Hadis" gibi ara baslik
+      if (kaynak.isEmpty && !_r(r'[“"]').hasMatch(t)) continue;
+      final String tur;
+      if (_r(r'hadis değil', i: true).hasMatch(kaynak)) {
+        tur = 'soz';
+      } else if (_hadisKaynagi.hasMatch(kaynak)) {
+        tur = 'hadis';
+      } else if (_r(r'\d+\s*\/\s*\d+').hasMatch(kaynak)) {
+        tur = 'ayet';
+      } else {
+        tur = 'soz';
+      }
+      c.add({'tur': tur, 'metin': alinti, 'kaynak': kaynak});
+    }
+  }
+  return c;
+}
 
 List<Map<String, dynamic>> _kartSinifiAyikla(String html) {
   return [
     for (final p in html.split(_kartSinifi).skip(1))
       () {
         String al(RegExp r) => _ilk(p, r) ?? '';
-        final etiketHam =
-            _metin(al(_r(r'class="number"[^>]*>([\s\S]*?)<\/span>', i: true)));
-        final kutular = <Map<String, dynamic>>[];
-        for (final m
-            in _r(r'class="section (blue|red)"[^>]*>([\s\S]*?)<\/div>', i: true)
-                .allMatches(p)) {
-          final t = _metin(m[2]);
-          final etk = _metin(
-              _ilk(m[2]!, _r(r'<strong[^>]*>([\s\S]*?)<\/strong>', i: true)));
-          kutular.add(_kutu(
-              m[1]!.toLowerCase() == 'red' ? 'olumsuz' : 'olumlu', etk, t));
-        }
-        final alinti =
-            al(_r(r'class="section source"[^>]*>([\s\S]*?)<\/div>', i: true));
-        final ayetMetni = _metin(_ilk(
-            alinti, _r(r'class="verse"[^>]*>([\s\S]*?)<\/span>', i: true)));
+        final etiketHam = _metin(al(
+            _r(r'class="number"[^>]*>([\s\S]*?)<\/(?:span|div)>', i: true)));
+        final kutular = [
+          for (final m in _r(
+                  r'<(div|section) class="section (blue|red)"[^>]*>([\s\S]*?)<\/\1>',
+                  i: true)
+              .allMatches(p))
+            _kutuAyikla(
+                m[2]!.toLowerCase() == 'red' ? 'olumsuz' : 'olumlu', m[3]!)
+        ];
+        final kaynaklar = _kaynakAyikla(p);
+        final i = kaynaklar.indexWhere((x) => x['tur'] == 'ayet');
+        final ek = [
+          for (var j = 0; j < kaynaklar.length; j++)
+            if (j != i) kaynaklar[j]
+        ];
+        final ozet = _metin(al(_r(
+            r'class="(?:ozet|subtitle)"[^>]*>([\s\S]*?)<\/(?:p|div)>',
+            i: true)));
+        final temsil =
+            _metin(al(_r(r'class="temsil"[^>]*>([\s\S]*?)<\/p>', i: true)));
+        final soru =
+            _metin(al(_r(r'class="soru"[^>]*>([\s\S]*?)<\/p>', i: true)))
+                .replaceFirst(_r(r'^Kendine sor:\s*', i: true), '');
         return <String, dynamic>{
-          'etiket': _emojisiz(etiketHam)
-              .replaceFirst(_r(r'^\d+\s*\/\s*\d+\s*[•·-]?\s*'), ''),
+          'etiket': _emojisiz(etiketHam).replaceFirst(
+              _r(r'^◈?\s*\d+(?:\s*\/\s*\d+)?\s*[•·-]?\s*'), ''),
           'ikon': _ikonBul(etiketHam),
           'baslik': _metin(al(_r(r'<h2[^>]*>([\s\S]*?)<\/h2>', i: true))),
+          if (ozet.isNotEmpty) 'ozet': ozet,
+          if (temsil.isNotEmpty) 'temsil': temsil,
           'kutular': kutular,
-          'ayet': alinti.isEmpty
+          'ayet': i < 0
               ? null
               : {
-                  'metin': ayetMetni.isNotEmpty
-                      ? ayetMetni
-                      : _emojisiz(_metin(alinti)),
-                  'kaynak': _metin(_ilk(alinti,
-                          _r(r'<strong[^>]*>([\s\S]*?)<\/strong>', i: true)))
-                      .replaceAll(_r(r'^\(|\)$'), ''),
+                  'metin': kaynaklar[i]['metin'],
+                  'kaynak': kaynaklar[i]['kaynak'],
                 },
-          'slogan': _emojisiz(_metin(
-              al(_r(r'class="footer"[^>]*>([\s\S]*?)<\/div>', i: true)))),
+          if (ek.isNotEmpty) 'ek': ek,
+          if (soru.isNotEmpty) 'soru': soru,
+          'slogan': _emojisiz(_metin(al(_r(
+              r'class="footer"[^>]*>([\s\S]*?)<\/(?:div|footer)>',
+              i: true)))),
         };
       }(),
   ]

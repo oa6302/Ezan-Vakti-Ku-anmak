@@ -2632,6 +2632,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get vmHadis => 'Hadith';
 
   @override
+  String get vmKendineSor => 'Ask yourself:';
+
+  @override
   String get indirmeBicimi => 'Download format';
 
   @override

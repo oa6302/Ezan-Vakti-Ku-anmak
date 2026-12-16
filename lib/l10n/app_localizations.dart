@@ -4888,6 +4888,12 @@ abstract class AppLocalizations {
   /// **'Hadis'**
   String get vmHadis;
 
+  /// No description provided for @vmKendineSor.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kendine sor:'**
+  String get vmKendineSor;
+
   /// No description provided for @indirmeBicimi.
   ///
   /// In tr, this message translates to:

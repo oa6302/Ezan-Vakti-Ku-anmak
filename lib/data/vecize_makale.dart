@@ -21,25 +21,52 @@ class MakaleKutusu {
       j['metin'] as String? ?? '');
 }
 
+/// Ilk ayet ve hadisten sonraki alintilar (tur: ayet, hadis, soz)
+class MakaleKaynagi {
+  final String tur;
+  final String metin;
+  final String kaynak;
+  const MakaleKaynagi(this.tur, this.metin, this.kaynak);
+
+  factory MakaleKaynagi.fromJson(Map<String, dynamic> j) => MakaleKaynagi(
+      j['tur'] as String? ?? 'soz',
+      j['metin'] as String? ?? '',
+      j['kaynak'] as String? ?? '');
+}
+
 class MakaleKarti {
   final String etiket;
   final String ikon;
   final String baslik;
+
+  /// Basligin altindaki kisa aciklama (varsa)
+  final String ozet;
+
+  /// Iki nazarin ortak konusu, or. "Aynı yağmura iki bakış" (varsa)
+  final String temsil;
   final List<MakaleKutusu> kutular;
   final String ayet;
   final String ayetKaynak;
   final String hadis;
   final String hadisKaynak;
+  final List<MakaleKaynagi> ek;
+
+  /// Okuyanin kendine soracagi soru (varsa)
+  final String soru;
   final String slogan;
   const MakaleKarti({
     required this.etiket,
     required this.ikon,
     required this.baslik,
+    this.ozet = '',
+    this.temsil = '',
     required this.kutular,
     this.ayet = '',
     this.ayetKaynak = '',
     this.hadis = '',
     this.hadisKaynak = '',
+    this.ek = const [],
+    this.soru = '',
     this.slogan = '',
   });
 
@@ -50,6 +77,8 @@ class MakaleKarti {
       etiket: j['etiket'] as String? ?? '',
       ikon: j['ikon'] as String? ?? '',
       baslik: j['baslik'] as String? ?? '',
+      ozet: j['ozet'] as String? ?? '',
+      temsil: j['temsil'] as String? ?? '',
       kutular: [
         for (final k in (j['kutular'] as List? ?? const []))
           MakaleKutusu.fromJson(k as Map<String, dynamic>)
@@ -58,6 +87,11 @@ class MakaleKarti {
       ayetKaynak: a?['kaynak'] as String? ?? '',
       hadis: h?['metin'] as String? ?? '',
       hadisKaynak: h?['kaynak'] as String? ?? '',
+      ek: [
+        for (final e in (j['ek'] as List? ?? const []))
+          MakaleKaynagi.fromJson(e as Map<String, dynamic>)
+      ],
+      soru: j['soru'] as String? ?? '',
       slogan: j['slogan'] as String? ?? '',
     );
   }

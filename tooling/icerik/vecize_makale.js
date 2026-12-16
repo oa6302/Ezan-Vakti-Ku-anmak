@@ -142,33 +142,94 @@ function genel(html, varsayilanBaslik) {
   return kartlar.filter((c) => c.kutular.length || c.ayet);
 }
 
-// Sitenin 2026-12 kart bicimi: .card > .number, h2, .section blue/red/source, .footer
-const KART_SINIFI = /<div class="card">/i;
+// Sitenin 2026-12 kart bicimi: .card > .number, h2, (.ozet), (.temsil), .section blue/red,
+// .section source|gold / .hadith, (.soru), .footer. Sablon: standartlar/vecize_kart_sablonu.html
+const KART_SINIFI = /<(?:div|article) class="card"[^>]*>/i;
+const HADIS_KAYNAGI = /Buh[âa]r[îi]|M[üu]slim|Tirmiz[îi]|D[âa]v[ûu]d|Nes[âa][îi]|M[âa]ce|Ahmed|M[üu]sned|Muvatta|hadis/i;
+
+// Paragraf, madde ve cift <br> sinirlari satir olarak korunur; metin aynen kalir.
+const satirli = (h) => (h || '').replace(/\s+/g, ' ')
+  .replace(/<li[^>]*>/gi, '\n• ')
+  .replace(/<br\s*\/?>\s*<br\s*\/?>|<\/(?:p|li|ul|ol|h3)>|<hr[^>]*>/gi, '\n')
+  .split('\n').map(metin).filter((x) => x && x !== '•');
+
+// Kutu basligi: .section-title / h3 ya da kutunun en basindaki <strong>.
+function kutuAyikla(tur, ham) {
+  const b = ham.match(/<(p|h3)(?: class="section-title")?[^>]*>([\s\S]*?)<\/\1>/i);
+  const baslikli = b && (/^<h3/i.test(b[0]) || /section-title/.test(b[0]));
+  let baslik = '';
+  let govde = ham;
+  if (baslikli) {
+    baslik = metin(b[2]);
+    govde = ham.replace(b[0], '');
+  } else {
+    const g = ham.match(/^([\s\S]*?)<strong[^>]*>([\s\S]*?)<\/strong>/i);
+    if (g && !/<li/i.test(g[1]) && !emojisiz(metin(g[1]))) {
+      baslik = metin(g[2]);
+      govde = ham.slice(g[0].length);
+    }
+  }
+  return {
+    tur,
+    baslik: emojisiz(baslik).replace(/:$/, ''),
+    metin: satirli(govde).join('\n').replace(/^[:\s]+/, ''),
+  };
+}
+
+// Kaynak kutulari: her alinti kendi kaynagiyla [{tur: ayet|hadis|soz, metin, kaynak}]
+function kaynakAyikla(p) {
+  const c = [];
+  for (const m of p.matchAll(/<(div|section) class="(section source|section gold|hadith)"[^>]*>([\s\S]*?)<\/\1>/gi)) {
+    let hazir = ''; // "Kaynak: ..." satiri
+    let satirlar = satirli(m[3].replace(/<h3[^>]*>[\s\S]*?<\/h3>/gi, '')).map(emojisiz).filter(Boolean);
+    if (satirlar.some((x) => x.includes('Kaynak:'))) {
+      const t = satirlar.join(' ');
+      const i = t.indexOf('Kaynak:');
+      hazir = t.slice(i + 7).trim().replace(/\.$/, '');
+      satirlar = [t.slice(0, i).trim()];
+    }
+    for (const x of satirlar) {
+      const t = x.replace(/^(?:[ÂA]yet|Hadis)[^:“"]{0,20}(?::\s*|(?=[“"]))/, '');
+      const r = t.match(/\(([^()]+)\)\s*\.?$/);
+      const alinti = (r ? t.slice(0, r.index) : t).trim().replace(/^[“"]([^“”"]*)[”"]\.?$/, '$1');
+      const kaynak = r ? r[1].trim() : hazir;
+      if (!alinti) {
+        if (kaynak && c.length && !c[c.length - 1].kaynak) c[c.length - 1].kaynak = kaynak;
+        continue;
+      }
+      if (!kaynak && !/[“"]/.test(t)) continue; // "Âyet ve Hadis" gibi ara baslik
+      const tur = /hadis değil/i.test(kaynak) ? 'soz'
+        : HADIS_KAYNAGI.test(kaynak) ? 'hadis'
+          : /\d+\s*\/\s*\d+/.test(kaynak) ? 'ayet' : 'soz';
+      c.push({ tur, metin: alinti, kaynak });
+    }
+  }
+  return c;
+}
+
 function kartSinifi(html) {
   return html.split(KART_SINIFI).slice(1).map((p) => {
     const al = (r) => (p.match(r) || [])[1] || '';
-    const etiketHam = metin(al(/class="number"[^>]*>([\s\S]*?)<\/span>/i));
-    const kutular = [];
-    for (const m of p.matchAll(/class="section (blue|red)"[^>]*>([\s\S]*?)<\/div>/gi)) {
-      const t = metin(m[2]);
-      const etk = metin((m[2].match(/<strong[^>]*>([\s\S]*?)<\/strong>/i) || [])[1]);
-      kutular.push({
-        tur: m[1].toLowerCase() === 'red' ? 'olumsuz' : 'olumlu',
-        baslik: emojisiz(etk).replace(/:$/, ''),
-        metin: etk ? t.slice(t.indexOf(etk) + etk.length).replace(/^[:\s]+/, '') : t,
-      });
-    }
-    const alinti = al(/class="section source"[^>]*>([\s\S]*?)<\/div>/i);
-    const ayet = alinti ? {
-      metin: metin((alinti.match(/class="verse"[^>]*>([\s\S]*?)<\/span>/i) || [])[1]) || emojisiz(metin(alinti)),
-      kaynak: metin((alinti.match(/<strong[^>]*>([\s\S]*?)<\/strong>/i) || [])[1]).replace(/^\(|\)$/g, ''),
-    } : null;
+    const etiketHam = metin(al(/class="number"[^>]*>([\s\S]*?)<\/(?:span|div)>/i));
+    const kutular = [...p.matchAll(/<(div|section) class="section (blue|red)"[^>]*>([\s\S]*?)<\/\1>/gi)]
+      .map((m) => kutuAyikla(m[2].toLowerCase() === 'red' ? 'olumsuz' : 'olumlu', m[3]));
+    const kaynaklar = kaynakAyikla(p);
+    const i = kaynaklar.findIndex((x) => x.tur === 'ayet');
+    const ayet = i < 0 ? null : { metin: kaynaklar[i].metin, kaynak: kaynaklar[i].kaynak };
+    const ek = kaynaklar.filter((_, j) => j !== i);
+    const ozet = metin(al(/class="(?:ozet|subtitle)"[^>]*>([\s\S]*?)<\/(?:p|div)>/i));
+    const temsil = metin(al(/class="temsil"[^>]*>([\s\S]*?)<\/p>/i));
+    const soru = metin(al(/class="soru"[^>]*>([\s\S]*?)<\/p>/i)).replace(/^Kendine sor:\s*/i, '');
     return {
-      etiket: emojisiz(etiketHam).replace(/^\d+\s*\/\s*\d+\s*[•·-]?\s*/, ''),
+      etiket: emojisiz(etiketHam).replace(/^◈?\s*\d+(?:\s*\/\s*\d+)?\s*[•·-]?\s*/, ''),
       ikon: ikonBul(etiketHam),
       baslik: metin(al(/<h2[^>]*>([\s\S]*?)<\/h2>/i)),
+      ...(ozet ? { ozet } : {}),
+      ...(temsil ? { temsil } : {}),
       kutular, ayet,
-      slogan: emojisiz(metin(al(/class="footer"[^>]*>([\s\S]*?)<\/div>/i))),
+      ...(ek.length ? { ek } : {}),
+      ...(soru ? { soru } : {}),
+      slogan: emojisiz(metin(al(/class="footer"[^>]*>([\s\S]*?)<\/(?:div|footer)>/i))),
     };
   }).filter((k) => k.baslik && k.kutular.length);
 }

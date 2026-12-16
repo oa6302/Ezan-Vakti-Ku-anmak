@@ -38,6 +38,21 @@ void main() {
     _karsilastir(tum);
   });
 
+  test('yeni kart sablonu: ozet, temsil, soru ve ek kaynak okunur', () {
+    final html =
+        File('standartlar/vecize_kart_sablonu.html').readAsStringSync();
+    final m = VecizeMakalesi.fromJson(
+        jsonDecode(jsonEncode(vecizeMakalesiAyikla(html)))
+            as Map<String, dynamic>);
+    expect(m.kartlar.length, 5);
+    for (final k in m.kartlar) {
+      expect([k.etiket, k.baslik, k.ozet, k.temsil, k.soru, k.slogan],
+          everyElement(isNotEmpty));
+      expect(k.kutular.map((x) => x.tur),
+          ['olumlu', 'olumlu', 'olumsuz', 'olumsuz']);
+    }
+  });
+
   test('ayiklanan makale uygulama modeline okunur', () {
     final o = (jsonDecode(File('test/veri/vecize_makale_ornekleri.json')
             .readAsStringSync()) as List)

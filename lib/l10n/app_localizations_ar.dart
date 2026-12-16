@@ -2611,6 +2611,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get vmHadis => 'الحديث';
 
   @override
+  String get vmKendineSor => 'اسأل نفسك:';
+
+  @override
   String get indirmeBicimi => 'صيغة التنزيل';
 
   @override
