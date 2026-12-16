@@ -149,10 +149,15 @@ class _VecizeKartlariPageState extends State<VecizeKartlariPage> {
           final gorseller = <Widget>[
             _VecizeKapak(vecize: widget.vecize),
             for (var i = 0; i < kartlar.length; i++)
-              _MakaleSayfasi(
-                  kart: kartlar[i],
-                  vecize: widget.vecize,
-                  sira: i + 1),
+              if (kartlar[i].yeniSablon)
+                _SablonSayfasi(
+                    kart: kartlar[i], vecize: widget.vecize, sira: i + 1)
+              else
+                _MakaleSayfasi(
+                    kart: kartlar[i],
+                    vecize: widget.vecize,
+                    sira: i + 1,
+                    adet: kartlar.length),
           ];
           if (_anahtarlar.length < gorseller.length) {
             _anahtar(gorseller.length - 1);
@@ -246,8 +251,12 @@ class _KartDugmeleri extends StatelessWidget {
 
 const _altin = Color(0xFFC9973A);
 const _koyuAltin = Color(0xFF9A6B1F);
+const _kenar = Color(0xFFE6EAF0);
+const _yaziGolgesi = [
+  Shadow(color: Color(0x33000000), blurRadius: 3, offset: Offset(0, 1.5)),
+];
 
-// Makale karti renkleri (standartlar/vecize_kart_sablonu.html ile ayni)
+// Yeni sablon renkleri (standartlar/vecize_kart_sablonu.html ile ayni)
 const _baslikKirmizi = Color(0xFFB91C1C);
 const _koyuKirmizi = Color(0xFF8F1414);
 const _acikAltin = Color(0xFFE3BE78);
@@ -256,7 +265,7 @@ const _buz = Color(0xFFEEF3FA);
 const _gul = Color(0xFFF6DEDE);
 const _acikGul = Color(0xFFFDF0F0);
 
-/// Makale karti govde yazisi
+/// Yeni sablon govde yazisi
 const _govde = TextStyle(color: Color(0xFF16203A), fontSize: 15.5, height: 1.45);
 
 TextStyle _serifStil(
@@ -276,7 +285,7 @@ TextStyle _serifStil(
         letterSpacing: aralik,
         shadows: golge);
 
-/// Vecizenin kaynak satiri: eser (ve bolum) biliniyorsa o, yoksa vecizenin konusu.
+/// Kartlardaki alt baslik: eser (ve bolum) biliniyorsa o, yoksa vecizenin konusu.
 String vecizeAltBasligi(ContentItem v) {
   String al(String k) => (v.extra?[k] as String? ?? '').trim();
   final eser = al('eser');
@@ -295,7 +304,7 @@ class _Imza extends StatelessWidget {
   const _Imza();
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.fromLTRB(0, 10, 0, 4),
+        padding: const EdgeInsets.fromLTRB(4, 26, 4, 4),
         child: Row(children: [
           Expanded(
             child: FittedBox(
@@ -318,6 +327,372 @@ class _Imza extends StatelessWidget {
                   aralik: 3)),
         ]),
       );
+}
+
+/// Lacivert yuvarlak ikon (kartin ikonu)
+class _Yuvarlak extends StatelessWidget {
+  final IconData ikon;
+  const _Yuvarlak(this.ikon);
+  @override
+  Widget build(BuildContext context) => Container(
+        width: 40,
+        height: 40,
+        decoration: const BoxDecoration(
+          shape: BoxShape.circle,
+          gradient: LinearGradient(
+              colors: [Color(0xFF1E3A6E), _lacivert],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight),
+          boxShadow: [
+            BoxShadow(
+                color: Color(0x400B1736), blurRadius: 10, offset: Offset(0, 5)),
+          ],
+        ),
+        child: Icon(ikon, color: Colors.white, size: 20),
+      );
+}
+
+BoxDecoration _beyazKutu({Color kenar = _kenar, bool golge = false}) =>
+    BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(18),
+      border: Border.all(color: kenar),
+      boxShadow: golge
+          ? const [
+              BoxShadow(
+                  color: Color(0x1A0B1736),
+                  blurRadius: 16,
+                  offset: Offset(0, 6)),
+            ]
+          : null,
+    );
+
+/// Kart ikonuna gore kutu basligi emojisi
+String _emoji(String ikon) => switch (ikon) {
+      'mucevher' => '💎',
+      'yaprak' => '🌿',
+      'isik' => '🕯️',
+      'gunes' => '☀️',
+      'terazi' => '⚖️',
+      'kalp' => '❤️',
+      'ay' => '🌙',
+      'yildiz' => '⭐',
+      'kitap' => '📖',
+      'su' => '💧',
+      'ates' => '🔥',
+      'dua' => '🤲',
+      'cami' => '🕌',
+      'dag' => '⛰️',
+      'zaman' => '⏳',
+      'anahtar' => '🗝️',
+      'kalkan' => '🛡️',
+      'pusula' => '🧭',
+      'dunya' => '🌍',
+      'odul' => '🏆',
+      _ => '✨',
+    };
+
+/// Metni cumlelere boler (madde imli liste icin; en fazla 3 madde).
+List<String> _maddeler(String metin) {
+  final c = metin
+      .split(RegExp(r'(?<=[.;!?])\s+'))
+      .map((s) => s.trim())
+      .where((s) => s.isNotEmpty)
+      .toList();
+  if (c.length <= 3) return c;
+  return [c[0], c[1], c.sublist(2).join(' ')];
+}
+
+/// Iman (olumlu) veya gaflet (olumsuz) nazari kutusu
+class _NazarKutusu extends StatelessWidget {
+  final MakaleKutusu kutu;
+  final String ikon;
+  const _NazarKutusu({required this.kutu, required this.ikon});
+
+  @override
+  Widget build(BuildContext context) {
+    final olumsuz = kutu.tur == 'olumsuz';
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 14),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(
+            color: olumsuz ? const Color(0xFFF2C9C9) : const Color(0xFFE3E7EE)),
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text('${olumsuz ? '⚠️' : _emoji(ikon)} ${trBuyuk(kutu.baslik)}',
+            style: _serifStil(boyut: 15.5, golge: _yaziGolgesi)),
+        const SizedBox(height: 6),
+        for (final m in _maddeler(kutu.metin))
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Padding(
+                padding: EdgeInsets.only(top: 7, right: 8),
+                child: Icon(Icons.square_rounded,
+                    size: 7, color: Color(0xFFC8102E)),
+              ),
+              Expanded(
+                  child: Text(m,
+                      style: _serifStil(
+                          boyut: 15, yukseklik: 1.55, golge: _yaziGolgesi))),
+            ]),
+          ),
+      ]),
+    );
+  }
+}
+
+/// Makale karti: sira + etiket rozeti, baslik, vecize alintisi ve iki nazar,
+/// Ayet kutusu, Hadis kutusu, slogan seridi ve imza.
+class _MakaleSayfasi extends StatelessWidget {
+  final MakaleKarti kart;
+  final ContentItem vecize;
+  final int sira;
+  final int adet;
+  const _MakaleSayfasi(
+      {required this.kart,
+      required this.vecize,
+      required this.sira,
+      required this.adet});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppLocalizations.of(context);
+    String iki(int n) => n.toString().padLeft(2, '0');
+    final etiket = kart.etiket.isNotEmpty ? kart.etiket : t.vmTefekkur;
+    final ikon = makaleIkonu(kart.ikon);
+    final kaynak = vecizeAltBasligi(vecize);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(18, 18, 18, 14),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                  colors: [Color(0xFFE02A3C), Color(0xFFB3121F)]),
+              borderRadius: BorderRadius.circular(20),
+              boxShadow: [
+                BoxShadow(
+                    color: _kirmizi.withValues(alpha: 0.35),
+                    blurRadius: 12,
+                    offset: const Offset(0, 5)),
+              ],
+            ),
+            child: Row(mainAxisSize: MainAxisSize.min, children: [
+              Container(
+                  width: 6,
+                  height: 6,
+                  decoration: const BoxDecoration(
+                      color: Colors.white, shape: BoxShape.circle)),
+              const SizedBox(width: 8),
+              Text('${iki(sira)} / ${iki(adet)}',
+                  style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 11,
+                      fontWeight: FontWeight.w900)),
+            ]),
+          ),
+          const SizedBox(width: 8),
+          Flexible(
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
+              decoration: BoxDecoration(
+                  color: const Color(0xFFEEF2F7),
+                  borderRadius: BorderRadius.circular(20)),
+              child: Text(trBuyuk(etiket),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: _serifStil(
+                      boyut: 10.5, kalinlik: FontWeight.w800, yukseklik: 1.2)),
+            ),
+          ),
+        ]),
+        const SizedBox(height: 14),
+        const Icon(Icons.menu_book_rounded, color: _altin, size: 26),
+        const SizedBox(height: 8),
+        Text(trBuyuk(kart.baslik),
+            textAlign: TextAlign.center,
+            style: _serifStil(
+                boyut: 19,
+                kalinlik: FontWeight.w800,
+                yukseklik: 1.3,
+                golge: _yaziGolgesi)),
+        const SizedBox(height: 14),
+        Container(
+          padding: const EdgeInsets.fromLTRB(12, 16, 12, 14),
+          decoration: _beyazKutu(),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            _Yuvarlak(ikon),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('“${vecize.icerik}”',
+                        style: _serifStil(boyut: 15.5, golge: _yaziGolgesi)),
+                    if (kaynak.isNotEmpty) ...[
+                      const SizedBox(height: 8),
+                      Text(kaynak,
+                          style: _serifStil(
+                              boyut: 14.5,
+                              renk: const Color(0xFF1E2B4A),
+                              golge: _yaziGolgesi)),
+                    ],
+                    for (final k in kart.kutular) ...[
+                      const SizedBox(height: 12),
+                      _NazarKutusu(kutu: k, ikon: kart.ikon),
+                    ],
+                  ]),
+            ),
+          ]),
+        ),
+        if (kart.ayet.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          Container(
+            padding: const EdgeInsets.fromLTRB(14, 14, 14, 14),
+            decoration: _beyazKutu(golge: true),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Icon(Icons.menu_book_rounded, color: _altin, size: 22),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(trBuyuk(t.vmAyet),
+                          style: _serifStil(
+                              boyut: 14,
+                              renk: _koyuAltin,
+                              kalinlik: FontWeight.w800,
+                              golge: _yaziGolgesi)),
+                      const SizedBox(height: 6),
+                      Text('“${kart.ayet}”',
+                          style: _serifStil(
+                              boyut: 14.5,
+                              kalinlik: FontWeight.w800,
+                              golge: _yaziGolgesi)),
+                      if (kart.ayetKaynak.isNotEmpty) ...[
+                        const SizedBox(height: 10),
+                        Center(
+                          child: Text(kart.ayetKaynak,
+                              style: _serifStil(
+                                  boyut: 13,
+                                  kalinlik: FontWeight.w600,
+                                  golge: _yaziGolgesi)),
+                        ),
+                      ],
+                    ]),
+              ),
+            ]),
+          ),
+        ],
+        if (kart.hadis.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          Container(
+            padding: const EdgeInsets.fromLTRB(12, 14, 14, 14),
+            decoration: _beyazKutu(),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              _Yuvarlak(ikon),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Container(
+                  padding: const EdgeInsets.only(top: 6),
+                  decoration: const BoxDecoration(
+                      border: Border(top: BorderSide(color: _kenar))),
+                  child: Text.rich(
+                    TextSpan(children: [
+                      TextSpan(
+                          text: '🌙 ${t.vmHadis}: ',
+                          style: const TextStyle(
+                              color: Color(0xFFC8102E),
+                              fontWeight: FontWeight.w800)),
+                      TextSpan(text: '“${kart.hadis}”'),
+                      if (kart.hadisKaynak.isNotEmpty)
+                        TextSpan(
+                            text: ' (${kart.hadisKaynak})',
+                            style: const TextStyle(
+                                color: Color(0xFFC8102E),
+                                fontWeight: FontWeight.w800)),
+                    ]),
+                    style: _serifStil(boyut: 15, golge: _yaziGolgesi),
+                  ),
+                ),
+              ),
+            ]),
+          ),
+        ],
+        if (kart.slogan.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          _SloganSeridi(kart.slogan),
+        ],
+        const _Imza(),
+      ]),
+    );
+  }
+}
+
+/// Lacivert slogan seridi; slogan iki parcaliysa ikinci satir altin renkli.
+class _SloganSeridi extends StatelessWidget {
+  final String slogan;
+  const _SloganSeridi(this.slogan);
+
+  @override
+  Widget build(BuildContext context) {
+    final b = trBuyuk(slogan);
+    final kes = RegExp(r'[;,]\s').firstMatch(b);
+    final ilk = kes == null ? b : b.substring(0, kes.start + 1);
+    final ikinci = kes == null ? '' : b.substring(kes.end).trim();
+    final stil = _serifStil(
+        boyut: 15.5,
+        renk: Colors.white,
+        kalinlik: FontWeight.w800,
+        yukseklik: 1.4,
+        golge: const [
+          Shadow(color: Color(0x66000000), blurRadius: 4, offset: Offset(0, 2))
+        ]);
+    return Container(
+      padding: const EdgeInsets.fromLTRB(14, 16, 16, 16),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(18),
+        gradient: const LinearGradient(
+            colors: [Color(0xFF1E3A6E), _lacivert],
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter),
+        boxShadow: const [
+          BoxShadow(
+              color: Color(0x330B1736), blurRadius: 14, offset: Offset(0, 6)),
+        ],
+      ),
+      child: Row(children: [
+        Container(
+          width: 30,
+          height: 30,
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            color: Colors.white.withValues(alpha: 0.12),
+            border: Border.all(color: Colors.white.withValues(alpha: 0.35)),
+          ),
+          child: const Icon(Icons.bolt_rounded, color: Colors.white, size: 18),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Text.rich(
+            TextSpan(children: [
+              TextSpan(text: ilk),
+              if (ikinci.isNotEmpty)
+                TextSpan(
+                    text: '\n$ikinci',
+                    style: const TextStyle(color: Color(0xFFF5D06F))),
+            ]),
+            style: stil,
+          ),
+        ),
+      ]),
+    );
+  }
 }
 
 /// Sekiz koseli yildiz icinde kart sirasi
@@ -479,13 +854,13 @@ class _Alinti extends StatelessWidget {
   }
 }
 
-/// Makale karti: yildizli sira ve tema, baslik, (ozet), iki nazar, ayet ve hadis,
+/// Yeni sablonla yazilan makalenin karti: yildizli sira ve tema, baslik, (ozet), iki nazar, ayet ve hadis,
 /// (kendine sor), imza ve lacivert slogan. Metinler aynen gosterilir.
-class _MakaleSayfasi extends StatelessWidget {
+class _SablonSayfasi extends StatelessWidget {
   final MakaleKarti kart;
   final ContentItem vecize;
   final int sira;
-  const _MakaleSayfasi(
+  const _SablonSayfasi(
       {required this.kart, required this.vecize, required this.sira});
 
   @override

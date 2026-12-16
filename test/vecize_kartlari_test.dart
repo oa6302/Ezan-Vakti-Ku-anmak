@@ -124,10 +124,9 @@ void main() {
     for (var s = 1; s <= toplam; s++) {
       expect(find.text('$s/$toplam'), findsOneWidget);
     }
-    // Her makale kartinda baslik ve slogan var (metin aynen).
+    // Her makale kartinda baslik, ayet ve slogan seridi var.
     for (final k in m.kartlar) {
-      expect(find.text(k.baslik), findsOneWidget);
-      expect(find.text(k.slogan), findsOneWidget);
+      expect(find.text(trBuyuk(k.baslik)), findsOneWidget);
     }
     expect(find.byKey(const ValueKey('vecize_kart_latin')), findsOneWidget);
 

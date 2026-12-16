@@ -142,9 +142,41 @@ function genel(html, varsayilanBaslik) {
   return kartlar.filter((c) => c.kutular.length || c.ayet);
 }
 
-// Sitenin 2026-12 kart bicimi: .card > .number, h2, (.ozet), (.temsil), .section blue/red,
-// .section source|gold / .hadith, (.soru), .footer. Sablon: standartlar/vecize_kart_sablonu.html
-const KART_SINIFI = /<(?:div|article) class="card"[^>]*>/i;
+// Sitenin 2026-12 kart bicimi: .card > .number, h2, .section blue/red/source, .footer
+const KART_SINIFI = /<div class="card">/i;
+function kartSinifi(html) {
+  return html.split(KART_SINIFI).slice(1).map((p) => {
+    const al = (r) => (p.match(r) || [])[1] || '';
+    const etiketHam = metin(al(/class="number"[^>]*>([\s\S]*?)<\/span>/i));
+    const kutular = [];
+    for (const m of p.matchAll(/class="section (blue|red)"[^>]*>([\s\S]*?)<\/div>/gi)) {
+      const t = metin(m[2]);
+      const etk = metin((m[2].match(/<strong[^>]*>([\s\S]*?)<\/strong>/i) || [])[1]);
+      kutular.push({
+        tur: m[1].toLowerCase() === 'red' ? 'olumsuz' : 'olumlu',
+        baslik: emojisiz(etk).replace(/:$/, ''),
+        metin: etk ? t.slice(t.indexOf(etk) + etk.length).replace(/^[:\s]+/, '') : t,
+      });
+    }
+    const alinti = al(/class="section source"[^>]*>([\s\S]*?)<\/div>/i);
+    const ayet = alinti ? {
+      metin: metin((alinti.match(/class="verse"[^>]*>([\s\S]*?)<\/span>/i) || [])[1]) || emojisiz(metin(alinti)),
+      kaynak: metin((alinti.match(/<strong[^>]*>([\s\S]*?)<\/strong>/i) || [])[1]).replace(/^\(|\)$/g, ''),
+    } : null;
+    return {
+      etiket: emojisiz(etiketHam).replace(/^\d+\s*\/\s*\d+\s*[•·-]?\s*/, ''),
+      ikon: ikonBul(etiketHam),
+      baslik: metin(al(/<h2[^>]*>([\s\S]*?)<\/h2>/i)),
+      kutular, ayet,
+      slogan: emojisiz(metin(al(/class="footer"[^>]*>([\s\S]*?)<\/div>/i))),
+    };
+  }).filter((k) => k.baslik && k.kutular.length);
+}
+
+// Yeni kart sablonu (2026-12-16; sitede lib/kart-sablonu.ts): yalniz bu sablonla yazilan
+// makaleler bu yolla okunur, oncekiler yukaridaki ayiklayicilarla aynen kalir.
+// Ornek: standartlar/vecize_kart_sablonu.html
+const YENI_SABLON = /class="temsil"/i;
 const HADIS_KAYNAGI = /Buh[âa]r[îi]|M[üu]slim|Tirmiz[îi]|D[âa]v[ûu]d|Nes[âa][îi]|M[âa]ce|Ahmed|M[üu]sned|Muvatta|hadis/i;
 
 // Paragraf, madde ve cift <br> sinirlari satir olarak korunur; metin aynen kalir.
@@ -207,7 +239,7 @@ function kaynakAyikla(p) {
   return c;
 }
 
-function kartSinifi(html) {
+function yeniSablon(html) {
   return html.split(KART_SINIFI).slice(1).map((p) => {
     const al = (r) => (p.match(r) || [])[1] || '';
     const etiketHam = metin(al(/class="number"[^>]*>([\s\S]*?)<\/(?:span|div)>/i));
@@ -236,7 +268,8 @@ function kartSinifi(html) {
 
 /// Bir vecizenin makale kartlari (en fazla 8) ve vecizenin ikonu.
 function vecizeMakalesi(html, { baslik, kategori }) {
-  const kartlar = (/REELS KART/i.test(html || '') ? reels(html)
+  const kartlar = (YENI_SABLON.test(html || '') ? yeniSablon(html)
+    : /REELS KART/i.test(html || '') ? reels(html)
     : KART_SINIFI.test(html || '') && /class="number"/.test(html) ? kartSinifi(html) : genel(html || '', baslik || 'Tefekkür'))
     .slice(0, 8);
   const ikon = (kartlar.find((k) => k.ikon) || {}).ikon || KATEGORI_IKON[kategori] || 'yildiz';

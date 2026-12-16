@@ -413,7 +413,59 @@ List<Map<String, dynamic>> _genel(String html, String varsayilanBaslik) {
       .toList();
 }
 
-final _kartSinifi = _r(r'<(?:div|article) class="card"[^>]*>', i: true);
+final _kartSinifi = _r(r'<div class="card">', i: true);
+
+List<Map<String, dynamic>> _kartSinifiAyikla(String html) {
+  return [
+    for (final p in html.split(_kartSinifi).skip(1))
+      () {
+        String al(RegExp r) => _ilk(p, r) ?? '';
+        final etiketHam =
+            _metin(al(_r(r'class="number"[^>]*>([\s\S]*?)<\/span>', i: true)));
+        final kutular = <Map<String, dynamic>>[];
+        for (final m
+            in _r(r'class="section (blue|red)"[^>]*>([\s\S]*?)<\/div>', i: true)
+                .allMatches(p)) {
+          final t = _metin(m[2]);
+          final etk = _metin(
+              _ilk(m[2]!, _r(r'<strong[^>]*>([\s\S]*?)<\/strong>', i: true)));
+          kutular.add(_kutu(
+              m[1]!.toLowerCase() == 'red' ? 'olumsuz' : 'olumlu', etk, t));
+        }
+        final alinti =
+            al(_r(r'class="section source"[^>]*>([\s\S]*?)<\/div>', i: true));
+        final ayetMetni = _metin(_ilk(
+            alinti, _r(r'class="verse"[^>]*>([\s\S]*?)<\/span>', i: true)));
+        return <String, dynamic>{
+          'etiket': _emojisiz(etiketHam)
+              .replaceFirst(_r(r'^\d+\s*\/\s*\d+\s*[•·-]?\s*'), ''),
+          'ikon': _ikonBul(etiketHam),
+          'baslik': _metin(al(_r(r'<h2[^>]*>([\s\S]*?)<\/h2>', i: true))),
+          'kutular': kutular,
+          'ayet': alinti.isEmpty
+              ? null
+              : {
+                  'metin': ayetMetni.isNotEmpty
+                      ? ayetMetni
+                      : _emojisiz(_metin(alinti)),
+                  'kaynak': _metin(_ilk(alinti,
+                          _r(r'<strong[^>]*>([\s\S]*?)<\/strong>', i: true)))
+                      .replaceAll(_r(r'^\(|\)$'), ''),
+                },
+          'slogan': _emojisiz(_metin(
+              al(_r(r'class="footer"[^>]*>([\s\S]*?)<\/div>', i: true)))),
+        };
+      }(),
+  ]
+      .where((k) =>
+          (k['baslik'] as String).isNotEmpty &&
+          (k['kutular'] as List).isNotEmpty)
+      .toList();
+}
+
+/// Yeni kart sablonu (2026-12-16): yalniz bu sablonla yazilan makaleler bu yolla
+/// okunur; oncekiler yukaridaki ayiklayicilarla aynen kalir.
+final _yeniSablon = _r(r'class="temsil"', i: true);
 final _hadisKaynagi = _r(
     r'Buh[âa]r[îi]|M[üu]slim|Tirmiz[îi]|D[âa]v[ûu]d|Nes[âa][îi]|M[âa]ce|Ahmed|M[üu]sned|Muvatta|hadis',
     i: true);
@@ -514,7 +566,7 @@ List<Map<String, dynamic>> _kaynakAyikla(String p) {
   return c;
 }
 
-List<Map<String, dynamic>> _kartSinifiAyikla(String html) {
+List<Map<String, dynamic>> _yeniSablonAyikla(String html) {
   return [
     for (final p in html.split(_kartSinifi).skip(1))
       () {
@@ -577,7 +629,9 @@ Map<String, dynamic> vecizeMakalesiAyikla(String? html,
     {String baslik = '', String kategori = ''}) {
   final h = html ?? '';
   final List<Map<String, dynamic>> tum;
-  if (_r('REELS KART', i: true).hasMatch(h)) {
+  if (_yeniSablon.hasMatch(h)) {
+    tum = _yeniSablonAyikla(h);
+  } else if (_r('REELS KART', i: true).hasMatch(h)) {
     tum = _reels(h);
   } else if (_kartSinifi.hasMatch(h) && _r('class="number"').hasMatch(h)) {
     tum = _kartSinifiAyikla(h);

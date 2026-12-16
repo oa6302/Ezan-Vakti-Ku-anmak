@@ -70,6 +70,9 @@ class MakaleKarti {
     this.slogan = '',
   });
 
+  /// Yeni kart sablonuyla yazilmis (yeni gorunumle cizilir)
+  bool get yeniSablon => temsil.isNotEmpty;
+
   factory MakaleKarti.fromJson(Map<String, dynamic> j) {
     final a = j['ayet'] as Map<String, dynamic>?;
     final h = j['hadis'] as Map<String, dynamic>?;
